@@ -1,43 +1,47 @@
 {
-  "updatedAt": "2026-11-27T19:47:31Z",
+  "updatedAt": "2026-11-30T11:48:51Z",
   "items": [
     {
-      "id": "n29",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-26",
-      "source": "Reuters · Business Recorder",
-      "url": "https://brecorder.com/news/40450759/robusta-coffee-sets-three-year-low",
-      "title": "El robusta toca un mínimo de tres años y el arábica rebota desde su piso de cinco meses",
-      "summary": "El robusta de ICE cayó 1,65 % a 2.742 USD/t tras marcar 2.709, su nivel más bajo en tres años, por el avance de la cosecha en Vietnam; el arábica subió 0,3 % a 263,40 ¢/lb después de tocar 258,65, mínimo de cinco meses. La presión sobre el robusta pesa en lo que la industria soluble paga por la bola y la cereza en Chiapas y el Golfo."
-    },
-    {
-      "id": "m49",
+      "id": "m50",
       "scope": "mx",
       "regiones": [
         "chiapas-soconusco",
         "robusta-chiapas"
       ],
       "tag": "Precios",
-      "date": "2026-11-27",
-      "source": "La Crónica de Hoy",
-      "url": "https://www.cronica.com.mx/nacional/2026/11/27/gobierno-federal-exige-a-nestle-precios-justos-para-caficultores-de-chiapas/",
-      "title": "La titular de la SADER viaja a Chiapas para negociar con Nestlé precios justos para el café",
-      "summary": "Columba López Gutiérrez se reunirá con productores de la Costa, Sierra y Frontera (unas 165 mil familias) y con Nestlé; los cafeticultores dicen recibir unos 43 MXN/kg y piden 50–60, mientras Sheinbaum propone que Nestlé compre directo y no a los coyotes del Soconusco. Nestlé promete pagar sobre Londres y Nueva York en 2026-27, sin cifra: mientras no haya precio, espera retención de café en el Soconusco."
+      "date": "2026-11-29",
+      "source": "NX Noticias",
+      "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/",
+      "title": "Sin acuerdo de precio entre Nestlé y los cafetaleros del Soconusco; la mesa sigue el miércoles",
+      "summary": "En la mesa del viernes 27, con la secretaria de Agricultura Columba López, no hubo acuerdo: los productores dicen recibir 43 pesos por kilo con un costo de 45, y Nestlé solo pactó armar un padrón único de cafeticultores; el diálogo sigue el miércoles 2 de diciembre. Mientras no haya precio, espera retención de café en Chiapas."
     },
     {
-      "id": "m48",
+      "id": "m51",
       "scope": "mx",
       "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "chiapas-altos",
+        "robusta-golfo"
       ],
-      "tag": "Industria",
-      "date": "2026-11-26",
-      "source": "Agencia Reforma · Zócalo",
-      "url": "https://www.zocalo.com.mx/anuncia-nestle-reuniones-con-caficultores-de-chiapas-tras-protestas-por-precios-del-cafe/",
-      "title": "Nestlé anuncia reuniones con cafetaleros de Chiapas y el Soconusco llama a no venderle",
-      "summary": "Nestlé México dice que se reunirá con productores y autoridades federales y estatales y que en 2026-27 comprará más café mexicano que el ciclo pasado, sin dar precio; los Caficultores del Soconusco, que acusan una baja de 60 a 43 pesos por kilo, llaman a no venderle y a boicotear sus productos. Para un comprador, implica posible retención de café y competencia por el robusta y el arábica de la Costa-Sierra mientras dure la negociación."
+      "tag": "Clima",
+      "date": "2026-11-29",
+      "source": "Infobae · SMN",
+      "url": "https://www.infobae.com/mexico/2026/11/29/primera-tormenta-invernal-en-mexico-en-que-estados-habra-frio-bajo-cero-y-posible-nieve/",
+      "title": "Frente frío 9: heladas en las sierras de Puebla e Hidalgo y norte en Veracruz en plena cosecha",
+      "summary": "El SMN prevé madrugadas de −5 a 0 °C con heladas en las sierras de Puebla e Hidalgo, de 0 a 5 °C en las de Veracruz y Oaxaca, y 25–50 mm de lluvia en Puebla, Oaxaca y Guerrero el domingo, con norte en Veracruz el lunes 30. Puede frenar el corte y el secado en las zonas altas."
+    },
+    {
+      "id": "n30",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-29",
+      "source": "Reuters · Business Recorder",
+      "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low?v=Eq-kAkp1dKPWi_n0GsXs6gx6",
+      "title": "El robusta sube 3,7 % y se aleja de su mínimo de tres años; el arábica gana 4,2 %",
+      "summary": "El viernes 27 el robusta subió a 2.936 USD/t (desde el mínimo de 2.709 del miércoles) y el arábica a 271,20 ¢/lb, porque los caficultores de Vietnam retienen el grano: venderían a lo sumo 35 % de la cosecha antes del Tet. Un rebote que encarece la referencia del café mexicano."
     },
     {
       "id": "m47",
@@ -92,24 +96,6 @@
       "url": "https://mx.investing.com/news/forex-news/precio-del-dolar-hoy-peso-mexicano-celebra-regreso-de-huang-a-nvidia-por-que-3860091",
       "title": "El peso cae 3,3 % en una semana y toca su nivel más débil desde junio de 2025",
       "summary": "El dólar llegó a 19,26 pesos el 23-nov tras la mayor caída semanal del peso desde marzo, ante la apuesta de que la Fed suba la tasa al menos 25 puntos el 9 de diciembre; el real brasileño también se debilitó a 6,00 por dólar. Un peso más débil sube el precio en pesos al productor y abarata el café mexicano en dólares para el comprador."
-    },
-    {
-      "id": "m41",
-      "scope": "mx",
-      "regiones": [
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "chiapas-altos",
-        "oaxaca",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-22",
-      "source": "El Financiero · SMN",
-      "url": "https://www.elfinanciero.com.mx/nacional/2026/11/22/frente-frio-8-congela-a-mexico-que-estados-preven-hasta-10-grados-a-partir-de-este-lunes/",
-      "title": "Frente frío 8: hasta 150 mm en el centro de Veracruz y norte con rachas de 70 km/h",
-      "summary": "El SMN prevé para el lunes 23 de 75 a 150 mm en el norte y centro de Veracruz, 50–75 mm en el norte y este de Puebla, el este de San Luis Potosí y el norte de Chiapas, y 25–50 mm en Oaxaca e Hidalgo, con mínimas de 0–5 °C en las sierras. Otra semana de corte y secado complicada en el Golfo, justo tras el frente 6."
     },
     {
       "id": "n26",
@@ -176,19 +162,6 @@
       "url": "https://alertachiapas.com/2026/11/17/villa-corzo-cafe-especialidad-83-puntos-certificacion-unicach/",
       "title": "Café de Villa Corzo puntúa 82–83 pero buena parte se vende como convencional",
       "summary": "Una tesis de la UNICACH, basada en entrevistas a Oro Verde, Exportadora de Café California y AMSA, encontró que el café de más de 1 200 m en Villa Corzo (Frailesca) alcanza 82–83 puntos, pero de 80 quintales diferenciados a veces solo 40 se pagan como especial por falta de certificación, organización y cuidado en el fermento. Hay lotes de calidad que un comprador puede diferenciar si trabaja la trazabilidad."
-    },
-    {
-      "id": "m33",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Precios",
-      "date": "2026-11-13",
-      "source": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/cafe-cereza-alcanza-los-16-10-pesos-por-kilo-en-las-altas-montanas/",
-      "title": "La cereza sube hasta 16,10 pesos por kilo en Huatusco y las Altas Montañas",
-      "summary": "El jueves 12 se pagaba de 14,20 MXN/kg (Rincón Toningo, Tlaltetela) a 15,80–16,10 (Capulapa, Huatusco), con Boca del Monte y Totutla en 16 y FICUS comprando a 15,60 en Sábanas; el monitoreo de la Comisión de Seguimiento de Precios pone el promedio de Huatusco–Ixhuatlán en 15,40. Los precios ya rozan el mínimo de 16 que pide la CNOC."
     }
   ]
 }

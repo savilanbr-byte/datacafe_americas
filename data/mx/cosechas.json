@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:48:04Z",
+  "updatedAt": "2026-11-30T11:48:51Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -143,10 +143,10 @@
     "robusta-chiapas": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El corte de robusta avanza en el Soconusco; los productores marcharon en Tapachula el 23-nov contra Nestlé (pagos citados de 37 a 43 MXN/kg, frente a 50 el año pasado) y piden un mínimo de 55 MXN/kg.",
-      "fecha": "2026-11-23",
-      "fuente": "Cadena Política",
-      "url": "https://cadenapolitica.com/2026/11/23/cafeticultores-de-chiapas-protestan-contra-nestle/"
+      "resumen": "El corte de robusta avanza en el Soconusco; tras la marcha del 23-nov contra Nestlé (43 MXN/kg frente a 50 el año pasado), la mesa con la SADER del 27-nov terminó sin acuerdo y sigue el 2-dic.",
+      "fecha": "2026-11-29",
+      "fuente": "NX Noticias",
+      "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/"
     }
   },
   "reportes": [
@@ -275,6 +275,15 @@
       "texto": "Cafetaleros del Soconusco marcharon en Tapachula contra Nestlé: dicen recibir 43 MXN/kg y piden un mínimo de 55.",
       "fuente": "Cadena Política",
       "url": "https://cadenapolitica.com/2026/11/23/cafeticultores-de-chiapas-protestan-contra-nestle/"
+    },
+    {
+      "id": "r15",
+      "fecha": "2026-11-29",
+      "region": "robusta-chiapas",
+      "tipo": "noticia",
+      "texto": "La mesa con Nestlé y la SADER del 27-nov terminó sin acuerdo: los productores del Soconusco dicen recibir 43 MXN/kg con un costo de 45 y el diálogo sigue el 2-dic.",
+      "fuente": "NX Noticias",
+      "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/"
     }
   ]
 }
