@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-11-27T19:47:35Z",
+  "updatedAt": "2026-11-30T11:49:02Z",
   "items": [
+    {
+      "id": "n62",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-29",
+      "source": "CMB News",
+      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds",
+      "title": "Vietnam entra en el pico de su cosecha de robusta y los precios FOB suben levemente tras el mínimo de tres años",
+      "summary": "El robusta de Londres operó entre US$2.857 y 2.946/t tras tocar un mínimo de tres años; en las Tierras Altas Centrales el grano se pagó a 71.000–73.400 VND/kg el 27–28 de noviembre y el robusta FOB grado 16 subió a €4,07/kg. Más oferta vietnamita en plena cosecha mantiene presión sobre los diferenciales de los arábicas lavados como los de Costa Rica."
+    },
+    {
+      "id": "n61",
+      "scope": "cr",
+      "regiones": [
+        "valle-central",
+        "valle-occidental",
+        "perez-zeledon",
+        "coto-brus",
+        "turrialba"
+      ],
+      "tag": "Clima",
+      "date": "2026-11-28",
+      "source": "Diario Extra · IMN",
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/",
+      "title": "El empuje frío #5 se aleja: menos viento y nubosidad, pero aún ráfagas de hasta 80 km/h en montañas",
+      "summary": "El IMN prevé para el domingo 29 una baja temporal de los alisios, con ráfagas todavía fuertes en el Pacífico Norte y el Valle Central (hasta 80 km/h en zonas montañosas), lluvias dispersas en la vertiente del Caribe y aguaceros aislados por la tarde en el Pacífico Sur cerca de Panamá. Mejora el secado al sol en los valles, aunque persiste el riesgo de fruta caída en fincas expuestas."
+    },
     {
       "id": "n60",
       "scope": "cr",
@@ -22,22 +49,6 @@
       "url": "https://observador.cr/tipo-de-cambio-baja-a-44379-y-roza-su-minimo-historico-mientras-el-banco-central-amplia-record-de-compras/",
       "title": "El dólar cierra en ₡443,79 en Monex y el BCCR compra un récord de US$367 millones para estabilizar en noviembre",
       "summary": "El tipo de cambio acumula una caída de 10,7 % en 2026 (₡53,28) y el Banco Central suma US$736,7 millones comprados en Monex en noviembre, el mayor monto de estabilización desde 2006. Con el colón tan fuerte, la liquidación en colones por fanega sigue presionada y los productores tienden a pedir más diferencial en dólares."
-    },
-    {
-      "id": "n59",
-      "scope": "cr",
-      "regiones": [
-        "zona-norte",
-        "turrialba",
-        "valle-central",
-        "valle-occidental"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-26",
-      "source": "Telediario · IMN",
-      "url": "https://www.telediario.cr/nacional/pronostico-del-tiempo-como-estara-el-clima-el-26-de-noviembre",
-      "title": "El empuje frío #5 trae ráfagas de hasta 90 km/h en montañas y lluvias dispersas en la Zona Norte y el Caribe",
-      "summary": "El IMN pronostica ráfagas de 40 a 70 km/h cerca de las cordilleras y de 70 a 90 km/h en zonas montañosas y el norte de Guanacaste, con lluvia dispersa en la Zona Norte. Puede aumentar la fruta caída en fincas expuestas y complicar el secado en patio."
     },
     {
       "id": "n57",
@@ -128,45 +139,6 @@
       "url": "https://lafatfluencer.com/2026/11/16/cosecha-cafe-coopedota-los-santos-2026/",
       "title": "CoopeDota abrirá la cosecha 2026-27 de Los Santos del 4 al 6 de diciembre en Santa María de Dota",
       "summary": "La cooperativa, con unos 1.200 asociados de Dota, Tarrazú y León Cortés, celebrará el arranque formal de la recolección en la zona de mayor área cafetalera del país; marca el inicio del grueso de la oferta de altura (SHB) de Los Santos para diciembre y enero."
-    },
-    {
-      "id": "n35",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-11-15",
-      "source": "La Nación · ICAFE",
-      "url": "https://www.nacion.com/economia/costa-rica-produce-la-mitad-del-cafe-que-cosechaba/XF6QPN6Z4RCZBEMOFV6UYZPCBM/story/",
-      "title": "Costa Rica cosecha la mitad del café que hace 27 años: 1,59 millones de fanegas en 2025-26",
-      "summary": "Según datos del ICAFE, la cosecha cayó 51,4 % desde 1998-99 (3,28 millones de fanegas); Turrialba (−83,9 %) y Zona Norte (−80,3 %) son las más golpeadas y Los Santos (−38,9 %) la que mejor resiste, con 35 % del área. El costo por fanega subió a ₡105.267 en 2024-25: la oferta exportable seguirá concentrada en Los Santos y el Valle Occidental y los productores necesitan precios altos para cubrir costos."
-    },
-    {
-      "id": "n39",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "zona-norte"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-13",
-      "source": "El Observador · IMN",
-      "url": "https://observador.cr/noviembre-rompe-mas-de-23-records-de-calor-en-costa-rica-y-el-imn-advierte-que-podrian-venir-mas/",
-      "title": "Noviembre ya rompe más de 23 récords de calor y el IMN prevé temperaturas hasta 2 °C sobre lo normal",
-      "summary": "En los primeros 11 días de noviembre el IMN registró más de 23 récords de temperatura máxima, con unos 37 °C en el Pacífico Norte y 33,3 °C en La Garita (oeste del Valle Central); por El Niño, las medias de noviembre a enero podrían quedar hasta 2 °C sobre lo normal. El calor acelera el secado pero favorece la broca y puede apurar la maduración en las zonas bajas."
-    },
-    {
-      "id": "n43",
-      "scope": "cr",
-      "regiones": [
-        "perez-zeledon"
-      ],
-      "tag": "Exportaciones",
-      "date": "2026-11-13",
-      "source": "Tv Sur",
-      "url": "https://www.tvsur.co.cr/noticias/perez-zeledon-fue-sede-del-exporta-cafe-tour-para-impulsar-la-exportacion-del-grano-de-oro/",
-      "title": "Procomer y el ICAFE llevan el «Exporta Café Tour» a Rivas de Pérez Zeledón",
-      "summary": "Procomer, el ICAFE, Esencial Costa Rica y la Feria del Café capacitaron a productores de la zona sur sobre el mercado internacional y los trámites para exportar. Apunta a más microbeneficios de Pérez Zeledón vendiendo directo, una vía para conseguir lotes trazables de la región."
     }
   ]
 }

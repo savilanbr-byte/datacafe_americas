@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:47:35Z",
+  "updatedAt": "2026-11-30T11:49:02Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,20 +22,20 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en el arranque de su pico de recolección, siguen secos con noches más frescas (máx. ~29 °C, mín. ~10 °C): buen momento para secar al sol y acelerar entregas, aunque las ráfagas del empuje frío #5 en cordilleras exigen proteger patios y camas africanas expuestas.",
-    "Pérez Zeledón y Coto Brus, en plena recolección, siguen con tiempo estable y poca lluvia: el secado mejora, pero conviene seguir pidiendo control de humedad y actividad de agua en los lotes de la zona sur.",
-    "Turrialba y la Zona Norte tendrán un fin de semana nublado con lluvias ocasionales y viento fuerte: el secado sigue más lento y conviene revisar fruta caída por viento y sobremaduración.",
-    "Los Santos abre formalmente su cosecha del 4 al 6 de diciembre con tiempo seco y estable, favorable para lotes de altura densos.",
-    "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027, una época seca más cálida y posibles déficits de lluvia en el Caribe y el este de la Zona Norte, sube el riesgo de broca y de estrés en las floraciones de 2027-28; pide análisis físico antes de fijar volúmenes."
+    "Valle Central y Valle Occidental, en su pico de recolección, siguen secos con noches frescas (mín. ~10 °C): buen momento para secar al sol y acelerar entregas, aunque las ráfagas de hasta 80 km/h en montañas exigen proteger patios y camas africanas.",
+    "Pérez Zeledón y Coto Brus, en plena recolección, siguen mayormente estables, pero con aguaceros aislados por la tarde cerca de la frontera: conviene pedir control de humedad y actividad de agua en los lotes de la zona sur.",
+    "Turrialba y la Zona Norte siguen nublados con lluvias ocasionales: el secado va más lento y conviene revisar fruta caída por viento y sobremaduración.",
+    "Los Santos abre formalmente su cosecha del 4 al 6 de diciembre con tiempo seco y estable, favorable para lotes de altura densos (SHB).",
+    "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027 y una época seca más cálida de lo normal, sube el riesgo de broca y de estrés en las floraciones de 2027-28; pide análisis físico antes de fijar volúmenes."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-11-27",
-    "headline": "IMN: el empuje frío #5 refuerza los alisios hasta el 2 de diciembre; ráfagas fuertes en cordilleras, lluvias ocasionales en el Caribe y la Zona Norte y el resto del país estable",
+    "asOf": "2026-11-29",
+    "headline": "IMN: el empuje frío #5 se aleja y bajan temporalmente los alisios; tendencia estable y seca en el Pacífico hasta el 2 de diciembre, con lluvias ocasionales en el Caribe y la Zona Norte",
     "items": [
-      "Tendencia 26 nov–2 dic: Valle Central con poca nubosidad y lloviznas en el sector oriental y zonas montañosas (máx. 29 °C, mín. 10 °C); Pacífico Sur estable (máx. 33 °C, mín. 12 °C).",
-      "Empuje frío #5: alisios más fuertes, ráfagas de moderadas a muy fuertes en el Pacífico Norte, el Valle Central y las montañas, y un leve descenso de temperaturas.",
-      "Caribe y Zona Norte: fin de semana mayormente nublado con lluvias ocasionales y aguaceros aislados, sin un evento de lluvias generalizadas."
+      "29 nov: menos viento y nubosidad en gran parte del país, aunque con ráfagas fuertes en el Pacífico Norte y el Valle Central (hasta 80 km/h en zonas montañosas) en la mañana y la noche.",
+      "Tendencia 26 nov–2 dic: Valle Central con máx. 29 °C y mín. 10 °C y lloviznas en el sector oriental; Pacífico Sur estable (máx. 33 °C, mín. 12 °C), con aguaceros aislados por la tarde cerca de la frontera con Panamá.",
+      "Caribe y Zona Norte: mayormente nublados con lluvias ocasionales, sobre todo de madrugada y de noche, sin lluvias generalizadas."
     ],
     "links": [
       {
@@ -43,12 +43,12 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "Telediario · Empuje frío #5 y ráfagas (26 nov)",
-        "url": "https://www.telediario.cr/nacional/pronostico-del-tiempo-como-estara-el-clima-el-26-de-noviembre"
+        "t": "Diario Extra · Ráfagas y lluvias dispersas este domingo (29 nov)",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
       },
       {
-        "t": "El Observador · Lunes caluroso y con pocas lluvias (23 nov)",
-        "url": "https://observador.cr/costa-rica-tendra-un-lunes-caluroso-y-con-pocas-lluvias-temperaturas-llegaran-a-35-c-en-guanacaste/"
+        "t": "Telediario · Empuje frío #5 y ráfagas (26 nov)",
+        "url": "https://www.telediario.cr/nacional/pronostico-del-tiempo-como-estara-el-clima-el-26-de-noviembre"
       }
     ]
   },

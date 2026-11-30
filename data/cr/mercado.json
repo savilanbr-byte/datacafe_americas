@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-27T19:47:35Z",
+  "updatedAt": "2026-11-30T11:49:02Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio BCCR (compra)",
-      "value": 440.56,
+      "value": 440.18,
       "dec": 2,
       "unit": "CRC/USD",
-      "change": -0.34,
+      "change": -0.38,
       "chgDec": 2,
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "source": "BCCR · Ministerio de Hacienda",
       "url": "https://api.hacienda.go.cr/indicadores/tc/dolar",
-      "note": "Referencia del Banco Central. Venta: ₡445,88."
+      "note": "Referencia del Banco Central. Venta: ₡447,41."
     },
     "tcCosecha": {
       "label": "Tipo de cambio promedio cosecha 2025-26",

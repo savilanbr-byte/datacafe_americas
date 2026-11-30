@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:45:33Z",
+  "updatedAt": "2026-11-30T11:49:02Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -138,6 +138,24 @@
     }
   },
   "reportes": [
+    {
+      "id": "r14",
+      "fecha": "2026-11-28",
+      "region": "coto-brus",
+      "tipo": "noticia",
+      "texto": "IMN: el 29-nov, aguaceros aislados por la tarde en el Pacífico Sur cerca de la frontera con Panamá, en plena recolección; el resto del día, poca nubosidad.",
+      "fuente": "Diario Extra · IMN",
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
+    },
+    {
+      "id": "r15",
+      "fecha": "2026-11-28",
+      "region": "valle-central",
+      "tipo": "noticia",
+      "texto": "IMN: al alejarse el empuje frío #5 bajan los alisios, pero persisten ráfagas de hasta 80 km/h en montañas del Valle Central; tiempo seco favorable al secado.",
+      "fuente": "Diario Extra · IMN",
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
+    },
     {
       "id": "r11",
       "fecha": "2026-11-21",
