@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:46:36Z",
+  "updatedAt": "2026-11-30T11:48:39Z",
   "temporada": "2026-27",
   "fuente": "OIC · CSC",
   "url": "https://www.ico.org/documents/cy2015-16/Presentations/7.2 EL SALVADOR.pdf",
@@ -79,6 +79,15 @@
   ],
   "estado": {},
   "reportes": [
+    {
+      "id": "s5",
+      "fecha": "2026-11-21",
+      "region": "El Salvador",
+      "tipo": "noticia",
+      "texto": "ABECAFE: al 15 de noviembre los beneficios recibieron 62.988,25 quintales, 13 % menos que los 72.402,02 de la misma fecha de 2025.",
+      "fuente": "Perfect Daily Grind (ABECAFE · El Economista)",
+      "url": "https://perfectdailygrind.com/es/2026/11/27/noticias-de-cafe-global-coffee-awards-mejores-tostadores-europa-2026/"
+    },
     {
       "id": "s4",
       "fecha": "2026-11-06",

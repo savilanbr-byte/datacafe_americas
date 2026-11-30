@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:47:01Z",
+  "updatedAt": "2026-11-30T11:48:39Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Los nortes del 25 al 27 de noviembre (ráfagas de hasta 70 km/h en zonas altas y de 40 a 60 km/h el viernes por la mañana, según el MARN) pudieron botar fruta madura en Apaneca-Ilamatepec, Alotepec-Metapán y la parte alta de Cacahuatique, donde la corta del estricta altura (SHG) apenas arranca: pregunta al proveedor por fruta caída y su efecto en volumen.",
-    "El fin de semana vuelve el viento del este con poca humedad y sin lluvias (MARN, 27 y 28 de noviembre): buenas condiciones para el secado en patio del café de bajío y media altura que se corta en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec.",
-    "Las noches muy frescas (hasta 10 °C en zonas altas) frenan algo la maduración en las fincas altas y pueden alargar la corta del SHG hacia enero; conviene escalonar los embarques de lotes de altura.",
-    "El MARN prevé que 2026 cierre como el año más seco en 56 años (déficit cercano al 32 %), lo que respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar con tiempo los lotes de altura.",
+    "Sin lluvias y con poca humedad al menos hasta el 1 de diciembre (MARN): muy buenas condiciones para el secado en patio del café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
+    "Tras los nortes del 25 al 27 de noviembre (ráfagas de hasta 70 km/h en zonas altas) sigue el viento del norte y noreste con ráfagas de 30 a 40 km/h: pregunta por fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
+    "Las noches muy frescas (mínimas de 9 a 10 °C en zonas altas) frenan algo la maduración del café de altura y pueden alargar su corta hacia enero; conviene escalonar los embarques de lotes SHG.",
+    "Los beneficios recibieron 13 % menos café al 15 de noviembre (ABECAFE) y el MARN prevé que 2026 cierre como el año más seco en 56 años: respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera), así que conviene asegurar volumen con tiempo.",
     "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (+2,5 °C en Niño 3.4, según NOAA), la maduración puede adelantarse y dar grano más pequeño y menos denso; pide análisis de criba y densidad en las primeras muestras."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-11-27",
-    "headline": "MARN: los nortes se despiden el viernes 27 y el sábado 28 vuelve el viento del este; cielo parcialmente nublado y sin lluvias ambos días",
+    "asOf": "2026-11-30",
+    "headline": "MARN: lunes 30 y martes 1 de diciembre con pocas nubes y sin lluvias; viento del norte y noreste con ráfagas de 30 a 40 km/h",
     "items": [
-      "Viernes 27: nortes en la mañana de 10 a 22 km/h con ráfagas de 40 a 60 km/h; en la tarde y la noche el viento pasa al noreste (ráfagas de 30 a 50 km/h). Sin lluvias.",
-      "Sábado 28: viento del noreste y este de 10 a 22 km/h (ráfagas de hasta 35 km/h), flujo con poca humedad y estabilidad; sin lluvias.",
-      "Días muy cálidos y noches muy frescas: Santa Ana 29–31 °C de máxima y 20–21 °C de mínima, San Miguel 35–36 °C; la noche del 26 se previeron mínimas de hasta 10 °C en zonas altas."
+      "Flujo del este y noreste desde el Caribe con poca humedad: no se esperan lluvias en el país ni el 30 de noviembre ni el 1 de diciembre.",
+      "Viento del norte y noreste de 10 a 20 km/h con ráfagas de 30 a 40 km/h; tardes cálidas y noches y madrugadas muy frescas.",
+      "Temperaturas: Santa Ana 30/19 °C, San Salvador 31/20 °C, San Miguel 38/23 °C; el sábado 28 el MARN previó mínimas de 9 °C en zonas altas."
     ],
     "links": [
       {
@@ -48,8 +48,8 @@
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
-        "t": "Cronio · mínimas de 10 °C en zonas altas (26-nov)",
-        "url": "https://croniosv.com/nacionales/marn-preve-minimas-de-10-c-en-zonas-altas-de-el-salvador-la-noche-del-jueves/"
+        "t": "Cronio · sábado 28 sin lluvias y hasta 38 °C en San Miguel",
+        "url": "https://croniosv.com/nacionales/marn-preve-un-sabado-sin-lluvias-en-el-salvador-y-hasta-38-c-en-san-miguel/"
       },
       {
         "t": "El Diario de Hoy · 2026, el año más seco en 56 años",

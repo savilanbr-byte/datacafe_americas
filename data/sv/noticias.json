@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-27T19:47:01Z",
+  "updatedAt": "2026-11-30T11:48:39Z",
   "items": [
+    {
+      "id": "s31",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-11-27",
+      "source": "PDCC (BCR · La Prensa Gráfica)",
+      "url": "https://newsinamerica.com/pdcc/boletin/2026/el-salvador-exporto-un-15-mas-de-cafe-en-octubre/",
+      "title": "BCR: el café exportado de enero a octubre suma US$183,9 millones (+15 %) a un promedio de US$328,3 por quintal",
+      "summary": "El volumen llegó a 560 mil quintales (+4,1 %) y el precio promedio subió cerca de 10 % frente a 2025 (US$296,3); octubre se vendió a US$373,1 por quintal, el segundo más alto del año, y sus ventas en dólares crecieron 26,6 %. Son cifras de año calendario del BCR: muestran que el café salvadoreño mantiene precios altos aun con la bolsa a la baja."
+    },
     {
       "id": "n33",
       "scope": "mundo",
@@ -27,17 +38,6 @@
       "url": "https://www.elsalvador.com/noticias/nacional/clima-el-salvador-25-noviembre/1305781/2026/",
       "title": "MARN: tormentas en las cordilleras y nortes con ráfagas de hasta 70 km/h desde la noche del 25 de noviembre",
       "summary": "El MARN previó tormentas por la tarde en El Bálsamo, Apaneca-Ilamatepec y Tecapa-Chinameca, y luego nortes de 10 a 30 km/h con ráfagas de 35 a 60 km/h (hasta 70 km/h en zonas altas del norte, occidente y oriente), que siguen el 26 y 27 sin lluvia. Riesgo de fruta caída en fincas altas y buenas condiciones de secado en patio después."
-    },
-    {
-      "id": "s30",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-25",
-      "source": "ContraPunto (BCR)",
-      "url": "https://www.contrapunto.com.sv/exportaciones-de-el-salvador-crecen-4/",
-      "title": "BCR: las exportaciones de café suman US$183,89 millones de enero a octubre, 15,4 % más que en 2025",
-      "summary": "El café sumó US$24,47 millones más que en el mismo periodo de 2025; frente al acumulado a septiembre (US$181,4 M) octubre aportó solo unos US$2,5 millones, porque los embarques de la cosecha 2026-27 apenas arrancan. Son cifras de año calendario del BCR, distintas del ciclo cafetero del ISC."
     },
     {
       "id": "s26",
@@ -89,6 +89,17 @@
       "summary": "Óscar Zuleta (barismo) competirá en el Campeonato Mundial de Baristas en Japón en abril de 2027 y Bryan Martínez Coca (métodos) en la Copa Mundial de Métodos de Filtrado en Colombia en septiembre de 2027; compitieron 22 participantes en la 18.ª y 8.ª edición. Es promoción de origen; no trae datos de volúmenes ni precios."
     },
     {
+      "id": "s32",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-11-21",
+      "source": "Perfect Daily Grind (ABECAFE · El Economista)",
+      "url": "https://perfectdailygrind.com/es/2026/11/27/noticias-de-cafe-global-coffee-awards-mejores-tostadores-europa-2026/",
+      "title": "ABECAFE: los beneficios reciben 13 % menos café al inicio de la cosecha 2026-27",
+      "summary": "Al 15 de noviembre los beneficios habían recibido 62.988,25 quintales, frente a 72.402,02 a la misma fecha de 2025 (9.413,77 menos); la asociación dice que aún no se puede definir la tendencia de la cosecha. Es una primera señal de menor oferta, en línea con la estimación de 750–800 mil quintales: conviene asegurar volumen con tiempo."
+    },
+    {
       "id": "s22",
       "scope": "sv",
       "regiones": [],
@@ -118,17 +129,6 @@
       "url": "https://bloomberglinea.com/mercados/que-pasara-con-el-precio-del-cafe-en-2027-las-senales-que-anticipan-una-fuerte-caida",
       "title": "Citi prevé el arábica en US$2,25/lb a 12 meses por un superávit mundial de 8,3 millones de sacos",
       "summary": "Con el arábica en US$2,74/lb, Citi espera US$2,75 al cierre de 2026, US$2,50 en el primer trimestre de 2027 y US$2,25 después; ve a El Niño como el principal riesgo alcista. Para quien compra café salvadoreño, anticipa una bolsa más baja al fijar precio de los embarques del ciclo 2026-27."
-    },
-    {
-      "id": "s19",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Eventos",
-      "date": "2026-11-13",
-      "source": "Diario El Salvador",
-      "url": "https://diarioelsalvador.com/dedinero/el-salvador-promueve-su-cafe-en-campeonato-de-barismo-en-argentina/875807",
-      "title": "El ISC promueve el café salvadoreño en un campeonato de baristas de Café Martínez en Argentina",
-      "summary": "El Instituto Salvadoreño del Café y la embajada en Argentina participaron en el 7.º Campeonato Internacional de Baristas 2026 de la cadena Café Martínez, que se disputó con grano de origen salvadoreño. Es una vitrina comercial en Sudamérica; la nota no da volúmenes ni precios de compra."
     }
   ]
 }
