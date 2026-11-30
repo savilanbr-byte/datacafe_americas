@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:50:00Z",
+  "updatedAt": "2026-11-30T11:55:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -28,32 +28,32 @@
   },
   "impactos": [
     "Con El Niño fuerte, Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
-    "Cobán, San Marcos, Fraijanes y Nuevo Oriente cosechan ahora o empiezan; desde el 25-nov el primer frente frío trae lluvias intermitentes a Alta Verapaz, el norte y los valles de Oriente: vigila secado en patio, fruta caída y sobremadurez, y pide humedad del pergamino al recibir.",
-    "Siguen mínimas de 3–5 °C y vientos del norte de 30–40 km/h en el Altiplano central y occidental: pregunta por daños de frío en fincas de más de 1.800 m en Huehuetenango, San Marcos, Atitlán y Acatenango.",
-    "Las tardías (Huehuetenango, Antigua, Acatenango; cosecha de enero a abril) dependen de que el déficit de lluvia de 2026 no afecte el llenado del grano; los mayores déficits se dieron en Chiquimula, Santa Rosa, Jutiapa y Sololá, y Anacafé advirtió pérdidas de 5–15 % si persiste.",
+    "Cobán, San Marcos, Fraijanes y Nuevo Oriente cosechan ahora o empiezan; con lluvias de 1–25 mm en Alta Verapaz y un frente frío débil que podría llegar al norte desde el 30-nov, vigila el secado en patio, la fruta caída y la sobremadurez, y pide humedad del pergamino al recibir.",
+    "Del 27 al 30 de noviembre el MAGA alertó por mínimas de menos de 5 °C y ráfagas de más de 45 km/h en 99 municipios del occidente (Huehuetenango, San Marcos, Quetzaltenango, Sololá, Chimaltenango): pregunta por daños de frío o viento en fincas altas de Huehuetenango, San Marcos, Atitlán y Acatenango.",
+    "Las tardías (Huehuetenango, Antigua, Acatenango; cosecha de enero a abril) dependen de que el déficit de lluvia de 2026 no afecte el llenado del grano; Anacafé advirtió pérdidas de 5–15 % si persiste.",
     "El calor de El Niño favorece la broca y las lluvias de la tarde reactivan la roya: pide a los proveedores su plan de manejo y revisa el rendimiento de oro por pergamino."
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-11-25",
-    "headline": "25-nov: los efectos indirectos del primer frente frío traen nubosidad y lluvias intermitentes al norte, el Caribe y los valles de Oriente; sigue el frío de madrugada (3–5 °C) en el Altiplano occidental",
+    "asOf": "2026-11-28",
+    "headline": "27–30 nov: frío de madrugada de 3–5 °C en el Altiplano y vientos del norte; el MAGA alerta por riesgo para cultivos, café incluido, en 99 municipios del occidente. Un frente frío débil podría traer más nubes y lluvia al norte y el Caribe desde el lunes 30",
     "items": [
-      "INSIVUMEH (25-nov): por un frente frío al norte de la península de Yucatán, cielo parcial a totalmente nublado y lluvias intermitentes en la Franja Transversal del Norte, el norte, el Caribe, los valles de Oriente y el norte del Altiplano central; lloviznas de tarde o noche en el occidente y el Altiplano central. En el sur, cálido y soleado (hasta 37 °C).",
-      "INSIVUMEH (23-nov): el frente no afectaría directamente al país, pero refuerza los vientos del norte (30–40 km/h) en el Altiplano central y occidental y mantiene mínimas de 3–5 °C en las partes altas del occidente.",
-      "MAGA (20-nov): 81 municipios de siete departamentos del occidente (Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Quiché) expuestos a 2–4 °C; el café está entre los cultivos en atención y se recomienda suspender podas, trasplantes y fertilización nitrogenada."
+      "MAGA (28-nov, con pronóstico del INSIVUMEH): del 27 al 30 de noviembre, mínimas que pueden bajar de 5 °C en 99 municipios de Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango; ráfagas de más de 45 km/h en Huehuetenango y Quiché. El café figura entre los cultivos expuestos; recomienda revisar flores, brotes y frutos tras el frío y evitar aplicaciones foliares con viento.",
+      "INSIVUMEH (28–29 nov): mínimas de 3–5 °C en el Altiplano central y occidental, máximas de 34–36 °C en el Pacífico y los valles de Oriente, y lloviznas dispersas; el viento del norte disminuye gradualmente. Lluvias de 1–25 mm en Alta Verapaz, Izabal y parte de Petén.",
+      "INSIVUMEH: un frente frío débil podría acercarse al norte de Yucatán el lunes 30 y aumentar la nubosidad y la lluvia en el norte y el Caribe; la temporada prevé 16 frentes fríos hasta marzo de 2027."
     ],
     "links": [
       {
+        "t": "MAGA: riesgo para cultivos en 99 municipios (Infobae, 28-nov)",
+        "url": "https://www.infobae.com/guatemala/2026/11/28/los-cultivos-de-99-municipios-guatemaltecos-enfrentan-riesgo-por-temperaturas-de-hasta-cinco-grados-celsius/"
+      },
+      {
+        "t": "INSIVUMEH: clima del 28 y 29 de noviembre (Guatemala.com)",
+        "url": "https://www.guatemala.com/noticias/comunidad/clima-guatemala-ste-28-y-29-noviembre-2026"
+      },
+      {
         "t": "INSIVUMEH: frente frío al norte (23-nov)",
         "url": "https://insivumeh.gob.gt/para-esta-semana-se-preve-el-acercamiento-de-un-frente-frio-al-norte-de-guatemala/"
-      },
-      {
-        "t": "Prensa Libre: lluvias del 25-nov",
-        "url": "https://www.prensalibre.com/guatemala/comunitario/frente-frio-influye-en-guatemala-donde-podria-llover-este-miercoles-25-de-noviembre/"
-      },
-      {
-        "t": "MAGA: frío en 81 municipios (La Hora, 20-nov)",
-        "url": "https://lahora.gt/nacionales/ypena/2026/11/20/frio-de-hasta-2-grados-amenaza-cultivos-y-animales-en-siete-departamentos-de-guatemala-now/"
       }
     ]
   },

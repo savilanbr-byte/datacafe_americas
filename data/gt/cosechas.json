@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:47:00Z",
+  "updatedAt": "2026-11-30T11:55:00Z",
   "temporada": "2026-27",
   "fuente": "1Zpresso (Anacafé)",
   "url": "https://1zpresso.coffee/guatemalan-coffee-guide/",
@@ -181,6 +181,15 @@
       "texto": "INSIVUMEH: déficit de lluvia de 29 % en el Pacífico y el Altiplano Central y de 17 % en Occidente; los mayores faltantes en Chiquimula, Santa Rosa, Jutiapa y Sololá.",
       "fuente": "IberoNews",
       "url": "https://iberonewsla.com/exportaciones-cafe-guatemala-record-proyeccion-2027/"
+    },
+    {
+      "id": "g7",
+      "fecha": "2026-11-28",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "MAGA alertó por mínimas de menos de 5 °C y ráfagas de más de 45 km/h del 27 al 30-nov en 99 municipios de Huehuetenango, San Marcos, Quetzaltenango, Sololá, Chimaltenango, Quiché y Totonicapán, con el café entre los cultivos expuestos.",
+      "fuente": "Infobae · MAGA",
+      "url": "https://www.infobae.com/guatemala/2026/11/28/los-cultivos-de-99-municipios-guatemaltecos-enfrentan-riesgo-por-temperaturas-de-hasta-cinco-grados-celsius/"
     }
   ]
 }
