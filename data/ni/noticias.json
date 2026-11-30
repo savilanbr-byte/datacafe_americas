@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-11-27T19:45:44Z",
+  "updatedAt": "2026-11-30T11:48:03Z",
   "items": [
-    {
-      "id": "ni9",
-      "scope": "ni",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-10-29",
-      "source": "EFE (Infobae)",
-      "url": "https://www.infobae.com/america/agencias/2026/10/30/nicaragua-preve-ventas-de-al-menos-918-millones-de-dolares-en-la-cosecha-de-cafe-2026-2027/",
-      "title": "Nicaragua prevé ventas de café de al menos US$918 M en la cosecha 2026-27",
-      "summary": "Según el BCN citado por EFE, la cosecha 2026-27 rondaría 3 M de quintales a US$294 por quintal, con ventas de al menos US$918 M; a septiembre llevaba US$691 M. EFE atribuye los US$918 M al ciclo 2025-26, mientras otros medios los dan como el año calendario 2025; y 3 M × US$294 suman ≈ US$882 M, así que la cifra es una meta oficial, no un cálculo."
-    },
-    {
-      "id": "ni12",
-      "scope": "ni",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-10-30",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/nicaragua-us-tariff-12-5-percent-explained/",
-      "title": "El café nicaragüense queda exento del arancel de 12,5 % de EE. UU.",
-      "summary": "El arancel de 12,5 % rige desde el 24 de julio de 2026, pero el café figura en la lista de exenciones. Aparte, un arancel a bienes no originarios del CAFTA-DR pasa de 0 % a 10 % el 1 de enero de 2027 y no lista exclusiones; conviene confirmar el origen en los embarques de 2027."
-    },
     {
       "id": "ni10",
       "scope": "ni",
@@ -125,16 +103,6 @@
       "summary": "El 18-nov el arábica de diciembre bajó 3,59 % y el robusta de enero 2,25 %, presionados por la previsión del USDA de una producción mundial récord de 189,7 M de sacos en 2026-27 (Brasil 71,9 M, +14 %) y por más exportaciones de Vietnam (+61 % en octubre). Los inventarios certificados de arábica siguen en mínimo de 27 años (186.400 sacos), lo que da algo de soporte a los lavados centroamericanos como el nicaragüense frente a un mercado bajista."
     },
     {
-      "id": "n33",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450445/robusta-coffee-end-steadies",
-      "title": "El robusta se estabiliza cerca de su mínimo de tres años y el arábica rebota 1,8 %",
-      "summary": "El robusta de Londres rondó US$2.882 por tonelada, apenas sobre el mínimo de tres años de US$2.854 del viernes, con los inventarios certificados de ICE en su nivel más bajo en más de un mes; el arábica subió 1,8 % a US$2,7325 por libra. Vietnam cosecha una cosecha grande pero con llegadas lentas y costos de recolección más altos; para Nicaragua, un NY más estable da algo de margen a los contratos a precio por fijar."
-    },
-    {
       "id": "n34",
       "scope": "mundo",
       "tag": "Mercado",
@@ -153,6 +121,16 @@
       "url": "https://wisevoter.com/world/2026/11/25/arabica-coffee-rises-brazil-rain-short-covering",
       "title": "El arábica rebota 2,8 % por lluvias en Minas Gerais y el robusta cae a mínimo de tres años",
       "summary": "El 25-nov el arábica de marzo subió 7,40 ¢ (+2,82 %) desde un mínimo de 5,25 meses por cobertura de cortos ante lluvias de hasta 36,9 mm previstas en Minas Gerais, mientras el robusta tocó un mínimo de tres años. Los inventarios certificados de arábica de ICE subieron a 283.036 sacos (máximo de 3,75 meses) y Vietnam proyecta 2,1 M t de robusta en 2026-27 (+5 %): NY sigue volátil para fijar precio del café nicaragüense."
+    },
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-29",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
+      "title": "El robusta se aleja de su mínimo de tres años y el arábica sube 4,2 %",
+      "summary": "El robusta subió 3,7 % a US$2.936 por tonelada tras tocar el miércoles un mínimo de tres años de US$2.709, y el arábica ganó 4,2 % a US$2,7120 por libra después de su mínimo de cinco meses; en Vietnam los caficultores se resisten a vender y venderían como máximo 35 % de la cosecha antes del Tet si los precios no se recuperan. El rebote de NY mejora algo el precio para fijar contratos de café nicaragüense en plena entrada de la cosecha."
     }
   ]
 }
