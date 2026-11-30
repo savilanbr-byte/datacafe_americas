@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-27T19:47:43Z",
+  "updatedAt": "2026-11-30T11:49:36Z",
   "items": [
+    {
+      "id": "p48",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "junin",
+        "amazonas",
+        "san-martin",
+        "cusco"
+      ],
+      "tag": "Exportaciones",
+      "date": "2026-11-29",
+      "source": "Gestión · SUNAT",
+      "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+      "title": "Exportación de café verde suma US$ 969 millones y 138.224 t de enero a septiembre, ambos a la baja",
+      "summary": "Según SUNAT, entre enero y septiembre de 2026 el valor cayó 2,9 % y el volumen 2 %; Cajamarca exportó US$ 481 M (−5,7 %), Junín US$ 121 M, Amazonas US$ 83 M (−11,9 %) y San Martín US$ 19 M (−28,4 %), mientras Cusco creció 223 %. El precio medio implícito ronda US$ 7,01/kg (US$ 322 por quintal de 46 kg); ComexPerú advierte que las lluvias de El Niño costero pueden afectar el transporte y la sanidad de los cafetales."
+    },
     {
       "id": "p47",
       "scope": "pe",
@@ -137,6 +154,29 @@
       "summary": "Llegan cooperativas del VRAEM, Tingo María, La Merced, San Juan del Oro y Jaén a la feria en Casa Prado (Miraflores); Devida asiste a 15.222 familias en 15.942 ha de café. Buena ocasión para cerrar lotes de cafés especiales de la campaña 2026 antes de fin de año."
     },
     {
+      "id": "n28",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-19",
+      "source": "Daily Coffee News · USDA",
+      "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
+      "title": "USDA eleva la cosecha 2026/27 de Brasil a un récord de 72,5 millones de sacos, con dudas de calidad",
+      "summary": "El informe de la oficina del USDA en Brasilia sube la cosecha a 72,5 millones de sacos de 60 kg (+15,1 %), con 49,2 millones de arábica (+29,5 %), y prevé exportaciones récord de 49,07 millones; las lluvias tardías dañaron la calidad en Minas Gerais y los inventarios finales bajarían a 3,42 millones. Más arábica brasileño compite con el lavado peruano y presiona la bolsa."
+    },
+    {
+      "id": "p49",
+      "scope": "pe",
+      "regiones": [
+        "puno"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-11-18",
+      "source": "Agro Perú · Devida",
+      "url": "https://www.agroperu.pe/puno-140-familias-cafetaleras-aprenden-nuevas-tecnicas-para-mejorar-su-produccion/",
+      "title": "Devida capacita a 140 familias cafetaleras de Sandia en fertilización y manejo de variedades",
+      "summary": "En Alto Inambari se enseñó manejo de Catimor y Bourbon, encalado, abonamiento y compost a familias de cuatro distritos, entre ellos San Juan del Oro; el programa cubre a 1.156 familias de 53 caseríos con más de S/ 3,5 millones. Busca subir rendimientos en una zona de café de altura y cosecha tardía."
+    },
+    {
       "id": "p41",
       "scope": "pe",
       "regiones": [],
@@ -146,52 +186,6 @@
       "url": "https://energiminas.com/2026/11/17/inei-exportaciones-tradicionales-cayeron-11-en-setiembre/",
       "title": "INEI: el volumen de café exportado cayó 11,4 % en septiembre de 2026",
       "summary": "Según el INEI, la exportación agrícola tradicional bajó 10,6 % en septiembre frente al mismo mes de 2025 por los menores envíos de café (−11,4 % en volumen). Confirma que la menor cosecha 2026 (220–230 mil t según la JNC) ya se nota en los embarques y deja poco café disponible hasta marzo."
-    },
-    {
-      "id": "p33",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-16",
-      "source": "Revista Economía · Midagri",
-      "url": "https://www.revistaeconomia.com/agroexportaciones-peruanas-setiembre-2026/",
-      "title": "Café verde suma US$ 969 millones exportados de enero a septiembre de 2026",
-      "summary": "Según Midagri, el café sin tostar fue el principal producto tradicional del agro con US$ 969 millones entre enero y septiembre de 2026 (92,1 % de esos envíos); frente a los US$ 705 millones de enero a agosto, septiembre habría aportado unos US$ 264 millones. Confirma que el grueso de la campaña 2026 ya se embarcó y que queda menos café disponible hasta la cosecha 2027."
-    },
-    {
-      "id": "p31",
-      "scope": "pe",
-      "regiones": [
-        "san-martin"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-11-14",
-      "source": "Diario Voces",
-      "url": "https://diariovoces.com.pe/cafes-de-san-martin-despiertan-interes-de-compradores-de-25-paises-y-generan-negocios-por-miles-de-dolares/",
-      "title": "Cafés de San Martín cierran S/ 46.615 en ventas en Ficafé y negocian cinco contenedores",
-      "summary": "Diez organizaciones de San Martín vendieron S/ 46.615 en la feria de Cusco y evalúan la venta de cinco contenedores por más de US$ 746 mil (cifra referencial), liderada por la cooperativa CAFCER, cuya cosecha va de febrero a abril. Hay oferta de San Martín abierta a contratos para la campaña 2027."
-    },
-    {
-      "id": "p36",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "amazonas",
-        "san-martin",
-        "junin",
-        "pasco",
-        "huanuco",
-        "cusco",
-        "puno",
-        "ayacucho"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-14",
-      "source": "Andina · ENFEN",
-      "url": "https://andina.pe/agencia/noticia-enfen-nino-costero-extraordinario-continuaria-hasta-inicios-invierno-2027-1099939.aspx",
-      "title": "ENFEN: El Niño costero seguirá extraordinario hasta febrero de 2027 y se debilitaría recién hacia julio",
-      "summary": "El comunicado N.° 20-2026 (13-nov) prevé de noviembre a enero lluvias sobre lo normal en la costa norte y la sierra norte y central occidental, y normales o inferiores en la sierra centro y suroriental y la Amazonía (inferiores en la zona del Titicaca). Para la campaña 2027 implica riesgo de roya y problemas de transporte en el norte, y posible déficit hídrico en la floración de la selva central y el sur (Cusco y Puno)."
     }
   ]
 }

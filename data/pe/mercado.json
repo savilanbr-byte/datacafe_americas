@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-11-27T19:47:43Z",
+  "updatedAt": "2026-11-30T11:49:36Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.478,
+      "value": 3.455,
       "dec": 3,
       "unit": "PEN/USD",
-      "change": -0.014,
+      "change": -0.019,
       "chgDec": 3,
-      "asOf": "2026-11-26",
-      "source": "BCRP",
-      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD04638PD/html/2026-11-17/2026-11-27/",
+      "asOf": "2026-11-27",
+      "source": "BCRP · El Comercio",
+      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-domingo-29-de-noviembre-a-cuanto-esta-el-dolar-y-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "En lo que va de noviembre (2 al 26) se movió entre S/3,401 y S/3,492 (máximo del 25-nov); el 26-nov cerró en S/3,478 (−0,014). El BCRP aún no publica el dato del 27-nov."
+      "note": "En noviembre (2 al 27) se movió entre S/3,401 y S/3,492 (25-nov); el viernes 27 cerró en S/3,455 según el BCRP citado por El Comercio e Infobae (−0,019 frente al cierre de S/3,474 del 26; promedio interbancario del día S/3,4598). La página de la serie PD04638PD del BCRP no abrió en esta corrida."
     },
     "expo": {
-      "label": "Precio promedio de exportación ene–ago 2026",
-      "value": 315.43,
+      "label": "Precio promedio de exportación ene–set 2026",
+      "value": 322.48,
       "dec": 2,
       "unit": "USD/quintal",
-      "asOf": "2026-10-30",
-      "source": "Agraria",
-      "url": "https://www.agraria.pe/noticias/cafe-peruano-marca-record-de-exportaciones-pero-el-valor-agr-43378",
-      "note": "Quintal de 46 kg (US$6.857 por kg): US$701,74 M ÷ 102,3 millones de kg de café verde. Valor +0,6 % y volumen +2,8 % frente a ene–ago de 2025."
+      "asOf": "2026-11-29",
+      "source": "SUNAT · Gestión",
+      "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+      "note": "Quintal de 46 kg (US$ 7.010 por kg): US$ 969 M ÷ 138,224 millones de kg de café verde, enero a septiembre de 2026. Valor −2,9 % y volumen −2 % frente a ene–set de 2025."
     },
     "expoValor": {
       "label": "Exportaciones ene–set 2026",
       "value": 969,
       "dec": 0,
       "unit": "M USD",
-      "asOf": "2026-11-16",
-      "source": "Midagri · Revista Economía",
-      "url": "https://www.revistaeconomia.com/agroexportaciones-peruanas-setiembre-2026/",
-      "note": "Café sin tostar ni descafeinar, enero a septiembre de 2026 (92,1 % de las agroexportaciones tradicionales). La fuente no da la comparación con ene–set de 2025 ni el volumen; ene–ago sumó US$705 M (Mincetur), lo que implica unos US$264 M en septiembre. 2025 completo: récord de US$1.796 M."
+      "asOf": "2026-11-29",
+      "source": "SUNAT · Gestión",
+      "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+      "note": "Café verde, enero a septiembre de 2026: US$ 969 M, −2,9 % frente a ene–set de 2025 (SUNAT). Cajamarca aportó US$ 481 M (49,7 %). 2025 completo: récord de US$ 1.796 M."
     },
     "expoVol": {
-      "label": "Volumen exportado ene–ago 2026",
-      "value": 102.3,
+      "label": "Volumen exportado ene–set 2026",
+      "value": 138.2,
       "dec": 1,
       "unit": "mil t",
-      "changePct": 2.8,
-      "asOf": "2026-10-30",
-      "source": "Agraria",
-      "url": "https://www.agraria.pe/noticias/cafe-peruano-marca-record-de-exportaciones-pero-el-valor-agr-43378",
-      "note": "Café verde: 102.336 t entre enero y agosto de 2026. EE. UU. 33,7 %, Alemania 13,7 %, Bélgica 9,4 % y Canadá 9,1 % del valor."
+      "changePct": -2.0,
+      "asOf": "2026-11-29",
+      "source": "SUNAT · Gestión",
+      "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+      "note": "Café verde: 138.224 t entre enero y septiembre de 2026 (−2 %). EE. UU. compró US$ 330 M (+6 %) y Alemania US$ 149 M (−26,1 %)."
     },
     "prod": {
       "label": "Producción de agosto 2026 (INEI)",
@@ -70,12 +70,12 @@
     }
   },
   "ref": {
-    "asOf": "2026-10-30",
-    "cosecha": "ene–ago 2026",
-    "periodo": "enero a agosto de 2026",
-    "expo": 315.43,
+    "asOf": "2026-11-29",
+    "cosecha": "ene–set 2026",
+    "periodo": "enero a septiembre de 2026",
+    "expo": 322.48,
     "qqKg": 46,
-    "fuente": "Agraria (valor y volumen de café verde)",
+    "fuente": "SUNAT vía Gestión (valor y volumen de café verde)",
     "nyMeses": [
       [
         "2026-01",
@@ -109,40 +109,54 @@
       [
         "2026-08",
         313.2
+      ],
+      [
+        "2026-09",
+        280.8,
+        "cierres diarios del contrato frente"
       ]
     ],
     "nyFuente": "OIC · promedio mensual (2.ª y 3.ª posición)",
-    "expoUrl": "https://www.agraria.pe/noticias/cafe-peruano-marca-record-de-exportaciones-pero-el-valor-agr-43378",
+    "expoUrl": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
     "nyUrl": "https://ico.org/documents/cy2025-26/cmr-0226-e.pdf",
-    "nota": "Precio calculado con el valor (US$701,74 M) y el volumen (102,3 millones de kg) de café verde de enero a agosto. Buena parte de lo embarcado se fijó meses antes, cuando la bolsa estaba más alta: el diferencial del día puede ser menor."
+    "nota": "Precio calculado con el valor (US$ 969 M) y el volumen (138.224 t) de café verde de enero a septiembre. Buena parte de lo embarcado se fijó meses antes, cuando la bolsa estaba más alta: el diferencial del día puede ser menor."
   },
   "oferta": {
-    "title": "Exportación por región · ene–jun 2026",
-    "unit": "% del volumen exportado",
-    "asOf": "2026-09-07",
-    "source": "Agraria",
-    "url": "https://agraria.pe/noticias/norte-y-centro-sostienen-el-crecimiento-de-las-exportaciones-43025",
+    "title": "Exportación por región · ene–set 2026",
+    "unit": "% del valor exportado",
+    "asOf": "2026-11-29",
+    "source": "SUNAT · Gestión",
+    "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
     "rows": [
       {
         "pais": "Cajamarca",
-        "value": 51
+        "value": 49.7,
+        "note": "US$ 481 M (−5,7 %)"
       },
       {
         "pais": "Junín",
-        "value": 12
+        "value": 12.5,
+        "note": "US$ 121 M (−3,7 %)"
       },
       {
         "pais": "Amazonas",
-        "value": 11
+        "value": 8.6,
+        "note": "US$ 83 M (−11,9 %)"
       },
       {
-        "pais": "Lambayeque",
-        "value": 8,
-        "note": "sede de exportadoras"
+        "pais": "San Martín",
+        "value": 2.0,
+        "note": "US$ 19 M (−28,4 %)"
+      },
+      {
+        "pais": "Cusco",
+        "value": 1.5,
+        "note": "US$ 15 M (+223,1 %)"
       },
       {
         "pais": "Otras",
-        "value": 18
+        "value": 25.7,
+        "note": "incluye sedes de exportadoras (Lima, Lambayeque)"
       }
     ]
   }

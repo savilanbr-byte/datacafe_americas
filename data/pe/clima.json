@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:47:43Z",
+  "updatedAt": "2026-11-30T11:49:36Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,22 +22,26 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y embarques hasta diciembre; revisa humedad y almacenamiento de los lotes comprados.",
-    "Tras dos alertas rojas por calor diurno en la selva (16–18 y 22–24 de noviembre), el SENAMHI suma peligro extremo por noches cálidas del 25 al 28 de noviembre en los diez departamentos cafeteros: más días de estrés térmico en plena floración elevan el riesgo de aborto de flores y mal cuajado para la campaña 2027.",
-    "El ENFEN (13-nov) espera lluvias normales o menores en la Amazonía y la sierra centro y suroriental hasta enero; las lluvias del aviso de fin de mes en la sierra centro (5–25 mm/día) alivian poco, y si el calor sigue crece el riesgo de déficit hídrico en Junín, Pasco, Huánuco, Cusco y Puno.",
-    "En el norte, las lluvias de El Niño costero siguen hasta el 29 de noviembre (hasta 55 mm/día en la sierra norte el 28 y 29, con Cajamarca, Piura, Amazonas y San Martín en alerta roja): la humedad eleva el riesgo de roya y puede cortar vías desde Huancabamba, Jaén y San Ignacio hacia Paita; un gremio de Cajamarca estima que hasta 60 % de los cafetales podría afectarse.",
-    "Con una campaña 2026 corta (220–230 mil t según la JNC; volumen exportado −11,4 % en septiembre según el INEI) y señales de riesgo para 2027, los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
+    "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
+    "Noviembre cerró con tres alertas por calor extremo en la selva (días calurosos del 16 al 18 y del 22 al 24; noches cálidas del 25 al 28) en plena floración: más estrés térmico eleva el riesgo de aborto de flores y mal cuajado para 2027, sobre todo en la selva central y sur.",
+    "La sierra sigue con lluvias de moderadas a extremas hasta el 2 de diciembre (hasta 55 mm/día en la sierra norte): en Cajamarca, Piura y Amazonas la humedad eleva el riesgo de roya y de cortes de vías desde Jaén, San Ignacio y Huancabamba hacia Paita; un gremio de Cajamarca estima que hasta 60 % de los cafetales podría afectarse.",
+    "El ENFEN espera lluvias normales o menores en la Amazonía y la sierra centro y suroriental hasta enero: si el calor sigue, crece el riesgo de déficit hídrico en Junín, Pasco, Huánuco, Cusco y Puno, justo cuando se forma la próxima cosecha.",
+    "Con exportaciones de enero a septiembre a la baja (138.224 t, −2 %, y US$ 969 M, −2,9 %), una campaña 2026 corta (220–230 mil t según la JNC) y riesgos climáticos para 2027, los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-11-27",
-    "headline": "SENAMHI: lluvias de moderada a fuerte intensidad en la selva alta central y sur y de hasta extrema intensidad en Cajamarca y la sierra norte (27–28 de noviembre), con alerta roja en la costa norte hasta el 29; ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
+    "asOf": "2026-11-29",
+    "headline": "SENAMHI: lluvias de moderada a extrema intensidad en la sierra del 30 de noviembre al 2 de diciembre (hasta 55 mm/día en la sierra norte) y chubascos de ligeros a moderados en la selva alta; ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
     "items": [
-      "SENAMHI (Infobae, 27-nov): pronóstico vigente de las 13:00 del 27 a las 13:00 del 28 de noviembre con lluvias y chubascos de moderada a fuerte intensidad en la selva alta central y sur, lluvia, nieve y granizo de moderada a extrema intensidad en la sierra norte, precipitaciones que podrían llegar a extremas en sectores de Cajamarca y alerta roja en Piura y Tumbes hasta el domingo 29.",
-      "SENAMHI (Andina e Infobae, 26-nov): lluvias de moderada a extrema intensidad con descargas eléctricas y ráfagas de unos 45 km/h del viernes 27 al domingo 29 de noviembre; en la sierra norte 5–45 mm/día el 27 y hasta 55 mm el 28 y 29, en la sierra centro 5–20 mm el 27 y hasta 25 mm después, y en la costa norte hasta 100 mm/día. Alcanza a 19 departamentos, entre ellos Cajamarca, Piura, Amazonas, San Martín, Junín, Pasco, Huánuco, Cusco, Puno y Ayacucho.",
+      "SENAMHI (Infobae, 29-nov): aviso de lluvias en la sierra de las 00:00 del 30 de noviembre a las 23:59 del 2 de diciembre, de moderada a extrema intensidad con descargas eléctricas y ráfagas de unos 45 km/h; 5–55 mm/día en la sierra norte (50–60 mm en la sierra de Piura), 5–25 mm en la sierra centro y unos 20 mm en la sierra sur. Piura y Tumbes bajaron de alerta roja a naranja.",
+      "SENAMHI (Infobae, 29-nov): en la selva, sobre todo en la zona alta, lluvias y chubascos localizados de ligera a moderada intensidad (5–40 mm/día) durante 24 horas desde el 29 de noviembre a las 13:00, sin alerta especial para la selva.",
       "ENFEN (comunicado N.° 20-2026, 13-nov): El Niño costero extraordinario hasta febrero de 2027 y debilitamiento gradual hasta julio; de noviembre a enero, lluvias sobre lo normal en la costa norte y la sierra norte y central occidental, y normales o inferiores en la sierra centro y suroriental y la Amazonía."
     ],
     "links": [
+      {
+        "t": "SENAMHI · Infobae (29-nov)",
+        "url": "https://www.infobae.com/peru/2026/11/29/asi-estara-el-clima-en-lima-piura-y-tumbes-hasta-el-2-de-dicembre-senamhi-anuncia-lluvias-granizadas-y-posibles-activaciones-de-quebradas/"
+      },
       {
         "t": "SENAMHI · Infobae (27-nov)",
         "url": "https://www.infobae.com/peru/2026/11/27/pronostico-del-senamhi-advierte-que-lluvias-de-extrema-intensidad-continuaran-en-tumbes-piura-y-estas-otras-regiones-del-peru/"
@@ -57,14 +61,6 @@
       {
         "t": "SENAMHI · El Popular (24-nov)",
         "url": "https://elpopular.pe/actualidad/2026/11/24/senamhi-emite-alerta-roja-en-20-ciudades-de-la-costa-y-sierra-ante-lluvias-extremas-desde-el-24-de-noviembre-revisa-las-zonas-vulnerables-248160"
-      },
-      {
-        "t": "SENAMHI · El Comercio (21-nov)",
-        "url": "https://elcomercio.pe/peru/lluvias-calor-extremo-y-oleaje-anomalo-en-regiones-peru-por-el-nino-en-vivo-ultimas-noticias-pronosticos-y-alertas-del-senamhi-lbposting-noticia/"
-      },
-      {
-        "t": "SENAMHI · La República (17-nov)",
-        "url": "https://larepublica.pe/sociedad/2026/11/17/senamhi-advierte-lluvias-de-hasta-50-mm-por-dia-en-la-costa-norte-y-sierra-desde-este-miercoles-18-de-noviembre-811869"
       },
       {
         "t": "ENFEN · Andina (14-nov)",
