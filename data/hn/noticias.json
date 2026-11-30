@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:48:11Z",
+  "updatedAt": "2026-11-30T11:50:15Z",
   "items": [
     {
       "id": "h33",
@@ -15,6 +15,16 @@
       "summary": "La Coordinadora de Mujeres Campesinas de La Paz (Comucap), con 502 socias y 650 hectáreas en ocho municipios entre Marcala y Chinacla, vende café con certificación orgánica y de comercio justo (desde 2018) a la UE, EE. UU. y México, unos 30 contenedores al año. Es una fuente de lotes certificados de Montecillos con trazabilidad de grupo."
     },
     {
+      "id": "n34",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-27",
+      "source": "Business Recorder · Reuters",
+      "url": "https://www.brecorder.com/news/40450948/cocoa-sugar-hit-near-one-month-peaks",
+      "title": "La robusta rebota desde su mínimo de tres años: Vietnam podría retener café",
+      "summary": "La robusta subió 1,5 % a US$2.809 por tonelada tras tocar US$2.709, su menor nivel en tres años, porque los caficultores vietnamitas retendrían el grano si el precio baja de 70.000–72.000 dong por kilo; el arábica había cerrado el miércoles con +2,8 % a US$2,70 por libra (el jueves no operó por Acción de Gracias). Un piso en la robusta y un arábica cerca de 270 ¢/lb sostienen por ahora el precio base del café hondureño."
+    },
+    {
       "id": "n32",
       "scope": "mundo",
       "tag": "Mercado",
@@ -23,16 +33,6 @@
       "url": "https://www.tradingview.com/news/barchart:a05e31572094b:0-heavy-rains-in-brazil-boost-arabica-coffee-prices/",
       "title": "Lluvias fuertes en Brasil levantan el arábica, pero suben las existencias certificadas",
       "summary": "El arábica de marzo sube 7 puntos (+2,7 %) por lluvias intensas en Brasil, mientras las existencias certificadas en ICE llegan a 272.868 sacos (máximo en 3,75 meses), con 152.903 sacos de café brasileño, y el real toca su nivel más bajo en 1,75 años. Más oferta brasileña en bolsa presiona los diferenciales de los centroamericanos lavados."
-    },
-    {
-      "id": "n31",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Business Recorder · Reuters",
-      "url": "https://brecorder.com/news/40450759/robusta-coffee-sets-three-year-low",
-      "title": "La robusta marca su menor nivel en tres años por la cosecha rápida de Vietnam",
-      "summary": "La robusta cayó 1,65 % a US$2.742 por tonelada tras tocar US$2.709, mínimo de tres años, porque la cosecha vietnamita avanza más rápido; el arábica subió 0,3 % a US$2,634 por libra después de tocar un mínimo de cinco meses de US$2,5865. Un arábica cerca de 260–265 ¢/lb deja los precios de exportación de Honduras por debajo del promedio de la cosecha pasada."
     },
     {
       "id": "h31",
@@ -61,6 +61,16 @@
       "url": "https://www.revistaeyn.com/centroamericaymundo/trump-propone-aranceles-a-14-socios-comerciales-y-caen-los-futuros-de-wall-street-AC32748338",
       "title": "EE. UU. propone aranceles a 14 socios, con Vietnam al 20 %; Centroamérica queda fuera de esta ronda",
       "summary": "La USTR propuso aranceles bajo la Sección 301 a 14 economías (China, UE, Japón, Corea del Sur y Vietnam, este al 20 %), que no se aplicarían antes de enero de 2027; Honduras no está en la lista y mantiene el arancel vigente del 10 %. Si se aplica, la robusta vietnamita se encarecería en EE. UU., mientras el café hondureño no cambia de trato."
+    },
+    {
+      "id": "n35",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-24",
+      "source": "Infobae · La Prensa (Nicaragua)",
+      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
+      "title": "La sequía retrasa la cosecha de café 2026-27 en Nicaragua",
+      "summary": "En Las Segovias, Matagalpa y Jinotega la falta de lluvia frenó la maduración y el corte pleno se espera a inicios de diciembre; el Gobierno estima unos 3 millones de quintales oro y el precio promedio de exportación de enero a septiembre fue US$285,60 por quintal. El vecino del sur llega tarde y con menos café: puede sostener la demanda de lavados centroamericanos como el hondureño en el primer trimestre."
     },
     {
       "id": "h26",
@@ -117,28 +127,6 @@
       "url": "https://oncenoticias.hn/nacionales/alerta-verde-departamentos-norte-de-honduras-honduras-pronostico-de-lluvias-copeco-cenaos/",
       "title": "COPECO declara alerta verde en Cortés y Atlántida por la vaguada prefrontal",
       "summary": "La alerta (boletín 050-2026) rige 48 horas desde el martes 17; CENAOS prevé chubascos con tormentas en el noroccidente y la montaña de Olancho, lluvias débiles y aisladas en el occidente, centro y oriente, y el jueves 19 más lluvia en el norte, centro y oriente por una cuña de alta presión. En Agalta y el oriente puede frenar el secado del pergamino; el occidente sigue con buen tiempo para secar."
-    },
-    {
-      "id": "h19",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-11-15",
-      "source": "Infobae · SAG",
-      "url": "https://www.infobae.com/honduras/2026/11/16/honduras-busca-proteger-sus-exportaciones-de-cafe-ante-las-nuevas-reglas-ambientales-europeas/",
-      "title": "Honduras acelera la georreferenciación de fincas para cumplir el EUDR",
-      "summary": "La SAG transfirió L100 millones al IHCAFE y, con OIRSA e ICF, busca georreferenciar unas 400.000 manzanas antes de que el reglamento europeo aplique a medianos y grandes operadores el 30 de diciembre de 2026 (pequeños: 30 de junio de 2027); más del 50 % del café va a la UE. También se entregaron 327.333 quintales de fertilizante a 83.777 caficultores. Para compradores europeos: confirma ya que los lotes vengan con geolocalización."
-    },
-    {
-      "id": "h27",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-11-13",
-      "source": "TNH",
-      "url": "https://tnh.gob.hn/television/honduras-y-guatemala-impulsan-acuerdo-para-garantizar-derechos-de-trabajadores-durante-la-cosecha-de-cafe",
-      "title": "Honduras y Guatemala preparan un acuerdo para los recolectores guatemaltecos del café",
-      "summary": "En la mesa bilateral de movilidad laboral de Esquipulas ambos países avanzaron un acuerdo, aún en preparación, para ordenar la contratación de los miles de cortadores guatemaltecos que llegan a los departamentos fronterizos de octubre a abril, hoy con tratos verbales sobre pago, comida y alojamiento (OIM). Puede formalizar la mano de obra en las fincas del occidente en plena cosecha."
     }
   ]
 }
