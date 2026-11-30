@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T11:51:57Z",
+  "updatedAt": "2026-11-30T19:47:30Z",
   "items": [
     {
-      "id": "n44",
+      "id": "n46",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-11-29",
-      "source": "Reuters (Business Recorder)",
-      "url": "https://brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
-      "title": "El robusta sube 3,7 % y se aleja de su mínimo de tres años; el arábica gana 4,2 %",
-      "summary": "El robusta en Londres subió a US$2.936 la tonelada, desde el mínimo de tres años de US$2.709 del miércoles, y el arábica a 271,2 ¢/lb, ayudado por el fortalecimiento del real. En Vietnam los productores se resisten a vender: un comerciante calcula que venderán como máximo 35 % de la cosecha antes del Tet si los precios no se recuperan."
+      "date": "2026-11-30",
+      "source": "Portal do Agronegócio",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-robusta-se-aproxima-de-us-3-mil-por-tonelada",
+      "title": "El café sube en Nueva York y Londres; el robusta vuelve a acercarse a US$3.000 la tonelada",
+      "summary": "El lunes 30-nov el arábica de marzo subía 0,44 % a 276,75 ¢/lb y el robusta de enero 0,92 % a US$2.973/t, tras tocar mínimos de tres años (−10,8 % en noviembre hasta el 26). Pesan la oferta: USDA ve a Brasil en 72,5 M de sacas, Vietnam en 35 M (+5 %) y los inventarios certificados en NY superan 270.000 sacas, con 230.000 más en clasificación."
     },
     {
       "id": "b81",
