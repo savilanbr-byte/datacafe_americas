@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T12:02:11Z",
+  "updatedAt": "2026-11-30T11:50:54Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -191,10 +191,10 @@
     "honduras": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "Ciclo 2026-27 abierto el 1-oct. Sucafina ubica a Honduras entre las mayores caídas regionales (−9,3 % región).",
-      "fecha": "2026-11-06",
-      "fuente": "Infobae · Sucafina",
-      "url": "https://www.infobae.com/honduras/2026/11/06/la-cosecha-de-cafe-de-centroamerica-y-mexico-caeria-93-hasta-menos-de-18-millones-de-sacos/"
+      "resumen": "El corte arrancó en zonas bajas (bajo 1.000 msnm) del oriente; faltan unos 30.000 cortadores. IHCAFE mantiene 7,0 M sacos de 46 kg para 2026-27, por debajo de los 7,3 M exportados en 25-26.",
+      "fecha": "2026-11-26",
+      "fuente": "Proceso Digital · IHCAFE",
+      "url": "https://proceso.hn/productores-del-oriente-de-honduras-llaman-a-30000-corteros-en-inicio-de-temporada-cafetalera/"
     },
     "el-salvador": {
       "ajusteSemanas": 0,
@@ -237,12 +237,12 @@
       "url": "https://ticotimes.net/2026/11/03/costa-rica-el-nino-coffee-harvest-farm-losses"
     },
     "nicaragua": {
-      "ajusteSemanas": 0,
+      "ajusteSemanas": 2,
       "volumen": null,
-      "resumen": "El BCN proyecta más de 66 M de latas de café uva (~3 M quintales oro) para 2026-27, con El Niño como riesgo.",
-      "fecha": "2026-10-24",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/10/24/nicaragua-proyecta-superar-record-de-exportacion-de-cafe-en-2026/"
+      "resumen": "La sequía de El Niño retrasa la maduración: en Matagalpa, Jinotega y Nueva Segovia aún hay grano verde y el corte pleno se espera desde inicios de diciembre. El BCN mantiene ~66 M de latas (~3 M quintales oro).",
+      "fecha": "2026-11-24",
+      "fuente": "Infobae · La Prensa",
+      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
     },
     "venezuela": {
       "ajusteSemanas": 0,
@@ -254,6 +254,33 @@
     }
   },
   "reportes": [
+    {
+      "id": "a26",
+      "fecha": "2026-11-29",
+      "region": "mexico",
+      "tipo": "noticia",
+      "texto": "En el Soconusco, en plena cosecha, los productores reciben 43 pesos por kilo frente a un costo de 45; la mesa con Nestlé y Agricultura terminó sin precio y sigue el miércoles.",
+      "fuente": "Potosinoticias · Latinus",
+      "url": "https://potosinoticias.com/2026/11/29/cafeticultores-de-chiapas-exigen-precios-justos-a-nestle-dialogo-continuara-el-miercoles/"
+    },
+    {
+      "id": "a27",
+      "fecha": "2026-11-26",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "En Danlí (El Paraíso) el corte arrancó en fincas bajo 1.000 msnm; piden 30.000 cortadores, pagan 120 lempiras por lata y el IHCAFE mantiene 7,0 M sacos de 46 kg.",
+      "fuente": "Proceso Digital · IHCAFE",
+      "url": "https://proceso.hn/productores-del-oriente-de-honduras-llaman-a-30000-corteros-en-inicio-de-temporada-cafetalera/"
+    },
+    {
+      "id": "a28",
+      "fecha": "2026-11-24",
+      "region": "nicaragua",
+      "tipo": "noticia",
+      "texto": "La sequía retrasa la maduración en Matagalpa, Jinotega y Nueva Segovia; se espera más grano maduro a inicios de diciembre y el pergamino se paga a 4.500–5.000 córdobas por quintal.",
+      "fuente": "Infobae · La Prensa",
+      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
+    },
     {
       "id": "a23",
       "fecha": "2026-11-22",

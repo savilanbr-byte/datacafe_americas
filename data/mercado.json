@@ -27,19 +27,19 @@
     ]
   },
   "fx": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "base": "USD",
     "rates": {
-      "BRL": 5.766598,
-      "COP": 3577.078376,
-      "MXN": 19.696271,
-      "GTQ": 7.639424,
-      "HNL": 26.858779,
-      "NIO": 36.767463,
-      "CRC": 443.275632,
-      "VES": 926.3592,
-      "PEN": 3.469812,
-      "BOB": 11.810624
+      "BRL": 5.542813,
+      "COP": 3520.449769,
+      "MXN": 19.634186,
+      "GTQ": 7.647558,
+      "HNL": 26.881234,
+      "NIO": 36.800917,
+      "CRC": 443.771717,
+      "VES": 928.5454,
+      "PEN": 3.470132,
+      "BOB": 11.854678
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
@@ -265,5 +265,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-11-27T19:47:51Z"
+  "updatedAt": "2026-11-30T11:50:54Z"
 }

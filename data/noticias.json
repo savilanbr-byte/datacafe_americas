@@ -1,16 +1,59 @@
 {
-  "updatedAt": "2026-11-27T19:47:51Z",
+  "updatedAt": "2026-11-30T11:50:54Z",
   "items": [
     {
-      "id": "n28a",
+      "id": "n30a",
       "scope": "am",
       "pais": "México",
       "tag": "Precios",
+      "date": "2026-11-29",
+      "source": "Potosinoticias · Latinus",
+      "url": "https://potosinoticias.com/2026/11/29/cafeticultores-de-chiapas-exigen-precios-justos-a-nestle-dialogo-continuara-el-miercoles/",
+      "title": "Chiapas y Nestlé terminan sin acuerdo de precio; el diálogo sigue el miércoles",
+      "summary": "En la mesa con la secretaria de Agricultura, Columba López, los productores del Soconusco expusieron que reciben 43 pesos por kilo frente a un costo de 45; Nestlé solo pactó trabajar en un padrón único de cafeticultores y cada parte revisará la propuesta de la otra. Mientras no haya un precio acordado, el precio local en Chiapas seguirá bajo presión política en plena cosecha."
+    },
+    {
+      "id": "n30c",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-29",
+      "source": "Business Recorder · Reuters",
+      "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
+      "title": "La robusta se aleja de su mínimo de tres años y Vietnam retiene ventas",
+      "summary": "El viernes la robusta subía 3,7 % a US$ 2.936 por tonelada tras tocar US$ 2.709 el miércoles, y el arábica 4,2 % a 271,20 c/lb. Un comerciante vietnamita estima que los productores venderán como máximo 35 % de la cosecha antes del Tet de febrero, a la espera de que El Niño reduzca la oferta."
+    },
+    {
+      "id": "k1",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
       "date": "2026-11-27",
-      "source": "Infobae",
-      "url": "https://infobae.com/mexico/2026/11/27/gobierno-dialogara-hoy-con-nestle-tras-protesta-de-caficultores-buscara-pago-justo-a-productores-y-conservacion-del-cafe-nacional",
-      "title": "Agricultura negocia con Nestlé un precio justo para el café de Chiapas",
-      "summary": "La secretaria de Agricultura, Columba López, se reunió con productores en Chiapas y el 27 de noviembre con directivos de Nestlé; los cafeticultores, que hoy reciben 43 pesos por kilo, piden entre 50 y 60, y Sheinbaum pidió que la empresa compre directo y sin intermediarios. Un acuerdo podría fijar un piso de precio al productor en el Soconusco en plena cosecha."
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
+      "title": "FNC fija el precio interno de referencia en $2.175.000 por carga",
+      "summary": "El 27 de noviembre la Federación publicó un precio interno de $2.175.000 por carga de 125 kg de pergamino seco, $5.000 menos que el 25, con el contrato C de Nueva York en 275,55 c/lb y la pasilla reconocida a $12.000 por kilo. El pergamino colombiano sigue cerca de sus mínimos del año, aunque la recuperación del peso puede presionarlo a la baja."
+    },
+    {
+      "id": "n30b",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Divisas",
+      "date": "2026-11-27",
+      "source": "El Espectador",
+      "url": "https://www.elespectador.com/economia/macroeconomia/dolar-en-colombia-asi-va-el-precio-de-la-divisa-este-viernes-27-de-noviembre/",
+      "title": "El peso colombiano se recupera: el dólar cierra en $3.488",
+      "summary": "El dólar cayó $67 (1,88 %) el 27 de noviembre frente al cierre del miércoles, aunque la TRM vigente sigue en $3.630,89. Un peso más firme reduce el precio interno en pesos y encarece en dólares el café colombiano para el comprador."
+    },
+    {
+      "id": "n30d",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Precios",
+      "date": "2026-11-27",
+      "source": "SAFRAS & Mercado",
+      "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/",
+      "title": "En Brasil el arábica físico sube 2,4 % en noviembre pese a la caída en bolsa",
+      "summary": "Con el dólar comercial 5,4 % más alto (R$ 5,7445) y productores reteniendo oferta, el arábica de buena bebida del Sul de Minas pasó de R$ 1.680 a R$ 1.720 por saca, mientras el conilon tipo 7 en Vitória cayó de R$ 970 a R$ 900. La retención de ventas limita los descuentos para el arábica brasileño aunque Nueva York baje."
     },
     {
       "id": "n26g",
@@ -141,17 +184,6 @@
       "summary": "La oficina comercial de EE. UU. propone un arancel de 10 % a los aviones brasileños y nuevas tasas al azúcar, sobre los aranceles de 25 % de julio, que mantienen exento al café; el martes Washington bloqueó el panel que Brasil pidió en la OMC. Por ahora no cambia el costo de importar café brasileño a EE. UU., pero la tensión comercial sigue abierta."
     },
     {
-      "id": "k1",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-11-25",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "FNC sube el precio interno de referencia a $2.180.000 por carga",
-      "summary": "El 25 de noviembre la Federación fijó el precio interno en $2.180.000 por carga de 125 kg de pergamino seco, $15.000 más que el día anterior, con el contrato C de Nueva York cerrando en 270,00 c/lb. El precio al productor sigue cerca de sus mínimos del año, lo que modera el costo del pergamino colombiano para el comprador."
-    },
-    {
       "id": "n27i",
       "scope": "mundo",
       "tag": "Industria",
@@ -237,39 +269,6 @@
       "url": "https://www.radiohoy.com/2026/11/20/federacion-nacional-de-cafeteros-renueva-contrato-con-el-gobierno-por-diez-anos-que-significa-para-los-productores/834594/",
       "title": "La FNC renueva por diez años el manejo de los fondos cafeteros y el café verde queda sin IVA",
       "summary": "El Gobierno y la Federación renovaron por diez años el contrato de administración del Fondo Nacional del Café, que atiende a 550.000 familias, y el café verde y tostado quedó fuera del IVA en la reforma tributaria. Da continuidad a la garantía de compra y al precio de referencia, y evita un sobrecosto en la cadena exportadora."
-    },
-    {
-      "id": "k3",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Producción",
-      "date": "2026-11-19",
-      "source": "Revista Flow · AMECAFÉ",
-      "url": "https://revistaflow.com/cafe-mexicano-en-riesgo-chiapas-preve-caida-de-40-en-su-cosecha-por-sequia-y-falta-de-trabajadores/",
-      "title": "Chiapas: AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra",
-      "summary": "La región pasaría de cerca de 1,5 millones a 900 mil quintales en 2026-27 por lluvias irregulares y escasez de cortadores. Menos oferta chiapaneca implica más competencia por lotes: conviene cerrar contratos temprano."
-    },
-    {
-      "id": "p1",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Producción",
-      "date": "2026-11-17",
-      "source": "TV Sim Brasil · USDA",
-      "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/17/usda-eleva-safra-cafe-brasil-72-5-milhoes-sacas",
-      "title": "El USDA eleva a un récord de 72,5 millones de sacos la cosecha brasileña 2026/27",
-      "summary": "La oficina del USDA en Brasilia sube su estimación 0,8 %: el arábica pasa de 47,5 a 49,2 M sacos y el conilon baja de 24,4 a 23,3 M por el clima en Espírito Santo, con exportaciones previstas de 49 M sacos (+26 %). Más arábica brasileño disponible, pero el robusta del país se estrecha."
-    },
-    {
-      "id": "p11",
-      "scope": "am",
-      "pais": "Ecuador",
-      "tag": "Cafés especiales",
-      "date": "2026-11-17",
-      "source": "El Comercio (Ecuador) · ANECAFÉ",
-      "url": "https://www.elcomercio.com/actualidad/negocios/caficultor-zaruma-vendio-libra-cafe-105-dolares-rompio-record-taza-dorada/",
-      "title": "Taza Dorada 2026: un lote de Zaruma se vende al récord de USD 105 por libra",
-      "summary": "El ganador del concurso de ANECAFÉ, un sidra honey de doble fermentación de El Oro con 90,17 puntos, se subastó a USD 105/lb (récord previo USD 100) y se enviará a EE. UU., Corea del Sur y Taiwán. Los microlotes ecuatorianos de alta puntuación siguen ganando precio."
     }
   ]
 }
