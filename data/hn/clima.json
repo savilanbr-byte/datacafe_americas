@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:50:15Z",
+  "updatedAt": "2026-11-30T19:48:21Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "El frente frío se despide el viernes con lluvias débiles a moderadas solo en el norte y noroccidente: en Santa Bárbara (Opalaca) y Yoro (Agalta) el secado al sol sigue lento; pide la humedad del pergamino al recibir y rechaza lotes rehumedecidos o con olor a fermento.",
-    "En Copán, Montecillos, Comayagua y El Paraíso solo hay lluvias aisladas y un ambiente fresco (14–18 °C en La Esperanza): el corte de las zonas bajas y medias puede seguir y el secado se normaliza desde el fin de semana.",
-    "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene, fuera de estos frentes, un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
-    "Con la fruta madurando rápido antes del pico de cosecha (20-dic a 20-feb), las lluvias del frente pueden provocar caída de grano maduro donde falten recolectores: revisa la calidad de los primeros lotes.",
+    "Con el frente frío ya fuera, la semana arranca seca en casi todo el país: buen momento para el secado al sol en Copán, Montecillos, Comayagua y El Paraíso; aun así pide la humedad del pergamino de los lotes secados la semana pasada en Santa Bárbara (Opalaca) y Yoro (Agalta).",
+    "En el oriente (El Paraíso y Agalta) siguen lluvias débiles y aisladas por humedad del Caribe: el secado puede ser irregular en patios abiertos; rechaza lotes rehumedecidos o con olor a fermento.",
+    "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
+    "Con la fruta madurando rápido antes del pico de cosecha (20-dic a 20-feb) y escasez de recolectores, crece el riesgo de grano sobremaduro o caído: revisa la calidad de los primeros lotes.",
     "La humedad de los frentes fríos favorece la roya en las zonas altas y húmedas de Agalta y Opalaca; pregunta por el manejo sanitario de la finca al contratar café 2026-27."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-11-27",
-    "headline": "COPECO: masa de aire frío el viernes 27 con viento racheado y lluvias débiles a moderadas en el norte y noroccidente; el resto del país, lluvias aisladas y el sur seco",
+    "asOf": "2026-11-30",
+    "headline": "COPECO: tras la salida del frente frío, el lunes 30 predominan condiciones secas; solo lluvias débiles y aisladas en el norte y el oriente por humedad del Caribe",
     "items": [
-      "Lluvias dispersas débiles a moderadas sobre todo en el norte y noroccidente; en el resto, lloviznas aisladas, y el sur (Choluteca) sigue seco con máximas de 36 °C.",
-      "Ambiente fresco: La Esperanza (Intibucá) entre 14 y 18 °C; Distrito Central con mínima de 18 °C y máxima de 25 °C; San Pedro Sula entre 22 y 27 °C.",
-      "Oleaje de 2 a 4 pies en el Caribe y de 1 a 3 pies en el golfo de Fonseca; la alerta verde del boletín 051-2026 (48 horas desde el miércoles 25) cubría Islas de la Bahía, Cortés, Atlántida, Colón, Santa Bárbara y Yoro."
+      "Condiciones secas en la mayor parte del país y temperaturas en ascenso por la tarde; el viento del este deja lluvias débiles y aisladas en algunas localidades del norte y el oriente.",
+      "Intibucá, el departamento más frío: máxima de 24 °C y mínima de 13 °C, sin lluvia; Francisco Morazán entre 19 y 29 °C y Choluteca entre 27 y 36 °C, ambos secos.",
+      "Oleaje de 1 a 3 pies en el litoral Caribe y en el golfo de Fonseca."
     ],
     "links": [
       {
@@ -48,16 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (27-nov)",
-        "url": "https://www.radiohrn.hn/clima-honduras-pronostico-lluvias-aire-frio-viernes-27-noviembre-2026-2026-11-26"
+        "t": "Proceso Digital (30-nov)",
+        "url": "https://proceso.hn/prevaleceran-condiciones-secas-en-la-mayor-parte-de-honduras/"
       },
       {
-        "t": "Hondudiario (26-nov)",
-        "url": "https://www.hondudiario.com/2026/11/26/frente-frio-dejara-lluvias-y-descenso-de-temperaturas-en-varias-regiones-del-pais/"
-      },
-      {
-        "t": "ICN Digital (25-nov)",
-        "url": "https://icndigital.com/copeco-declara-alerta-verde-en-seis-departamentos-del-pais-25-11-2026/"
+        "t": "Hondudiario (25-nov)",
+        "url": "https://www.hondudiario.com/2026/11/25/copeco-pronostica-lluvias-actividad-electrica-y-descenso-de-temperaturas/"
       }
     ]
   },
