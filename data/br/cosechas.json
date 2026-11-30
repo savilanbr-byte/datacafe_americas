@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:50:11Z",
+  "updatedAt": "2026-11-30T11:51:57Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -141,10 +141,10 @@
     "sul-de-minas": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Cooxupé estima −10 % del potencial de la safra 2027 (año de baja) y Minasul (18-nov) reporta caída de frutos por las lluvias récord de septiembre y octubre en Varginha; floradas desparejas y calidad en riesgo.",
-      "fecha": "2026-11-18",
-      "fuente": "Minasul · Sputnik Brasil",
-      "url": "https://www.tribunadosertao.com.br/geral/2026/11/18/1024828-el-nino-no-auge-seca-no-norte-e-nordeste-chuva-no-sul-e-preocupacao-com-o-cafe-em-minas"
+      "resumen": "Cooxupé prevé −10 % (≈7 M de sacas) y Cocatrel −5 a −10 % para la safra 2027 (año de baja); Minasul reporta caída de frutos por las lluvias récord, y la primera ZCAS puede dejar de 200 a 300 mm más hasta el 5-dic.",
+      "fecha": "2026-11-27",
+      "fuente": "CoffeeTalk · Climatempo",
+      "url": "https://aquinoticias.com/2026/11/primeira-zcas-da-temporada-pode-provocar-chuva-de-ate-100-mm-no-es/"
     },
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
@@ -164,22 +164,75 @@
     },
     "rondonia": {
       "ajusteSemanas": 0,
-      "volumen": "alto",
-      "resumen": "Cosecha 2026 de 2,88 M de sacas (+24 %); 98 % cosechado a fines de agosto.",
-      "fecha": "2026-09-24",
-      "fuente": "Conab",
-      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf"
+      "volumen": null,
+      "resumen": "Tras casi un mes seco y ataques tempranos de broca, vuelven las lluvias: hasta 100 mm previstos del 30-nov al 4-dic, aunque el INMET ve diciembre algo seco en el centro-norte del estado.",
+      "fecha": "2026-11-28",
+      "fuente": "Canal Rural · INMET",
+      "url": "https://www.florestanoticias.com/2026/11/28/dezembro-comeca-com-chuvas-de-ate-100-mm-e-calorao-em-parte-do-pais/"
     },
     "conilon-es": {
       "ajusteSemanas": 0,
-      "volumen": "bajo",
-      "resumen": "Conilon del ES: unos 12,1 M de sacas en 2026 (−14 %).",
-      "fecha": "2026-09-24",
-      "fuente": "Conab",
-      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf"
+      "volumen": null,
+      "resumen": "RaboResearch ve buen cuajado de la florada de agosto, pero el norte capixaba sigue con calor de más de 35 °C y poca lluvia, y Embrapa advierte riesgo de sequía por El Niño hasta inicios de 2027; el conilon tipo 7 bajó a ~R$835 la saca.",
+      "fecha": "2026-11-28",
+      "fuente": "Vila Notícias · Canal Rural",
+      "url": "https://vilanoticias.com/preco-do-conilon-despenca-no-espirito-santo/"
+    },
+    "oeste-bahia": {
+      "ajusteSemanas": 0,
+      "volumen": null,
+      "resumen": "El INMET prevé para diciembre déficit de lluvia en el extremo oeste de Bahia y temperaturas más de 2 °C sobre lo normal: más demanda de riego en el cuajado.",
+      "fecha": "2026-11-27",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
     }
   },
   "reportes": [
+    {
+      "id": "b16",
+      "fecha": "2026-11-28",
+      "region": "conilon-es",
+      "tipo": "noticia",
+      "texto": "El conilon tipo 7 cerró cerca de R$835 la saca en Cooabriel (desde más de R$900 a inicios de mes); RaboResearch ve buen cuajado de la florada de agosto, pero Embrapa advierte calor y poca lluvia por El Niño en el norte del ES hasta inicios de 2027.",
+      "fuente": "Vila Notícias",
+      "url": "https://vilanoticias.com/preco-do-conilon-despenca-no-espirito-santo/"
+    },
+    {
+      "id": "b17",
+      "fecha": "2026-11-28",
+      "region": "rondonia",
+      "tipo": "noticia",
+      "texto": "Canal Rural prevé hasta 100 mm en Rondônia del 30-nov al 4-dic, nuevo alivio para los robustas amazónicos tras un noviembre seco.",
+      "fuente": "Floresta Notícias (Canal Rural)",
+      "url": "https://www.florestanoticias.com/2026/11/28/dezembro-comeca-com-chuvas-de-ate-100-mm-e-calorao-em-parte-do-pais/"
+    },
+    {
+      "id": "b18",
+      "fecha": "2026-11-27",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "Climatempo: la primera ZCAS dejaría de 200 a 300 mm en el Sul de Minas y la Zona da Mata entre el 29-nov y el 5-dic, en plena fase de cuajado de la safra 2027.",
+      "fuente": "Aqui Notícias (Climatempo)",
+      "url": "https://aquinoticias.com/2026/11/primeira-zcas-da-temporada-pode-provocar-chuva-de-ate-100-mm-no-es/"
+    },
+    {
+      "id": "b19",
+      "fecha": "2026-11-27",
+      "region": "oeste-bahia",
+      "tipo": "noticia",
+      "texto": "INMET: diciembre con déficit de lluvia en el extremo oeste y el centro-sur de Bahia y temperaturas más de 2 °C sobre lo normal en el centro-oeste del estado.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
+    },
+    {
+      "id": "b20",
+      "fecha": "2026-11-24",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "Cooxupé prevé unos 7 M de sacas en 2027 (−10 %) y Cocatrel cerca de 1,9 M frente a 2,2 M (−5 a −10 %), por el ciclo bienal y El Niño.",
+      "fuente": "CoffeeTalk (Valor International)",
+      "url": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111440/"
+    },
     {
       "id": "b15",
       "fecha": "2026-11-23",
