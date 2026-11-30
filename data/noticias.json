@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-30T11:50:54Z",
+  "updatedAt": "2026-11-30T19:46:50Z",
   "items": [
+    {
+      "id": "n30e",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-30",
+      "source": "ADM Investor Services",
+      "url": "https://www.admis.com/wkly-futures-market-summary-for-11-30-26/",
+      "title": "Los inventarios certificados de arábica en ICE tocan su nivel más alto desde julio",
+      "summary": "Las existencias certificadas subieron 2.333 sacos el viernes hasta 285.269 y acumularon 60.050 sacos en la semana, reflejo de la llegada de café de la gran cosecha brasileña; el real más firme, en cambio, resta presión vendedora a los exportadores de Brasil."
+    },
     {
       "id": "n30a",
       "scope": "am",
@@ -258,17 +268,6 @@
       "url": "https://freshfruit.pe/2026/11/20/agroexportaciones-al-18-de-noviembre-el-arandano-cae-a-la-mitad-y-la-uva-toma-la-posta/",
       "title": "Exportaciones de café peruano caen 18,5 % al 18 de noviembre",
       "summary": "Entre el 1 de enero y el 18 de noviembre el café peruano exportó US$ 293 millones menos (-18,5 %) que en 2025, con menor volumen y menor precio; FreshFruit proyecta cerrar 2026 con unas 219 mil toneladas (-11,2 %) y US$ 1.472 millones (-20,5 %). Se esperan 25 % menos embarques en el tramo final del año, lo que limita la oferta peruana disponible."
-    },
-    {
-      "id": "n27j",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Regulación",
-      "date": "2026-11-20",
-      "source": "Radio Hoy",
-      "url": "https://www.radiohoy.com/2026/11/20/federacion-nacional-de-cafeteros-renueva-contrato-con-el-gobierno-por-diez-anos-que-significa-para-los-productores/834594/",
-      "title": "La FNC renueva por diez años el manejo de los fondos cafeteros y el café verde queda sin IVA",
-      "summary": "El Gobierno y la Federación renovaron por diez años el contrato de administración del Fondo Nacional del Café, que atiende a 550.000 familias, y el café verde y tostado quedó fuera del IVA en la reforma tributaria. Da continuidad a la garantía de compra y al precio de referencia, y evita un sobrecosto en la cadena exportadora."
     }
   ]
 }
