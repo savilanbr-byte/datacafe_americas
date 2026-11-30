@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-30T11:55:00Z",
+  "updatedAt": "2026-11-30T19:47:26Z",
   "items": [
+    {
+      "id": "n29",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-30",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-as-real-strengthens-mexican-growers-protest-against-nestle-with-president-sheinbaums-backing/",
+      "title": "El arábica cierra la semana en 275,55 ¢/lb con el real en máximo de dos años y medio y lluvias en Minas Gerais",
+      "summary": "El marzo de Nueva York subió de 262,60 ¢/lb (mínimo desde junio) a 275,55 ¢/lb el 27-nov y el robusta de Londres cerró la semana en US$2.946/t (+5,3 %); los inventarios certificados subieron a 285.269 sacos con otros 253.241 brasileños por certificar. En México, más de 500 productores protestaron en Tapachula para pedir 55 pesos/kg: un rebote que da algo de respiro a los precios de referencia de Guatemala."
+    },
     {
       "id": "g34",
       "scope": "gt",
@@ -51,16 +61,6 @@
       "url": "https://lahora.gt/lh-economia/mherrera/2026/11/25/este-es-el-listado-de-paises-a-los-que-ee-uu-propone-aplicar-nuevos-aranceles-guatemala-no-figura/",
       "title": "Guatemala queda fuera de los nuevos aranceles que propone EE. UU. a 14 economías",
       "summary": "La USTR propuso el 25-nov aranceles de hasta 35 % a 14 economías por sobrecapacidad manufacturera (Vietnam hasta 35 %, India 25 %, China 20 %, UE y Japón 15 %); Guatemala no figura y las tasas son propuestas, con comentarios hasta el 5-ene-2027. Para el exportador guatemalteco no cambia el acceso actual al mercado de EE. UU., su principal destino."
-    },
-    {
-      "id": "n27",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/11/25/arabica-coffee-rises-brazil-rain-short-covering",
-      "title": "Arábica rebota 2,8 % por lluvias en Minas Gerais; robusta toca mínimo de 3 años",
-      "summary": "El arábica de marzo subió 7,40 ¢/lb (+2,82 %) el 25-nov por cobertura de cortos ante lluvias de hasta 36,9 mm previstas en Minas Gerais, mientras los inventarios certificados de ICE llegaron a 283.036 sacos (máximo de 3,75 meses) y la robusta cayó a mínimo de 3 años. La volatilidad sigue alta: conviene fijar precio por tramos en la cosecha guatemalteca que empieza."
     },
     {
       "id": "g29",

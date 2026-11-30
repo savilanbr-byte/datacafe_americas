@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:55:00Z",
+  "updatedAt": "2026-11-30T19:47:26Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -35,12 +35,12 @@
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "headline": "27–30 nov: frío de madrugada de 3–5 °C en el Altiplano y vientos del norte; el MAGA alerta por riesgo para cultivos, café incluido, en 99 municipios del occidente. Un frente frío débil podría traer más nubes y lluvia al norte y el Caribe desde el lunes 30",
     "items": [
       "MAGA (28-nov, con pronóstico del INSIVUMEH): del 27 al 30 de noviembre, mínimas que pueden bajar de 5 °C en 99 municipios de Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango; ráfagas de más de 45 km/h en Huehuetenango y Quiché. El café figura entre los cultivos expuestos; recomienda revisar flores, brotes y frutos tras el frío y evitar aplicaciones foliares con viento.",
       "INSIVUMEH (28–29 nov): mínimas de 3–5 °C en el Altiplano central y occidental, máximas de 34–36 °C en el Pacífico y los valles de Oriente, y lloviznas dispersas; el viento del norte disminuye gradualmente. Lluvias de 1–25 mm en Alta Verapaz, Izabal y parte de Petén.",
-      "INSIVUMEH: un frente frío débil podría acercarse al norte de Yucatán el lunes 30 y aumentar la nubosidad y la lluvia en el norte y el Caribe; la temporada prevé 16 frentes fríos hasta marzo de 2027."
+      "INSIVUMEH y CONRED (29-nov): el domingo pasó de fresco a frío con viento del norte moderado a fuerte en el Altiplano Central, Oriente y Occidente; un frente frío débil ingresaría el lunes 30 con nubosidad y lluvias en el norte y el Caribe, y su trayectoria podría cambiar las condiciones de los primeros días de diciembre. La temporada prevé 16 frentes fríos hasta marzo de 2027."
     ],
     "links": [
       {
@@ -54,6 +54,10 @@
       {
         "t": "INSIVUMEH: frente frío al norte (23-nov)",
         "url": "https://insivumeh.gob.gt/para-esta-semana-se-preve-el-acercamiento-de-un-frente-frio-al-norte-de-guatemala/"
+      },
+      {
+        "t": "INSIVUMEH: de fresco a frío y frente frío el 30-nov (Emisoras Unidas, 29-nov)",
+        "url": "https://emisorasunidas.com/nacional/2026/11/29/insivumeh-preve-ambiente-que-pasara-de-fresco-a-frio-para-este-domingo"
       }
     ]
   },
