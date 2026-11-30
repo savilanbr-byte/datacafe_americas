@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:49:36Z",
+  "updatedAt": "2026-11-30T19:47:20Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP",
@@ -141,6 +141,14 @@
         [
           "2026-11-26",
           3.478
+        ],
+        [
+          "2026-11-27",
+          3.455
+        ],
+        [
+          "2026-11-30",
+          3.47
         ]
       ],
       "note": "Venta interbancaria del BCRP. La serie arranca el 12-oct-2026 y suma un dato por actualización.",
