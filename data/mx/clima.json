@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:48:51Z",
+  "updatedAt": "2026-11-30T19:47:18Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -23,28 +23,28 @@
   },
   "impactos": [
     "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (+2,5 °C en Niño 3.4, NOAA 12-nov), el Pacífico sur sigue más seco: en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
-    "El norte del lunes 30 (rachas de 60–80 km/h en Veracruz) y 25–50 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, en plena cosecha, pueden tirar cereza madura y alargar el secado en Huatusco, Córdoba y el robusta de Tezonapa–Tuxtepec; revisa humedad y fermento en el pergamino de estas semanas.",
-    "Las heladas de −5 a 0 °C en las sierras de Puebla e Hidalgo y de 0 a 5 °C en las de Veracruz y Oaxaca hasta el miércoles 2 frenan la maduración y la jornada de los cortadores; vigila daños en las partes más altas de la Sierra Norte y la Huasteca.",
+    "El norte y las lluvias de 25–75 mm en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca hasta el martes 1, en plena cosecha, pueden tirar cereza madura y alargar el secado en Huatusco, Córdoba, los Altos y Norte de Chiapas y el robusta de Tezonapa–Tuxtepec; revisa humedad y fermento en el pergamino de estas semanas.",
+    "Las heladas de −5 a 0 °C en las sierras de Puebla e Hidalgo y de 0 a 5 °C en las de Veracruz y Oaxaca hasta el miércoles 2 (en Puebla, posibles hasta el sábado 5) frenan la maduración y la jornada de los cortadores; vigila daños en las partes más altas de la Sierra Norte y la Huasteca.",
     "En la Costa Grande y Atoyac (Guerrero), la tormenta invernal del fin de semana (hasta 150–250 mm el sábado 28) alivió la sequía antes del corte de diciembre, pero pudo tirar fruta y dañar caminos; confirma el arranque del corte y la salida del café antes de comprometer embarques.",
     "En el Soconusco la mesa con Nestlé y la SADER del 27-nov terminó sin acuerdo (43 MXN/kg pagados frente a 50–60 pedidos) y sigue el 2-dic; con el peso cerca de 19,66 por dólar, espera retención de café y competencia por la cereza en Chiapas."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-11-29",
-    "headline": "El frente frío 9 trae un evento de norte a Veracruz y al istmo de Tehuantepec el lunes 30, con lluvias fuertes de 25–50 mm en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca, y heladas en las sierras de Puebla, Hidalgo, Veracruz y Oaxaca hasta el miércoles.",
+    "asOf": "2026-11-30",
+    "headline": "El frente frío 9 sostiene el norte en el istmo y lluvias fuertes en el norte de Chiapas y el sur de Veracruz hasta el martes 1, con heladas en las sierras de Puebla, Hidalgo, Veracruz y Oaxaca; el frente frío 10 queda en el norte del país sin efectos directos en las zonas cafeteras.",
     "items": [
-      "Lunes 30: 25–50 mm en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca; norte de 40–50 km/h con rachas de 60–80 km/h en Veracruz y de 70–90 km/h en el istmo y el golfo de Tehuantepec.",
-      "Madrugadas de −5 a 0 °C con heladas en las sierras de Puebla e Hidalgo el lunes y martes, y de 0 a 5 °C con posibles heladas en las de Veracruz y Oaxaca hasta el miércoles 2; posible nieve o aguanieve por encima de 2.800 m en Puebla y Veracruz.",
-      "Martes 1 a jueves 3: lluvias de 5–25 mm en Chiapas, Veracruz y Oaxaca y norte que se debilita en el istmo; Guerrero y Puebla quedan casi sin lluvia tras la tormenta invernal del fin de semana."
+      "Lunes 30: lluvias fuertes a muy fuertes de 50–75 mm en el noroeste de Chiapas y de 25–50 mm en el sur de Veracruz y el este de Oaxaca; norte con rachas de 60–80 km/h en Veracruz por la mañana y de 70–90 km/h en el istmo.",
+      "Martes 1: otra vez 25–50 mm en el norte de Chiapas y el sur de Veracruz; madrugadas de −5 a 0 °C en las sierras de Puebla e Hidalgo (lunes a martes) y de 0 a 5 °C en las de Veracruz y Oaxaca hasta el miércoles 2; en Puebla siguen posibles heladas hasta el sábado 5.",
+      "Miércoles 2 a viernes 4: chubascos de 5–25 mm en Chiapas, Oaxaca y Veracruz, con 25–50 mm en el este de Chiapas el viernes; Guerrero y Puebla casi sin lluvia."
     ],
     "links": [
       {
-        "t": "SMN · pronóstico extendido a 96 horas (aviso 333, 29-nov, 14:00 h)",
+        "t": "SMN · pronóstico extendido a 96 horas (aviso 334, 30-nov, 14:00 h)",
         "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas"
       },
       {
-        "t": "Infobae · primera tormenta invernal y frente frío 9 (29-nov)",
-        "url": "https://www.infobae.com/mexico/2026/11/29/primera-tormenta-invernal-en-mexico-en-que-estados-habra-frio-bajo-cero-y-posible-nieve/"
+        "t": "Luz Noticias · frentes fríos 9 y 10 (30-nov)",
+        "url": "https://www.luznoticias.mx/2026-11-30/mexico/frentes-frios-9-y-10-traeran-nuevas-lluvias-y-heladas-a-mexico-segun-el-pronostico-del-smn/317250"
       }
     ]
   },

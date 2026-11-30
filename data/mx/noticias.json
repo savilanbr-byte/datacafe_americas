@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:48:51Z",
+  "updatedAt": "2026-11-30T19:47:18Z",
   "items": [
     {
       "id": "m50",
@@ -42,6 +42,16 @@
       "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low?v=Eq-kAkp1dKPWi_n0GsXs6gx6",
       "title": "El robusta sube 3,7 % y se aleja de su mínimo de tres años; el arábica gana 4,2 %",
       "summary": "El viernes 27 el robusta subió a 2.936 USD/t (desde el mínimo de 2.709 del miércoles) y el arábica a 271,20 ¢/lb, porque los caficultores de Vietnam retienen el grano: venderían a lo sumo 35 % de la cosecha antes del Tet. Un rebote que encarece la referencia del café mexicano."
+    },
+    {
+      "id": "n31",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-29",
+      "source": "CMB News",
+      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds",
+      "title": "Vietnam: el robusta en finca sube a 71.000–73.400 VND/kg con el rebote de Londres",
+      "summary": "En pleno pico de cosecha en las Tierras Altas Centrales, el robusta local se recuperó a 71.000–73.400 VND/kg y el FOB sin lavar quedó en 4,03–4,17 EUR/kg, con Londres entre 2.857 y 2.946 USD/t tras su mínimo de tres años; los agricultores venden con cautela, lo que da algo de piso al robusta que compite con el de Chiapas y el Golfo."
     },
     {
       "id": "m47",
@@ -96,16 +106,6 @@
       "url": "https://mx.investing.com/news/forex-news/precio-del-dolar-hoy-peso-mexicano-celebra-regreso-de-huang-a-nvidia-por-que-3860091",
       "title": "El peso cae 3,3 % en una semana y toca su nivel más débil desde junio de 2025",
       "summary": "El dólar llegó a 19,26 pesos el 23-nov tras la mayor caída semanal del peso desde marzo, ante la apuesta de que la Fed suba la tasa al menos 25 puntos el 9 de diciembre; el real brasileño también se debilitó a 6,00 por dólar. Un peso más débil sube el precio en pesos al productor y abarata el café mexicano en dólares para el comprador."
-    },
-    {
-      "id": "n26",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-22",
-      "source": "CMB News",
-      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-firm-despite-global-robusta-sell-off",
-      "title": "Vietnam: el robusta en finca baja a 71.200–72.000 VND/kg con el pico de cosecha",
-      "summary": "El precio en las Tierras Altas Centrales cayó desde más de 83.000 VND/kg a mediados de noviembre, mientras Londres bajó casi 10 % en la semana a un mínimo de tres años (~2.881 USD/t) y Vietnam exportó unas 108.800 t en octubre (+50 %). Más robusta asiático presiona el precio que la industria soluble paga por el robusta mexicano."
     },
     {
       "id": "n25",
