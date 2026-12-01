@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:12Z",
+  "updatedAt": "2026-12-01T11:48:16Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Sin lluvias y con poca humedad al menos hasta el 1 de diciembre (MARN): muy buenas condiciones para el secado en patio del café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
-    "Tras los nortes del 25 al 27 de noviembre (ráfagas de hasta 70 km/h en zonas altas) sigue el viento del norte y noreste con ráfagas de 30 a 40 km/h: pregunta por fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
-    "Las noches muy frescas (mínimas de 9 a 10 °C en zonas altas) frenan algo la maduración del café de altura y pueden alargar su corta hacia enero; conviene escalonar los embarques de lotes SHG.",
+    "Sin lluvias al menos hasta el 2 de diciembre (MARN): muy buenas condiciones para el secado en patio del café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
+    "Siguen los vientos del norte y noreste con ráfagas de 30 a 40 km/h tras los nortes de finales de noviembre: pregunta por fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
+    "Tardes calurosas (33 °C en Santa Ana, 39 °C en San Miguel) y madrugadas frescas: la maduración puede volverse dispareja en zonas medias; pide lotes con buena selección de uva madura.",
     "Los beneficios recibieron 13 % menos café al 15 de noviembre (ABECAFE) y el MARN prevé que 2026 cierre como el año más seco en 56 años: respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera), así que conviene asegurar volumen con tiempo.",
     "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (+2,5 °C en Niño 3.4, según NOAA), la maduración puede adelantarse y dar grano más pequeño y menos denso; pide análisis de criba y densidad en las primeras muestras."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-11-30",
-    "headline": "MARN: lunes 30 y martes 1 de diciembre con pocas nubes y sin lluvias; viento del norte y noreste con ráfagas de 30 a 40 km/h",
+    "asOf": "2026-12-01",
+    "headline": "MARN: martes 1 y miércoles 2 de diciembre cálidos, con pocas nubes y sin lluvias; viento del norte y noreste con ráfagas de 30 a 40 km/h",
     "items": [
-      "Flujo del este y noreste desde el Caribe con poca humedad: no se esperan lluvias en el país ni el 30 de noviembre ni el 1 de diciembre.",
-      "Viento del norte y noreste de 10 a 20 km/h con ráfagas de 30 a 40 km/h; tardes cálidas y noches y madrugadas muy frescas.",
-      "Temperaturas: Santa Ana 30/19 °C, San Salvador 31/20 °C, San Miguel 38/23 °C; el sábado 28 el MARN previó mínimas de 9 °C en zonas altas."
+      "Flujo acelerado del este y noreste desde el Caribe con poca humedad: no se prevén lluvias en el país el 1 ni el 2 de diciembre.",
+      "Viento del norte y noreste de 10 a 20 km/h, con ráfagas de 30 a 40 km/h el martes y de hasta 35 km/h el miércoles; tardes cálidas y madrugadas frescas.",
+      "Temperaturas: Santa Ana 33/20 °C, San Salvador 34/21 °C, San Miguel 39/21 °C. El MARN no prevé polvo del Sahara hasta el 6 de diciembre."
     ],
     "links": [
       {
@@ -48,8 +48,8 @@
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
-        "t": "Cronio · sábado 28 sin lluvias y hasta 38 °C en San Miguel",
-        "url": "https://croniosv.com/nacionales/marn-preve-un-sabado-sin-lluvias-en-el-salvador-y-hasta-38-c-en-san-miguel/"
+        "t": "Cronio · sin polvo del Sahara hasta el 6 de diciembre",
+        "url": "https://croniosv.com/nacionales/social/marn-no-preve-polvo-del-sahara-en-el-salvador-hasta-el-6-de-diciembre/"
       },
       {
         "t": "El Diario de Hoy · 2026, el año más seco en 56 años",

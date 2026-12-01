@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:12Z",
+  "updatedAt": "2026-12-01T11:48:16Z",
   "items": [
     {
       "id": "s31",
@@ -11,6 +11,16 @@
       "url": "https://newsinamerica.com/pdcc/boletin/2026/el-salvador-exporto-un-15-mas-de-cafe-en-octubre/",
       "title": "BCR: el café exportado de enero a octubre suma US$183,9 millones (+15 %) a un promedio de US$328,3 por quintal",
       "summary": "El volumen llegó a 560 mil quintales (+4,1 %) y el precio promedio subió cerca de 10 % frente a 2025 (US$296,3); octubre se vendió a US$373,1 por quintal, el segundo más alto del año, y sus ventas en dólares crecieron 26,6 %. Son cifras de año calendario del BCR: muestran que el café salvadoreño mantiene precios altos aun con la bolsa a la baja."
+    },
+    {
+      "id": "n34",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-27",
+      "source": "Reuters · Business Recorder",
+      "url": "https://brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
+      "title": "Vietnam: el precio interno de la robusta cae a su mínimo desde enero de 2024 con la cosecha en marcha",
+      "summary": "Los caficultores de las Tierras Altas Centrales vendieron a 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; al 22 de noviembre se había cosechado el 15–16 % de la cosecha. Más oferta de robusta presiona a la bolsa y resta soporte a los precios del arábica centroamericano."
     },
     {
       "id": "n33",
