@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-01T11:47:27Z",
+  "updatedAt": "2026-12-01T19:46:53Z",
   "items": [
-    {
-      "id": "ni10",
-      "scope": "ni",
-      "regiones": [
-        "jinotega",
-        "matagalpa"
-      ],
-      "tag": "Producción",
-      "date": "2026-10-31",
-      "source": "Confidencial",
-      "url": "https://confidencial.digital/analisis/cafetaleros-echan-mano-de-tiktok-para-hallar-cortadores/",
-      "title": "Cafetaleros buscan cortadores por TikTok ante la escasez de mano de obra",
-      "summary": "Las fincas ofrecen C$80–100 por lata más tres comidas; un cortador hace 5–6 latas al día (C$400–500). Una finca del sur necesitaría 300 personas y se conforma con 200, y la maduración avanza lenta (hasta 50 % en algunos lotes): riesgo de retraso en la entrega de lotes."
-    },
     {
       "id": "ni16",
       "scope": "ni",
