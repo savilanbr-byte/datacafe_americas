@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:50Z",
+  "updatedAt": "2026-12-01T11:48:57Z",
   "items": [
     {
       "id": "n30e",
@@ -10,6 +10,28 @@
       "url": "https://www.admis.com/wkly-futures-market-summary-for-11-30-26/",
       "title": "Los inventarios certificados de arábica en ICE tocan su nivel más alto desde julio",
       "summary": "Las existencias certificadas subieron 2.333 sacos el viernes hasta 285.269 y acumularon 60.050 sacos en la semana, reflejo de la llegada de café de la gran cosecha brasileña; el real más firme, en cambio, resta presión vendedora a los exportadores de Brasil."
+    },
+    {
+      "id": "k1",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
+      "date": "2026-11-30",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
+      "title": "FNC baja el precio interno de referencia a $2.130.000 por carga",
+      "summary": "La Federación fijó el 30 de noviembre el precio interno del pergamino seco en $2.130.000 por carga de 125 kg, $45.000 menos que el viernes, con el contrato C en 268,20 ¢/lb. La caída de Nueva York y un peso algo más firme abaratan el café colombiano en pesos para quien compra en origen."
+    },
+    {
+      "id": "d1a",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Divisas",
+      "date": "2026-11-30",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/11/30/dolar-hoy-en-colombia-cotizacion-de-cierre-del-30-de-noviembre/",
+      "title": "El dólar cierra noviembre en $3.495,56 en Colombia y cae casi 3 % en la semana",
+      "summary": "El peso colombiano terminó el 30 de noviembre con el dólar en $3.495,56 (2,90 pesos menos que la TRM), arrastrado por el repunte del real tras la designación de Luiz Carlos Trabuco en Hacienda de Brasil; en la semana el dólar bajó 2,98 %. Un peso más fuerte reduce el precio interno en pesos y puede frenar la venta del caficultor."
     },
     {
       "id": "n30a",
@@ -31,28 +53,6 @@
       "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
       "title": "La robusta se aleja de su mínimo de tres años y Vietnam retiene ventas",
       "summary": "El viernes la robusta subía 3,7 % a US$ 2.936 por tonelada tras tocar US$ 2.709 el miércoles, y el arábica 4,2 % a 271,20 c/lb. Un comerciante vietnamita estima que los productores venderán como máximo 35 % de la cosecha antes del Tet de febrero, a la espera de que El Niño reduzca la oferta."
-    },
-    {
-      "id": "k1",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-11-27",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "FNC fija el precio interno de referencia en $2.175.000 por carga",
-      "summary": "El 27 de noviembre la Federación publicó un precio interno de $2.175.000 por carga de 125 kg de pergamino seco, $5.000 menos que el 25, con el contrato C de Nueva York en 275,55 c/lb y la pasilla reconocida a $12.000 por kilo. El pergamino colombiano sigue cerca de sus mínimos del año, aunque la recuperación del peso puede presionarlo a la baja."
-    },
-    {
-      "id": "n30b",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-11-27",
-      "source": "El Espectador",
-      "url": "https://www.elespectador.com/economia/macroeconomia/dolar-en-colombia-asi-va-el-precio-de-la-divisa-este-viernes-27-de-noviembre/",
-      "title": "El peso colombiano se recupera: el dólar cierra en $3.488",
-      "summary": "El dólar cayó $67 (1,88 %) el 27 de noviembre frente al cierre del miércoles, aunque la TRM vigente sigue en $3.630,89. Un peso más firme reduce el precio interno en pesos y encarece en dólares el café colombiano para el comprador."
     },
     {
       "id": "n30d",
@@ -257,17 +257,6 @@
       "url": "https://diarioeloriental.com/venezuela-alcanza-1-770-toneladas-de-cafe-exportadas-desde-lara/",
       "title": "Venezuela suma 1.770 toneladas de café exportadas con envío a Turquía",
       "summary": "Con un despacho de 57 toneladas de grano verde desde Lara hacia Turquía, Venezuela acumula 1.770 toneladas de café exportadas dentro de la comercialización de la cosecha 2026-2027. Confirma que el país ya vuelve a vender café verde al exterior, aunque en volúmenes todavía pequeños."
-    },
-    {
-      "id": "nv12",
-      "scope": "am",
-      "pais": "Perú",
-      "tag": "Exportaciones",
-      "date": "2026-11-20",
-      "source": "FreshFruit",
-      "url": "https://freshfruit.pe/2026/11/20/agroexportaciones-al-18-de-noviembre-el-arandano-cae-a-la-mitad-y-la-uva-toma-la-posta/",
-      "title": "Exportaciones de café peruano caen 18,5 % al 18 de noviembre",
-      "summary": "Entre el 1 de enero y el 18 de noviembre el café peruano exportó US$ 293 millones menos (-18,5 %) que en 2025, con menor volumen y menor precio; FreshFruit proyecta cerrar 2026 con unas 219 mil toneladas (-11,2 %) y US$ 1.472 millones (-20,5 %). Se esperan 25 % menos embarques en el tramo final del año, lo que limita la oferta peruana disponible."
     }
   ]
 }

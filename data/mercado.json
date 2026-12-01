@@ -27,34 +27,34 @@
     ]
   },
   "fx": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "base": "USD",
     "rates": {
-      "BRL": 5.542813,
-      "COP": 3520.449769,
-      "MXN": 19.634186,
-      "GTQ": 7.647558,
-      "HNL": 26.881234,
-      "NIO": 36.800917,
-      "CRC": 443.771717,
-      "VES": 928.5454,
-      "PEN": 3.470132,
-      "BOB": 11.854678
+      "BRL": 5.55799,
+      "COP": 3490.52627,
+      "MXN": 19.691669,
+      "GTQ": 7.658883,
+      "HNL": 26.950713,
+      "NIO": 36.887986,
+      "CRC": 444.785221,
+      "VES": 930.0032,
+      "PEN": 3.47789,
+      "BOB": 11.87785
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
   },
   "items": {
     "cot": {
-      "asOf": "2026-11-17",
-      "change": -1909,
+      "asOf": "2026-11-24",
+      "change": -3333,
       "dec": 0,
       "label": "Fondos (managed money) neto",
-      "note": "Largos 29.982 · cortos 20.959. Neto comprado, baja por cuarta semana.",
+      "note": "Largos 28.915 · cortos 23.225. Neto comprado, baja por quinta semana (informe publicado el 30-nov por el feriado de Acción de Gracias).",
       "source": "CFTC COT",
       "unit": "contratos",
       "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
-      "value": 9023
+      "value": 5690
     },
     "expoBR": {
       "asOf": "2026-10-31",
@@ -265,5 +265,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-11-30T19:46:50Z"
+  "updatedAt": "2026-12-01T11:48:57Z"
 }
