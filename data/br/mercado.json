@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T19:47:30Z",
+  "updatedAt": "2026-12-01T11:48:19Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
-      "value": 5.515,
+      "value": 5.5702,
       "dec": 4,
       "unit": "BRL/USD",
-      "change": -0.2314,
-      "changePct": -4.03,
+      "change": 0.0552,
+      "changePct": 1.0,
       "chgDec": 4,
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-27112026/",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
       "liveT": "Banco Central",
-      "note": "Cayó 4,03 % a R$5,5150, quinta baja seguida (−7,03 % en la semana, la mayor caída semanal desde 2008), después de que Luiz Carlos Trabuco (Bradesco) aceptó ser ministro de Hacienda, nombre que el mercado ve como garantía de credibilidad fiscal."
+      "note": "Subió 1 % a R$5,5702 tras la caída de 4 % del viernes, en una sesión volátil por la disputa de la PTAX de fin de mes, el avance del dólar en el exterior y los datos de empleo (Caged); en noviembre acumuló +2,28 %."
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
@@ -31,33 +31,33 @@
     },
     "cepeaA": {
       "label": "Indicador CEPEA/ESALQ · arábica",
-      "value": 1668.99,
+      "value": 1655.43,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": 0.19,
-      "asOf": "2026-11-27",
-      "fx": 5.515,
-      "fxSrc": "dólar comercial del 27-nov (cierre)",
+      "changePct": -0.81,
+      "asOf": "2026-11-30",
+      "fx": 5.5702,
+      "fxSrc": "dólar comercial del 30-nov (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Subió 0,19 % el 27-nov tras cuatro bajas seguidas (−2,3 % desde el máximo del 19-nov); con el dólar a R$5,52 equivale a unos US$303 por saca."
+      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Bajó 0,81 % el 30-nov, a R$1.655 (−3,1 % desde el máximo del 19-nov); con el dólar a R$5,57 equivale a unos US$297 por saca."
     },
     "cepeaR": {
       "label": "Indicador CEPEA/ESALQ · robusta (conilon)",
-      "value": 874.69,
+      "value": 875.94,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": 0.53,
-      "asOf": "2026-11-27",
-      "fx": 5.515,
-      "fxSrc": "dólar comercial del 27-nov (cierre)",
+      "changePct": 0.14,
+      "asOf": "2026-11-30",
+      "fx": 5.5702,
+      "fxSrc": "dólar comercial del 30-nov (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Rebotó 0,53 % el 27-nov tras ocho bajas seguidas (−9,7 % frente al 16-nov), con el robusta de Londres subiendo más de 3 %; unos US$159 por saca."
+      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Subió 0,14 % el 30-nov, segundo alza tras ocho bajas seguidas (−7,5 % frente al 19-nov); unos US$157 por saca."
     },
     "prod": {
       "label": "Cosecha 2026 (Conab)",
