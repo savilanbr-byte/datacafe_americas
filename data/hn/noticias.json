@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-11-30T19:48:21Z",
+  "updatedAt": "2026-12-01T11:48:09Z",
   "items": [
+    {
+      "id": "n36",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-01",
+      "source": "Business Recorder · Reuters",
+      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
+      "title": "La robusta se aleja de su mínimo de tres años y el arábica cede por la cosecha brasileña",
+      "summary": "La robusta sube a US$2.925 por tonelada (había tocado US$2.709 la semana pasada) porque los caficultores vietnamitas se resisten a vender, mientras el arábica cae 1,4 % a US$2,714 por libra por la expectativa de una gran cosecha en Brasil y el aumento de existencias en bolsa, pese al repunte del real. Un arábica presionado por la oferta brasileña limita el alza del precio base para el café hondureño."
+    },
+    {
+      "id": "h34",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Clima",
+      "date": "2026-11-30",
+      "source": "La Prensa",
+      "url": "https://www.laprensa.hn/portada/ingreso-tres-frentes-frios-zonas-lluvias-diciembre-AP32794589",
+      "title": "Empieza la temporada de frentes fríos: hasta tres en diciembre y centro y sur más secos",
+      "summary": "La temporada oficial de frentes fríos va del 1 de diciembre a la primera o segunda semana de marzo; el meteorólogo Alberto López estima dos o tres frentes en diciembre, con más lluvia en la costa, y la UNAH advierte que las condiciones secas podrían acentuarse en el centro y el sur. Para el pico de cosecha: días de lluvia en el norte que frenan el secado y más estrés hídrico en los cafetales bajos del centro y sur."
+    },
     {
       "id": "h33",
       "scope": "hn",
@@ -13,16 +34,6 @@
       "url": "https://contracorriente.red/2026/11/27/las-mujeres-indigenas-lenca-que-combaten-la-violencia-cultivando-cafe-organico-en-el-occidente-de-honduras",
       "title": "Comucap, cooperativa de mujeres lencas de La Paz, exporta unas 580 toneladas de café orgánico al año",
       "summary": "La Coordinadora de Mujeres Campesinas de La Paz (Comucap), con 502 socias y 650 hectáreas en ocho municipios entre Marcala y Chinacla, vende café con certificación orgánica y de comercio justo (desde 2018) a la UE, EE. UU. y México, unos 30 contenedores al año. Es una fuente de lotes certificados de Montecillos con trazabilidad de grupo."
-    },
-    {
-      "id": "n34",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-27",
-      "source": "Business Recorder · Reuters",
-      "url": "https://www.brecorder.com/news/40450948/cocoa-sugar-hit-near-one-month-peaks",
-      "title": "La robusta rebota desde su mínimo de tres años: Vietnam podría retener café",
-      "summary": "La robusta subió 1,5 % a US$2.809 por tonelada tras tocar US$2.709, su menor nivel en tres años, porque los caficultores vietnamitas retendrían el grano si el precio baja de 70.000–72.000 dong por kilo; el arábica había cerrado el miércoles con +2,8 % a US$2,70 por libra (el jueves no operó por Acción de Gracias). Un piso en la robusta y un arábica cerca de 270 ¢/lb sostienen por ahora el precio base del café hondureño."
     },
     {
       "id": "n32",
@@ -71,17 +82,6 @@
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
       "title": "La sequía retrasa la cosecha de café 2026-27 en Nicaragua",
       "summary": "En Las Segovias, Matagalpa y Jinotega la falta de lluvia frenó la maduración y el corte pleno se espera a inicios de diciembre; el Gobierno estima unos 3 millones de quintales oro y el precio promedio de exportación de enero a septiembre fue US$285,60 por quintal. El vecino del sur llega tarde y con menos café: puede sostener la demanda de lavados centroamericanos como el hondureño en el primer trimestre."
-    },
-    {
-      "id": "h26",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Clima",
-      "date": "2026-11-23",
-      "source": "Once Noticias · CENAOS",
-      "url": "https://oncenoticias.hn/nacionales/frente-frio-en-honduras-cuantos-fenomenos-masa-aire-se-esperan-diciembre-2026-que-zonas-afectadas-lluvias/",
-      "title": "CENAOS espera uno o dos frentes fríos en diciembre; el lunes arranca seco",
-      "summary": "Para el lunes 23 COPECO prevé mañanas secas y chubascos débiles y aislados por la tarde en el norte, centro y suroccidente; CENAOS estima que en diciembre entrarán uno o dos frentes fríos, con más lluvia sobre todo en Cortés, Atlántida, Colón e Islas de la Bahía. Las zonas cafetaleras siguen con buen tiempo para secar pergamino hasta que llegue el primer frente."
     },
     {
       "id": "h24",
