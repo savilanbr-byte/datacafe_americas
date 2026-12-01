@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:48:17Z",
+  "updatedAt": "2026-12-01T19:47:55Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
@@ -13,7 +13,7 @@
       "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-2026-a-cuanto-esta-el-dolar-este-lunes-30-de-noviembre-tipo-de-cambio-segun-el-bcrp-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "En noviembre (2 al 30) se movió entre S/3,401 y S/3,492 (25-nov); el lunes 30 cerró en S/3,470 según el BCRP citado por El Comercio (+0,015 frente a S/3,455 del viernes 27). Aún no hay dato del 1 de diciembre; la página de la serie PD04638PD del BCRP no abrió en esta corrida (HTTP 403)."
+      "note": "En noviembre (2 al 30) se movió entre S/3,401 y S/3,492 (25-nov); el lunes 30 cerró en S/3,470 según el BCRP citado por El Comercio (+0,015 frente a S/3,455 del viernes 27). El 1 de diciembre abrió en torno a S/3,467 y aún no hay cierre publicado; la página de la serie PD04638PD del BCRP no abrió en esta corrida (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–set 2026",

@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-01T11:48:17Z",
+  "updatedAt": "2026-12-01T19:47:55Z",
   "items": [
+    {
+      "id": "p53",
+      "scope": "pe",
+      "regiones": [
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-01",
+      "source": "Tu Diario Huánuco · SENAMHI",
+      "url": "https://tudiariohuanuco.pe/actualidad/senamhi-pronostico-estacional-huanuco-diciembre-2026-febrero-2027-lluvias-temperaturas/",
+      "title": "SENAMHI prevé un verano con lluvias normales y calor sobre lo normal en la selva de Huánuco",
+      "summary": "El pronóstico estacional de diciembre 2026 a febrero 2027 da 48 % de probabilidad de lluvias normales en Tingo María y Aucayacu y 40 % en la selva central (Puerto Inca), con máximas normales a superiores (49 % de superiores en la selva central); en la sierra oriental la lluvia quedaría entre normal e inferior. Para la campaña 2027 de Leoncio Prado, más calor en pleno cuajado obliga a seguir de cerca la carga de los cafetales."
+    },
+    {
+      "id": "n30",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-01",
+      "source": "Reuters · Business Recorder",
+      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
+      "title": "La robusta se aleja de su mínimo de tres años mientras el arábica vuelve a caer",
+      "summary": "El lunes 30 de noviembre la robusta subía 0,1 % a US$ 2.925/t, con agricultores vietnamitas reacios a vender, y el arábica perdía 1,4 % a US$ 2,714/lb: la recuperación del real no compensa la gran cosecha esperada en Brasil y el alza de inventarios. El marzo de NY liquidó en 268,20 ¢/lb (−7,35), base más baja para fijar café peruano."
+    },
     {
       "id": "p51",
       "scope": "pe",
@@ -145,16 +168,6 @@
       "summary": "Del 1 de enero al 18 de noviembre de 2026 el café exportado vale US$ 293 millones menos que un año antes (−18,5 %), con 344 empresas exportadoras (34 más) y Perales Huancaruna a la cabeza (US$ 137 M, −26 %). Fresh Fruit proyecta cerrar 2026 con unas 219 mil t (−11,2 %) y US$ 1.472 M (−20,5 %): menos café disponible para los últimos embarques del año."
     },
     {
-      "id": "n22",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-19",
-      "source": "UkrAgroConsult · Barchart",
-      "url": "https://ukragroconsult.com/en/news/global-coffee-prices-plunge-amid-expectations-of-record-production/",
-      "title": "El arábica cae 3,6 % y la robusta toca su nivel más bajo en 2 años y 9 meses por expectativas de cosecha mundial récord",
-      "summary": "El 18 de noviembre el arábica de diciembre bajó 3,59 % y la robusta de enero 2,25 %, presionados por el USDA (producción mundial 2026/27 récord de 189,7 millones de sacos, Brasil 71,9 millones, +14 %), exportaciones de octubre de Brasil +23 % y de Vietnam +61 %, y 212.960 sacos brasileños en espera de clasificación en ICE. Bolsa más baja abarata las fijaciones de café peruano, aunque las existencias certificadas siguen en mínimo de 27 años (186.400 sacos)."
-    },
-    {
       "id": "n28",
       "scope": "mundo",
       "tag": "Producción",
@@ -176,17 +189,6 @@
       "url": "https://www.agroperu.pe/puno-140-familias-cafetaleras-aprenden-nuevas-tecnicas-para-mejorar-su-produccion/",
       "title": "Devida capacita a 140 familias cafetaleras de Sandia en fertilización y manejo de variedades",
       "summary": "En Alto Inambari se enseñó manejo de Catimor y Bourbon, encalado, abonamiento y compost a familias de cuatro distritos, entre ellos San Juan del Oro; el programa cubre a 1.156 familias de 53 caseríos con más de S/ 3,5 millones. Busca subir rendimientos en una zona de café de altura y cosecha tardía."
-    },
-    {
-      "id": "p41",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-17",
-      "source": "Energiminas · INEI",
-      "url": "https://energiminas.com/2026/11/17/inei-exportaciones-tradicionales-cayeron-11-en-setiembre/",
-      "title": "INEI: el volumen de café exportado cayó 11,4 % en septiembre de 2026",
-      "summary": "Según el INEI, la exportación agrícola tradicional bajó 10,6 % en septiembre frente al mismo mes de 2025 por los menores envíos de café (−11,4 % en volumen). Confirma que la menor cosecha 2026 (220–230 mil t según la JNC) ya se nota en los embarques y deja poco café disponible hasta marzo."
     }
   ]
 }
