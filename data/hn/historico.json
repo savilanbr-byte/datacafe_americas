@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:48:09Z",
+  "updatedAt": "2026-12-01T19:47:40Z",
   "series": {
     "kc1": {
       "points": [
@@ -575,6 +575,10 @@
         [
           "2026-11-30",
           26.9272
+        ],
+        [
+          "2026-12-01",
+          26.9237
         ]
       ],
       "note": "Compra del BCH del 28-sep al 6-oct y tipo de cambio de referencia (compra) desde el 20-oct. Suma un dato por actualización.",

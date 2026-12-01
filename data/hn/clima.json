@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:48:09Z",
+  "updatedAt": "2026-12-01T19:47:40Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,21 +27,21 @@
     "period": ""
   },
   "impactos": [
-    "Tras el primer frente frío predominan condiciones secas en casi todo el país: buen momento para el secado al sol en Copán, Montecillos, Comayagua y El Paraíso; aun así pide la humedad del pergamino de los lotes secados la semana pasada en Santa Bárbara (Opalaca) y Yoro (Agalta).",
-    "En el oriente (El Paraíso y Agalta) siguen lluvias débiles y aisladas por humedad del Caribe: el secado puede ser irregular en patios abiertos; rechaza lotes rehumedecidos o con olor a fermento.",
+    "Predominan condiciones secas en el centro, el sur y el oriente: buen momento para el secado al sol en Montecillos, Comayagua y El Paraíso; en Copán (Ocotepeque) y Opalaca (Santa Bárbara) la vaguada prefrontal deja lloviznas, así que pide la humedad del pergamino de esos lotes.",
+    "En el norte y el oriente (Agalta y El Paraíso) siguen lluvias débiles y aisladas: el secado puede ser irregular en patios abiertos; rechaza lotes rehumedecidos o con olor a fermento.",
     "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
     "Con la fruta madurando rápido antes del pico de cosecha (20-dic a 20-feb) y escasez de recolectores, crece el riesgo de grano sobremaduro o caído: revisa la calidad de los primeros lotes.",
     "Con la temporada de frentes fríos ya abierta (dos o tres en diciembre), cada frente traerá días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho justo cuando sube el corte: conviene programar retiros y exigir secadoras o patios techados en esas zonas."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-11-30",
-    "headline": "COPECO: tras la salida del frente frío, el lunes 30 predominan condiciones secas; solo lluvias débiles y aisladas en el norte y el oriente por humedad del Caribe",
+    "asOf": "2026-12-01",
+    "headline": "COPECO/Cenaos: una vaguada prefrontal deja el martes 1 lluvias débiles y dispersas en el norte y el noroccidente; el resto del país sigue mayormente seco",
     "items": [
-      "Condiciones secas en la mayor parte del país y temperaturas en ascenso por la tarde; el viento del este deja lluvias débiles y aisladas en algunas localidades del norte y el oriente.",
-      "Intibucá, el departamento más frío: máxima de 24 °C y mínima de 13 °C, sin lluvia; Francisco Morazán entre 19 y 29 °C y Choluteca entre 27 y 36 °C, ambos secos.",
-      "Oleaje de 1 a 3 pies en el litoral Caribe y en el golfo de Fonseca.",
-      "Arranca la temporada oficial de frentes fríos (1-dic a mediados de marzo): se esperan dos o tres en diciembre, con más lluvia en la costa, mientras las regiones central y sur podrían seguir más secas de lo normal (La Prensa, 30-nov)."
+      "Lluvias y chubascos débiles y dispersos en el noroccidente y el norte (unos 2 mm en Ocotepeque y 3 mm en Santa Bárbara); en el oriente, el centro y el occidente, solo lluvias débiles y aisladas.",
+      "Occidente, la región más fresca: máxima de 29 °C y mínima de 15 °C; oriente entre 19 y 32 °C, Tegucigalpa entre 18 y 29 °C y el sur hasta 37 °C.",
+      "Oleaje de 1 a 3 pies en el Caribe y en el golfo de Fonseca.",
+      "Temporada de frentes fríos abierta (1-dic a mediados de marzo): se esperan dos o tres en diciembre, con más lluvia en la costa y el centro y el sur más secos de lo normal (La Prensa, 30-nov)."
     ],
     "links": [
       {
@@ -49,16 +49,16 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Proceso Digital (30-nov)",
-        "url": "https://proceso.hn/prevaleceran-condiciones-secas-en-la-mayor-parte-de-honduras/"
+        "t": "El Heraldo (1-dic)",
+        "url": "https://www.elheraldo.hn/honduras/vaguada-prefrontal-provocara-lluvias-debiles-varias-regiones-honduras-1-diciembre-DP32796588"
       },
       {
         "t": "La Prensa (30-nov)",
         "url": "https://www.laprensa.hn/portada/ingreso-tres-frentes-frios-zonas-lluvias-diciembre-AP32794589"
       },
       {
-        "t": "Hondudiario (25-nov)",
-        "url": "https://www.hondudiario.com/2026/11/25/copeco-pronostica-lluvias-actividad-electrica-y-descenso-de-temperaturas/"
+        "t": "Proceso Digital (30-nov)",
+        "url": "https://proceso.hn/prevaleceran-condiciones-secas-en-la-mayor-parte-de-honduras/"
       }
     ]
   },
