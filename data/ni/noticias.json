@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:53Z",
+  "updatedAt": "2026-12-01T11:47:27Z",
   "items": [
     {
       "id": "ni10",
@@ -70,6 +70,17 @@
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
       "title": "La sequía retrasa la cosecha 2026-27 y el precio de exportación baja a US$169 por quintal en septiembre",
       "summary": "Productores de Las Segovias, Matagalpa y Jinotega reportan fincas aún con grano verde y esperan el corte pleno a inicios de diciembre; por ahora hay menos demanda de cortadores (C$100–120 por lata más comida) y temor a la antracnosis. Según el BCN, el precio promedio de exportación de enero a septiembre de 2026 fue US$285,60 por quintal, pero cayó a US$220,70 en julio y US$169,10 en septiembre; los acopiadores pagan C$4.500–5.000 por quintal pergamino."
+    },
+    {
+      "id": "ni40",
+      "scope": "ni",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-11-27",
+      "source": "Confidencial",
+      "url": "https://confidencial.digital/noticias/mantendran-congelado-el-tipo-de-cambio-en-36-62-cordobas-por-dolar-durante-2027/",
+      "title": "El BCN mantiene el deslizamiento del córdoba en 0 % y el dólar oficial en C$36,6243 durante 2027",
+      "summary": "Es el cuarto año seguido sin ajuste anual (desde enero de 2024), con el objetivo declarado de estabilizar la inflación. Para comprar café en Nicaragua, los costos en córdobas (cortadores a C$100–120 por lata, pergamino a C$4.500–5.000 por quintal) se convierten al mismo tipo de cambio toda la cosecha 2026-27."
     },
     {
       "id": "ni39",
