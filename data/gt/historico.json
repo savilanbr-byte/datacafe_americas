@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:47:26Z",
+  "updatedAt": "2026-12-01T11:48:31Z",
   "series": {
     "kc1": {
       "points": [
@@ -543,6 +543,10 @@
         [
           "2026-11-30",
           7.6466
+        ],
+        [
+          "2026-12-01",
+          7.6491
         ]
       ],
       "note": "Tipo de cambio de referencia del Banguat. La serie arranca el 26-oct-2026 y suma un dato por actualización.",
