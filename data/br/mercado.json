@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:48:19Z",
+  "updatedAt": "2026-12-01T19:47:40Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -18,15 +18,15 @@
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
-      "value": 5.5501,
+      "value": 5.5686,
       "dec": 4,
       "unit": "BRL/USD",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "BCB · API Olinda (PTAX)",
-      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='11-26-2026'&@dataFinalCotacao='11-30-2026'&$format=json",
-      "note": "PTAX de venta del 30-nov (boletín de las 13:07): +0,13 % frente a R$5,5430 del 27-nov, estable tras la caída de 7 % de la semana pasada.",
-      "change": 0.0071,
-      "changePct": 0.13,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='11-27-2026'&@dataFinalCotacao='12-01-2026'&$format=json",
+      "note": "PTAX de venta del 1-dic (boletín de las 13:08): +0,33 % frente a R$5,5501 del 30-nov.",
+      "change": 0.0185,
+      "changePct": 0.33,
       "chgDec": 4
     },
     "cepeaA": {
