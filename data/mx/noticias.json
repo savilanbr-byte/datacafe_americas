@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-11-30T19:47:18Z",
+  "updatedAt": "2026-12-01T11:49:50Z",
   "items": [
+    {
+      "id": "n32",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-01",
+      "source": "Reuters · Business Recorder",
+      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
+      "title": "El robusta se sostiene lejos de su mínimo de tres años y el arábica cede 1,4 %",
+      "summary": "El lunes 30 el robusta subió 0,1 % a 2.925 US$/t (el mínimo de tres años fue 2.709 la semana previa) porque los caficultores de Vietnam se resisten a vender; el arábica bajó 1,4 % a 271,40 ¢/lb por la gran cosecha esperada en Brasil y el aumento de inventarios, pese a la recuperación del real."
+    },
+    {
+      "id": "m52",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Regulación",
+      "date": "2026-11-30",
+      "source": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/11/30/exigen-productores-del-soconusco-destrabar-ley-de-cafeticultura-y-atender-crisis-de-precios/",
+      "title": "Productores del Soconusco piden aplicar la Ley de Cafeticultura, a casi un año de aprobada",
+      "summary": "Dicen que la ley sigue sin lineamientos ni comisiones al entrar a su segundo ciclo, así que no hay regulación de precios ni control de importaciones, y que Producción para el Bienestar y Sembrando Vida no alcanzan. Reconocen la mediación de la SADER en el precio del robusta con Nestlé; para el comprador, el marco de precios sigue sin reglas claras esta cosecha."
+    },
+    {
+      "id": "n33",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-30",
+      "source": "ADMISI",
+      "url": "https://www.admisi.com/ice-stocks-reach-july-high/",
+      "title": "Los inventarios certificados de arábica en ICE suben a 285.269 sacos, máximo desde julio",
+      "summary": "Crecieron 2.333 sacos el viernes 27 y 60.050 en la semana; más café certificado disponible resta soporte al KC y a los diferenciales de los suaves lavados como el mexicano."
+    },
     {
       "id": "m50",
       "scope": "mx",
@@ -32,16 +66,6 @@
       "url": "https://www.infobae.com/mexico/2026/11/29/primera-tormenta-invernal-en-mexico-en-que-estados-habra-frio-bajo-cero-y-posible-nieve/",
       "title": "Frente frío 9: heladas en las sierras de Puebla e Hidalgo y norte en Veracruz en plena cosecha",
       "summary": "El SMN prevé madrugadas de −5 a 0 °C con heladas en las sierras de Puebla e Hidalgo, de 0 a 5 °C en las de Veracruz y Oaxaca, y 25–50 mm de lluvia en Puebla, Oaxaca y Guerrero el domingo, con norte en Veracruz el lunes 30. Puede frenar el corte y el secado en las zonas altas."
-    },
-    {
-      "id": "n30",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-29",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low?v=Eq-kAkp1dKPWi_n0GsXs6gx6",
-      "title": "El robusta sube 3,7 % y se aleja de su mínimo de tres años; el arábica gana 4,2 %",
-      "summary": "El viernes 27 el robusta subió a 2.936 USD/t (desde el mínimo de 2.709 del miércoles) y el arábica a 271,20 ¢/lb, porque los caficultores de Vietnam retienen el grano: venderían a lo sumo 35 % de la cosecha antes del Tet. Un rebote que encarece la referencia del café mexicano."
     },
     {
       "id": "n31",
@@ -116,16 +140,6 @@
       "url": "https://www.tradingview.com/news/barchart:c265a50d4094b:0-coffee-prices-fall-on-expectations-of-abundant-supplies/",
       "title": "El robusta cae 3,3 % a un mínimo de 2,75 años y Conab sube la cosecha de Brasil a 67,6 M sacos",
       "summary": "El viernes 20 el arábica de marzo bajó 7,50 ¢/lb (−2,72 %) y el robusta de enero 97 USD/t (−3,26 %), después de que Conab elevara su estimado de Brasil 2026 a 67,6 M sacos (arábica +34,8 %); los fondos llevan su posición corta en robusta al máximo de casi 4 años y hay 251 230 sacos esperando clasificación en ICE. Presión adicional sobre el precio en pesos del café mexicano, sobre todo del robusta."
-    },
-    {
-      "id": "n27",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-20",
-      "source": "StoneX",
-      "url": "https://www.stonex.com/en-us/insights/daily-coffee-report-11-20-26/",
-      "title": "El arábica de marzo cierra en 268,50 ¢/lb y los inventarios certificados de ICE suben a 225.219 sacos",
-      "summary": "El viernes 20 el arábica de marzo perdió 750 puntos (−500 en la semana), con 251.230 sacos más pendientes de clasificar en ICE; el robusta de enero cerró en 2.881 USD/t. El repunte de inventarios aleja la estrechez de corto plazo y favorece al comprador al fijar café mexicano."
     },
     {
       "id": "m38",
