@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-11-30T19:47:20Z",
+  "updatedAt": "2026-12-01T11:48:17Z",
   "items": [
+    {
+      "id": "p51",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "amazonas",
+        "san-martin",
+        "piura"
+      ],
+      "tag": "Clima",
+      "date": "2026-11-30",
+      "source": "Andina · SENAMHI",
+      "url": "https://andina.pe/agencia/noticia-cuidado-lluvias-moderadas-a-extremas-persistiran-la-sierra-y-costa-norte-1101939.aspx",
+      "title": "SENAMHI: lluvias de moderadas a extremas seguirán en la sierra y la costa norte hasta el 2 de diciembre",
+      "summary": "Se esperan hasta 55 mm/día en la sierra norte y 5–25 mm en la sierra centro, con granizo sobre 2.800 m; Indeci cuenta 686 distritos en riesgo de huaicos, con Cajamarca entre los de riesgo muy alto. Para quien compra en Jaén, San Ignacio o Huancabamba, más humedad (roya) y posibles cortes de vías hacia Paita."
+    },
+    {
+      "id": "p52",
+      "scope": "pe",
+      "regiones": [
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-11-30",
+      "source": "Inforegión · SENAMHI",
+      "url": "https://inforegion.pe/huanuco-cierra-noviembre-con-deficit-de-lluvias-y-registra-pronosticos-de-precipitaciones-mas-intensas-durante-los-primeros-dias-de-diciembre/",
+      "title": "Huánuco cierra noviembre con déficit de lluvias; el SENAMHI prevé lluvias en la selva el 1 y 2 de diciembre",
+      "summary": "En la ciudad de Huánuco llovió menos del 70 % de lo habitual en noviembre; el aviso N.° 491 prevé 50–60 mm en la selva alta y 50–90 mm en la selva baja (naranja en Puerto Inca), con lluvias más intensas desde el 5 de diciembre. La lluvia llega tarde para la floración de la campaña 2027 en la zona de Tingo María y Puerto Inca."
+    },
+    {
+      "id": "n29",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-30",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-as-real-strengthens-mexican-growers-protest-against-nestle-with-president-sheinbaums-backing/",
+      "title": "El arábica rebota en la semana a 275,55 ¢/lb por un real más fuerte y lluvias en Minas Gerais",
+      "summary": "El marzo de NY subió de 262,60 a 275,55 ¢/lb entre el 24 y el 27 de noviembre y la robusta de enero cerró la semana en US$ 2.946/t (+5,3 % en dos sesiones), con el real en máximos de dos años y medio. Los inventarios certificados subieron a 285.269 sacos y hay 253.241 sacos de Brasil esperando certificación, lo que limita el rebote."
+    },
     {
       "id": "p48",
       "scope": "pe",
@@ -39,38 +78,6 @@
       "url": "https://agraria.pe/noticias/expocafe-busca-promover-la-productividad-y-competitividad-de-43542",
       "title": "Arranca Expocafé Perú 2026 en Lima con más de 170 expositores y 12 gobiernos regionales",
       "summary": "La 15.ª edición de la feria de la Cámara Peruana del Café y Cacao va del 26 al 29 de noviembre en Casa Prado (Miraflores), con más de 170 expositores entre organizaciones cafetaleras y mipymes, más de 100 marcas peruanas y unos 12 mil visitantes esperados. Es la última vitrina del año para contactar cooperativas y cerrar lotes de cafés especiales antes de la campaña 2027."
-    },
-    {
-      "id": "p46",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "amazonas",
-        "san-martin",
-        "junin",
-        "pasco",
-        "huanuco",
-        "cusco",
-        "puno",
-        "ayacucho"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-26",
-      "source": "Andina · SENAMHI",
-      "url": "https://andina.pe/agencia/noticia-por-lluvias-moderadas-a-extremas-la-sierra-y-costa-norte-alertan-a-128-provincias-1101487.aspx",
-      "title": "SENAMHI alerta por lluvias de moderadas a extremas en la sierra y la costa norte hasta el 29 de noviembre",
-      "summary": "El viernes 27 se esperan de 5 a 80 mm/día en la costa norte, de 5 a 45 mm en la sierra norte y de 5 a 20 mm en la sierra centro, en 19 departamentos y 128 provincias, entre ellos los diez cafeteros. Para el comprador: más humedad y riesgo de roya en el norte, y posibles cortes de vías hacia Paita para el café que aún se embarca."
-    },
-    {
-      "id": "n27",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/11/25/arabica-coffee-rises-brazil-rain-short-covering",
-      "title": "El arábica rebota 2,8 % desde su mínimo de cinco meses por compras de cobertura y lluvias en Brasil",
-      "summary": "El marzo de arábica en ICE subió 7,40 ¢/lb (+2,82 %) el 25 de noviembre ante pronósticos de hasta 36,9 mm en Minas Gerais, mientras la robusta tocó un mínimo de tres años; los inventarios certificados de arábica llegaron a 283.036 sacos, máximo de 3,75 meses. Vietnam proyecta 2,1 millones de t de robusta en 2026/27 (+5 %)."
     },
     {
       "id": "n26",
@@ -146,23 +153,6 @@
       "url": "https://ukragroconsult.com/en/news/global-coffee-prices-plunge-amid-expectations-of-record-production/",
       "title": "El arábica cae 3,6 % y la robusta toca su nivel más bajo en 2 años y 9 meses por expectativas de cosecha mundial récord",
       "summary": "El 18 de noviembre el arábica de diciembre bajó 3,59 % y la robusta de enero 2,25 %, presionados por el USDA (producción mundial 2026/27 récord de 189,7 millones de sacos, Brasil 71,9 millones, +14 %), exportaciones de octubre de Brasil +23 % y de Vietnam +61 %, y 212.960 sacos brasileños en espera de clasificación en ICE. Bolsa más baja abarata las fijaciones de café peruano, aunque las existencias certificadas siguen en mínimo de 27 años (186.400 sacos)."
-    },
-    {
-      "id": "p37",
-      "scope": "pe",
-      "regiones": [
-        "ayacucho",
-        "huanuco",
-        "junin",
-        "puno",
-        "cajamarca"
-      ],
-      "tag": "Eventos",
-      "date": "2026-11-19",
-      "source": "Agro Perú · Devida",
-      "url": "https://www.agroperu.pe/expocafe-peru-2026-18-organizaciones-cafetaleras-del-desarrollo-alternativo-buscaran-nuevos-mercados/",
-      "title": "Expocafé Perú 2026: 18 organizaciones cafetaleras apoyadas por Devida buscarán compradores en Lima del 26 al 29 de noviembre",
-      "summary": "Llegan cooperativas del VRAEM, Tingo María, La Merced, San Juan del Oro y Jaén a la feria en Casa Prado (Miraflores); Devida asiste a 15.222 familias en 15.942 ha de café. Buena ocasión para cerrar lotes de cafés especiales de la campaña 2026 antes de fin de año."
     },
     {
       "id": "n28",
