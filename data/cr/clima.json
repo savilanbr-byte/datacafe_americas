@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:13Z",
+  "updatedAt": "2026-12-01T11:48:36Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,20 +22,20 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en su pico de recolección, siguen secos con noches frescas (mín. ~10 °C): buen momento para secar al sol y acelerar entregas, aunque las ráfagas de hasta 80 km/h en montañas exigen proteger patios y camas africanas.",
-    "Pérez Zeledón y Coto Brus, en plena recolección, siguen mayormente estables, pero con aguaceros aislados por la tarde cerca de la frontera: conviene pedir control de humedad y actividad de agua en los lotes de la zona sur.",
-    "Turrialba y la Zona Norte siguen nublados con lluvias ocasionales: el secado va más lento y conviene revisar fruta caída por viento y sobremaduración.",
+    "Valle Central y Valle Occidental, en su pico de recolección, entran a un diciembre seco y 2–4 °C más caliente de lo normal: muy buen secado al sol, pero la fruta madura más rápido y conviene acelerar la recolección para evitar sobremaduración y fruta caída.",
+    "Pérez Zeledón y Coto Brus, en plena recolección, siguen mayormente estables con aguaceros aislados por la tarde cerca de la frontera: pide control de humedad y actividad de agua en los lotes de la zona sur.",
+    "Turrialba y la Zona Norte siguen nublados con lluvias ocasionales, aunque la Zona Norte tendrá de lo más cálido del país: el secado va más lento en Turrialba y conviene revisar fruta caída y sobremaduración.",
     "Los Santos abre formalmente su cosecha del 4 al 6 de diciembre con tiempo seco y estable, favorable para lotes de altura densos (SHB).",
-    "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027 y una época seca más cálida de lo normal, sube el riesgo de broca y de estrés en las floraciones de 2027-28; pide análisis físico antes de fijar volúmenes."
+    "Con El Niño de fuerte a muy fuerte y que podría durar hasta mediados de 2027, una época seca más caliente eleva el riesgo de broca y de estrés en las floraciones de 2027-28; pide análisis físico antes de fijar volúmenes de la próxima cosecha."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-11-29",
-    "headline": "IMN: el empuje frío #5 se aleja y bajan temporalmente los alisios; tendencia estable y seca en el Pacífico hasta el 2 de diciembre, con lluvias ocasionales en el Caribe y la Zona Norte",
+    "asOf": "2026-11-30",
+    "headline": "IMN: diciembre y enero llegarán entre 2 y 4 °C más calientes de lo normal por El Niño; tendencia seca y estable en el Pacífico, con lluvias ocasionales en el Caribe y la Zona Norte",
     "items": [
-      "29 nov: menos viento y nubosidad en gran parte del país, aunque con ráfagas fuertes en el Pacífico Norte y el Valle Central (hasta 80 km/h en zonas montañosas) en la mañana y la noche.",
+      "Perspectiva de diciembre (30 nov): temperaturas 2–4 °C sobre el promedio, sobre todo en el Pacífico y el Valle Central; lo más cálido en el Pacífico Norte y la Zona Norte. El Niño podría durar hasta julio de 2027.",
       "Tendencia 26 nov–2 dic: Valle Central con máx. 29 °C y mín. 10 °C y lloviznas en el sector oriental; Pacífico Sur estable (máx. 33 °C, mín. 12 °C), con aguaceros aislados por la tarde cerca de la frontera con Panamá.",
-      "Caribe y Zona Norte: mayormente nublados con lluvias ocasionales, sobre todo de madrugada y de noche, sin lluvias generalizadas."
+      "Tras el empuje frío #5 bajaron temporalmente los alisios; Caribe y Zona Norte siguen nublados con lluvias ocasionales de madrugada y de noche."
     ],
     "links": [
       {
@@ -43,12 +43,12 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "Diario Extra · Ráfagas y lluvias dispersas este domingo (29 nov)",
-        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
+        "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",
+        "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/"
       },
       {
-        "t": "Telediario · Empuje frío #5 y ráfagas (26 nov)",
-        "url": "https://www.telediario.cr/nacional/pronostico-del-tiempo-como-estara-el-clima-el-26-de-noviembre"
+        "t": "Diario Extra · Ráfagas y lluvias dispersas este domingo (29 nov)",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
       }
     ]
   },

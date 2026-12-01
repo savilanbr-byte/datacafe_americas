@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-11-30T19:46:13Z",
+  "updatedAt": "2026-12-01T11:48:36Z",
   "items": [
+    {
+      "id": "n63",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-11-30",
+      "source": "El Observador",
+      "url": "https://observador.cr/dolar-marco-siete-minimos-historicos-en-monex-durante-noviembre-y-cerro-en-44334/",
+      "title": "El dólar cierra noviembre en ₡443,34 en Monex, nuevo mínimo histórico, tras compras récord del BCCR",
+      "summary": "El tipo de cambio bajó ₡8,74 (1,9 %) en noviembre y acumula una caída de 10,8 % en 2026; el Banco Central compró un récord de US$405,9 millones para estabilizar en el mes. Cada dólar de diferencial rinde menos colones al productor, lo que presiona la liquidación 2026-27 y endurece las negociaciones de precio en dólares."
+    },
+    {
+      "id": "n64",
+      "scope": "cr",
+      "regiones": [
+        "valle-central",
+        "valle-occidental",
+        "zona-norte"
+      ],
+      "tag": "Clima",
+      "date": "2026-11-30",
+      "source": "Monumental · IMN",
+      "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/",
+      "title": "IMN prevé un diciembre y un enero entre 2 y 4 °C más calientes de lo normal por El Niño",
+      "summary": "El calor será mayor en el Pacífico y el Valle Central al arrancar la época seca, con lo más cálido en el Pacífico Norte y la Zona Norte; El Niño podría extenderse hasta julio de 2027. Favorece el secado al sol en plena recolección, pero acelera la maduración y eleva el riesgo de broca y de estrés en las floraciones."
+    },
     {
       "id": "n62",
       "scope": "mundo",
@@ -38,17 +64,6 @@
       "url": "https://www.puntarenasseoye.com/economia/innovacion-tecnologica-liderara-estrategia-para-hacer-mas-rentable-el-cafe-nacional/",
       "title": "MAG e ICAFE lanzan una agenda nacional para subir la productividad de los cafetales",
       "summary": "Una mesa técnica de seis instituciones (MAG, ICAFE, INTA, SFE, ONS e INA), con comités en las siete regiones, priorizará renovación de cafetales, fertilización según análisis de suelo, vigilancia de la roya y financiamiento acorde al ciclo del café. Responde a costos altos, cosechas cada vez menores y endeudamiento; no trae metas en cifras, así que no cambia la oferta de esta cosecha."
-    },
-    {
-      "id": "n58",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-26",
-      "source": "El Observador",
-      "url": "https://observador.cr/tipo-de-cambio-baja-a-44379-y-roza-su-minimo-historico-mientras-el-banco-central-amplia-record-de-compras/",
-      "title": "El dólar cierra en ₡443,79 en Monex y el BCCR compra un récord de US$367 millones para estabilizar en noviembre",
-      "summary": "El tipo de cambio acumula una caída de 10,7 % en 2026 (₡53,28) y el Banco Central suma US$736,7 millones comprados en Monex en noviembre, el mayor monto de estabilización desde 2006. Con el colón tan fuerte, la liquidación en colones por fanega sigue presionada y los productores tienden a pedir más diferencial en dólares."
     },
     {
       "id": "n57",
@@ -126,19 +141,6 @@
       "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
       "title": "El USDA eleva la cosecha 2026-27 de Brasil a un récord de 72,5 millones de sacos, pero con arábica de menor calidad",
       "summary": "El arábica sube 29,5 % a 49,2 millones de sacos y el robusta cae 6,8 % a 23,3 millones; las exportaciones llegarían a un récord de 49,1 millones, aunque las lluvias tardías bajaron la calidad en Minas Gerais y los inventarios finales caen a 3,4 millones. Más arábica brasileño presiona el diferencial de los lavados centroamericanos, pero la escasez de calidades altas sostiene las primas de Costa Rica."
-    },
-    {
-      "id": "n45",
-      "scope": "cr",
-      "regiones": [
-        "los-santos"
-      ],
-      "tag": "Eventos",
-      "date": "2026-11-16",
-      "source": "La Fatfluencer",
-      "url": "https://lafatfluencer.com/2026/11/16/cosecha-cafe-coopedota-los-santos-2026/",
-      "title": "CoopeDota abrirá la cosecha 2026-27 de Los Santos del 4 al 6 de diciembre en Santa María de Dota",
-      "summary": "La cooperativa, con unos 1.200 asociados de Dota, Tarrazú y León Cortés, celebrará el arranque formal de la recolección en la zona de mayor área cafetalera del país; marca el inicio del grueso de la oferta de altura (SHB) de Los Santos para diciembre y enero."
     }
   ]
 }
