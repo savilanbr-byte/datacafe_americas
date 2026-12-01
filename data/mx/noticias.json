@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-01T11:49:50Z",
+  "updatedAt": "2026-12-01T19:48:01Z",
   "items": [
+    {
+      "id": "m53",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-01",
+      "source": "El Orbe",
+      "url": "https://elorbe.com/seccion-politica/local/2026/12/01/exigen-productores-de-cafe-participacion-del-sector-social-en-negociacion-de-precios-con-nestle.html",
+      "title": "Productores de la CNC en el Soconusco piden entrar a la mesa de precios con Nestlé antes de la reunión del 2-dic",
+      "summary": "Dirigentes de la CNC dicen que la negociación con Nestlé y la SADER excluyó al sector social y piden sumar a la Secretaría de Economía; reclaman un mínimo de 55 a 60 MXN/kg frente a los ~43 que pagan algunas empresas, y uno de ellos calcula costos de 70 a 80 MXN/kg. Para el comprador: el precio del café de Costa, Soconusco, Sierra y Frontera sigue sin definirse a días de que arranque el corte fuerte."
+    },
     {
       "id": "n32",
       "scope": "mundo",
