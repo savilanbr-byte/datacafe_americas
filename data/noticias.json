@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-01T11:48:57Z",
+  "updatedAt": "2026-12-01T19:55:00Z",
   "items": [
+    {
+      "id": "d1b",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Precios",
+      "date": "2026-12-01",
+      "source": "El Orbe",
+      "url": "https://elorbe.com/seccion-politica/local/2026/12/01/exigen-productores-de-cafe-participacion-del-sector-social-en-negociacion-de-precios-con-nestle.html",
+      "title": "Cafeticultores de Chiapas piden entrar a la mesa con Nestlé antes de la cita del 2 de diciembre",
+      "summary": "Tras una reunión de más de seis horas sin acuerdo, productores que reciben unos 43 pesos por kilo exigen al menos 55 pesos y que la CNC y el sector social participen en la negociación que se reanuda el miércoles 2 de diciembre. Un alza del precio de referencia de Nestlé encarecería el café de Chiapas en la cosecha que arranca."
+    },
     {
       "id": "n30e",
       "scope": "mundo",
@@ -32,17 +43,6 @@
       "url": "https://www.infobae.com/colombia/2026/11/30/dolar-hoy-en-colombia-cotizacion-de-cierre-del-30-de-noviembre/",
       "title": "El dólar cierra noviembre en $3.495,56 en Colombia y cae casi 3 % en la semana",
       "summary": "El peso colombiano terminó el 30 de noviembre con el dólar en $3.495,56 (2,90 pesos menos que la TRM), arrastrado por el repunte del real tras la designación de Luiz Carlos Trabuco en Hacienda de Brasil; en la semana el dólar bajó 2,98 %. Un peso más fuerte reduce el precio interno en pesos y puede frenar la venta del caficultor."
-    },
-    {
-      "id": "n30a",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Precios",
-      "date": "2026-11-29",
-      "source": "Potosinoticias · Latinus",
-      "url": "https://potosinoticias.com/2026/11/29/cafeticultores-de-chiapas-exigen-precios-justos-a-nestle-dialogo-continuara-el-miercoles/",
-      "title": "Chiapas y Nestlé terminan sin acuerdo de precio; el diálogo sigue el miércoles",
-      "summary": "En la mesa con la secretaria de Agricultura, Columba López, los productores del Soconusco expusieron que reciben 43 pesos por kilo frente a un costo de 45; Nestlé solo pactó trabajar en un padrón único de cafeticultores y cada parte revisará la propuesta de la otra. Mientras no haya un precio acordado, el precio local en Chiapas seguirá bajo presión política en plena cosecha."
     },
     {
       "id": "n30c",
