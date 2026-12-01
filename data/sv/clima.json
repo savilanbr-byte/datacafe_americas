@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:48:16Z",
+  "updatedAt": "2026-12-01T19:46:52Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -43,6 +43,10 @@
       "Temperaturas: Santa Ana 33/20 °C, San Salvador 34/21 °C, San Miguel 39/21 °C. El MARN no prevé polvo del Sahara hasta el 6 de diciembre."
     ],
     "links": [
+      {
+        "t": "El Diario de Hoy · diciembre comienza con calor de hasta 39 °C y vientos nortes",
+        "url": "https://www.elsalvador.com/noticias/nacional/temperaturas-viento-clima-diciembre/1306587/2026/"
+      },
       {
         "t": "MARN · pronóstico 48 h",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
