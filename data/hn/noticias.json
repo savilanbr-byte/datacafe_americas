@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:47:40Z",
+  "updatedAt": "2026-12-02T11:47:30Z",
   "items": [
     {
       "id": "n36",
@@ -95,6 +95,16 @@
       "summary": "En Las Segovias, Matagalpa y Jinotega la falta de lluvia frenó la maduración y el corte pleno se espera a inicios de diciembre; el Gobierno estima unos 3 millones de quintales oro y el precio promedio de exportación de enero a septiembre fue US$285,60 por quintal. El vecino del sur llega tarde y con menos café: puede sostener la demanda de lavados centroamericanos como el hondureño en el primer trimestre."
     },
     {
+      "id": "n37",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-22",
+      "source": "CMB News",
+      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-firm-despite-global-robusta-sell-off",
+      "title": "La robusta cae casi 10 % en la semana a mínimos de tres años con la cosecha de Vietnam en marcha",
+      "summary": "Londres bajó a unos US$2.881/t mientras la cosecha 2026-27 avanza en Dak Lak y el precio en finca vietnamita cayó de más de 83.000 a unos 72.000 VND/kg; Vietnam exportó 108.800 t en octubre (+50 %). Un robusta barato resta soporte al arábica y presiona los diferenciales de los centroamericanos de menor calidad."
+    },
+    {
       "id": "h24",
       "scope": "hn",
       "regiones": [],
@@ -125,19 +135,6 @@
       "url": "https://www.revistaeyn.com/centroamericaymundo/exportaciones-de-honduras-crecieron-76-a-septiembre-impulsadas-por-el-cafe-AO32691881",
       "title": "BCH: el café sigue al frente de las exportaciones a septiembre, con más volumen y menos precio",
       "summary": "A septiembre de 2026 el café sumó US$2.089,4 millones (35,4 % de las mercancías generales), US$27,2 millones menos que en 2025: el volumen creció 14,7 % pero el precio promedio cayó 13,9 %. Destinos principales: EE. UU., Alemania y Bélgica; confirma que el ingreso por quintal viene a la baja al arrancar 2026-27."
-    },
-    {
-      "id": "h22",
-      "scope": "hn",
-      "regiones": [
-        "agalta"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-17",
-      "source": "Once Noticias · COPECO",
-      "url": "https://oncenoticias.hn/nacionales/alerta-verde-departamentos-norte-de-honduras-honduras-pronostico-de-lluvias-copeco-cenaos/",
-      "title": "COPECO declara alerta verde en Cortés y Atlántida por la vaguada prefrontal",
-      "summary": "La alerta (boletín 050-2026) rige 48 horas desde el martes 17; CENAOS prevé chubascos con tormentas en el noroccidente y la montaña de Olancho, lluvias débiles y aisladas en el occidente, centro y oriente, y el jueves 19 más lluvia en el norte, centro y oriente por una cuña de alta presión. En Agalta y el oriente puede frenar el secado del pergamino; el occidente sigue con buen tiempo para secar."
     }
   ]
 }
