@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-02T11:48:07Z",
+  "updatedAt": "2026-12-02T19:46:02Z",
   "items": [
+    {
+      "id": "g35",
+      "scope": "gt",
+      "regiones": [
+        "antigua"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-02",
+      "source": "Nature World News · Frontiers in Plant Science",
+      "url": "https://www.natureworldnews.com/articles/74204/20261202/climate-change-could-cut-coffee-quality-value-study-guatemalan-farms-finds.htm",
+      "title": "Estudio en 17 fincas de Antigua: el clima más cálido y seco ya baja la puntuación en taza",
+      "summary": "Un estudio liderado por el Smithsonian (Frontiers in Plant Science, 2-dic) halló que la puntuación media de taza de 17 fincas de Antigua bajó de 85,1 a 84,2 entre 2015 y 2021, lo que estima equivale a cerca de 13,6 % menos en el precio alcanzable. Para compradores de especialidad, conviene catar cada lote de la región en lugar de asumir el perfil histórico."
+    },
     {
       "id": "n30",
       "scope": "mundo",
