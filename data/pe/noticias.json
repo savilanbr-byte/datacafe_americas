@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-01T19:47:55Z",
+  "updatedAt": "2026-12-02T11:49:02Z",
   "items": [
+    {
+      "id": "p54",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-01",
+      "source": "Agraria · JNC",
+      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
+      "title": "JNC: exportación de café verde cae 10,4 % en volumen y 16,4 % en valor hasta octubre",
+      "summary": "Entre enero y octubre de 2026 Perú exportó 166.472 t (3,6 millones de quintales) por US$ 1.141 M, frente a 185.754 t y US$ 1.366 M un año antes; la JNC prevé cerrar el año con US$ 1.505 M (−18,7 %) y un acopio promedio de S/ 16 por kg. Espera precios más bajos en 2027 por la gran cosecha de Brasil y una producción peruana de unas 270 mil t."
+    },
     {
       "id": "p53",
       "scope": "pe",
@@ -92,6 +103,20 @@
       "summary": "Lorenzo Castillo, gerente de la Junta Nacional del Café, dijo al abrir Expocafé Perú 2026 (26–29 de noviembre) que el consumo per cápita llegó a 2,2 kg anuales, con 60 % de café nacional y 40 % importado. Un mercado interno que crece compite por los lotes de calidad media, lo que ayuda a sostener los precios en origen."
     },
     {
+      "id": "p55",
+      "scope": "pe",
+      "regiones": [
+        "pasco",
+        "cajamarca"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-11-26",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/peru/2026/11/27/the-best-peruvian-roaster-2026-ya-tiene-a-su-nuevo-campeon-asi-quedo-el-podio-del-torneo-nacional-de-tostadores-de-cafe/",
+      "title": "Villa Rica corona al campeón de The Best Peruvian Roaster 2026",
+      "summary": "El torneo de tostadores, organizado por Moali en Villa Rica (Pasco) el 21 y 22 de noviembre, lo ganó Michael Barriga (Lima); completaron el podio tostadores de Jaén (Cajamarca) y Villa Rica. La primera edición oficial del campeonato nacional se prevé para 2027."
+    },
+    {
       "id": "p47",
       "scope": "pe",
       "regiones": [],
@@ -157,17 +182,6 @@
       "summary": "El aviso 480 (rojo) prevé máximas de 31–39 °C en la selva norte, 31–38 °C en la selva central y 31–37 °C en la selva sur, con ráfagas cercanas a 45 km/h y chubascos aislados, en nueve departamentos cafeteros; en la sierra siguen lluvias de 5–45 mm diarios en el norte. Un segundo golpe de calor en plena floración eleva el riesgo de mal cuajado para la campaña 2027."
     },
     {
-      "id": "p43",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-20",
-      "source": "Fresh Fruit",
-      "url": "https://freshfruit.pe/2026/11/20/agroexportaciones-al-18-de-noviembre-el-arandano-cae-a-la-mitad-y-la-uva-toma-la-posta/",
-      "title": "Exportaciones de café caen US$ 293 millones (−18,5 %) al 18 de noviembre por menos volumen y menor precio",
-      "summary": "Del 1 de enero al 18 de noviembre de 2026 el café exportado vale US$ 293 millones menos que un año antes (−18,5 %), con 344 empresas exportadoras (34 más) y Perales Huancaruna a la cabeza (US$ 137 M, −26 %). Fresh Fruit proyecta cerrar 2026 con unas 219 mil t (−11,2 %) y US$ 1.472 M (−20,5 %): menos café disponible para los últimos embarques del año."
-    },
-    {
       "id": "n28",
       "scope": "mundo",
       "tag": "Producción",
@@ -176,19 +190,6 @@
       "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
       "title": "USDA eleva la cosecha 2026/27 de Brasil a un récord de 72,5 millones de sacos, con dudas de calidad",
       "summary": "El informe de la oficina del USDA en Brasilia sube la cosecha a 72,5 millones de sacos de 60 kg (+15,1 %), con 49,2 millones de arábica (+29,5 %), y prevé exportaciones récord de 49,07 millones; las lluvias tardías dañaron la calidad en Minas Gerais y los inventarios finales bajarían a 3,42 millones. Más arábica brasileño compite con el lavado peruano y presiona la bolsa."
-    },
-    {
-      "id": "p49",
-      "scope": "pe",
-      "regiones": [
-        "puno"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-11-18",
-      "source": "Agro Perú · Devida",
-      "url": "https://www.agroperu.pe/puno-140-familias-cafetaleras-aprenden-nuevas-tecnicas-para-mejorar-su-produccion/",
-      "title": "Devida capacita a 140 familias cafetaleras de Sandia en fertilización y manejo de variedades",
-      "summary": "En Alto Inambari se enseñó manejo de Catimor y Bourbon, encalado, abonamiento y compost a familias de cuatro distritos, entre ellos San Juan del Oro; el programa cubre a 1.156 familias de 53 caseríos con más de S/ 3,5 millones. Busca subir rendimientos en una zona de café de altura y cosecha tardía."
     }
   ]
 }
