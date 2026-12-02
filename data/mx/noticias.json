@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:48:01Z",
+  "updatedAt": "2026-12-02T11:47:53Z",
   "items": [
     {
       "id": "m53",
@@ -176,19 +176,6 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/arabica-coffee-rebounds-smaller-exports-165842123.html",
       "title": "El USDA recorta a 11,5 millones de sacos la exportación de Colombia y el arábica rebota",
       "summary": "El USDA FAS bajó 6 % su estimado de exportación de Colombia para 2026-27 (11,5 M sacos) y el arábica subió 1,4 % el 19-nov, mientras el robusta tocó un mínimo de 2,75 años; menos lavados colombianos sostiene la demanda de suaves de México y Centroamérica."
-    },
-    {
-      "id": "m37",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-frailesca"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-11-17",
-      "source": "Alerta Chiapas",
-      "url": "https://alertachiapas.com/2026/11/17/villa-corzo-cafe-especialidad-83-puntos-certificacion-unicach/",
-      "title": "Café de Villa Corzo puntúa 82–83 pero buena parte se vende como convencional",
-      "summary": "Una tesis de la UNICACH, basada en entrevistas a Oro Verde, Exportadora de Café California y AMSA, encontró que el café de más de 1 200 m en Villa Corzo (Frailesca) alcanza 82–83 puntos, pero de 80 quintales diferenciados a veces solo 40 se pagan como especial por falta de certificación, organización y cuidado en el fermento. Hay lotes de calidad que un comprador puede diferenciar si trabaja la trazabilidad."
     }
   ]
 }

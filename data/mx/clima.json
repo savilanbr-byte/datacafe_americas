@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:48:01Z",
+  "updatedAt": "2026-12-02T11:47:53Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,29 +22,25 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (+2,5 °C en Niño 3.4, NOAA 12-nov), el Pacífico sur sigue más seco: en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
-    "El norte y las lluvias de 25–75 mm en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca hasta el martes 1, en plena cosecha, pueden tirar cereza madura y alargar el secado en Huatusco, Córdoba, los Altos y Norte de Chiapas y el robusta de Tezonapa–Tuxtepec; revisa humedad y fermento en el pergamino de estas semanas.",
-    "Las heladas de −5 a 0 °C en las sierras de Puebla e Hidalgo y de 0 a 5 °C en las de Veracruz y Oaxaca hasta el miércoles 2 (en Puebla, posibles hasta el sábado 5) frenan la maduración y la jornada de los cortadores; vigila daños en las partes más altas de la Sierra Norte y la Huasteca.",
-    "En la Costa Grande y Atoyac (Guerrero), la tormenta invernal del fin de semana (hasta 150–250 mm el sábado 28) alivió la sequía antes del corte de diciembre, pero pudo tirar fruta y dañar caminos; confirma el arranque del corte y la salida del café antes de comprometer embarques.",
-    "En el Soconusco la mesa con Nestlé y la SADER del 27-nov terminó sin acuerdo (43 MXN/kg pagados frente a 50–60 pedidos) y sigue el miércoles 2-dic (la CNC pide sumarse a la mesa), mientras los productores reclaman que la Ley de Cafeticultura siga sin reglas ni comisiones; con el FIX en 19,65 pesos por dólar (1-dic), espera retención de café y competencia por la cereza en Chiapas."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (+2,5 °C en Niño 3.4, NOAA 12-nov), el Pacífico sur sigue más seco y caluroso (máximas de 35 a 40 °C en las costas de Chiapas, Oaxaca y Guerrero): en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
+    "Tras las lluvias del frente frío 9 en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca, el respiro del jueves 3 favorece el secado, pero la vaguada del viernes 4 vuelve a traer lluvias fuertes en plena cosecha de Huatusco, Córdoba, los Altos y Norte de Chiapas y el robusta de Tezonapa–Tuxtepec; revisa humedad y fermento en el pergamino.",
+    "Las heladas de 0 a 5 °C en las sierras de Puebla (posibles cada madrugada hasta el domingo 6) y en las de Veracruz, Oaxaca e Hidalgo el miércoles 2 frenan la maduración y la jornada de los cortadores; vigila daños en las partes más altas de la Sierra Norte y la Huasteca.",
+    "En la Costa Grande y Atoyac (Guerrero), la tormenta invernal del 28-nov alivió la sequía antes del corte de diciembre y ahora vienen días secos y calurosos, buenos para cortar y secar; confirma el arranque del corte y la salida del café antes de comprometer embarques.",
+    "En el Soconusco la mesa con Nestlé y la SADER sigue hoy, miércoles 2-dic, en Tapachula, sin precio acordado (43 MXN/kg pagados frente a 55–60 pedidos); con el FIX en 19,65 pesos por dólar (1-dic), espera retención de café y competencia por la cereza en Chiapas hasta que haya acuerdo."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-11-30",
-    "headline": "El frente frío 9 sostiene el norte en el istmo y lluvias fuertes en el norte de Chiapas y el sur de Veracruz hasta el martes 1, con heladas en las sierras de Puebla, Hidalgo, Veracruz y Oaxaca; el frente frío 10 queda en el norte del país sin efectos directos en las zonas cafeteras.",
+    "asOf": "2026-12-01",
+    "headline": "El frente frío 9 deja de afectar al país el jueves 3: quedan heladas en las sierras de Puebla, Veracruz, Oaxaca e Hidalgo y chubascos en el sureste; el viernes 4 una vaguada en altura vuelve a traer lluvias fuertes a Veracruz, Oaxaca y Chiapas.",
     "items": [
-      "Lunes 30: lluvias fuertes a muy fuertes de 50–75 mm en el noroeste de Chiapas y de 25–50 mm en el sur de Veracruz y el este de Oaxaca; norte con rachas de 60–80 km/h en Veracruz por la mañana y de 70–90 km/h en el istmo.",
-      "Martes 1: otra vez 25–50 mm en el norte de Chiapas y el sur de Veracruz; madrugadas de −5 a 0 °C en las sierras de Puebla e Hidalgo (lunes a martes) y de 0 a 5 °C en las de Veracruz y Oaxaca hasta el miércoles 2; en Puebla siguen posibles heladas hasta el sábado 5.",
-      "Miércoles 2 a viernes 4: chubascos de 5–25 mm en Chiapas, Oaxaca y Veracruz, con 25–50 mm en el este de Chiapas el viernes; Guerrero y Puebla casi sin lluvia."
+      "Miércoles 2: chubascos de 5–25 mm en Chiapas, Veracruz y Oaxaca; heladas de 0 a 5 °C en las zonas serranas de Puebla, Veracruz, Oaxaca e Hidalgo en la madrugada, y norte de 50–70 km/h en el istmo y golfo de Tehuantepec.",
+      "Jueves 3 a sábado 5: posibles heladas de 0 a 5 °C en las sierras de Puebla cada madrugada; lluvias aisladas en Veracruz, Oaxaca y Guerrero, y chubascos de 5–25 mm en Chiapas.",
+      "Viernes 4: vaguada en altura con chubascos y lluvias puntuales fuertes en Veracruz, Oaxaca y Chiapas; máximas de 35 a 40 °C en las costas de Chiapas, Oaxaca y Guerrero."
     ],
     "links": [
       {
-        "t": "SMN · pronóstico extendido a 96 horas (aviso 334, 30-nov, 14:00 h)",
+        "t": "SMN · pronóstico extendido a 96 horas (aviso 335, 1-dic, 14:00 h)",
         "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas"
-      },
-      {
-        "t": "Luz Noticias · frentes fríos 9 y 10 (30-nov)",
-        "url": "https://www.luznoticias.mx/2026-11-30/mexico/frentes-frios-9-y-10-traeran-nuevas-lluvias-y-heladas-a-mexico-segun-el-pronostico-del-smn/317250"
       }
     ]
   },
