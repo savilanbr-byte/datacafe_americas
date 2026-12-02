@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:46:53Z",
+  "updatedAt": "2026-12-02T11:47:39Z",
   "items": [
     {
       "id": "ni16",
@@ -90,16 +90,6 @@
       "summary": "El mínimo del arábica lavado pasa de US$1,40 a US$2,00/lb (natural de US$1,35 a US$1,95) para contratos firmados desde el 1 de febrero de 2027; la prima sigue en 20 ¢/lb, y el mínimo de Fairtrade International rige desde el 1 de diciembre de 2026. Con NY sobre US$2,60/lb el piso no se activa hoy, pero protege a las cooperativas certificadas de Nicaragua si la bolsa sigue cayendo."
     },
     {
-      "id": "n29",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-19",
-      "source": "UkrAgroConsult (Barchart)",
-      "url": "https://ukragroconsult.com/en/news/global-coffee-prices-plunge-amid-expectations-of-record-production/",
-      "title": "El arábica cae 3,6 % y el robusta toca mínimo de casi 3 años ante una cosecha mundial récord",
-      "summary": "El 18-nov el arábica de diciembre bajó 3,59 % y el robusta de enero 2,25 %, presionados por la previsión del USDA de una producción mundial récord de 189,7 M de sacos en 2026-27 (Brasil 71,9 M, +14 %) y por más exportaciones de Vietnam (+61 % en octubre). Los inventarios certificados de arábica siguen en mínimo de 27 años (186.400 sacos), lo que da algo de soporte a los lavados centroamericanos como el nicaragüense frente a un mercado bajista."
-    },
-    {
       "id": "n34",
       "scope": "mundo",
       "tag": "Mercado",
@@ -128,6 +118,16 @@
       "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
       "title": "El robusta se aleja de su mínimo de tres años y el arábica sube 4,2 %",
       "summary": "El robusta subió 3,7 % a US$2.936 por tonelada tras tocar el miércoles un mínimo de tres años de US$2.709, y el arábica ganó 4,2 % a US$2,7120 por libra después de su mínimo de cinco meses; en Vietnam los caficultores se resisten a vender y venderían como máximo 35 % de la cosecha antes del Tet si los precios no se recuperan. El rebote de NY mejora algo el precio para fijar contratos de café nicaragüense en plena entrada de la cosecha."
+    },
+    {
+      "id": "n41",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "El arábica cae 1,8 % en el arranque de diciembre y los inventarios certificados suben a 298.370 sacos",
+      "summary": "El 1-dic el arábica de marzo cerró en 263,45 ¢/lb (−1,8 %) y el robusta de enero en US$2.919–2.927/t, con buen clima para la nueva cosecha brasileña y más lotes certificados en ICE (298.370 sacos). En Vietnam la cosecha iba 15–16 % al 22-nov y los productores retienen ventas tras una caída de casi 17 % del precio local: presión bajista para los precios fijados con NY."
     }
   ]
 }
