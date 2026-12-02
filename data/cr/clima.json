@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:47:02Z",
+  "updatedAt": "2026-12-02T11:47:55Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,33 +22,33 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en su pico de recolección, entran a un diciembre seco y 2–4 °C más caliente de lo normal: muy buen secado al sol, pero la fruta madura más rápido y conviene acelerar la recolección para evitar sobremaduración y fruta caída.",
-    "Pérez Zeledón y Coto Brus, en plena recolección, siguen mayormente estables con aguaceros aislados por la tarde cerca de la frontera: pide control de humedad y actividad de agua en los lotes de la zona sur.",
-    "Turrialba y la Zona Norte siguen nublados con lluvias ocasionales, aunque la Zona Norte tendrá de lo más cálido del país: el secado va más lento en Turrialba y conviene revisar fruta caída y sobremaduración.",
-    "Los Santos abre formalmente su cosecha del 4 al 6 de diciembre con tiempo seco y estable, favorable para lotes de altura densos (SHB).",
-    "Con El Niño de fuerte a muy fuerte y que podría durar hasta mediados de 2027, una época seca más caliente eleva el riesgo de broca y de estrés en las floraciones de 2027-28; pide análisis físico antes de fijar volúmenes de la próxima cosecha."
+    "Valle Central y Valle Occidental, en su pico de recolección, reciben lloviznas desde el jueves tras semanas secas: ojo con fruta caída por viento y lluvia, y con el secado al sol en patios hasta el fin de semana.",
+    "Turrialba y la Zona Norte vuelven a lluvias más intensas desde el jueves con ráfagas fuertes en las cordilleras: secado más lento y más riesgo de lotes húmedos; pide humedad y actividad de agua antes de cerrar.",
+    "Pérez Zeledón y Coto Brus, en plena recolección, tendrán aguaceros con tormenta por la tarde cerca de las montañas: las mañanas secas permiten recolectar, pero conviene vigilar el secado de los lotes de la zona sur.",
+    "Los Santos arranca formalmente su cosecha del 4 al 6 de diciembre con lluvias solo dispersas en las montañas del Pacífico: buen escenario para lotes SHB de altura.",
+    "Con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura más rápido y sube el riesgo de broca y de estrés en las floraciones de 2027-28; considéralo al comprometer volúmenes de la próxima cosecha."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-11-30",
-    "headline": "IMN: diciembre y enero llegarán entre 2 y 4 °C más calientes de lo normal por El Niño; tendencia seca y estable en el Pacífico, con lluvias ocasionales en el Caribe y la Zona Norte",
+    "asOf": "2026-12-01",
+    "headline": "IMN: semana del 30 nov al 6 dic con regreso de lluvias y tormentas al Caribe y la Zona Norte desde el jueves; lloviznas en el Valle Central y aguaceros vespertinos en el Pacífico Sur",
     "items": [
-      "Perspectiva de diciembre (30 nov): temperaturas 2–4 °C sobre el promedio, sobre todo en el Pacífico y el Valle Central; lo más cálido en el Pacífico Norte y la Zona Norte. El Niño podría durar hasta julio de 2027.",
-      "Tendencia 26 nov–2 dic: Valle Central con máx. 29 °C y mín. 10 °C y lloviznas en el sector oriental; Pacífico Sur estable (máx. 33 °C, mín. 12 °C), con aguaceros aislados por la tarde cerca de la frontera con Panamá.",
-      "Tras el empuje frío #5 bajaron temporalmente los alisios; Caribe y Zona Norte siguen nublados con lluvias ocasionales de madrugada y de noche."
+      "Tendencia 30 nov–6 dic: Valle Central con máx. 30 °C y mín. 18 °C, lluvias dispersas en las montañas que desde el jueves alcanzan ocasionalmente el valle.",
+      "Zona Norte y Caribe: nublado con lluvias de lunes a miércoles que aumentan desde el jueves; ráfagas de 70 a 90 km/h cerca de las cordilleras central y norte (Monumental, 1 dic).",
+      "Pacífico Sur: poco nublado por la mañana, con aguaceros y tormenta eléctrica por la tarde cerca de las montañas desde el jueves (máx. 33 °C, mín. 7 °C). Diciembre y enero seguirían 2–4 °C más calientes de lo normal por El Niño."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal (26 nov–2 dic)",
+        "t": "IMN · tendencia semanal (30 nov–6 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
+      },
+      {
+        "t": "Monumental · IMN no descarta más lluvias y tormentas esta semana (1 dic)",
+        "url": "https://www.monumental.co.cr/2026/12/01/imn-no-descarta-mas-lluvias-y-tormentas-electricas-para-el-resto-de-la-semana/"
       },
       {
         "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",
         "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/"
-      },
-      {
-        "t": "Diario Extra · Ráfagas y lluvias dispersas este domingo (29 nov)",
-        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/"
       }
     ]
   },

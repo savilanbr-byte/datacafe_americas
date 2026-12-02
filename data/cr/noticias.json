@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-01T19:47:02Z",
+  "updatedAt": "2026-12-02T11:47:55Z",
   "items": [
+    {
+      "id": "n66",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "El arábica cae 1,8 % a 263,45 ¢/lb y los inventarios certificados de ICE suben a 298.370 sacos",
+      "summary": "El marzo de arábica cerró el 1-dic en 263,45 ¢/lb y el robusta de enero en US$2.927/t (−1,8 %); Vietnam lleva 15–16 % de su cosecha y Brasil tiene buen clima para la nueva floración. Con más stock certificado y Brasil sin amenazas, los diferenciales de Costa Rica cargan el peso de cerrar precio."
+    },
+    {
+      "id": "n65",
+      "scope": "cr",
+      "regiones": [
+        "zona-norte",
+        "turrialba",
+        "valle-central"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-01",
+      "source": "Monumental · IMN",
+      "url": "https://www.monumental.co.cr/2026/12/01/imn-no-descarta-mas-lluvias-y-tormentas-electricas-para-el-resto-de-la-semana/",
+      "title": "IMN: vuelven las lluvias y tormentas al Caribe y la Zona Norte desde el jueves, con lloviznas en el Valle Central",
+      "summary": "El IMN prevé que el refuerzo de los alisios traiga lluvias más intensas desde el miércoles-jueves hasta el fin de semana, con ráfagas de 70 a 90 km/h en las cordilleras. Interrumpe el secado al sol en Turrialba y la Zona Norte y puede adelantar la caída de fruta madura en el Valle Central."
+    },
     {
       "id": "n63",
       "scope": "cr",
@@ -38,23 +63,6 @@
       "summary": "El robusta de Londres operó entre US$2.857 y 2.946/t tras tocar un mínimo de tres años; en las Tierras Altas Centrales el grano se pagó a 71.000–73.400 VND/kg el 27–28 de noviembre y el robusta FOB grado 16 subió a €4,07/kg. Más oferta vietnamita en plena cosecha mantiene presión sobre los diferenciales de los arábicas lavados como los de Costa Rica."
     },
     {
-      "id": "n61",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "perez-zeledon",
-        "coto-brus",
-        "turrialba"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-28",
-      "source": "Diario Extra · IMN",
-      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-y-lluvias-dispersas-marcaran-este-domingo/",
-      "title": "El empuje frío #5 se aleja: menos viento y nubosidad, pero aún ráfagas de hasta 80 km/h en montañas",
-      "summary": "El IMN prevé para el domingo 29 una baja temporal de los alisios, con ráfagas todavía fuertes en el Pacífico Norte y el Valle Central (hasta 80 km/h en zonas montañosas), lluvias dispersas en la vertiente del Caribe y aguaceros aislados por la tarde en el Pacífico Sur cerca de Panamá. Mejora el secado al sol en los valles, aunque persiste el riesgo de fruta caída en fincas expuestas."
-    },
-    {
       "id": "n60",
       "scope": "cr",
       "regiones": [],
@@ -64,26 +72,6 @@
       "url": "https://www.puntarenasseoye.com/economia/innovacion-tecnologica-liderara-estrategia-para-hacer-mas-rentable-el-cafe-nacional/",
       "title": "MAG e ICAFE lanzan una agenda nacional para subir la productividad de los cafetales",
       "summary": "Una mesa técnica de seis instituciones (MAG, ICAFE, INTA, SFE, ONS e INA), con comités en las siete regiones, priorizará renovación de cafetales, fertilización según análisis de suelo, vigilancia de la roya y financiamiento acorde al ciclo del café. Responde a costos altos, cosechas cada vez menores y endeudamiento; no trae metas en cifras, así que no cambia la oferta de esta cosecha."
-    },
-    {
-      "id": "n57",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/11/25/arabica-coffee-rises-brazil-rain-short-covering",
-      "title": "El arábica rebota 2,8 % por lluvias en Minas Gerais, mientras los inventarios de ICE suben a 283.036 sacos",
-      "summary": "El marzo de arábica subió 7,40 centavos el 25-nov desde un mínimo de 5 meses por cobertura de cortos ante lluvias fuertes en Minas Gerais; los inventarios certificados llegaron a 283.036 sacos (máximo de 3,75 meses) y el robusta tocó un mínimo de 3 años. Más existencias en ICE presionan los diferenciales de los lavados centroamericanos."
-    },
-    {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40450445/robusta-coffee-end-steadies",
-      "title": "El robusta se estabiliza cerca de su mínimo de tres años; el arábica rebota 1,8 %",
-      "summary": "El robusta de ICE se mantenía en US$2.882/t tras marcar el viernes un mínimo de tres años de US$2.854, con llegadas lentas de la cosecha vietnamita y existencias certificadas en su nivel más bajo en más de un mes; el arábica subía 1,8 % a 273,25 ¢/lb. Un robusta barato sigue presionando los diferenciales de los arábicas lavados como los de Costa Rica."
     },
     {
       "id": "n55",
