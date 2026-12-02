@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-02T11:49:00Z",
+  "updatedAt": "2026-12-02T19:55:00Z",
   "items": [
+    {
+      "id": "n02d",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Producción",
+      "date": "2026-12-02",
+      "source": "NV Noticias",
+      "url": "https://nvnoticias.mx/index.php/2026/12/02/preven-30-menos-de-cafe-en-mexico/",
+      "title": "Productores de Veracruz prevén hasta 30 % menos café y temen que el precio caiga en el pico de cosecha",
+      "summary": "La Coordinadora Nacional de Organizaciones Cafetaleras reporta compras de 14 a 16 pesos (antes 12) y anticipa una caída de producción de hasta 30 %; pide limitar importaciones y reclama a Sader por la Comisión de precios pendiente desde hace 11 meses. Oferta mexicana más corta y tensión en el precio al productor."
+    },
+    {
+      "id": "n02c",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/coffee/news/606361",
+      "title": "Los inventarios certificados de arábica en ICE suben a 298.370 sacos, máximo en más de cuatro meses",
+      "summary": "Los stocks crecieron 57,6 % desde el mínimo del 16 de noviembre y otros 269.464 sacos esperan clasificación, sobre todo por embarques brasileños; el arábica ronda 2,70 US$/lb, cerca de su nivel más bajo desde junio. Más café disponible en bolsa resta presión a los diferenciales de corto plazo."
+    },
     {
       "id": "n02b",
       "scope": "am",
@@ -33,16 +54,6 @@
       "url": "https://elorbe.com/seccion-politica/local/2026/12/01/exigen-productores-de-cafe-participacion-del-sector-social-en-negociacion-de-precios-con-nestle.html",
       "title": "Cafeticultores de Chiapas piden entrar a la mesa con Nestlé antes de la cita del 2 de diciembre",
       "summary": "Tras una reunión de más de seis horas sin acuerdo, productores que reciben unos 43 pesos por kilo exigen al menos 55 pesos y que la CNC y el sector social participen en la negociación que se reanuda el miércoles 2 de diciembre. Un alza del precio de referencia de Nestlé encarecería el café de Chiapas en la cosecha que arranca."
-    },
-    {
-      "id": "n30e",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-30",
-      "source": "ADM Investor Services",
-      "url": "https://www.admis.com/wkly-futures-market-summary-for-11-30-26/",
-      "title": "Los inventarios certificados de arábica en ICE tocan su nivel más alto desde julio",
-      "summary": "Las existencias certificadas subieron 2.333 sacos el viernes hasta 285.269 y acumularon 60.050 sacos en la semana, reflejo de la llegada de café de la gran cosecha brasileña; el real más firme, en cambio, resta presión vendedora a los exportadores de Brasil."
     },
     {
       "id": "d1a",
