@@ -1,15 +1,25 @@
 {
-  "updatedAt": "2026-12-01T19:50:00Z",
+  "updatedAt": "2026-12-02T11:48:07Z",
   "items": [
     {
-      "id": "n29",
+      "id": "n30",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-as-real-strengthens-mexican-growers-protest-against-nestle-with-president-sheinbaums-backing/",
-      "title": "El arábica cierra la semana en 275,55 ¢/lb con el real en máximo de dos años y medio y lluvias en Minas Gerais",
-      "summary": "El marzo de Nueva York subió de 262,60 ¢/lb (mínimo desde junio) a 275,55 ¢/lb el 27-nov y el robusta de Londres cerró la semana en US$2.946/t (+5,3 %); los inventarios certificados subieron a 285.269 sacos con otros 253.241 brasileños por certificar. En México, más de 500 productores protestaron en Tapachula para pedir 55 pesos/kg: un rebote que da algo de respiro a los precios de referencia de Guatemala."
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "Arábica y robusta caen cerca de 1,8 % al arrancar diciembre; los inventarios certificados suben a 298.370 sacos",
+      "summary": "El arábica de marzo cerró el 1-dic en 263,45 ¢/lb y el robusta de enero en 2.927 US$/t, con clima en general favorable en Brasil y la cosecha de Vietnam al 15–16 % (22-nov). Más café brasileño certificado en ICE resta soporte al precio de referencia para fijar contratos de Guatemala."
+    },
+    {
+      "id": "n31",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-01",
+      "source": "The European Post",
+      "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
+      "title": "EUDR: desde el 30 de diciembre los importadores de café de la UE deben presentar diligencia debida",
+      "summary": "Las empresas grandes y medianas deben cumplir el reglamento antideforestación desde el 30-dic-2026 (micro y pequeñas, desde el 30-jun-2027); la aduana podrá retener embarques sin referencia de diligencia debida. Para vender café de Guatemala a Europa, asegura la geolocalización de las fincas en los lotes que embarquen desde diciembre."
     },
     {
       "id": "g34",
