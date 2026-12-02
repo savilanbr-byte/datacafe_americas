@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:47:53Z",
+  "updatedAt": "2026-12-02T19:47:47Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -26,14 +26,14 @@
     "Tras las lluvias del frente frío 9 en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca, el respiro del jueves 3 favorece el secado, pero la vaguada del viernes 4 vuelve a traer lluvias fuertes en plena cosecha de Huatusco, Córdoba, los Altos y Norte de Chiapas y el robusta de Tezonapa–Tuxtepec; revisa humedad y fermento en el pergamino.",
     "Las heladas de 0 a 5 °C en las sierras de Puebla (posibles cada madrugada hasta el domingo 6) y en las de Veracruz, Oaxaca e Hidalgo el miércoles 2 frenan la maduración y la jornada de los cortadores; vigila daños en las partes más altas de la Sierra Norte y la Huasteca.",
     "En la Costa Grande y Atoyac (Guerrero), la tormenta invernal del 28-nov alivió la sequía antes del corte de diciembre y ahora vienen días secos y calurosos, buenos para cortar y secar; confirma el arranque del corte y la salida del café antes de comprometer embarques.",
-    "En el Soconusco la mesa con Nestlé y la SADER sigue hoy, miércoles 2-dic, en Tapachula, sin precio acordado (43 MXN/kg pagados frente a 55–60 pedidos); con el FIX en 19,65 pesos por dólar (1-dic), espera retención de café y competencia por la cereza en Chiapas hasta que haya acuerdo."
+    "En el Soconusco los productores de robusta anunciaron el 2-dic un acuerdo con Nestlé en 53 MXN/kg (desde 43, con costos de unos 45): debería reactivar la venta de café retenido en Chiapas, pero sube el piso de la cereza y la bola de robusta; en Veracruz la CNOC ve la cereza en 14–16 pesos y teme recortes por la caída del KC. Con el FIX en 19,61 pesos por dólar (2-dic) el peso débil amortigua parte de esa baja."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-01",
-    "headline": "El frente frío 9 deja de afectar al país el jueves 3: quedan heladas en las sierras de Puebla, Veracruz, Oaxaca e Hidalgo y chubascos en el sureste; el viernes 4 una vaguada en altura vuelve a traer lluvias fuertes a Veracruz, Oaxaca y Chiapas.",
+    "asOf": "2026-12-02",
+    "headline": "El frente frío 9 sigue estacionario en el golfo de México y el 10 se queda en el noroeste: en las zonas cafeteras siguen chubascos en Veracruz, Oaxaca y Chiapas (25–50 mm en el sur de Veracruz y el norte de Chiapas), heladas en las sierras de Puebla y Veracruz y calor de 35–40 °C en las costas del Pacífico.",
     "items": [
-      "Miércoles 2: chubascos de 5–25 mm en Chiapas, Veracruz y Oaxaca; heladas de 0 a 5 °C en las zonas serranas de Puebla, Veracruz, Oaxaca e Hidalgo en la madrugada, y norte de 50–70 km/h en el istmo y golfo de Tehuantepec.",
+      "Miércoles 2: chubascos de 5–25 mm en Veracruz, Oaxaca y Chiapas, puntuales de 25–50 mm en el sur de Veracruz y el norte de Chiapas; heladas de 0 a 5 °C en las sierras de Puebla y Veracruz, y norte de 50–70 km/h en el istmo y golfo de Tehuantepec.",
       "Jueves 3 a sábado 5: posibles heladas de 0 a 5 °C en las sierras de Puebla cada madrugada; lluvias aisladas en Veracruz, Oaxaca y Guerrero, y chubascos de 5–25 mm en Chiapas.",
       "Viernes 4: vaguada en altura con chubascos y lluvias puntuales fuertes en Veracruz, Oaxaca y Chiapas; máximas de 35 a 40 °C en las costas de Chiapas, Oaxaca y Guerrero."
     ],
@@ -41,6 +41,10 @@
       {
         "t": "SMN · pronóstico extendido a 96 horas (aviso 335, 1-dic, 14:00 h)",
         "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas"
+      },
+      {
+        "t": "La Silla Rota · frentes fríos 9 y 10 según el SMN (2-dic)",
+        "url": "https://lasillarota.com/nacion/2026/12/2/frente-frio-10-lluvias-vientos-de-90-kmh-y-heladas-en-mexico-539924.html"
       }
     ]
   },

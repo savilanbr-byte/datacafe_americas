@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T11:47:53Z",
+  "updatedAt": "2026-12-02T19:47:47Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio FIX de Banxico",
-      "value": 19.6533,
+      "value": 19.6127,
       "dec": 4,
       "unit": "MXN/USD",
-      "change": -0.0735,
+      "change": -0.0406,
       "chgDec": 4,
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "source": "Banxico",
       "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
       "liveUrl": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
@@ -26,24 +26,24 @@
       "note": "Unos US$30 por quintal (100 lb) sobre la Bolsa de Nueva York para el café convencional de exportación, con el peso en ≈18,60 por dólar (Fernando Celis, CNOC, Comisión de Seguimiento de Precios del Café de Veracruz, 28-oct); antes eran US$35 (13-oct)."
     },
     "precioProd": {
-      "label": "Cereza convencional · Huatusco y Altas Montañas, Veracruz",
+      "label": "Cereza convencional · Veracruz centro",
       "value": null,
-      "text": "14,2–16,1 MXN/kg",
-      "asOf": "2026-11-12",
-      "source": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/cafe-cereza-alcanza-los-16-10-pesos-por-kilo-en-las-altas-montanas/",
-      "note": "El 12-nov se pagaba de 14,20 (Rincón Toningo, Tlaltetela) a 15,80–16,10 (Capulapa, Huatusco), con Boca del Monte y Totutla en 16 e Ixhuatlán en 15; el monitoreo de la Comisión de Seguimiento de Precios ubica el promedio de Huatusco–Ixhuatlán en 15,40 (13-nov). La CNOC pide un mínimo de 16; en Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). En el Soconusco, productores de robusta dicen recibir 37 MXN/kg frente a 50 el año pasado (22-nov; a inicios de noviembre se citaban 27) y marcharon en Tapachula el 23-nov: piden a Nestlé un mínimo de 55 MXN/kg (la prensa cita pagos de 37 a 43); productores de arábica de la zona hablan de unos 43 MXN/kg frente a ~60 hace 2–3 años (18-nov). El 25-nov la presidenta Sheinbaum dijo estar de acuerdo con pagar 50–60 MXN/kg y pidió a la SADER intervenir; la mesa del 27-nov con Nestlé y la SADER terminó sin acuerdo (los productores dicen recibir 43 MXN/kg con un costo de 45) y sigue el miércoles 2-dic."
+      "text": "14–16 MXN/kg",
+      "asOf": "2026-12-02",
+      "source": "CNOC · Meganoticias",
+      "url": "https://www.meganoticias.mx/xalapa/noticia/advierten-riesgo-de-ca%C3%ADda-en-precios-del-caf%C3%A9-veracruzano/794369",
+      "note": "El 2-dic Fernando Celis (CNOC, Comisión de Precios del Café de Veracruz) dijo que las compras en Veracruz van de 14 a 16 pesos, frente a 12 unas semanas antes, y advirtió que las empresas podrían bajar los pagos en plena cosecha; el 12-nov en Huatusco se pagaba de 14,20 a 16,10 y la CNOC pide un mínimo de 16. En Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). Robusta del Soconusco: tras la marcha del 23-nov y la mesa con la SADER y la Secretaría de Economía, Nestlé subió su pago de 43 a 48 y los productores anunciaron el 2-dic un acuerdo en 53 MXN/kg (pedían 55–60, con un costo de unos 45)."
     },
     "expo": {
-      "label": "Otros Suaves (OIC) · octubre",
-      "value": 334.99,
+      "label": "Otros Suaves (OIC) · noviembre",
+      "value": 319.71,
       "dec": 2,
       "unit": "¢/lb",
-      "changePct": 1.7,
-      "asOf": "2026-10-31",
+      "changePct": -4.6,
+      "asOf": "2026-11-30",
       "source": "OIC",
-      "url": "https://www.ico.org/documents/prices/I-CIP_10.2026.pdf",
-      "note": "Referencia del café de México y Centroamérica. Promedio de octubre 2026; septiembre fue 329,44."
+      "url": "https://www.ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "note": "Referencia del café de México y Centroamérica. Promedio de noviembre 2026; octubre fue 334,99."
     },
     "prod": {
       "label": "Producción 2024-25 (SIAP)",

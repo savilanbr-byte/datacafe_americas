@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-02T11:47:53Z",
+  "updatedAt": "2026-12-02T19:47:47Z",
   "items": [
+    {
+      "id": "m54",
+      "scope": "mx",
+      "regiones": [
+        "robusta-chiapas",
+        "chiapas-soconusco"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "La Silla Rota",
+      "url": "https://lasillarota.com/negocios/2026/12/2/logran-cafeticultores-significativo-acuerdo-con-nestle-539983.html",
+      "title": "Productores de robusta del Soconusco anuncian acuerdo con Nestlé en 53 pesos por kilo",
+      "summary": "Tras la mesa con la SADER y la Secretaría de Economía, Nestlé pasó de 43 a 48 pesos y los productores dicen haber cerrado en 53 MXN/kg de robusta (pedían 55–60, con un costo de unos 45); el Gobierno prepara además un esquema para que limpien y sequen el grano y vendan sin intermediarios. Marca un nuevo piso para la compra de robusta en Chiapas."
+    },
+    {
+      "id": "m55",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "Meganoticias · CNOC",
+      "url": "https://www.meganoticias.mx/xalapa/noticia/advierten-riesgo-de-ca%C3%ADda-en-precios-del-caf%C3%A9-veracruzano/794369",
+      "title": "La CNOC advierte que los compradores podrían bajar el precio del café en Veracruz en plena cosecha",
+      "summary": "Fernando Celis (CNOC) dice que en Veracruz se paga de 14 a 16 pesos, frente a 12 unas semanas antes, pero teme recortes por la presión en Nueva York, donde los inventarios certificados pasaron de 100.000 a 293.000 sacos; estima una caída de alrededor de 30 % en la producción nacional y pide limitar las importaciones a 30 % del consumo."
+    },
+    {
+      "id": "n34",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Reuters · Business Recorder",
+      "url": "https://brecorder.com/news/40451646/raw-sugar-futures-ease",
+      "title": "El arábica sigue a la baja por las exportaciones de Brasil y los inventarios",
+      "summary": "El martes 1 el arábica bajó 0,5 % a 266,75 ¢/lb, presionado por las altas exportaciones de Brasil y el aumento de los inventarios en la bolsa; el robusta cedió 0,2 % a 2.931 US$/t."
+    },
     {
       "id": "m53",
       "scope": "mx",
@@ -13,16 +50,6 @@
       "url": "https://elorbe.com/seccion-politica/local/2026/12/01/exigen-productores-de-cafe-participacion-del-sector-social-en-negociacion-de-precios-con-nestle.html",
       "title": "Productores de la CNC en el Soconusco piden entrar a la mesa de precios con Nestlé antes de la reunión del 2-dic",
       "summary": "Dirigentes de la CNC dicen que la negociación con Nestlé y la SADER excluyó al sector social y piden sumar a la Secretaría de Economía; reclaman un mínimo de 55 a 60 MXN/kg frente a los ~43 que pagan algunas empresas, y uno de ellos calcula costos de 70 a 80 MXN/kg. Para el comprador: el precio del café de Costa, Soconusco, Sierra y Frontera sigue sin definirse a días de que arranque el corte fuerte."
-    },
-    {
-      "id": "n32",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-01",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
-      "title": "El robusta se sostiene lejos de su mínimo de tres años y el arábica cede 1,4 %",
-      "summary": "El lunes 30 el robusta subió 0,1 % a 2.925 US$/t (el mínimo de tres años fue 2.709 la semana previa) porque los caficultores de Vietnam se resisten a vender; el arábica bajó 1,4 % a 271,40 ¢/lb por la gran cosecha esperada en Brasil y el aumento de inventarios, pese a la recuperación del real."
     },
     {
       "id": "m52",
@@ -47,20 +74,6 @@
       "url": "https://www.admisi.com/ice-stocks-reach-july-high/",
       "title": "Los inventarios certificados de arábica en ICE suben a 285.269 sacos, máximo desde julio",
       "summary": "Crecieron 2.333 sacos el viernes 27 y 60.050 en la semana; más café certificado disponible resta soporte al KC y a los diferenciales de los suaves lavados como el mexicano."
-    },
-    {
-      "id": "m50",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Precios",
-      "date": "2026-11-29",
-      "source": "NX Noticias",
-      "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/",
-      "title": "Sin acuerdo de precio entre Nestlé y los cafetaleros del Soconusco; la mesa sigue el miércoles",
-      "summary": "En la mesa del viernes 27, con la secretaria de Agricultura Columba López, no hubo acuerdo: los productores dicen recibir 43 pesos por kilo con un costo de 45, y Nestlé solo pactó armar un padrón único de cafeticultores; el diálogo sigue el miércoles 2 de diciembre. Mientras no haya precio, espera retención de café en Chiapas."
     },
     {
       "id": "m51",
