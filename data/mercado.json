@@ -27,19 +27,19 @@
     ]
   },
   "fx": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "base": "USD",
     "rates": {
-      "BRL": 5.55799,
-      "COP": 3490.52627,
-      "MXN": 19.691669,
-      "GTQ": 7.658883,
-      "HNL": 26.950713,
-      "NIO": 36.887986,
-      "CRC": 444.785221,
-      "VES": 930.0032,
-      "PEN": 3.47789,
-      "BOB": 11.87785
+      "BRL": 5.566386,
+      "COP": 3511.605373,
+      "MXN": 19.645526,
+      "GTQ": 7.653669,
+      "HNL": 26.915914,
+      "NIO": 36.837454,
+      "CRC": 444.019116,
+      "VES": 932.0864,
+      "PEN": 3.478704,
+      "BOB": 11.910393
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
@@ -90,24 +90,24 @@
       "chgDec": 0
     },
     "icoBN": {
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "dec": 2,
       "label": "Naturales brasileños",
-      "note": "Promedio de octubre 2026",
+      "note": "Promedio de noviembre 2026",
       "source": "OIC · I-CIP",
       "unit": "¢/lb",
-      "url": "https://www.ico.org/documents/prices/I-CIP_10.2026.pdf",
-      "value": 294.49
+      "url": "https://www.ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "value": 278.49
     },
     "icoCM": {
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "dec": 2,
       "label": "Suaves colombianos",
-      "note": "Promedio de octubre 2026",
+      "note": "Promedio de noviembre 2026",
       "source": "OIC · I-CIP",
       "unit": "¢/lb",
-      "url": "https://www.ico.org/documents/prices/I-CIP_10.2026.pdf",
-      "value": 357.85
+      "url": "https://www.ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "value": 339.23
     },
     "icoComp": {
       "asOf": "2026-11-30",
@@ -120,24 +120,24 @@
       "value": 242
     },
     "icoOM": {
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "dec": 2,
       "label": "Otros suaves",
-      "note": "Promedio de octubre 2026",
+      "note": "Promedio de noviembre 2026",
       "source": "OIC · I-CIP",
       "unit": "¢/lb",
-      "url": "https://www.ico.org/documents/prices/I-CIP_10.2026.pdf",
-      "value": 334.99
+      "url": "https://www.ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "value": 319.71
     },
     "icoRB": {
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "dec": 2,
       "label": "Robustas",
-      "note": "Promedio de octubre 2026",
+      "note": "Promedio de noviembre 2026",
       "source": "OIC · I-CIP",
       "unit": "¢/lb",
-      "url": "https://www.ico.org/documents/prices/I-CIP_10.2026.pdf",
-      "value": 164.19
+      "url": "https://www.ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "value": 150.56
     },
     "kc1": {
       "source": "Investing.com",
@@ -147,8 +147,8 @@
       "asOf": "2026-12-01",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 263.8,
-      "change": -4.4,
+      "value": 263.45,
+      "change": -4.75,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
       "note": "Cierre del 1-dic (página histórica de Investing); cierre anterior 268,20. Dic-26 en período de entrega: 267,25."
     },
@@ -265,5 +265,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-01T19:55:00Z"
+  "updatedAt": "2026-12-02T11:49:00Z"
 }

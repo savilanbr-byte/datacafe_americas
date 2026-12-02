@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-01T19:55:00Z",
+  "updatedAt": "2026-12-02T11:49:00Z",
   "items": [
+    {
+      "id": "n02b",
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Exportaciones",
+      "date": "2026-12-02",
+      "source": "Mundo Agropecuario · JNC",
+      "url": "https://mundoagropecuario.com/peru-caida-exportaciones-cafe-verde/",
+      "title": "Perú exporta 10,4 % menos café verde hasta octubre y la JNC prevé un 2027 con precios más bajos",
+      "summary": "Entre enero y octubre Perú embarcó 166.472 toneladas de café verde por US$ 1.141 millones (−10,4 % en volumen y −16,4 % en valor); la JNC espera cerrar 2026 con −11 % en volumen y −18,7 % en valor y un acopio medio de 16 soles por kilo. Anticipa precios menores en 2027 por la gran cosecha de Brasil, lo que da margen para negociar contratos de la próxima campaña."
+    },
+    {
+      "id": "n02a",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
+      "date": "2026-12-01",
+      "source": "La República · FNC",
+      "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
+      "title": "El precio interno del café en Colombia baja a $2.070.000 por carga",
+      "summary": "La FNC fijó el 1 de diciembre la referencia del pergamino seco en $2.070.000 por carga, $60.000 menos (−2,8 %) que el día anterior, por la caída del arábica en Nueva York. Un precio interno más bajo en plena cosecha principal puede frenar la venta del caficultor y encarecer el diferencial de los exportadores."
+    },
     {
       "id": "d1b",
       "scope": "am",
@@ -21,17 +43,6 @@
       "url": "https://www.admis.com/wkly-futures-market-summary-for-11-30-26/",
       "title": "Los inventarios certificados de arábica en ICE tocan su nivel más alto desde julio",
       "summary": "Las existencias certificadas subieron 2.333 sacos el viernes hasta 285.269 y acumularon 60.050 sacos en la semana, reflejo de la llegada de café de la gran cosecha brasileña; el real más firme, en cambio, resta presión vendedora a los exportadores de Brasil."
-    },
-    {
-      "id": "k1",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-11-30",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "FNC baja el precio interno de referencia a $2.130.000 por carga",
-      "summary": "La Federación fijó el 30 de noviembre el precio interno del pergamino seco en $2.130.000 por carga de 125 kg, $45.000 menos que el viernes, con el contrato C en 268,20 ¢/lb. La caída de Nueva York y un peso algo más firme abaratan el café colombiano en pesos para quien compra en origen."
     },
     {
       "id": "d1a",
@@ -235,28 +246,6 @@
       "url": "https://semanariouniversidad.com/pais/exportaciones-de-bienes-crecen-un-3-a-octubre-de-2026-frente-a-un-15-del-ano-pasado/",
       "title": "Las ventas de café oro de Costa Rica a Norteamérica caen US$ 43 millones a octubre",
       "summary": "Según Procomer, entre enero y octubre de 2026 las exportaciones de café oro a América del Norte bajaron US$ 43 millones, lo que arrastró a la baja las ventas a esa región pese a que el total de bienes creció 3 %. Confirma una oferta costarricense más escasa para su principal mercado."
-    },
-    {
-      "id": "nv8",
-      "scope": "am",
-      "pais": "Guatemala",
-      "tag": "Exportaciones",
-      "date": "2026-11-21",
-      "source": "Prensa Libre",
-      "url": "https://www.prensalibre.com/economia/por-que-el-cafe-desplazo-al-vestuario-en-las-exportaciones-de-guatemala-banguat-y-empresarios-explican-las-razones/",
-      "title": "Café supera en nueve meses lo exportado en todo 2025 en Guatemala, con más volumen y menor precio",
-      "summary": "Según Banguat, el café exportó US$1,329.2 millones entre enero y septiembre de 2026 (+10.8%), más que los US$1,307.4 millones de todo 2025: el volumen subió 17.3% y el precio medio bajó 5.6%, con lo que desplazó al vestuario del primer lugar. El origen aumentó su oferta mientras el precio por quintal baja, una señal favorable para negociar los contratos de la nueva cosecha."
-    },
-    {
-      "id": "nv13",
-      "scope": "am",
-      "pais": "Venezuela",
-      "tag": "Exportaciones",
-      "date": "2026-11-21",
-      "source": "Diario El Oriental",
-      "url": "https://diarioeloriental.com/venezuela-alcanza-1-770-toneladas-de-cafe-exportadas-desde-lara/",
-      "title": "Venezuela suma 1.770 toneladas de café exportadas con envío a Turquía",
-      "summary": "Con un despacho de 57 toneladas de grano verde desde Lara hacia Turquía, Venezuela acumula 1.770 toneladas de café exportadas dentro de la comercialización de la cosecha 2026-2027. Confirma que el país ya vuelve a vender café verde al exterior, aunque en volúmenes todavía pequeños."
     }
   ]
 }
