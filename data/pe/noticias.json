@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-02T11:49:02Z",
+  "updatedAt": "2026-12-02T19:47:29Z",
   "items": [
+    {
+      "id": "n31",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "El arábica cae 1,8 % a 263,45 ¢/lb en la primera sesión de diciembre; inventarios certificados en 298.370 sacos",
+      "summary": "El 1-dic el contrato marzo de NY cerró en 263,45 ¢/lb y la robusta de enero en unos US$ 2.927/t (ambos −1,8 %), con clima favorable en Brasil e inventarios certificados en ICE al alza (298.370 sacos). En Vietnam la cosecha 2026/27 iba 15–16 % avanzada al 22-nov y los precios internos bajaron casi 17 % en dos semanas."
+    },
     {
       "id": "p54",
       "scope": "pe",
@@ -103,6 +113,17 @@
       "summary": "Lorenzo Castillo, gerente de la Junta Nacional del Café, dijo al abrir Expocafé Perú 2026 (26–29 de noviembre) que el consumo per cápita llegó a 2,2 kg anuales, con 60 % de café nacional y 40 % importado. Un mercado interno que crece compite por los lotes de calidad media, lo que ayuda a sostener los precios en origen."
     },
     {
+      "id": "p56",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-11-27",
+      "source": "Inforegión",
+      "url": "https://inforegion.pe/peru-y-la-union-europea-evaluan-avances-y-desafios-a-poco-mas-de-un-mes-de-la-entrada-en-vigor-del-reglamento-contra-la-deforestacion/",
+      "title": "La UE descarta otra postergación del reglamento antideforestación (EUDR) para el café peruano",
+      "summary": "En un foro en Lima (25-nov), la Delegación de la UE afirmó que el EUDR se aplicará desde el 1 de enero de 2027 para grandes operadores y el 30 de junio de 2027 para pequeños; la UE compra cerca del 40 % del café y cacao peruano y el Midagri ya geolocalizó 213.000 parcelas. Para comprar café peruano con destino a Europa, la trazabilidad por parcela pasa a ser condición de contrato desde enero."
+    },
+    {
       "id": "p55",
       "scope": "pe",
       "regiones": [
@@ -136,29 +157,6 @@
       "url": "https://finway.com.ua/en/arabica-futures-fall-as-inventories-rise-19/",
       "title": "El arábica cae 2 % por el mayor salto diario de inventarios certificados en ICE desde 1998",
       "summary": "El 24 de noviembre las existencias certificadas de arábica subieron 19 % en un día, a más de 268.000 sacos (cinco alzas seguidas, tras el mínimo desde 1999 a inicios de mes), con casi 250.000 sacos más en espera de clasificación, y el contrato más activo perdió hasta 2 %. Con el café brasileño llegando a la bolsa, la presión sobre el precio base de NY se suma a la de la cosecha récord de Brasil para fijaciones de café peruano."
-    },
-    {
-      "id": "n25",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40450445/robusta-coffee-end-steadies",
-      "title": "La robusta se estabiliza tras tocar su mínimo de tres años; el arábica rebota 1,8 %",
-      "summary": "El lunes 23 la robusta en Londres quedó cerca de US$2.882 por tonelada tras el mínimo de tres años de US$2.854 del viernes, con llegadas lentas de la cosecha de Vietnam y costos de recolección más altos; el arábica subió 1,8 % a US$2,7325 por libra tras perder 1,8 % la semana previa. Una bolsa baja presiona el precio base del café peruano aunque los diferenciales sigan firmes."
-    },
-    {
-      "id": "p45",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-11-23",
-      "source": "Inforegión",
-      "url": "https://inforegion.pe/huanuco-monzon-organizara-su-primera-competencia-de-filtrados-de-cafe-para-impulsar-los-cafes-especiales/",
-      "title": "Monzón (Huánuco) organiza su primera competencia de filtrados de café el 12 de diciembre",
-      "summary": "El valle de Monzón, que lleva ocho años con concursos de calidad, realizará el «Showdown de Filtrados» con S/ 2.500 en premios; Huánuco quedó segundo en Taza de Excelencia Perú 2026. Señal de una oferta de cafés especiales en crecimiento en la zona de Tingo María y Monzón."
     },
     {
       "id": "p42",
