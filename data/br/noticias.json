@@ -1,16 +1,18 @@
 {
-  "updatedAt": "2026-12-01T19:47:40Z",
+  "updatedAt": "2026-12-02T11:48:20Z",
   "items": [
     {
-      "id": "b86",
+      "id": "b89",
       "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-30",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
-      "title": "El dólar rebota 1 % a R$5,57 tras su mayor caída semanal desde 2008",
-      "summary": "El dólar comercial cerró el 30-nov en R$5,5702 (+1 %), presionado por la disputa de la PTAX de fin de mes, el alza del dólar en el exterior y los datos de empleo (Caged); terminó noviembre con +2,28 %. El rebote abarata un poco el café brasileño en dólares frente a la semana pasada."
+      "regiones": [
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "A Gazeta",
+      "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
+      "title": "El conilon capixaba cae a R$835 la saca, de los precios más bajos desde 2024",
+      "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
     },
     {
       "id": "n47",
@@ -23,17 +25,53 @@
       "summary": "El 1-dic el robusta subía 0,1 % a US$2.925/t (la semana pasada tocó US$2.709, mínimo de tres años) porque los productores de Vietnam retienen ventas, mientras el arábica cedía 1,4 % a 271,4 ¢/lb, cerca de su mínimo de cinco meses. Pesan la gran cosecha brasileña esperada y el alza de los inventarios certificados; el real más firme da algo de soporte."
     },
     {
-      "id": "b81",
+      "id": "b87",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-01",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/",
+      "title": "El dólar sube 0,29 % a R$5,59 con el avance global de la divisa y las primeras palabras de Trabuco",
+      "summary": "El dólar comercial cerró el 1-dic en R$5,5865 (+0,29 %), acompañando la fortaleza del dólar en el exterior mientras el mercado escuchaba al futuro ministro de Hacienda, Luiz Carlos Trabuco; un real algo más débil abarata el café brasileño en dólares."
+    },
+    {
+      "id": "b88",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-01",
+      "source": "CEPEA · Cotação do Café",
+      "url": "https://cotacaodocafe.com/historico/",
+      "title": "CEPEA: el arábica baja 1,15 % a R$1.636 la saca y el conilon cede a R$874",
+      "summary": "El indicador del arábica (tipo 6 bebida dura) cayó a R$1.636,34 el 1-dic, −4,3 % desde el 19-nov, y el del conilon a R$874,27 (−0,19 %); a R$5,59 por dólar equivalen a unos US$293 y US$156 por saca."
+    },
+    {
+      "id": "b90",
       "scope": "br",
       "regiones": [
-        "conilon-es"
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "montanhas-es"
       ],
-      "tag": "Precios",
-      "date": "2026-11-28",
-      "source": "Vila Notícias",
-      "url": "https://vilanoticias.com/preco-do-conilon-despenca-no-espirito-santo/",
-      "title": "El conilon cae a R$815–835 la saca en el Espírito Santo, unos R$95 menos en diez días",
-      "summary": "En la última semana de noviembre el conilon tipo 7 cerró cerca de R$835 en Cooabriel (empezó el mes sobre R$900) y el tipo 8 rondó R$815, por la vuelta a una oferta normal, la caída externa y del dólar. RaboResearch ve buen cuajado (pegamento) de la florada de agosto, aunque Embrapa advierte calor y poca lluvia por El Niño en el norte capixaba."
+      "tag": "Clima",
+      "date": "2026-12-01",
+      "source": "O Tempo (INMET · Climatempo)",
+      "url": "https://otempo.com.br/brasil/2026/12/1/dezembro-comeca-com-frente-fria-calor-e-risco-de-temporais-no-sul-e-no-sudeste-saiba-o-que-esperar",
+      "title": "INMET: aviso de tormentas de hasta 50 mm diarios en Minas el 1 y 2-dic, con frente frío en São Paulo",
+      "summary": "El INMET mantiene aviso amarillo de tormenta en el Triângulo, la Zona da Mata y el sur del Espírito Santo, con hasta 50 mm por día; un frente frío llega a São Paulo y Minas entre el 2 y el 4-dic, mientras el norte de Minas sigue más caliente y seco. Más lluvia sobre suelos saturados en plena fase de cuajado (pegamento) de la safra 2027."
+    },
+    {
+      "id": "n48",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-01",
+      "source": "Portal do Agronegócio (USDA · Itaú BBA)",
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/safra-mundial-de-cafe-atinge-recorde-de-190-milhoes-de-sacas-e-pressiona-precos-em-2026-27",
+      "title": "USDA: la cosecha mundial 2026-27 llega al récord de 190 M de sacas y deja un excedente de casi 10 M",
+      "summary": "La producción mundial sube 6,1 % y el consumo 3,6 %, con un excedente de 9,9 M de sacas; Vietnam produciría 32,5 M y el agregado en Brasil eleva su estimación a 72,5 M (49,2 M arábica y 23,3 M conilon). Itaú BBA prevé que el arábica mecanizado de Minas baje de R$1.952 a R$1.548 y el conilon del ES de R$1.162 a R$956 por saca."
     },
     {
       "id": "b83",
@@ -87,30 +125,6 @@
       "summary": "En noviembre el arábica de marzo cayó 2,5 % en Nueva York (a 270 ¢/lb) y el robusta de enero 10,8 % en Londres (a US$2.857/t), mientras el dólar subió 5,4 %; el arábica buena bebida del Sul de Minas ganó 2,4 % (R$1.720 la saca) y el conilon tipo 7 en Vitória perdió 7,2 % (R$900). Los productores, sobre todo los de conilon del ES, venden sin prisa; Safras estima la safra 2026-27 en 73,85 M de sacas."
     },
     {
-      "id": "b78",
-      "scope": "br",
-      "regiones": [
-        "norte-pioneiro"
-      ],
-      "tag": "Producción",
-      "date": "2026-11-27",
-      "source": "Safras & Mercado (Deral)",
-      "url": "https://safras.com.br/dolar-e-nova-york-em-direcoes-opostas-devem-trazer-cautela-aos-negocios-de-cafe-no-brasil",
-      "title": "Deral: Paraná produce 44.400 t de café en 2025-26, 1 % menos",
-      "summary": "El informe de noviembre del Deral estima la cosecha de café de Paraná en 44.400 t (unas 740.000 sacas), con 25.100 ha (−1 %) y productividad estable de 1.773 kg/ha. En el físico del 26-nov el arábica del Sul de Minas bajó a R$1.720–1.725 y el conilon tipo 7 de Vitória subió a R$900–905 la saca, con pocos negocios."
-    },
-    {
-      "id": "b59",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-11-27",
-      "source": "CEPEA · Cotação do Café",
-      "url": "https://cotacaodocafe.com/historico/",
-      "title": "CEPEA: el conilon rebota a R$875 la saca tras ocho bajas; el arábica sube a R$1.669",
-      "summary": "El 27-nov el indicador del arábica (tipo 6, puesto en São Paulo) subió 0,19 % a R$1.668,99 y el del conilon (puesto en Espírito Santo) 0,53 % a R$874,69 por saca de 60 kg. Con el dólar a R$5,52, el arábica ronda US$303 y el conilon US$159 por saca: la caída del dólar encarece en dólares lo que se compre en reales."
-    },
-    {
       "id": "b82",
       "scope": "br",
       "regiones": [
@@ -143,17 +157,6 @@
       "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5",
       "title": "INMET: diciembre con lluvia sobre el promedio en Minas y São Paulo, pero calor y déficit en el oeste de Bahia",
       "summary": "El pronóstico de diciembre del INMET trae lluvias por encima del promedio en gran parte de Minas Gerais y São Paulo, con temperaturas hasta +1,5 °C (más en el Sul de Minas); en el centro-oeste de Bahia el calor superaría +2 °C con déficit de lluvia en el extremo oeste y el centro-sur, y el centro-norte de Rondônia tendría menos lluvia de lo normal. El norte del ES también estaría más caliente que lo habitual."
-    },
-    {
-      "id": "b74",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-11-25",
-      "source": "ISTOÉ Dinheiro",
-      "url": "https://istoedinheiro.com.br/trump-tarifas-acucar-aeronaves-brasil",
-      "title": "EE. UU. propone nuevos aranceles al azúcar y los aviones de Brasil; el café no está en la lista",
-      "summary": "La Oficina del Representante Comercial (USTR) propuso un arancel de 10 % a los aviones terminados brasileños y cobros por kilo (US$0,44 a US$0,60) al azúcar fuera de cuota, con comentarios hasta el 30-dic y audiencia el 14-ene-2027. El café no aparece en la propuesta, pero la investigación comercial (Sección 301) sigue abierta: un riesgo a vigilar para contratos con destino a EE. UU."
     },
     {
       "id": "n43",
