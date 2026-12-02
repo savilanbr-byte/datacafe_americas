@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:47:39Z",
+  "updatedAt": "2026-12-02T19:46:42Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio oficial del BCN",
@@ -242,7 +242,7 @@
         ],
         [
           "2026-12-01",
-          263.8
+          263.45
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
