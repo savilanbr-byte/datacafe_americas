@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-01T19:46:52Z",
+  "updatedAt": "2026-12-02T11:48:01Z",
   "items": [
+    {
+      "id": "n35",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Reuters · Business Recorder",
+      "url": "https://brecorder.com/news/40451646/raw-sugar-futures-ease",
+      "title": "El arábica sigue a la baja (US$2,6675/lb) por más flujos de café y exportaciones brasileñas altas",
+      "summary": "El martes 1 de diciembre el arábica de ICE bajaba 0,5 % a US$2,6675/lb, presionado por mejores flujos, altas exportaciones de Brasil y alza de los inventarios certificados; la robusta cedía 0,2 % a US$2.931/t. La bolsa débil da margen al comprador para fijar precio del café salvadoreño de la nueva cosecha."
+    },
+    {
+      "id": "s33",
+      "scope": "sv",
+      "regiones": [
+        "tecapa-chinameca",
+        "apaneca-ilamatepec",
+        "alotepec-metapan"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-01",
+      "source": "Diario El Mundo (MARN)",
+      "url": "https://diario.elmundo.sv/nacionales/diciembre-tendra-lluvias-arriba-del-promedio-hasta-dos-eventos-de-vientos-nortes-y-madrugadas-frescas",
+      "title": "MARN: diciembre tendría lluvia arriba de lo normal, con 1 o 2 nortes y temperaturas sobre el promedio",
+      "summary": "La perspectiva climática de diciembre a abril prevé 11,7 mm de lluvia nacional en diciembre (normal: 8,8 mm), más en Usulután, Ahuachapán y Chalatenango, enero y febrero casi secos y de 4 a 10 nortes en la época seca, con El Niño muy fuerte. Algún chubasco en plena corta puede retrasar el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán."
+    },
     {
       "id": "s31",
       "scope": "sv",
@@ -110,6 +135,16 @@
       "summary": "Al 15 de noviembre los beneficios habían recibido 62.988,25 quintales, frente a 72.402,02 a la misma fecha de 2025 (9.413,77 menos); la asociación dice que aún no se puede definir la tendencia de la cosecha. Es una primera señal de menor oferta, en línea con la estimación de 750–800 mil quintales: conviene asegurar volumen con tiempo."
     },
     {
+      "id": "n36",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-19",
+      "source": "Daily Coffee News (USDA FAS)",
+      "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
+      "title": "USDA eleva la cosecha de Brasil 2026-27 a un récord de 72,5 millones de sacos, con dudas de calidad",
+      "summary": "El arábica sube a 49,2 millones de sacos (+29,5 %) y la robusta baja a 23,3 millones; las exportaciones llegarían a un récord de 49,07 millones, aunque las lluvias tardías dañaron la calidad del arábica en Minas Gerais y los inventarios finales caen a 3,42 millones. Mucho arábica brasileño presiona la bolsa, pero la menor calidad puede sostener la demanda de lavados centroamericanos de altura."
+    },
+    {
       "id": "s22",
       "scope": "sv",
       "regiones": [],
@@ -119,26 +154,6 @@
       "url": "https://www.elsalvador.com/noticias/nacional/sequia-record-fenomeno-nino/1304715/2026/",
       "title": "MARN: 2026 cerraría como el año más seco en 56 años, con un déficit de lluvia cercano al 32 %",
       "summary": "El país registró cuatro sequías meteorológicas y el agosto más seco desde que hay registros; el déficit supera al de 1972 y el MARN advierte efectos en la agricultura hasta 2027 por la baja humedad del suelo. Refuerza la expectativa de una cosecha 2026-27 menor y de menos oferta exportable."
-    },
-    {
-      "id": "n26",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-11-17",
-      "source": "IndexBox (Conab/MDIC)",
-      "url": "https://www.indexbox.io/blog/caf-exportaes-recordes-em-outubro-pressionam-cotaes-externas/",
-      "title": "Brasil exporta un récord de 5,2 millones de sacos en octubre y presiona la bolsa",
-      "summary": "Brasil embarcó unos 5,2 millones de sacos de 60 kg en octubre, el mayor volumen mensual desde 1997, por cerca de US$1.700 millones; de enero a octubre suma 34,0 millones de sacos (−0,5 %) y US$11.800 millones (−8,3 %). La oferta brasileña abundante pesa sobre el arábica y resta poder a los diferenciales de los lavados centroamericanos."
-    },
-    {
-      "id": "n29",
-      "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-11-17",
-      "source": "Bloomberg Línea",
-      "url": "https://bloomberglinea.com/mercados/que-pasara-con-el-precio-del-cafe-en-2027-las-senales-que-anticipan-una-fuerte-caida",
-      "title": "Citi prevé el arábica en US$2,25/lb a 12 meses por un superávit mundial de 8,3 millones de sacos",
-      "summary": "Con el arábica en US$2,74/lb, Citi espera US$2,75 al cierre de 2026, US$2,50 en el primer trimestre de 2027 y US$2,25 después; ve a El Niño como el principal riesgo alcista. Para quien compra café salvadoreño, anticipa una bolsa más baja al fijar precio de los embarques del ciclo 2026-27."
     }
   ]
 }

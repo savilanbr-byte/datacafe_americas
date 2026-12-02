@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:46:52Z",
+  "updatedAt": "2026-12-02T11:48:01Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,22 +27,26 @@
     "period": ""
   },
   "impactos": [
-    "Sin lluvias al menos hasta el 2 de diciembre (MARN): muy buenas condiciones para el secado en patio del café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
-    "Siguen los vientos del norte y noreste con ráfagas de 30 a 40 km/h tras los nortes de finales de noviembre: pregunta por fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
-    "Tardes calurosas (33 °C en Santa Ana, 39 °C en San Miguel) y madrugadas frescas: la maduración puede volverse dispareja en zonas medias; pide lotes con buena selección de uva madura.",
+    "Inicio de diciembre seco y ventoso (MARN): buen secado en patio para el café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
+    "El MARN prevé que diciembre tenga lluvia arriba de lo normal en Usulután, Ahuachapán y Chalatenango: algún chubasco puede interrumpir el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán; pregunta por la humedad del pergamino antes de cerrar lotes.",
+    "Se esperan 1 o 2 nortes en diciembre (4 a 10 hasta abril): pide información de fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
     "Los beneficios recibieron 13 % menos café al 15 de noviembre (ABECAFE) y el MARN prevé que 2026 cierre como el año más seco en 56 años: respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera), así que conviene asegurar volumen con tiempo.",
-    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (+2,5 °C en Niño 3.4, según NOAA), la maduración puede adelantarse y dar grano más pequeño y menos denso; pide análisis de criba y densidad en las primeras muestras."
+    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 y temperaturas 1–1,5 °C sobre lo normal, la maduración puede adelantarse y dar grano más pequeño y menos denso; pide análisis de criba y densidad en las primeras muestras."
   ],
   "avisos": {
     "source": "MARN",
     "asOf": "2026-12-01",
-    "headline": "MARN: martes 1 y miércoles 2 de diciembre cálidos, con pocas nubes y sin lluvias; viento del norte y noreste con ráfagas de 30 a 40 km/h",
+    "headline": "MARN: diciembre sería el único mes de la época seca con lluvia arriba de lo normal (11,7 mm frente a 8,8 mm), con 1 o 2 eventos de nortes; inicio de mes cálido y sin lluvias",
     "items": [
-      "Flujo acelerado del este y noreste desde el Caribe con poca humedad: no se prevén lluvias en el país el 1 ni el 2 de diciembre.",
-      "Viento del norte y noreste de 10 a 20 km/h, con ráfagas de 30 a 40 km/h el martes y de hasta 35 km/h el miércoles; tardes cálidas y madrugadas frescas.",
-      "Temperaturas: Santa Ana 33/20 °C, San Salvador 34/21 °C, San Miguel 39/21 °C. El MARN no prevé polvo del Sahara hasta el 6 de diciembre."
+      "Perspectiva dic-2026 a abr-2027: lluvia de diciembre arriba de lo normal, sobre todo en Usulután, Ahuachapán y Chalatenango (hasta unos 25 mm en el norte, 5–10 mm en el resto); enero y febrero casi secos (0,9 y 0,8 mm).",
+      "Entre 1 y 2 eventos de vientos nortes en diciembre y de 4 a 10 en toda la época seca; temperaturas medias 1–1,5 °C sobre lo normal (2–3 °C en el oriente) y madrugadas frescas.",
+      "1 y 2 de diciembre sin lluvias, con viento del norte y noreste y ráfagas de 30 a 40 km/h; máximas de 33 °C en Santa Ana y 39 °C en San Miguel."
     ],
     "links": [
+      {
+        "t": "Diario El Mundo · diciembre con lluvias arriba del promedio y hasta dos nortes",
+        "url": "https://diario.elmundo.sv/nacionales/diciembre-tendra-lluvias-arriba-del-promedio-hasta-dos-eventos-de-vientos-nortes-y-madrugadas-frescas"
+      },
       {
         "t": "El Diario de Hoy · diciembre comienza con calor de hasta 39 °C y vientos nortes",
         "url": "https://www.elsalvador.com/noticias/nacional/temperaturas-viento-clima-diciembre/1306587/2026/"
@@ -50,10 +54,6 @@
       {
         "t": "MARN · pronóstico 48 h",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
-      },
-      {
-        "t": "Cronio · sin polvo del Sahara hasta el 6 de diciembre",
-        "url": "https://croniosv.com/nacionales/social/marn-no-preve-polvo-del-sahara-en-el-salvador-hasta-el-6-de-diciembre/"
       },
       {
         "t": "El Diario de Hoy · 2026, el año más seco en 56 años",
