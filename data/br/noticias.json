@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:48:20Z",
+  "updatedAt": "2026-12-02T19:48:00Z",
   "items": [
     {
       "id": "b89",
@@ -74,6 +74,17 @@
       "summary": "La producción mundial sube 6,1 % y el consumo 3,6 %, con un excedente de 9,9 M de sacas; Vietnam produciría 32,5 M y el agregado en Brasil eleva su estimación a 72,5 M (49,2 M arábica y 23,3 M conilon). Itaú BBA prevé que el arábica mecanizado de Minas baje de R$1.952 a R$1.548 y el conilon del ES de R$1.162 a R$956 por saca."
     },
     {
+      "id": "b91",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-11-30",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/30/cafe-brasileiro-so-entra-europa-prova-area-sem-desmate",
+      "title": "Desde el 30-dic el café brasileño solo entra a la UE con prueba de área sin deforestación (EUDR)",
+      "summary": "La norma europea rige para operadores grandes y medianos desde el 30 de diciembre y para los pequeños desde el 30-jun-2027; la UE recibió 51,2 % del café de Brasil en 2024. Para comprar con destino a Europa conviene exigir ya la geolocalización de las fincas a cooperativas y exportadores."
+    },
+    {
       "id": "b83",
       "scope": "br",
       "regiones": [
@@ -98,17 +109,6 @@
       "url": "https://asiadaily.org/news/21293/",
       "title": "Fondos: el neto comprado en arábica es el menor en tres años y el vendido en robusta el mayor en casi cuatro",
       "summary": "Al 24-nov los fondos (managed money) tenían un neto comprado de 9.023 contratos de arábica y un neto vendido de 21.164 en robusta; los inventarios certificados de arábica llegaron a 251.230 sacas el 20-nov, máximo en casi cuatro años, y 34 % del café brasileño presentado a clasificación en la ICE fue rechazado en noviembre. En Vietnam el robusta al productor rebotó a ~70.400 dong/kg el 28-nov tras su mínimo desde enero de 2024, con 15–16 % de la cosecha recogida."
-    },
-    {
-      "id": "b79",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-27",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-27112026/",
-      "title": "El dólar cae 4 % a R$5,52 y cierra su mayor baja semanal desde 2008 con Trabuco en Hacienda",
-      "summary": "El dólar comercial cerró el 27-nov en R$5,5150 (−4,03 % en el día y −7,03 % en la semana) después de que Luiz Carlos Trabuco (Bradesco) aceptó ser ministro de Hacienda desde 2027; la PTAX quedó en R$5,5430. Un real más fuerte encarece el café brasileño en dólares y frena las ventas del productor."
     },
     {
       "id": "b80",
@@ -157,6 +157,16 @@
       "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5",
       "title": "INMET: diciembre con lluvia sobre el promedio en Minas y São Paulo, pero calor y déficit en el oeste de Bahia",
       "summary": "El pronóstico de diciembre del INMET trae lluvias por encima del promedio en gran parte de Minas Gerais y São Paulo, con temperaturas hasta +1,5 °C (más en el Sul de Minas); en el centro-oeste de Bahia el calor superaría +2 °C con déficit de lluvia en el extremo oeste y el centro-sur, y el centro-norte de Rondônia tendría menos lluvia de lo normal. El norte del ES también estaría más caliente que lo habitual."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-27",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
+      "title": "Vietnam: la cosecha de robusta avanza al 15–16 % y el precio al productor cae al menor nivel desde enero de 2024",
+      "summary": "En el Altiplano Central pagaban 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; Simexco espera una oferta más pareja y que los productores retengan por debajo de 70.000–72.000 dong. Más presión sobre el robusta y el conilon brasileño hasta fin de año."
     },
     {
       "id": "n43",
