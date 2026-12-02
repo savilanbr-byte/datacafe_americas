@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-02T11:47:30Z",
+  "updatedAt": "2026-12-02T19:47:01Z",
   "items": [
+    {
+      "id": "h37",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-02",
+      "source": "Vida y Éxito · La Tribuna",
+      "url": "https://www.vidayexito.net/negocios/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-cosecha-2026-2027/",
+      "title": "El Gobierno mantiene la meta de 7 millones de quintales pese a una cosecha desigual",
+      "summary": "El viceministro de la Caficultura, Francisco Ordóñez, sostiene la proyección de unos 7 M de quintales para 2026-27 pese a la sequía; desde el 1 de octubre se han exportado cerca de 138.000 quintales por unos US$28 millones. El calor adelantó el corte en unas zonas y lo atrasó en otras: el grueso de la oferta (80–85 %) llegará entre diciembre y febrero."
+    },
     {
       "id": "n36",
       "scope": "mundo",

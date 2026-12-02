@@ -1,13 +1,8 @@
 {
-  "updatedAt": "2026-12-02T11:47:30Z",
+  "updatedAt": "2026-12-02T19:47:01Z",
   "series": {
     "kc1": {
       "points": [
-        [
-          "2026-05-15",
-          268.18,
-          "m"
-        ],
         [
           "2026-06-15",
           256.75,
@@ -213,7 +208,7 @@
         ],
         [
           "2026-12-01",
-          263.8
+          263.45
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -230,11 +225,6 @@
     },
     "robusta": {
       "points": [
-        [
-          "2026-05-15",
-          3346,
-          "m"
-        ],
         [
           "2026-06-15",
           3437,
