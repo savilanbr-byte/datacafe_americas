@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-03T11:48:42Z",
+  "updatedAt": "2026-12-03T19:50:00Z",
   "items": [
+    {
+      "id": "n33",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Comunicaffe · Cepea",
+      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
+      "title": "Brasil: el arábica físico sube 3,6 % en noviembre y la robusta cae 9,9 %, según Cepea",
+      "summary": "Al 30 de noviembre, el indicador Cepea del arábica tipo 6 quedó en R$ 1.655,43 por saco de 60 kg (+3,57 % frente al 30-oct) y el de robusta en R$ 875,94 (−9,92 %), cerca de su costo de unos R$ 700; el USDA eleva la cosecha brasileña 2026/27 a 72,5 millones de sacos."
+    },
     {
       "id": "p57",
       "scope": "pe",
@@ -79,35 +89,6 @@
       "summary": "El pronóstico estacional de diciembre 2026 a febrero 2027 da 48 % de probabilidad de lluvias normales en Tingo María y Aucayacu y 40 % en la selva central (Puerto Inca), con máximas normales a superiores (49 % de superiores en la selva central); en la sierra oriental la lluvia quedaría entre normal e inferior. Para la campaña 2027 de Leoncio Prado, más calor en pleno cuajado obliga a seguir de cerca la carga de los cafetales."
     },
     {
-      "id": "p51",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "amazonas",
-        "san-martin",
-        "piura"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-30",
-      "source": "Andina · SENAMHI",
-      "url": "https://andina.pe/agencia/noticia-cuidado-lluvias-moderadas-a-extremas-persistiran-la-sierra-y-costa-norte-1101939.aspx",
-      "title": "SENAMHI: lluvias de moderadas a extremas seguirán en la sierra y la costa norte hasta el 2 de diciembre",
-      "summary": "Se esperan hasta 55 mm/día en la sierra norte y 5–25 mm en la sierra centro, con granizo sobre 2.800 m; Indeci cuenta 686 distritos en riesgo de huaicos, con Cajamarca entre los de riesgo muy alto. Para quien compra en Jaén, San Ignacio o Huancabamba, más humedad (roya) y posibles cortes de vías hacia Paita."
-    },
-    {
-      "id": "p52",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-30",
-      "source": "Inforegión · SENAMHI",
-      "url": "https://inforegion.pe/huanuco-cierra-noviembre-con-deficit-de-lluvias-y-registra-pronosticos-de-precipitaciones-mas-intensas-durante-los-primeros-dias-de-diciembre/",
-      "title": "Huánuco cierra noviembre con déficit de lluvias; el SENAMHI prevé lluvias en la selva el 1 y 2 de diciembre",
-      "summary": "En la ciudad de Huánuco llovió menos del 70 % de lo habitual en noviembre; el aviso N.° 491 prevé 50–60 mm en la selva alta y 50–90 mm en la selva baja (naranja en Puerto Inca), con lluvias más intensas desde el 5 de diciembre. La lluvia llega tarde para la floración de la campaña 2027 en la zona de Tingo María y Puerto Inca."
-    },
-    {
       "id": "p48",
       "scope": "pe",
       "regiones": [
@@ -171,25 +152,17 @@
       "summary": "El 24 de noviembre las existencias certificadas de arábica subieron 19 % en un día, a más de 268.000 sacos (cinco alzas seguidas, tras el mínimo desde 1999 a inicios de mes), con casi 250.000 sacos más en espera de clasificación, y el contrato más activo perdió hasta 2 %. Con el café brasileño llegando a la bolsa, la presión sobre el precio base de NY se suma a la de la cosecha récord de Brasil para fijaciones de café peruano."
     },
     {
-      "id": "p42",
+      "id": "p59",
       "scope": "pe",
       "regiones": [
-        "amazonas",
-        "ayacucho",
-        "cajamarca",
-        "cusco",
-        "huanuco",
-        "junin",
-        "pasco",
-        "puno",
-        "san-martin"
+        "cusco"
       ],
-      "tag": "Clima",
-      "date": "2026-11-21",
-      "source": "El Comercio · SENAMHI",
-      "url": "https://elcomercio.pe/peru/lluvias-calor-extremo-y-oleaje-anomalo-en-regiones-peru-por-el-nino-en-vivo-ultimas-noticias-pronosticos-y-alertas-del-senamhi-lbposting-noticia/",
-      "title": "SENAMHI activa alerta roja por calor en toda la selva del 22 al 24 de noviembre",
-      "summary": "El aviso 480 (rojo) prevé máximas de 31–39 °C en la selva norte, 31–38 °C en la selva central y 31–37 °C en la selva sur, con ráfagas cercanas a 45 km/h y chubascos aislados, en nueve departamentos cafeteros; en la sierra siguen lluvias de 5–45 mm diarios en el norte. Un segundo golpe de calor en plena floración eleva el riesgo de mal cuajado para la campaña 2027."
+      "tag": "Agricultura",
+      "date": "2026-11-24",
+      "source": "Dealroom · Amazonia Impact Ventures",
+      "url": "https://dealroom.co/news/175151-amazonia-backs-117-indigenous-coffee-farmers-in-peru-with-third-impact-l/",
+      "title": "Amazonia Impact Ventures da un tercer préstamo de impacto a la cooperativa Café Orígenes de Cusco",
+      "summary": "La cooperativa de 117 caficultores quechuas de la cuenca del Mapacho, junto al Parque Nacional del Manu, recibió un tercer crédito (monto no revelado); vendió cuatro contenedores en 2025 y espera cinco en 2027, y el análisis satelital del fondo no halló pérdida de bosque, un punto a favor para la trazabilidad exigida por la EUDR."
     },
     {
       "id": "n28",
