@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:47:01Z",
+  "updatedAt": "2026-12-03T11:48:23Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,21 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Predominan condiciones secas en el centro, el sur y el oriente: buen momento para el secado al sol en Montecillos, Comayagua y El Paraíso; en Copán (Ocotepeque) y Opalaca (Santa Bárbara) la vaguada prefrontal deja lloviznas, así que pide la humedad del pergamino de esos lotes.",
-    "En el norte y el oriente (Agalta y El Paraíso) siguen lluvias débiles y aisladas: el secado puede ser irregular en patios abiertos; rechaza lotes rehumedecidos o con olor a fermento.",
+    "Predominan días secos y frescos: buen momento para el secado al sol en Montecillos, Comayagua y Copán; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
+    "En el oriente y el norte (El Paraíso y Agalta) vuelven los chubascos de la tarde: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
     "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
-    "Con la fruta madurando rápido antes del pico de cosecha (20-dic a 20-feb) y escasez de recolectores, crece el riesgo de grano sobremaduro o caído: revisa la calidad de los primeros lotes.",
-    "Con la temporada de frentes fríos ya abierta (dos o tres en diciembre), cada frente traerá días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho justo cuando sube el corte: conviene programar retiros y exigir secadoras o patios techados en esas zonas."
+    "La cosecha arrancó desigual y el gobierno admite escasez de recolectores justo antes del pico (diciembre a febrero concentra 80–85 % del corte): crece el riesgo de grano sobremaduro o caído; revisa la calidad de los primeros lotes.",
+    "Con dos o tres frentes fríos esperados en diciembre, cada uno traerá días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho cuando sube el corte: programa retiros y exige secadoras o patios techados en esas zonas."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-01",
-    "headline": "COPECO/Cenaos: una vaguada prefrontal deja el martes 1 lluvias débiles y dispersas en el norte y el noroccidente; el resto del país sigue mayormente seco",
+    "asOf": "2026-12-03",
+    "headline": "COPECO/Cenaos: el jueves 3 sigue mayormente seco, con noches y madrugadas frescas; el viento del este deja chubascos débiles a moderados por la tarde en el oriente, el norte y parte del centro",
     "items": [
-      "Lluvias y chubascos débiles y dispersos en el noroccidente y el norte (unos 2 mm en Ocotepeque y 3 mm en Santa Bárbara); en el oriente, el centro y el occidente, solo lluvias débiles y aisladas.",
-      "Occidente, la región más fresca: máxima de 29 °C y mínima de 15 °C; oriente entre 19 y 32 °C, Tegucigalpa entre 18 y 29 °C y el sur hasta 37 °C.",
-      "Oleaje de 1 a 3 pies en el Caribe y en el golfo de Fonseca.",
-      "Temporada de frentes fríos abierta (1-dic a mediados de marzo): se esperan dos o tres en diciembre, con más lluvia en la costa y el centro y el sur más secos de lo normal (La Prensa, 30-nov)."
+      "Lluvias y chubascos débiles a moderados, con actividad eléctrica aislada, por la tarde en el oriente (El Paraíso, Olancho), el norte y parte del centro; el resto del país, estable.",
+      "Zonas cafetaleras frescas: Intibucá entre 15 y 21 °C, Copán entre 19 y 27 °C, El Paraíso entre 18 y 27 °C, Yoro entre 19 y 28 °C; Olancho hasta 31 °C y Comayagua y La Paz hasta 30 °C.",
+      "Temporada de frentes fríos abierta: el Cenaos espera entre siete y ocho frentes de diciembre a marzo, dos o tres en diciembre, con el centro y el sur más secos de lo normal."
     ],
     "links": [
       {
@@ -49,16 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "El Heraldo (1-dic)",
-        "url": "https://www.elheraldo.hn/honduras/vaguada-prefrontal-provocara-lluvias-debiles-varias-regiones-honduras-1-diciembre-DP32796588"
+        "t": "Radio HRN (2-dic)",
+        "url": "https://www.radiohrn.hn/temperaturas-frescas-y-lluvias-en-honduras-pronostico-del-clima-este-jueves-2026-12-02"
       },
       {
         "t": "La Prensa (30-nov)",
         "url": "https://www.laprensa.hn/portada/ingreso-tres-frentes-frios-zonas-lluvias-diciembre-AP32794589"
-      },
-      {
-        "t": "Proceso Digital (30-nov)",
-        "url": "https://proceso.hn/prevaleceran-condiciones-secas-en-la-mayor-parte-de-honduras/"
       }
     ]
   },

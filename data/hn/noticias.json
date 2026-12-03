@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-02T19:47:01Z",
+  "updatedAt": "2026-12-03T11:48:23Z",
   "items": [
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Barchart (Yahoo Finanzas)",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-finish-higher-mild-192034322.html",
+      "title": "El arábica sube 1,2 % por cobertura de cortos, aunque las existencias certificadas en ICE tocan máximos de cuatro meses",
+      "summary": "El marzo de arábica cerró +3,15 ¢ (+1,2 %) y la robusta de enero +25 US$/t el 2-dic; las existencias de arábica en ICE subieron a 309.573 sacos (desde el mínimo de 27 años de 186.414 a mediados de noviembre) y Conab elevó la cosecha de Brasil a 67,6 M de sacos. Más café certificado presiona los diferenciales de los lavados centroamericanos como el hondureño."
+    },
     {
       "id": "h37",
       "scope": "hn",
