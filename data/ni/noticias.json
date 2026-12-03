@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-02T19:46:42Z",
+  "updatedAt": "2026-12-03T11:55:00Z",
   "items": [
-    {
-      "id": "ni16",
-      "scope": "ni",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-11-02",
-      "source": "Prensa Latina (Correo Canadiense)",
-      "url": "https://www.correo.ca/2026/11/nicaragua-mejora-precios-y-calidad-de-su-cafe-de-exportacion/",
-      "title": "Conatradec: el precio promedio del café exportado sube de US$272 a US$294 por quintal en 2026",
-      "summary": "Según Eduardo Escobar (Conatradec), el precio promedio pasó de US$272 por quintal en el ciclo anterior a US$294 en 2026, y las exportaciones superaron US$700 M a septiembre (el BCN reportó US$691 M); esperan cerrar 2026 (año calendario) en US$900 M o más. El BCN presenta los US$294 como proyección del ciclo 2026-27, así que la cifra aún no es un promedio cerrado."
-    },
     {
       "id": "ni22",
       "scope": "ni",
@@ -80,16 +69,6 @@
       "summary": "Un sistema de altas presiones dejará esta semana máximas de 33–36 °C en el Pacífico y 28–33 °C en el Norte y Centro, sin fenómenos relevantes. El tiempo seco favorece el secado del pergamino, pero sigue el déficit de lluvia que retrasa la maduración en el norte."
     },
     {
-      "id": "n37",
-      "scope": "mundo",
-      "tag": "Industria",
-      "date": "2026-11-18",
-      "source": "Daily Coffee News",
-      "url": "https://dailycoffeenews.com/2026/11/18/fair-trade-usa-raising-minimum-coffee-prices-to-new-fairtrade-levels/",
-      "title": "Fair Trade USA sube el precio mínimo del arábica lavado a US$2,00 por libra",
-      "summary": "El mínimo del arábica lavado pasa de US$1,40 a US$2,00/lb (natural de US$1,35 a US$1,95) para contratos firmados desde el 1 de febrero de 2027; la prima sigue en 20 ¢/lb, y el mínimo de Fairtrade International rige desde el 1 de diciembre de 2026. Con NY sobre US$2,60/lb el piso no se activa hoy, pero protege a las cooperativas certificadas de Nicaragua si la bolsa sigue cayendo."
-    },
-    {
       "id": "n34",
       "scope": "mundo",
       "tag": "Mercado",
@@ -128,6 +107,16 @@
       "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
       "title": "El arábica cae 1,8 % en el arranque de diciembre y los inventarios certificados suben a 298.370 sacos",
       "summary": "El 1-dic el arábica de marzo cerró en 263,45 ¢/lb (−1,8 %) y el robusta de enero en US$2.919–2.927/t, con buen clima para la nueva cosecha brasileña y más lotes certificados en ICE (298.370 sacos). En Vietnam la cosecha iba 15–16 % al 22-nov y los productores retienen ventas tras una caída de casi 17 % del precio local: presión bajista para los precios fijados con NY."
+    },
+    {
+      "id": "n42",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Wisevoter (Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "title": "El arábica sube 1,2 % pero los inventarios certificados de ICE llegan a 309.573 sacos",
+      "summary": "El 2-dic el arábica de marzo ganó 3,15 ¢ (+1,20 %) y el robusta de enero 25 dólares (+0,85 %), aunque los inventarios certificados de arábica tocaron un máximo de 4,25 meses (309.573 sacos) y se proyecta que Brasil coseche 48,21 M de sacos de arábica en 2026 (+34,8 %). La oferta abundante limita los rebotes de NY justo cuando entra la cosecha nicaragüense."
     }
   ]
 }
