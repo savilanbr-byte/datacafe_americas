@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:46:02Z",
+  "updatedAt": "2026-12-03T11:48:06Z",
   "items": [
     {
       "id": "g35",
@@ -23,6 +23,31 @@
       "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
       "title": "Arábica y robusta caen cerca de 1,8 % al arrancar diciembre; los inventarios certificados suben a 298.370 sacos",
       "summary": "El arábica de marzo cerró el 1-dic en 263,45 ¢/lb y el robusta de enero en 2.927 US$/t, con clima en general favorable en Brasil y la cosecha de Vietnam al 15–16 % (22-nov). Más café brasileño certificado en ICE resta soporte al precio de referencia para fijar contratos de Guatemala."
+    },
+    {
+      "id": "g36",
+      "scope": "gt",
+      "regiones": [
+        "coban",
+        "huehuetenango",
+        "san-marcos"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-02",
+      "source": "La Hora · Foro del Clima de América Central",
+      "url": "https://lahora.gt/nacionales/jveliz/2026/12/02/guatemala-tendra-18-menos-lluvia-durante-la-epoca-seca-de-2027-advierte-perspectiva-climatica-now",
+      "title": "Perspectiva climática: la época seca de diciembre a marzo traería 18 % menos lluvia y 1,3 °C más de calor",
+      "summary": "El Foro del Clima de América Central prevé 172 mm frente a 211 mm normales en dic-2026 a mar-2027, con déficit de 30 % en el Caribe y 21 % en la Franja Transversal del Norte, enero y febrero 30–35 % bajo lo normal y el Occidente 1,7 °C más cálido; se esperan 14 frentes fríos con posibles heladas en el Altiplano. Para el café implica secado favorable pero más estrés hídrico en floración y llenado del grano de 2027-28."
+    },
+    {
+      "id": "n32",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Wisevoter · Barchart",
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "title": "Arábica rebota 1,2 % aunque los inventarios certificados de ICE suben a máximo de 4 meses",
+      "summary": "El arábica de marzo cerró +3,15 ¢/lb (+1,2 %) y el robusta de enero +25 US$/t el 2-dic; los inventarios de arábica en ICE subieron a 309.573 sacos y hay 269.464 sacos esperando clasificación. Brasil proyecta 48,21 M sacos de arábica en 2026 (+34,8 %), lo que mantiene la presión bajista de fondo."
     },
     {
       "id": "n31",
@@ -116,16 +141,6 @@
       "url": "https://www.prensalibre.com/economia/por-que-el-cafe-desplazo-al-vestuario-en-las-exportaciones-de-guatemala-banguat-y-empresarios-explican-las-razones/",
       "title": "Banguat: el café ya es el primer producto de exportación de Guatemala en 2026",
       "summary": "De enero a septiembre de 2026 el café generó US$1.329,2 M (+10,8 % interanual), por encima del vestuario y ya más que todo 2025 (US$1.307,4 M); el volumen subió 17,3 % y el precio medio bajó 5,6 %. Para el comprador: más volumen embarcado a precio medio menor confirma que el mercado guatemalteco se está ajustando a la baja."
-    },
-    {
-      "id": "n25",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-20",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40449780/robusta-coffee-falls-to-2-12-year-low-cocoa-climbs",
-      "title": "Robusta cae a mínimo de 2 años y medio con la cosecha de Vietnam y el real débil",
-      "summary": "El 19-nov la robusta en ICE tocó US$2.972 por tonelada, su nivel más bajo en dos años y medio, por la llegada de grano nuevo de Vietnam y un real brasileño débil que alienta las ventas de Brasil; el arábica subió 0,9 % a US$2,779 por libra. La presión bajista de la robusta pesa también sobre los diferenciales de los lavados centroamericanos."
     },
     {
       "id": "g27",
