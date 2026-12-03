@@ -1,15 +1,37 @@
 {
-  "updatedAt": "2026-12-02T19:46:38Z",
+  "updatedAt": "2026-12-03T11:47:44Z",
   "items": [
     {
-      "id": "n66",
+      "id": "n67",
       "scope": "mundo",
       "tag": "Mercado",
       "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "El arábica cae 1,8 % a 263,45 ¢/lb y los inventarios certificados de ICE suben a 298.370 sacos",
-      "summary": "El marzo de arábica cerró el 1-dic en 263,45 ¢/lb y el robusta de enero en US$2.927/t (−1,8 %); Vietnam lleva 15–16 % de su cosecha y Brasil tiene buen clima para la nueva floración. Con más stock certificado y Brasil sin amenazas, los diferenciales de Costa Rica cargan el peso de cerrar precio."
+      "source": "Wisevoter · Barchart",
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "title": "El arábica rebota 1,2 % mientras los inventarios certificados de ICE suben a 309.573 sacos, máximo de 4,25 meses",
+      "summary": "El marzo de arábica cerró +3,15 ¢ y el enero de robusta +25 US$/t el 2 de diciembre, pero los inventarios de ICE siguen creciendo (269.464 sacos esperan clasificación) y Brasil proyecta +34,8 % de arábica en 2026. El rebote es técnico: la presión de oferta sigue y favorece negociar diferenciales para Costa Rica con base NY baja."
+    },
+    {
+      "id": "n68",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Industria",
+      "date": "2026-12-02",
+      "source": "Infobae · FAO",
+      "url": "https://www.infobae.com/el-salvador/2026/12/02/centroamerica-esta-entre-cadenas-concentradas-y-riesgos-logisticos-para-los-alimentos-segun-la-fao/",
+      "title": "La FAO destaca el modelo del ICAFE en su informe mundial sobre cadenas agroalimentarias",
+      "summary": "El informe de la FAO publicado el 2 de diciembre usa la cadena del café de Costa Rica como ejemplo: los beneficios concentran las compras y el ICAFE registra contratos, audita costos y rendimientos y supervisa las liquidaciones. Para el comprador, confirma la trazabilidad de precios al productor, aunque advierte poder de compra concentrado en los beneficios."
+    },
+    {
+      "id": "n69",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "The Costa Rican Times",
+      "url": "https://www.costaricantimes.com/costa-rica-coffee-settlement-mill-fanega-2025-2026/79766",
+      "title": "El ICAFE ya cargó las liquidaciones finales por beneficio de la cosecha 2025-26; publicación oficial prevista para el 4 de diciembre",
+      "summary": "El directorio del ICAFE fecha al 27 de noviembre los archivos de liquidación final 2025-26 (regular y Taza de la Excelencia), y una circular previa anticipó su publicación oficial hacia el 4 de diciembre. Con esa cifra se conocerá el precio final por fanega de cada beneficio frente al estimado de ₡117.000."
     },
     {
       "id": "n65",
