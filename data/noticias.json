@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-02T19:55:00Z",
+  "updatedAt": "2026-12-03T11:55:31Z",
   "items": [
+    {
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Comunicaffe · Cepea/Esalq",
+      "url": "https://comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea",
+      "title": "Cepea: el arábica cerró noviembre con alza de 3,6% y el robusta se hundió casi 10%",
+      "summary": "El indicador Cepea/Esalq del arábica tipo 6 cerró el 30 de noviembre en R$1.655,43 por saca de 60 kg (+3,57% frente al 30 de octubre), mientras el robusta tipo 6 cayó 9,92% a R$875,94/saca, cerca del costo estimado de R$700/saca y con pocos negocios a fin de mes. Cepea advierte que el calor de fines de noviembre en São Paulo y Minas Gerais coincide con el cuajado de la cosecha 2027/28 (año de bienalidad negativa), un riesgo a vigilar para la oferta de arábica brasileño del próximo ciclo.",
+      "id": "n03a"
+    },
+    {
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Báo Lào Cai",
+      "url": "https://baolaocai.vn/gia-ca-phe-hom-nay-3122026-trong-nuoc-dong-loat-giam-the-gioi-di-xuong-post916014.html",
+      "title": "Vietnam: el robusta en finca ronda 72.300-73.500 dong/kg en plena cosecha",
+      "summary": "El precio interno del robusta en Tây Nguyên bajó 500 dong/kg el 3 de diciembre, a entre 72.300 y 73.500 dong/kg (Đắk Lắk y Gia Lai en 73.400). Sigue algo por encima del mínimo de cerca de 70.000 dong de finales de noviembre. El avance de la cosecha 2026/27 sigue presionando los precios, lo que anticipa mayor oferta exportable de robusta en las próximas semanas.",
+      "id": "n03p"
+    },
     {
       "id": "n02d",
       "scope": "am",
@@ -11,16 +32,6 @@
       "url": "https://nvnoticias.mx/index.php/2026/12/02/preven-30-menos-de-cafe-en-mexico/",
       "title": "Productores de Veracruz prevén hasta 30 % menos café y temen que el precio caiga en el pico de cosecha",
       "summary": "La Coordinadora Nacional de Organizaciones Cafetaleras reporta compras de 14 a 16 pesos (antes 12) y anticipa una caída de producción de hasta 30 %; pide limitar importaciones y reclama a Sader por la Comisión de precios pendiente desde hace 11 meses. Oferta mexicana más corta y tensión en el precio al productor."
-    },
-    {
-      "id": "n02c",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/coffee/news/606361",
-      "title": "Los inventarios certificados de arábica en ICE suben a 298.370 sacos, máximo en más de cuatro meses",
-      "summary": "Los stocks crecieron 57,6 % desde el mínimo del 16 de noviembre y otros 269.464 sacos esperan clasificación, sobre todo por embarques brasileños; el arábica ronda 2,70 US$/lb, cerca de su nivel más bajo desde junio. Más café disponible en bolsa resta presión a los diferenciales de corto plazo."
     },
     {
       "id": "n02b",
@@ -38,65 +49,152 @@
       "scope": "am",
       "pais": "Colombia",
       "tag": "Precios",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "La República · FNC",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "title": "El precio interno del café en Colombia baja a $2.070.000 por carga",
-      "summary": "La FNC fijó el 1 de diciembre la referencia del pergamino seco en $2.070.000 por carga, $60.000 menos (−2,8 %) que el día anterior, por la caída del arábica en Nueva York. Un precio interno más bajo en plena cosecha principal puede frenar la venta del caficultor y encarecer el diferencial de los exportadores."
+      "title": "El precio interno del café en Colombia sube a $2.115.000 por carga",
+      "summary": "La referencia base del pergamino seco subió $45.000 (+2,17 %) el 2 de diciembre, a $2.115.000 por carga, en línea con el rebote del arábica en Nueva York ese día. Un precio interno más alto encarece el café colombiano para quien compra en origen."
     },
     {
-      "id": "d1b",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Precios",
-      "date": "2026-12-01",
-      "source": "El Orbe",
-      "url": "https://elorbe.com/seccion-politica/local/2026/12/01/exigen-productores-de-cafe-participacion-del-sector-social-en-negociacion-de-precios-con-nestle.html",
-      "title": "Cafeticultores de Chiapas piden entrar a la mesa con Nestlé antes de la cita del 2 de diciembre",
-      "summary": "Tras una reunión de más de seis horas sin acuerdo, productores que reciben unos 43 pesos por kilo exigen al menos 55 pesos y que la CNC y el sector social participen en la negociación que se reanuda el miércoles 2 de diciembre. Un alza del precio de referencia de Nestlé encarecería el café de Chiapas en la cosecha que arranca."
-    },
-    {
-      "id": "d1a",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-11-30",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/11/30/dolar-hoy-en-colombia-cotizacion-de-cierre-del-30-de-noviembre/",
-      "title": "El dólar cierra noviembre en $3.495,56 en Colombia y cae casi 3 % en la semana",
-      "summary": "El peso colombiano terminó el 30 de noviembre con el dólar en $3.495,56 (2,90 pesos menos que la TRM), arrastrado por el repunte del real tras la designación de Luiz Carlos Trabuco en Hacienda de Brasil; en la semana el dólar bajó 2,98 %. Un peso más fuerte reduce el precio interno en pesos y puede frenar la venta del caficultor."
-    },
-    {
-      "id": "n30c",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-29",
-      "source": "Business Recorder · Reuters",
-      "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
-      "title": "La robusta se aleja de su mínimo de tres años y Vietnam retiene ventas",
-      "summary": "El viernes la robusta subía 3,7 % a US$ 2.936 por tonelada tras tocar US$ 2.709 el miércoles, y el arábica 4,2 % a 271,20 c/lb. Un comerciante vietnamita estima que los productores venderán como máximo 35 % de la cosecha antes del Tet de febrero, a la espera de que El Niño reduzca la oferta."
-    },
-    {
-      "id": "n30d",
       "scope": "am",
       "pais": "Brasil",
       "tag": "Precios",
-      "date": "2026-11-27",
-      "source": "SAFRAS & Mercado",
-      "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/",
-      "title": "En Brasil el arábica físico sube 2,4 % en noviembre pese a la caída en bolsa",
-      "summary": "Con el dólar comercial 5,4 % más alto (R$ 5,7445) y productores reteniendo oferta, el arábica de buena bebida del Sul de Minas pasó de R$ 1.680 a R$ 1.720 por saca, mientras el conilon tipo 7 en Vitória cayó de R$ 970 a R$ 900. La retención de ventas limita los descuentos para el arábica brasileño aunque Nueva York baje."
+      "date": "2026-12-02",
+      "source": "A Gazeta",
+      "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
+      "title": "El conilon capixaba cae a R$835 por saca, su nivel más bajo desde inicios de 2024",
+      "summary": "El 1 de diciembre la cooperativa Cooabriel negoció el conilon tipo 7 a R$835 por saca de 60 kg, pese a una quiebra estimada de 20% en la cosecha 2026 de Espírito Santo (estado que produce cerca del 70% del conilon brasileño); el USDA recortó su previsión de conilon de Brasil de 24,4 a 23,3 millones de sacas. Para compradores de robusta, Brasil ofrece hoy precios mucho más bajos que en el pico de más de R$2.000/saca, con productores presionados en margen.",
+      "id": "n03b"
     },
     {
-      "id": "n26g",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Divisas",
+      "date": "2026-12-02",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/02/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-2-de-diciembre/",
+      "title": "El peso colombiano se recupera: dólar cierra en $3.468,40",
+      "summary": "El dólar cerró el 2 de diciembre en un promedio de $3.468,40, $22,20 por debajo de la TRM de $3.490,60 y con una caída de 2,25% en la semana, mientras el mercado sigue el trámite de la Ley de Rescate (ajuste 2027 reducido a $38,3 billones) y descuenta un alza de 25 pb de la Fed en diciembre. Un peso algo más firme encarece marginalmente el café colombiano en dólares tras la fuerte devaluación de noviembre.",
+      "id": "n03e"
+    },
+    {
+      "scope": "am",
+      "pais": "Panamá",
+      "tag": "Logística",
+      "date": "2026-12-02",
+      "source": "TVN · Autoridad del Canal de Panamá",
+      "url": "https://www.tvn-2.com/nacionales/canal-panama-ajuste-calado-estrategia-hidrica-operacional_1_2273737.html",
+      "title": "Canal de Panamá limita calado a 49 pies desde el 27 de diciembre tras noviembre récord de sequía",
+      "summary": "La ACP fijó un calado máximo de 49 pies (14,94 m) en las esclusas neopanamax a partir del 27 de diciembre, tras registrar en noviembre de 2026 el mes más seco de su historia por El Niño, con el lago Gatún en 86,29 pies. Restricciones de calado pueden traducirse en recargos o menor carga por buque en rutas que cruzan el canal, como el café del Pacífico (Perú, Colombia, Centroamérica) hacia la Costa Este de EE.UU. y Europa.",
+      "id": "n03f"
+    },
+    {
       "scope": "am",
       "pais": "México",
       "tag": "Precios",
-      "date": "2026-11-26",
-      "source": "Radio Sonora",
-      "url": "https://www.radiosonora.com.mx/nestle-precio-cafe-mexicano-protestas-productores-chiapas/",
-      "title": "Nestlé promete pagar en México por encima de Nueva York y Londres y comprar más café en 2026-27",
-      "summary": "Tras las protestas en Chiapas, donde los productores denuncian que el precio bajó de 60 a 43 pesos por kilo y piden volver a 60, Nestlé México anunció reuniones con cafeticultores y autoridades y se comprometió a superar las cotizaciones de bolsa y elevar su volumen de compra si hay grano. Para otros compradores, la presión política puede sostener el precio local en Chiapas durante la cosecha."
+      "date": "2026-12-02",
+      "source": "Imagen Agropecuaria",
+      "url": "https://imagenagropecuaria.com/2026/tras-gestiones-de-sader-y-se-nestle-pagara-53-pesos-por-kilo-de-cafe-a-productores-de-chiapas/",
+      "title": "Nestlé sube a 53 pesos por kilo el robusta de Chiapas tras mediación de Sader y SE",
+      "summary": "Tras las protestas, Nestlé pagará 53 pesos/kg (antes 43, +23%) por robusta bola seca con premio en la cosecha 2026-27. El alza se compone de 1.20 pesos de prima 4C y 8.80 pesos de apoyo a la productividad, y Sader calcula un impacto de unos 600 millones de pesos. Esto fija un nuevo piso de referencia para el robusta mexicano y encarece el abasto local frente a la bolsa de Londres.",
+      "id": "n03g"
+    },
+    {
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Producción",
+      "date": "2026-12-02",
+      "source": "El Espectador",
+      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/",
+      "title": "Congreso Cafetero: Colombia cierra un año con 12,56 millones de sacos y exportaciones a la baja",
+      "summary": "Al abrir el 95.º Congreso Cafetero, el gerente de la FNC informó que la producción de los últimos 12 meses cayó 14,8% a 12,56 millones de sacos y las exportaciones 11% a 11,8 millones de sacos. Dijo además que la revaluación del peso (la TRM bajó 7,76%) le restó al sector unos COP 4 billones. Para los compradores, la oferta colombiana sigue estrecha, y la FNC destacó que los inventarios certificados de Nueva York y Japón están en mínimos y que la curva de precios lleva invertida desde enero de 2024.",
+      "id": "n03l"
+    },
+    {
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Barchart (vía Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-finish-higher-mild-192034322.html",
+      "title": "Stocks certificados de arábica llegan a 309.573 sacos y los fondos amplían la posición corta en robusta",
+      "summary": "El 2 de diciembre, el arábica de marzo subió 3,15 centavos (+1,2%) y el robusta de enero US$25 (+0,85%) por cobertura de cortos. Los stocks certificados de arábica en ICE subieron a 309.573 sacos, el máximo en 4,25 meses, con 269.464 sacos más pendientes de clasificación. Los fondos elevaron su posición corta neta en robusta a 29.426 contratos, la mayor en casi cuatro años. La reposición de inventarios presiona la estructura de precios a la baja, mientras la gran posición corta deja abierto el riesgo de rebotes bruscos.",
+      "id": "n03n"
+    },
+    {
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-02",
+      "source": "Ethio Negari",
+      "url": "https://ethionegari.com/2026/12/02/ethiopia-earns-1-16-billion-from-coffee-exports-in-four-months/",
+      "title": "Etiopía logra un récord de US$1.160 millones en exportaciones de café en cuatro meses",
+      "summary": "Según la Autoridad Etíope del Café y el Té, Etiopía exportó 167.800 toneladas en los primeros cuatro meses de su año fiscal 2026/27. Son 24.600 toneladas y US$157,2 millones más que un año antes, y Arabia Saudita, Alemania y China fueron los principales compradores. El mayor flujo de arábicas lavados y naturales etíopes amplía la oferta alternativa para los compradores de cafés suaves.",
+      "id": "n03o"
+    },
+    {
+      "scope": "am",
+      "pais": "Honduras",
+      "tag": "Exportaciones",
+      "date": "2026-12-01",
+      "source": "Proceso Digital",
+      "url": "https://proceso.hn/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-para-2027/",
+      "title": "Honduras lleva unos 138,000 quintales exportados en el arranque del ciclo 2026-27",
+      "summary": "El viceministro de Caficultura, Francisco Ordóñez, informa que desde el 1 de octubre se han exportado cerca de 138,000 quintales por unos US$28 millones y mantiene la meta de alrededor de 7 millones de quintales pese a la sequía. El corte empezó desigual y se normalizaría en diciembre-febrero, meses que concentran el 80-85% de la producción, así que el grueso de la oferta hondureña llegará a partir de enero.",
+      "id": "n03h"
+    },
+    {
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Regulación",
+      "date": "2026-11-30",
+      "source": "Federal Register · USTR",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24231.pdf",
+      "title": "La nueva propuesta arancelaria de EE.UU. contra Brasil apunta al azúcar y aviones, no al café",
+      "summary": "El aviso oficial del USTR propone reemplazar el arancel de 25% sobre el azúcar brasileño por un cargo específico de US$0,44/kg (caña cruda) o US$0,60/kg (remolacha y refinada) y aplicar 10% a aeronaves; el anexo no incluye partidas de café (0901/2101), que siguen exentas de la Sección 301. Plazos: pedidos de audiencia hasta el 7 de diciembre, comentarios hasta el 30 de diciembre y audiencia el 14 de enero de 2027; por ahora el café brasileño entra a EE.UU. sin ese recargo.",
+      "id": "n03d"
+    },
+    {
+      "scope": "am",
+      "pais": "Panamá",
+      "tag": "Regulación",
+      "date": "2026-11-29",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/panama/2026/11/29/panama-crea-la-comision-nacional-interinstitucional-eudr-para-respaldar-exportaciones-a-europa/",
+      "title": "Panamá crea comisión interinstitucional para cumplir la norma europea antideforestación",
+      "summary": "El Decreto Ejecutivo 18, publicado en Gaceta Oficial el 18 de noviembre, crea la Comisión Nacional Interinstitucional EUDR (MIDA, MiAmbiente y MICI). Su tarea es orientar a productores y exportadores de café, cacao, palma y madera para cumplir el Reglamento (UE) 2023/1115. Es un paso hacia la trazabilidad y geolocalización que exigirán los importadores europeos de café panameño.",
+      "id": "n03k"
+    },
+    {
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Clima",
+      "date": "2026-11-27",
+      "source": "Terra do Mandu · Climatempo",
+      "url": "https://terradomandu.com.br/index.php/2026/11/27/zcas-chega-ao-sudeste-e-pode-trazer-300-mm-de-chuva-ao-sul-de-minas-na-virada-do-mes/",
+      "title": "Lluvias de hasta 300 mm en el Sul de Minas en el cambio de mes",
+      "summary": "Según Climatempo, una Zona de Convergencia del Atlántico Sur (ZCAS) puede acumular hasta 300 mm de lluvia hasta el 5 de diciembre en el extremo sur de Minas, Campo das Vertentes y Zona da Mata, con suelos ya encharcados. La humedad alivia el estrés por calor durante el cuajado de la cosecha 2027 de arábica, pero el exceso eleva el riesgo de enfermedades y de daños por tormentas localizadas.",
+      "id": "n03c"
+    },
+    {
+      "scope": "am",
+      "pais": "El Salvador",
+      "tag": "Exportaciones",
+      "date": "2026-11-27",
+      "source": "PDCC (con datos del BCR, vía La Prensa Gráfica)",
+      "url": "https://newsinamerica.com/pdcc/boletin/2026/el-salvador-exporto-un-15-mas-de-cafe-en-octubre/",
+      "title": "El Salvador vende 15% más café hasta octubre y el quintal llega a US$373",
+      "summary": "Según el BCR, las exportaciones de café sumaron US$183.9 millones entre enero y octubre de 2026 (+15%), con unos 560,000 quintales (+4.1%) a un precio promedio de US$328.3 por quintal (US$296.3 un año antes). En octubre el precio llegó a US$373.1 por quintal. El café salvadoreño mantiene precios altos de exportación aunque su volumen apenas crece.",
+      "id": "n03j"
+    },
+    {
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Regulación",
+      "date": "2026-11-27",
+      "source": "InfoRegión",
+      "url": "https://inforegion.pe/peru-y-la-union-europea-evaluan-avances-y-desafios-a-poco-mas-de-un-mes-de-la-entrada-en-vigor-del-reglamento-contra-la-deforestacion/",
+      "title": "Perú suma 213.000 parcelas cafetaleras y cacaoteras geolocalizadas antes de que entre en vigor la EUDR",
+      "summary": "En un foro del Midagri con la UE se informó que hay 213.000 parcelas geolocalizadas en 13 regiones. De las 313 empresas que exportan café y cacao a Europa, 155 grandes concentran el 96% del valor. La UE recibe cerca del 40% del café peruano (unos US$1.800 millones en 2025). Los compradores europeos deben asegurar desde ya los datos de geolocalización de sus lotes, porque la norma se aplicará a los grandes operadores desde fines de diciembre de 2026 y a los pequeños desde el 30 de junio de 2027.",
+      "id": "n03m"
     },
     {
       "id": "n27a",
@@ -110,80 +208,6 @@
       "summary": "Hasta el 26 de noviembre Cecafé suma 4.044.062 sacas en certificados de origen (-8,9 % frente al mismo corte del mes anterior) y 3.395.055 sacas embarcadas (-13,0 %). El arábica se mantiene (3.410.795 sacas) pero el conilon cae a la mitad (386.737 contra 785.773), señal de que el robusta brasileño escasea en los envíos."
     },
     {
-      "id": "n27b",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Precios",
-      "date": "2026-11-26",
-      "source": "Muzambinho.com · Cepea",
-      "url": "https://muzambinho.com.br/2026/11/26/cafe-em-foco-26-11-26-cotacoes-e-informacoes-da-cafeicultura/",
-      "title": "El indicador Cepea del arábica baja a R$ 1.665,87 por saca",
-      "summary": "El 26 de noviembre el indicador Cepea/Esalq cedió 0,78 % a R$ 1.665,87 por saca; en cooperativas el tipo 6 duro bajó hasta 3,12 % en Patrocínio (R$ 1.710) y el cereja descascado quedó en R$ 1.845 en Cooxupé. Con el dólar en R$ 5,744, el físico brasileño se abarata en dólares para el comprador."
-    },
-    {
-      "id": "n27c",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-26",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/arabica-coffee-futures-recover-on-brazilian-rain-concerns-robusta-sinks-to-new-three-year-lows/",
-      "title": "El arábica rebota 2,8 % por lluvias en Minas y los stocks certificados suben a 283.036 sacos",
-      "summary": "El marzo en ICE subió 2,8 % a 270 c/lb el 25 de noviembre por cobertura de cortos ante el pronóstico de lluvias fuertes en Minas Gerais, mientras los inventarios certificados de arábica llegaron a 283.036 sacos, máximo en casi cuatro meses. Más café en bodegas de la bolsa limita los rebotes: conviene aprovecharlos para fijar diferenciales."
-    },
-    {
-      "id": "n27d",
-      "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-11-26",
-      "source": "Dtinews (Dan Tri)",
-      "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnamese-coffee-farmers-weigh-selling-as-prices-fall-20261126091409497.htm",
-      "title": "Robusta en mínimo de tres años y el productor vietnamita recibe cerca de 70.000 VND/kg",
-      "summary": "El enero de Londres cayó a 2.798 USD/t y en Daklak el precio en finca quedó en torno a 70.000 VND/kg (69.500 en Lam Dong) en plena cosecha; Vicofa calcula la campaña en 36,67 millones de sacos, 12,8 % por encima del USDA. Un robusta barato y abundante presiona los blends y resta demanda a los arábicas lavados de menor calidad."
-    },
-    {
-      "id": "n27e",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Divisas",
-      "date": "2026-11-26",
-      "source": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/mercados/2026/11/26/peso-dolar-tipo-de-cambio-precio-hoy-26-de-noviembre-de-2026/",
-      "title": "El peso mexicano cierra en 19,72 por dólar, su nivel más débil desde abril de 2025",
-      "summary": "El peso perdió 0,65 % el 26 de noviembre y sumó siete sesiones de baja, con una caída de más de 13 % en tres meses, por desarme de carry trade y el dato de PIB de EE. UU. Un peso débil da más pesos al productor por cada dólar y vuelve más competitivo el café mexicano para quien compra en dólares."
-    },
-    {
-      "id": "n27f",
-      "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-11-26",
-      "source": "Kotak Neo",
-      "url": "https://www.kotakneo.com/news/global-markets/us-pce-inflation-rises-38-percent-in-october-as-q3-gdp-growth-hits-43-percent-ahead-of-fed-rate-decision/",
-      "title": "Inflación PCE de 3,8 % y PIB de 4,3 % refuerzan un alza de la Fed en diciembre",
-      "summary": "El PCE de octubre subió 3,8 % anual (3,3 % el subyacente, máximo desde noviembre de 2023) y el PIB del tercer trimestre se revisó a 4,3 %; el mercado descuenta un alza de 25 pb el 8–9 de diciembre. Un dólar fuerte sigue debilitando las monedas de los productores y abarata el café en dólares."
-    },
-    {
-      "id": "n27g",
-      "scope": "am",
-      "pais": "Honduras",
-      "tag": "Agricultura",
-      "date": "2026-11-26",
-      "source": "Proceso Digital · IHCAFE",
-      "url": "https://proceso.hn/productores-del-oriente-de-honduras-llaman-a-30000-corteros-en-inicio-de-temporada-cafetalera/",
-      "title": "El oriente de Honduras busca 30.000 corteros; el corte arrancó en zonas bajas",
-      "summary": "Productores de Danlí (El Paraíso) piden al menos 30 mil cortadores para la cosecha 2026-27 y pagan 120 lempiras por lata; el corte empezó en fincas bajo 1.000 msnm y el IHCAFE mantiene su pronóstico de 7,0 millones de sacos de 46 kg. Ya hay café temprano de baja altura, pero la falta de mano de obra puede retrasar el corte y encarecer el origen."
-    },
-    {
-      "id": "n26a",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Precios",
-      "date": "2026-11-25",
-      "source": "Alerta Chiapas · OIC",
-      "url": "https://alertachiapas.com/2026/11/25/chiapas-cafe-precio-kilo-oic-octubre/",
-      "title": "El café verde de Chiapas vale 28 pesos menos por kilo que hace un año",
-      "summary": "Con el grupo Otros Suaves de la OIC en 334,99 ¢/lb en octubre (−17 % anual), el café verde chiapaneco ronda 135,90 pesos por kilo frente a 163,97 hace un año, justo cuando arranca la venta de la cosecha 2026-2027. Durante la Cumbre del Café de Chiapas en Tapachula (23 al 28 de noviembre) hay 15 compradores de seis países: buena ventana para negociar origen."
-    },
-    {
       "id": "n26c",
       "scope": "mundo",
       "tag": "Exportaciones",
@@ -194,28 +218,6 @@
       "summary": "En ocho meses de 2026 los envíos vietnamitas subieron más de 10 % en volumen pero el valor cayó 11,2 % por precios más bajos; el robusta suma 1,01 millones de toneladas. Vicofa espera que el volumen anual crezca 8–10 % con la nueva cosecha, lo que mantiene presión sobre el robusta."
     },
     {
-      "id": "n26e",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-11-25",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com/mercados/en-la-linea-de-fuego-del-dolar-de-colombia-a-brasil-las-monedas-de-america-latina-que-mas-caen/",
-      "title": "El peso colombiano se hunde 12,7 % en noviembre y el real 7,7 %",
-      "summary": "Ante la posibilidad de que la Fed suba tasas 50 puntos básicos, el peso colombiano es la moneda que más cae de la región en el mes, seguido por el real (−7,7 %) y el peso mexicano (−4,6 %); el sol peruano apenas cede 0,4 %. Un dólar fuerte abarata el café en dólares en esos orígenes y anima a los productores a vender."
-    },
-    {
-      "id": "n26f",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Regulación",
-      "date": "2026-11-25",
-      "source": "Reuters (vía WTVB)",
-      "url": "https://wtvbam.com/2026/11/25/us-proposes-higher-tariffs-on-brazil-imports-including-10-duty-on-aircraft/",
-      "title": "EE. UU. propone nuevos aranceles a Brasil y bloquea el panel en la OMC; el café sigue exento",
-      "summary": "La oficina comercial de EE. UU. propone un arancel de 10 % a los aviones brasileños y nuevas tasas al azúcar, sobre los aranceles de 25 % de julio, que mantienen exento al café; el martes Washington bloqueó el panel que Brasil pidió en la OMC. Por ahora no cambia el costo de importar café brasileño a EE. UU., pero la tensión comercial sigue abierta."
-    },
-    {
       "id": "n27i",
       "scope": "mundo",
       "tag": "Industria",
@@ -224,17 +226,6 @@
       "url": "https://www.comunicaffe.com/j-m-smucker-beats-earnings-and-sales-forecasts-on-lower-costs-and-tariff-refunds/",
       "title": "J.M. Smucker casi duplica la ganancia de su negocio de café por menores costos y reembolsos de aranceles",
       "summary": "La división de café de Smucker en EE. UU. vendió 807,9 millones de dólares (-5 %) y su ganancia subió 96 % a 302,9 millones, con 30,5 millones en reembolsos de aranceles y recortes de precios netos. Los grandes tostadores ya trasladan la baja del grano al consumidor, señal de que esperan café verde más barato."
-    },
-    {
-      "id": "e2",
-      "scope": "am",
-      "pais": "Nicaragua",
-      "tag": "Producción",
-      "date": "2026-11-24",
-      "source": "Infobae · La Prensa",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
-      "title": "La sequía retrasa la maduración y el corte de la cosecha 2026-2027 en Nicaragua",
-      "summary": "Productores de Matagalpa, Jinotega y Nueva Segovia reportan fincas con grano aún verde y esperan más maduración a inicios de diciembre; los compradores locales pagan 4.500–5.000 córdobas por quintal de pergamino y el gobierno mantiene su proyección de 66 millones de latas de café uva (unos 3 millones de quintales oro). El café nuevo nicaragüense llegará más tarde a embarque."
     },
     {
       "id": "n26b",
@@ -257,6 +248,28 @@
       "url": "https://semanariouniversidad.com/pais/exportaciones-de-bienes-crecen-un-3-a-octubre-de-2026-frente-a-un-15-del-ano-pasado/",
       "title": "Las ventas de café oro de Costa Rica a Norteamérica caen US$ 43 millones a octubre",
       "summary": "Según Procomer, entre enero y octubre de 2026 las exportaciones de café oro a América del Norte bajaron US$ 43 millones, lo que arrastró a la baja las ventas a esa región pese a que el total de bienes creció 3 %. Confirma una oferta costarricense más escasa para su principal mercado."
+    },
+    {
+      "id": "e2",
+      "scope": "am",
+      "pais": "Nicaragua",
+      "tag": "Producción",
+      "date": "2026-11-24",
+      "source": "Infobae · La Prensa",
+      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
+      "title": "La sequía retrasa la maduración y el corte de la cosecha 2026-2027 en Nicaragua",
+      "summary": "Productores de Matagalpa, Jinotega y Nueva Segovia reportan fincas con grano aún verde y esperan más maduración a inicios de diciembre; los compradores locales pagan 4.500–5.000 córdobas por quintal de pergamino y el gobierno mantiene su proyección de 66 millones de latas de café uva (unos 3 millones de quintales oro). El café nuevo nicaragüense llegará más tarde a embarque."
+    },
+    {
+      "scope": "am",
+      "pais": "Guatemala",
+      "tag": "Industria",
+      "date": "2026-11-24",
+      "source": "Anacafé",
+      "url": "https://www.anacafe.org/eligen-a-nuevo-presidente-y-vicepresidente-para-la-junta-directiva-de-anacaf%C3%A9/",
+      "title": "Anacafé elige a Gerardo Flores Castañeda como nuevo presidente",
+      "summary": "La asamblea de Anacafé renovó la mitad de la junta y nombró presidente a Gerardo Flores Castañeda y vicepresidente a Adolfo Boppel Archila, en relevo de Andrés Destarac. En el informe de cierre, Guatemala exportó 4.28 millones de quintales oro en 2025-26 (+15%) por US$1,440.6 millones (+12%). Los compradores tendrán nuevos interlocutores en la gremial al arrancar una cosecha 2026-27 que se prevé menor por El Niño.",
+      "id": "n03i"
     }
   ]
 }
