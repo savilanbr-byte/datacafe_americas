@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:55:31Z",
+  "updatedAt": "2026-12-03T19:50:00Z",
   "items": [
     {
       "scope": "am",
@@ -23,6 +23,17 @@
       "id": "n03p"
     },
     {
+      "id": "n02a",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "La República · FNC",
+      "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
+      "title": "El precio interno del café en Colombia sube a $2.170.000 por carga",
+      "summary": "La referencia base del pergamino seco ganó $55.000 (+2,6 %) el 3 de diciembre y llegó a $2.170.000 por carga, siguiendo la subida del arábica en Nueva York. Para quien compra en origen, el café colombiano se encarece por segundo día seguido."
+    },
+    {
       "id": "n02d",
       "scope": "am",
       "pais": "México",
@@ -43,17 +54,6 @@
       "url": "https://mundoagropecuario.com/peru-caida-exportaciones-cafe-verde/",
       "title": "Perú exporta 10,4 % menos café verde hasta octubre y la JNC prevé un 2027 con precios más bajos",
       "summary": "Entre enero y octubre Perú embarcó 166.472 toneladas de café verde por US$ 1.141 millones (−10,4 % en volumen y −16,4 % en valor); la JNC espera cerrar 2026 con −11 % en volumen y −18,7 % en valor y un acopio medio de 16 soles por kilo. Anticipa precios menores en 2027 por la gran cosecha de Brasil, lo que da margen para negociar contratos de la próxima campaña."
-    },
-    {
-      "id": "n02a",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "La República · FNC",
-      "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "title": "El precio interno del café en Colombia sube a $2.115.000 por carga",
-      "summary": "La referencia base del pergamino seco subió $45.000 (+2,17 %) el 2 de diciembre, a $2.115.000 por carga, en línea con el rebote del arábica en Nueva York ese día. Un precio interno más alto encarece el café colombiano para quien compra en origen."
     },
     {
       "scope": "am",
@@ -131,6 +131,16 @@
       "id": "n03o"
     },
     {
+      "id": "n03q",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-02",
+      "source": "VietnamPlus",
+      "url": "https://en.vietnamplus.vn/vietnams-agro-forestry-fishery-exports-set-new-record-after-11-months-post356401.vnp",
+      "title": "Vietnam vende 18,3 % más café en volumen hasta noviembre, pero ingresa 5,4 % menos",
+      "summary": "En los primeros 11 meses de 2026 Vietnam exportó cerca de 1,7 millones de toneladas de café por US$7.540 millones, con un precio medio de US$4.524 por tonelada (-20,1 %). Más volumen a menor precio confirma la abundante oferta de robusta que pesa sobre el mercado de Londres."
+    },
+    {
       "scope": "am",
       "pais": "Honduras",
       "tag": "Exportaciones",
@@ -206,16 +216,6 @@
       "url": "https://www.cecafe.com.br/dados-estatisticos/exportacoes-brasileiras/resumo-diario/",
       "title": "Cecafé: certificados de exportación de noviembre van 8,9 % por debajo del mismo corte de octubre",
       "summary": "Hasta el 26 de noviembre Cecafé suma 4.044.062 sacas en certificados de origen (-8,9 % frente al mismo corte del mes anterior) y 3.395.055 sacas embarcadas (-13,0 %). El arábica se mantiene (3.410.795 sacas) pero el conilon cae a la mitad (386.737 contra 785.773), señal de que el robusta brasileño escasea en los envíos."
-    },
-    {
-      "id": "n26c",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-11-25",
-      "source": "Coffee Geography · Vicofa",
-      "url": "https://coffeegeography.com/2026/11/25/vietnams-coffee-exports-surpass-6-billion-in-eight-months/",
-      "title": "Vietnam exporta casi 1,7 millones de toneladas de café, pero factura 11 % menos",
-      "summary": "En ocho meses de 2026 los envíos vietnamitas subieron más de 10 % en volumen pero el valor cayó 11,2 % por precios más bajos; el robusta suma 1,01 millones de toneladas. Vicofa espera que el volumen anual crezca 8–10 % con la nueva cosecha, lo que mantiene presión sobre el robusta."
     },
     {
       "id": "n27i",

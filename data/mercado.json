@@ -1,28 +1,28 @@
 {
   "curve": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 266.6
+        "value": 271.8
       },
       {
         "contract": "May-27",
-        "value": 261.0
+        "value": 265.85
       },
       {
         "contract": "Jul-27",
-        "value": 256.45
+        "value": 261.25
       },
       {
         "contract": "Sep-27",
-        "value": 252.5
+        "value": 257.05
       },
       {
         "contract": "Dic-27",
-        "value": 247.8
+        "value": 252.05
       }
     ]
   },
@@ -110,14 +110,14 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-01",
-      "changePct": -1.61,
+      "asOf": "2026-12-02",
+      "changePct": 0.93,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 238
+      "value": 240
     },
     "icoOM": {
       "asOf": "2026-11-30",
@@ -144,52 +144,52 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 266.6,
-      "change": 3.15,
+      "value": 270.6,
+      "change": 4.0,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 2-dic (página histórica de Investing, coincide con la liquidación de Mar-27); cierre anterior 263,45. Dic-26 en período de entrega: 270,35 (liquidación)."
+      "note": "Cierre del 3-dic (página histórica de Investing); cierre anterior 266,60. La liquidación de Mar-27 fue 271,80. Dic-26 en período de entrega: 275,35 (liquidación)."
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 261.0,
-      "change": 3.1,
+      "value": 265.85,
+      "change": 4.85,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 2-dic (página de contratos de Investing)"
+      "note": "Liquidación del 3-dic (página de contratos de Investing)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 256.45,
-      "change": 3.1,
+      "value": 261.25,
+      "change": 4.8,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 2-dic (página de contratos de Investing)"
+      "note": "Liquidación del 3-dic (página de contratos de Investing)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 252.5,
+      "value": 257.05,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 2-dic (página de contratos de Investing)",
-      "change": 2.95
+      "note": "Liquidación del 3-dic (página de contratos de Investing)",
+      "change": 4.55
     },
     "prodMundo": {
       "asOf": "2026-07-02",
@@ -203,17 +203,17 @@
       "value": 189.67
     },
     "robusta": {
-      "asOf": "2026-12-02",
-      "change": 25.0,
-      "changePct": 0.86,
+      "asOf": "2026-12-03",
+      "change": -24.0,
+      "changePct": -0.82,
       "contract": "Ene-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2944.0,
-      "note": "Cierre del 2-dic; cierre anterior 2.919"
+      "value": 2920.0,
+      "note": "Cierre del 3-dic; cierre anterior 2.944"
     },
     "stocksMundo": {
       "asOf": "2026-07-02",
@@ -265,5 +265,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-03T11:55:31Z"
+  "updatedAt": "2026-12-03T19:50:00Z"
 }
