@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:47:44Z",
+  "updatedAt": "2026-12-03T19:47:10Z",
   "items": [
     {
       "id": "n67",
@@ -32,6 +32,19 @@
       "url": "https://www.costaricantimes.com/costa-rica-coffee-settlement-mill-fanega-2025-2026/79766",
       "title": "El ICAFE ya cargó las liquidaciones finales por beneficio de la cosecha 2025-26; publicación oficial prevista para el 4 de diciembre",
       "summary": "El directorio del ICAFE fecha al 27 de noviembre los archivos de liquidación final 2025-26 (regular y Taza de la Excelencia), y una circular previa anticipó su publicación oficial hacia el 4 de diciembre. Con esa cifra se conocerá el precio final por fanega de cada beneficio frente al estimado de ₡117.000."
+    },
+    {
+      "id": "n70",
+      "scope": "cr",
+      "regiones": [
+        "los-santos"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-02",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/costa-rica/2026/12/03/costa-rica-destina-mas-de-usd-12-millones-para-recuperar-la-produccion-agricola-afectada-por-el-huracan-rafael/",
+      "title": "Gobierno reporta avance del apoyo de ₡2.064 millones a 13.093 caficultores golpeados por las lluvias de 2024",
+      "summary": "Ya se entregaron unos 18.000 quintales de fertilizante y 8.500 litros de insumos contra plagas y enfermedades a cerca de 2.700 productores de Tarrazú y León Cortés, donde las pérdidas del café se estimaron en ₡23.000 millones. La recuperación de los cafetales de Los Santos llega justo cuando arranca su cosecha."
     },
     {
       "id": "n65",
