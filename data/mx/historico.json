@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:48:48Z",
+  "updatedAt": "2026-12-03T19:46:41Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio FIX",
@@ -125,6 +125,10 @@
         [
           "2026-12-02",
           19.6127
+        ],
+        [
+          "2026-12-03",
+          19.6772
         ]
       ],
       "note": "FIX de Banxico. La serie arranca el 20-oct-2026 y suma un dato por actualización.",
