@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:46:37Z",
+  "updatedAt": "2026-12-03T11:48:33Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,7 +27,7 @@
     "period": ""
   },
   "impactos": [
-    "Inicio de diciembre seco y ventoso (MARN): buen secado en patio para el café que se corta en Tecapa-Chinameca, Chichontepec, El Bálsamo-Quezaltepec y las partes medias de Apaneca-Ilamatepec.",
+    "Calor y lluvias puntuales por la tarde el 3 y 4 de diciembre (MARN) en Apaneca-Ilamatepec, El Bálsamo-Quezaltepec, Alotepec-Metapán y el oriente: cubre el café en patio a media tarde y pregunta por la humedad del pergamino de Tecapa-Chinameca, Chichontepec y El Bálsamo, que están en plena corta.",
     "El MARN prevé que diciembre tenga lluvia arriba de lo normal en Usulután, Ahuachapán y Chalatenango: algún chubasco puede interrumpir el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán; pregunta por la humedad del pergamino antes de cerrar lotes.",
     "Se esperan 1 o 2 nortes en diciembre (4 a 10 hasta abril): pide información de fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
     "Los beneficios recibieron 13 % menos café al 15 de noviembre (ABECAFE) y el MARN prevé que 2026 cierre como el año más seco en 56 años: respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera), así que conviene asegurar volumen con tiempo.",
@@ -35,12 +35,12 @@
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-01",
-    "headline": "MARN: diciembre sería el único mes de la época seca con lluvia arriba de lo normal (11,7 mm frente a 8,8 mm), con 1 o 2 eventos de nortes; inicio de mes cálido y sin lluvias",
+    "asOf": "2026-12-03",
+    "headline": "MARN: calor y lluvias puntuales el 3 y 4 de diciembre en Apaneca-Ilamatepec, El Bálsamo, el norte (Santa Ana y Chalatenango) y el oriente; diciembre tendría lluvia arriba de lo normal y 1 o 2 nortes",
     "items": [
-      "Perspectiva dic-2026 a abr-2027: lluvia de diciembre arriba de lo normal, sobre todo en Usulután, Ahuachapán y Chalatenango (hasta unos 25 mm en el norte, 5–10 mm en el resto); enero y febrero casi secos (0,9 y 0,8 mm).",
-      "Entre 1 y 2 eventos de vientos nortes en diciembre y de 4 a 10 en toda la época seca; temperaturas medias 1–1,5 °C sobre lo normal (2–3 °C en el oriente) y madrugadas frescas.",
-      "1 y 2 de diciembre sin lluvias, con viento del norte y noreste y ráfagas de 30 a 40 km/h; máximas de 33 °C en Santa Ana y 39 °C en San Miguel."
+      "3–4 dic: lluvias puntuales por la tarde en la cordillera Apaneca-Ilamatepec, El Bálsamo, el norte de Santa Ana, Chalatenango y la zona oriental (Morazán, San Miguel, Usulután); viento de 10 a 20 km/h con ráfagas de hasta 30 km/h en zonas altas; máximas de 32 °C en Santa Ana y 37 °C en San Miguel.",
+      "Perspectiva dic-2026 a abr-2027: diciembre con lluvia arriba de lo normal (11,7 mm frente a 8,8 mm), sobre todo en Usulután, Ahuachapán y Chalatenango; enero y febrero casi secos (0,9 y 0,8 mm).",
+      "Entre 1 y 2 eventos de vientos nortes en diciembre y de 4 a 10 en toda la época seca; temperaturas medias 1–1,5 °C sobre lo normal (2–3 °C en el oriente) y madrugadas frescas."
     ],
     "links": [
       {
@@ -52,7 +52,7 @@
         "url": "https://www.elsalvador.com/noticias/nacional/temperaturas-viento-clima-diciembre/1306587/2026/"
       },
       {
-        "t": "MARN · pronóstico 48 h",
+        "t": "MARN · pronóstico 48 h (3–4 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
