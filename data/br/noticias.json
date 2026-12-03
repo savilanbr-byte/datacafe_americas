@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T11:55:00Z",
+  "updatedAt": "2026-12-03T19:46:25Z",
   "items": [
+    {
+      "id": "b94",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "mogiana",
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Comunicaffe (CEPEA)",
+      "url": "https://comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea",
+      "title": "CEPEA: pocas ventas a fin de noviembre; el arábica sube 3,6 % en el mes y el conilon cae casi 10 %",
+      "summary": "El indicador del arábica cerró noviembre en R$1.655 la saca (+3,57 % frente al 30-oct) y el del conilon en R$876 (−9,92 %), con un costo de producción cercano a R$700 que estrecha el margen del productor de robusta. El CEPEA advierte por el calor en São Paulo y Minas durante el cuajado (pegamento) de la safra 2027-28, año de baja del arábica; el dólar más alto podría animar las ventas del productor."
+    },
     {
       "id": "b92",
       "scope": "br",
@@ -206,17 +222,6 @@
       "url": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111440/",
       "title": "Cooxupé y Cocatrel esperan menos café en 2027 y los costos aprietan al productor",
       "summary": "Cooxupé prevé una caída de 10 % (unos 7 M de sacas) por el ciclo bienal y El Niño, y Cocatrel de 5–10 % (≈1,9 M frente a 2,2 M); según Campo Futuro, el arábica mecanizado cuesta R$1.237 la saca frente a un precio de R$1.594 y el conilon R$1.059 frente a R$932, es decir, hoy a pérdida. Menor oferta y márgenes estrechos sostienen los precios internos de la safra 2027."
-    },
-    {
-      "id": "b69",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-24",
-      "source": "Secex (Forbes Agro / Reuters)",
-      "url": "https://forbes.com.br/forbes-agro/2026/11/exportacao-de-milho-do-brasil-em-novembro-ja-se-aproxima-do-total-do-mesmo-mes-de-2025-aponta-secex/",
-      "title": "Secex: Brasil ya embarcó 168.800 t de café verde en tres semanas de noviembre, 16 % más por día",
-      "summary": "Hasta la tercera semana de noviembre se exportaron 168.800 t de café verde (unos 2,8 M de sacas), frente a 212.200 t en todo noviembre de 2025; el promedio diario de casi 13.000 t es 16,3 % mayor. Tras el récord de octubre, el ritmo sigue fuerte y el café nuevo fluye hacia los puertos."
     }
   ]
 }
