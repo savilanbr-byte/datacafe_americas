@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-02T19:48:00Z",
+  "updatedAt": "2026-12-03T11:55:00Z",
   "items": [
+    {
+      "id": "b92",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-02",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+      "title": "El dólar cierra estable en R$5,59 tras un PIB del tercer trimestre peor de lo esperado",
+      "summary": "El dólar comercial terminó el 2-dic en R$5,5872 (+0,01 %): el PIB cayó 0,4 % en el tercer trimestre frente a una previsión de −0,3 %, y el Banco Central colocó US$2.000 M en subastas de línea. Un real estable mantiene el precio en dólares del café brasileño en torno a los niveles de la semana."
+    },
+    {
+      "id": "b93",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-12-02",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "Subasta de robusta especial brasileño: el mejor lote se paga a unos US$700 por kilo",
+      "summary": "En la subasta del 29-nov, diez lotes (300 kg) de robusta especial recaudaron US$68.595, con un promedio de US$228,65/kg; el lote ganador (90,28 puntos, de Magaiver Pezzin) se vendió a unos US$700/kg. Muestra la prima que ya consigue el conilon de calidad frente a un robusta de bolsa en mínimos."
+    },
+    {
+      "id": "n50",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-reage-em-ny-com-cobertura-de-posicoes-vendidas-apos-dois-dias-de-queda",
+      "title": "El arábica rebota 1,2 % a 266,6 ¢/lb, pero los inventarios certificados suben 60 % desde su mínimo",
+      "summary": "Marzo cerró el 2-dic en 266,60 ¢/lb por cobertura de cortos. Los inventarios certificados en ICE llegaron a 298.370 sacas (+60,1 % desde el mínimo de 27 años del 16-nov), con 193.269 de origen Brasil y 269.464 sacas esperando certificación, el mayor nivel en casi cuatro años: más café brasileño disponible en bolsa limita los rebotes."
+    },
     {
       "id": "b89",
       "scope": "br",
@@ -15,6 +47,17 @@
       "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
     },
     {
+      "id": "b88",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "CEPEA · Cotação do Café",
+      "url": "https://cotacaodocafe.com/historico/",
+      "title": "CEPEA: el arábica baja 0,62 % a R$1.626 la saca y el conilon cede a R$872",
+      "summary": "El indicador del arábica tipo 6 (bica corrida) cayó el 2-dic a R$1.626,26 y acumula −3,1 % en la semana; el conilon tipo 6 bajó 0,26 % a R$871,97. Con el dólar a R$5,59 equivalen a unos US$291 y US$156 por saca: el físico sigue cediendo pese al rebote de Nueva York."
+    },
+    {
       "id": "n47",
       "scope": "mundo",
       "tag": "Mercado",
@@ -23,28 +66,6 @@
       "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
       "title": "El robusta se aleja de su mínimo de tres años y el arábica sigue presionado por la cosecha brasileña",
       "summary": "El 1-dic el robusta subía 0,1 % a US$2.925/t (la semana pasada tocó US$2.709, mínimo de tres años) porque los productores de Vietnam retienen ventas, mientras el arábica cedía 1,4 % a 271,4 ¢/lb, cerca de su mínimo de cinco meses. Pesan la gran cosecha brasileña esperada y el alza de los inventarios certificados; el real más firme da algo de soporte."
-    },
-    {
-      "id": "b87",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-01",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/",
-      "title": "El dólar sube 0,29 % a R$5,59 con el avance global de la divisa y las primeras palabras de Trabuco",
-      "summary": "El dólar comercial cerró el 1-dic en R$5,5865 (+0,29 %), acompañando la fortaleza del dólar en el exterior mientras el mercado escuchaba al futuro ministro de Hacienda, Luiz Carlos Trabuco; un real algo más débil abarata el café brasileño en dólares."
-    },
-    {
-      "id": "b88",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-01",
-      "source": "CEPEA · Cotação do Café",
-      "url": "https://cotacaodocafe.com/historico/",
-      "title": "CEPEA: el arábica baja 1,15 % a R$1.636 la saca y el conilon cede a R$874",
-      "summary": "El indicador del arábica (tipo 6 bebida dura) cayó a R$1.636,34 el 1-dic, −4,3 % desde el 19-nov, y el del conilon a R$874,27 (−0,19 %); a R$5,59 por dólar equivalen a unos US$293 y US$156 por saca."
     },
     {
       "id": "b90",
@@ -83,22 +104,6 @@
       "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/30/cafe-brasileiro-so-entra-europa-prova-area-sem-desmate",
       "title": "Desde el 30-dic el café brasileño solo entra a la UE con prueba de área sin deforestación (EUDR)",
       "summary": "La norma europea rige para operadores grandes y medianos desde el 30 de diciembre y para los pequeños desde el 30-jun-2027; la UE recibió 51,2 % del café de Brasil en 2024. Para comprar con destino a Europa conviene exigir ya la geolocalización de las fincas a cooperativas y exportadores."
-    },
-    {
-      "id": "b83",
-      "scope": "br",
-      "regiones": [
-        "conilon-es",
-        "rondonia",
-        "sul-de-minas",
-        "cerrado-mineiro"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-28",
-      "source": "Floresta Notícias (Canal Rural)",
-      "url": "https://www.florestanoticias.com/2026/11/28/dezembro-comeca-com-chuvas-de-ate-100-mm-e-calorao-em-parte-do-pais/",
-      "title": "Semana del 30-nov: calor y seco en el norte de Minas y el Espírito Santo; hasta 100 mm en Rondônia",
-      "summary": "Según Canal Rural, del 30-nov al 4-dic el centro-norte de Minas y el Espírito Santo tendrán una semana caliente y seca, con máximas sobre 35 °C, mientras el sur y el Triángulo mineiro recibirían de 40 a 50 mm y Rondônia hasta 100 mm. Malo para el cuajado del conilon capixaba; alivio para los robustas amazónicos."
     },
     {
       "id": "n45",
@@ -212,16 +217,6 @@
       "url": "https://forbes.com.br/forbes-agro/2026/11/exportacao-de-milho-do-brasil-em-novembro-ja-se-aproxima-do-total-do-mesmo-mes-de-2025-aponta-secex/",
       "title": "Secex: Brasil ya embarcó 168.800 t de café verde en tres semanas de noviembre, 16 % más por día",
       "summary": "Hasta la tercera semana de noviembre se exportaron 168.800 t de café verde (unos 2,8 M de sacas), frente a 212.200 t en todo noviembre de 2025; el promedio diario de casi 13.000 t es 16,3 % mayor. Tras el récord de octubre, el ritmo sigue fuerte y el café nuevo fluye hacia los puertos."
-    },
-    {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Bloomberg (InvestNews)",
-      "url": "https://investnews.com.br/economia/cafe-arabica-alta-estoques-28-anos",
-      "title": "Los inventarios certificados de arábica saltan 19 % y el precio toca un mínimo de cinco meses",
-      "summary": "Los stocks certificados de la ICE subieron a más de 268.000 sacas, la mayor alta diaria desde 1998, con unas 250.000 sacas más esperando clasificación y 80 % de aprobación; el arábica llegó a caer 2,2 %. Se diluye el apretón de corto plazo y llega a Europa la cosecha récord de Brasil."
     }
   ]
 }

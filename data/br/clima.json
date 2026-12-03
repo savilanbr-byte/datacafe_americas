@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:48:00Z",
+  "updatedAt": "2026-12-03T11:55:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -25,7 +25,7 @@
     "Minas y São Paulo siguen en pleno cuajado (pegamento) de la safra 2027-28 y la ZCAS mantiene tormentas de hasta 50 mm diarios con granizo hasta el 5-dic sobre suelos ya saturados tras un septiembre y octubre récord de lluvia: más riesgo de caída de frutos y de enfermedades; Cooxupé ya calcula −10 % y Cocatrel −5 a −10 % para 2027.",
     "En el Espírito Santo (conilon) y el centro-norte de Minas sigue el calor de más de 35 °C con poca lluvia; aunque RaboResearch ve buen cuajado de la florada de agosto, Embrapa advierte que El Niño puede traer calor y sequía al norte capixaba hasta inicios de 2027.",
     "Bahia es la zona más expuesta en diciembre: el INMET prevé déficit de lluvia y temperaturas más de 2 °C sobre lo normal en el oeste (riego del Cerrado baiano) y el centro-sur (Planalto); Rondônia recibe hasta 100 mm esta semana, aunque el mes vendría algo seco en su centro-norte.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) será el riesgo de precio de la cosecha 2027; hoy sobra oferta (Conab 67,6 M de sacas en 2026, USDA 190 M en el mundo), y con el dólar en R$5,59 (1-dic) el conilon queda en ~US$156 la saca y el arábica en ~US$293, niveles todavía atractivos para cubrir."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) será el riesgo de precio de la cosecha 2027; hoy sobra oferta (Conab 67,6 M de sacas en 2026, USDA 190 M en el mundo, inventarios certificados en ICE de nuevo en 298.000 sacas), y con el dólar en R$5,59 (2-dic) el conilon queda en ~US$156 la saca y el arábica en ~US$291, niveles todavía atractivos para cubrir."
   ],
   "avisos": {
     "source": "INMET · Climatempo · Canal Rural",
@@ -34,7 +34,7 @@
     "items": [
       "INMET (1-dic): aviso amarillo de tormenta el 1 y el 2-dic en el Triângulo Mineiro, la Zona da Mata y el sur del Espírito Santo, con hasta 50 mm por día, vientos de 40 a 60 km/h y granizo; un frente frío llega a São Paulo y Minas entre el 2 y el 4-dic.",
       "Climatempo (27-nov): la primera ZCAS de la temporada dejaría de 200 a 300 mm en el Sul de Minas y la Zona da Mata y de 150 a 200 mm en el Triângulo entre el 29-nov y el 5-dic; el norte de Minas sigue más caliente y con menos lluvia.",
-      "INMET, pronóstico de diciembre (27-nov): lluvia sobre el promedio en gran parte de Minas y São Paulo; déficit de lluvia y más de +2 °C en el oeste y centro-sur de Bahia; menos lluvia de lo normal en el centro-norte de Rondônia."
+      "Climatempo e INMET, diciembre: lluvia sobre el promedio en el Sul de Minas, la Zona da Mata, el Triângulo y todo São Paulo; cerca o algo por debajo del promedio y más calor en el norte del Espírito Santo; poca lluvia y calor intenso en Bahia (déficit y más de +2 °C en el oeste y centro-sur); algo seco en el centro-norte de Rondônia, con más lluvia en el sur del estado."
     ],
     "links": [
       {
@@ -56,6 +56,10 @@
       {
         "t": "CoffeeTalk · Cooxupé y Cocatrel",
         "url": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111440/"
+      },
+      {
+        "t": "Climatempo · El Niño en diciembre",
+        "url": "https://www.climatempo.com.br/noticia/primavera/el-nino-influencia-o-clima-no-brasil-em-dezembro-de-2026"
       }
     ]
   },
