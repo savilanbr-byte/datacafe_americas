@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-02T19:47:29Z",
+  "updatedAt": "2026-12-03T11:48:42Z",
   "items": [
+    {
+      "id": "p57",
+      "scope": "pe",
+      "regiones": [
+        "amazonas",
+        "cajamarca",
+        "san-martin",
+        "junin",
+        "pasco",
+        "huanuco",
+        "cusco",
+        "puno"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-02",
+      "source": "Exitosa · SENAMHI",
+      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-advierte-lluvias-intensas-selva-5-diciembre-que-regiones-seran-afectadas-n189456",
+      "title": "SENAMHI alerta lluvias de hasta 70 mm al día en la selva del 3 al 5 de diciembre",
+      "summary": "El aviso N.° 497 prevé lluvias de moderada a fuerte intensidad con 35–65 mm/día en la selva norte y 45–70 mm/día en la selva central y sur, en zonas cafetaleras de Amazonas, Cajamarca, San Martín, Junín, Pasco, Huánuco, Cusco y Puno. Las lluvias alivian el déficit hídrico de noviembre en floración, pero pueden cortar vías y elevar la humedad en bodegas."
+    },
+    {
+      "id": "p58",
+      "scope": "pe",
+      "regiones": [
+        "san-martin"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-02",
+      "source": "Diario Voces · SENAMHI",
+      "url": "https://diariovoces.com.pe/cambio-climatico-afecta-al-cafe-en-san-martin-el-clima-ha-quebrado-el-calendario-agricola/",
+      "title": "SENAMHI proyecta menos rendimiento de café en las zonas bajas de San Martín por el cambio climático",
+      "summary": "El estudio del proyecto ENANDES estima para 2065 unos 50 kg/ha menos en las zonas bajas, tierras no aptas que pasan de 61,4 % a 63,2 % y ganancias de 100–150 kg/ha en la parte alta del Alto Mayo; el 89 % de los productores reporta olas de calor en floración. Una cooperativa de San Juan del Mayo tiene 40.000 kg de café por procesar y unas 25 parcelas inundadas."
+    },
+    {
+      "id": "n32",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "title": "El arábica rebota 1,2 % el 2 de diciembre, pero los inventarios certificados suben a máximos de 4 meses",
+      "summary": "El contrato de marzo subió 3,15 centavos (+1,2 %) y la robusta de enero 25 dólares (+0,85 %); los inventarios de arábica en ICE subieron a 309.573 sacos, desde el mínimo de 27 años de 186.414 del 16 de noviembre. Brasil exportó 287.000 t en octubre (+23 %) y se espera que su arábica 2026 crezca 34,8 %, señales de oferta holgada que presionan los precios fijados en Perú."
+    },
     {
       "id": "n31",
       "scope": "mundo",
@@ -36,16 +79,6 @@
       "summary": "El pronóstico estacional de diciembre 2026 a febrero 2027 da 48 % de probabilidad de lluvias normales en Tingo María y Aucayacu y 40 % en la selva central (Puerto Inca), con máximas normales a superiores (49 % de superiores en la selva central); en la sierra oriental la lluvia quedaría entre normal e inferior. Para la campaña 2027 de Leoncio Prado, más calor en pleno cuajado obliga a seguir de cerca la carga de los cafetales."
     },
     {
-      "id": "n30",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-01",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
-      "title": "La robusta se aleja de su mínimo de tres años mientras el arábica vuelve a caer",
-      "summary": "El lunes 30 de noviembre la robusta subía 0,1 % a US$ 2.925/t, con agricultores vietnamitas reacios a vender, y el arábica perdía 1,4 % a US$ 2,714/lb: la recuperación del real no compensa la gran cosecha esperada en Brasil y el alza de inventarios. El marzo de NY liquidó en 268,20 ¢/lb (−7,35), base más baja para fijar café peruano."
-    },
-    {
       "id": "p51",
       "scope": "pe",
       "regiones": [
@@ -75,16 +108,6 @@
       "summary": "En la ciudad de Huánuco llovió menos del 70 % de lo habitual en noviembre; el aviso N.° 491 prevé 50–60 mm en la selva alta y 50–90 mm en la selva baja (naranja en Puerto Inca), con lluvias más intensas desde el 5 de diciembre. La lluvia llega tarde para la floración de la campaña 2027 en la zona de Tingo María y Puerto Inca."
     },
     {
-      "id": "n29",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-30",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-as-real-strengthens-mexican-growers-protest-against-nestle-with-president-sheinbaums-backing/",
-      "title": "El arábica rebota en la semana a 275,55 ¢/lb por un real más fuerte y lluvias en Minas Gerais",
-      "summary": "El marzo de NY subió de 262,60 a 275,55 ¢/lb entre el 24 y el 27 de noviembre y la robusta de enero cerró la semana en US$ 2.946/t (+5,3 % en dos sesiones), con el real en máximos de dos años y medio. Los inventarios certificados subieron a 285.269 sacos y hay 253.241 sacos de Brasil esperando certificación, lo que limita el rebote."
-    },
-    {
       "id": "p48",
       "scope": "pe",
       "regiones": [
@@ -100,17 +123,6 @@
       "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
       "title": "Exportación de café verde suma US$ 969 millones y 138.224 t de enero a septiembre, ambos a la baja",
       "summary": "Según SUNAT, entre enero y septiembre de 2026 el valor cayó 2,9 % y el volumen 2 %; Cajamarca exportó US$ 481 M (−5,7 %), Junín US$ 121 M, Amazonas US$ 83 M (−11,9 %) y San Martín US$ 19 M (−28,4 %), mientras Cusco creció 223 %. El precio medio implícito ronda US$ 7,01/kg (US$ 322 por quintal de 46 kg); ComexPerú advierte que las lluvias de El Niño costero pueden afectar el transporte y la sanidad de los cafetales."
-    },
-    {
-      "id": "p50",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Industria",
-      "date": "2026-11-27",
-      "source": "Agraria · JNC",
-      "url": "https://www.agraria.pe/noticias/jnc-consumo-per-capita-de-cafe-en-peru-crece-y-alcanza-los-2-43550",
-      "title": "JNC: el consumo de café en Perú sube a 2,2 kilos por persona al año",
-      "summary": "Lorenzo Castillo, gerente de la Junta Nacional del Café, dijo al abrir Expocafé Perú 2026 (26–29 de noviembre) que el consumo per cápita llegó a 2,2 kg anuales, con 60 % de café nacional y 40 % importado. Un mercado interno que crece compite por los lotes de calidad media, lo que ayuda a sostener los precios en origen."
     },
     {
       "id": "p56",
