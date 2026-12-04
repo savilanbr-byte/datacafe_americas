@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T19:47:10Z",
+  "updatedAt": "2026-12-04T11:47:25Z",
   "items": [
+    {
+      "id": "n71",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-03",
+      "source": "The Tico Times",
+      "url": "https://ticotimes.net/2026/12/03/costa-rica-dollar-record-low-442-88-colones-central-bank",
+      "title": "El dólar marca otro mínimo histórico en Monex (₡442,88) pese a una compra de US$89 millones del BCCR",
+      "summary": "El 2 de diciembre el Banco Central hizo su segunda mayor compra diaria de la historia (US$89,2 millones), tras un récord de US$405,9 millones en noviembre; el dólar acumula una caída de 10,9 % en 2026. Cada dólar de diferencial rinde menos colones al productor, lo que sigue presionando la liquidación 2026-27 y las negociaciones en dólares."
+    },
+    {
+      "id": "n72",
+      "scope": "cr",
+      "regiones": [
+        "los-santos"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-03",
+      "source": "Delfino",
+      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota",
+      "title": "Los Santos abre oficialmente su cosecha 2026-27 del 4 al 6 de diciembre en Santa María de Dota",
+      "summary": "CoopeDota, que agrupa a más de 1.200 familias, organiza la apertura con catas de microlotes de exportación y recorridos por cafetales en la zona de la Denominación de Origen Café Tarrazú (Tarrazú, Dota y León Cortés). Marca el inicio de la recolección en la principal región de SHB; el grueso de la oferta de Los Santos llegará en enero."
+    },
     {
       "id": "n67",
       "scope": "mundo",
@@ -60,17 +84,6 @@
       "url": "https://www.monumental.co.cr/2026/12/01/imn-no-descarta-mas-lluvias-y-tormentas-electricas-para-el-resto-de-la-semana/",
       "title": "IMN: vuelven las lluvias y tormentas al Caribe y la Zona Norte desde el jueves, con lloviznas en el Valle Central",
       "summary": "El IMN prevé que el refuerzo de los alisios traiga lluvias más intensas desde el miércoles-jueves hasta el fin de semana, con ráfagas de 70 a 90 km/h en las cordilleras. Interrumpe el secado al sol en Turrialba y la Zona Norte y puede adelantar la caída de fruta madura en el Valle Central."
-    },
-    {
-      "id": "n63",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-30",
-      "source": "El Observador",
-      "url": "https://observador.cr/dolar-marco-siete-minimos-historicos-en-monex-durante-noviembre-y-cerro-en-44334/",
-      "title": "El dólar cierra noviembre en ₡443,34 en Monex, nuevo mínimo histórico, tras compras récord del BCCR",
-      "summary": "El tipo de cambio bajó ₡8,74 (1,9 %) en noviembre y acumula una caída de 10,8 % en 2026; el Banco Central compró un récord de US$405,9 millones para estabilizar en el mes. Cada dólar de diferencial rinde menos colones al productor, lo que presiona la liquidación 2026-27 y endurece las negociaciones de precio en dólares."
     },
     {
       "id": "n64",
@@ -154,16 +167,6 @@
       "url": "https://www.infobae.com/costa-rica/2026/11/20/dolar-por-debajo-de-450-y-tasas-de-interes-estables-uned-anticipa-como-cerrara-la-economia-de-costa-rica-en-2026/",
       "title": "La UNED prevé que el dólar cierre 2026 por debajo de ₡450 por la oferta estacional de divisas",
       "summary": "Con la referencia del BCCR en ₡442,56 (compra) y ₡448,34 (venta), la UNED anticipa un colón fuerte a fin de año, lo que reduce los colones que recibe el productor y presiona la liquidación de la cosecha 2026-27."
-    },
-    {
-      "id": "n47",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-19",
-      "source": "Daily Coffee News · USDA",
-      "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
-      "title": "El USDA eleva la cosecha 2026-27 de Brasil a un récord de 72,5 millones de sacos, pero con arábica de menor calidad",
-      "summary": "El arábica sube 29,5 % a 49,2 millones de sacos y el robusta cae 6,8 % a 23,3 millones; las exportaciones llegarían a un récord de 49,1 millones, aunque las lluvias tardías bajaron la calidad en Minas Gerais y los inventarios finales caen a 3,4 millones. Más arábica brasileño presiona el diferencial de los lavados centroamericanos, pero la escasez de calidades altas sostiene las primas de Costa Rica."
     }
   ]
 }

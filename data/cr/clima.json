@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:47:10Z",
+  "updatedAt": "2026-12-04T11:47:25Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,24 +22,24 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en su pico de recolección, reciben lloviznas desde el jueves tras semanas secas: ojo con fruta caída por viento y lluvia, y con el secado al sol en patios hasta el fin de semana.",
-    "Turrialba y la Zona Norte vuelven a lluvias más intensas desde el jueves con ráfagas fuertes en las cordilleras: secado más lento y más riesgo de lotes húmedos; pide humedad y actividad de agua antes de cerrar.",
-    "Pérez Zeledón y Coto Brus, en plena recolección, tendrán aguaceros con tormenta por la tarde cerca de las montañas: las mañanas secas permiten recolectar, pero conviene vigilar el secado de los lotes de la zona sur.",
-    "Los Santos arranca formalmente su cosecha del 4 al 6 de diciembre con lluvias solo dispersas en las montañas del Pacífico: buen escenario para lotes SHB de altura.",
-    "Con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura más rápido y sube el riesgo de broca y de estrés en las floraciones de 2027-28; considéralo al comprometer volúmenes de la próxima cosecha."
+    "Valle Central y Valle Occidental, en pico de recolección, tendrán mañanas secas útiles para patios, pero tormentas ocasionales por la tarde y ráfagas de 40–60 km/h: riesgo de fruta caída y de rehumedecer café en secado; pide humedad final antes de cerrar lotes.",
+    "Zona Norte y Turrialba entran a un fin de semana lluvioso, con aguaceros nocturnos intensos y ráfagas fuertes en la cordillera de Guanacaste: secado al sol más lento y más dependencia de secadoras mecánicas.",
+    "Pérez Zeledón y Coto Brus, en plena recolección, mantienen el patrón de mañanas despejadas y tormentas vespertinas: se puede recolectar, pero conviene vigilar el secado y la calidad de los lotes de la zona sur.",
+    "Los Santos abre oficialmente su cosecha este fin de semana con tiempo mayormente seco en las montañas del Pacífico: buen inicio para lotes SHB; el volumen fuerte llegará en enero.",
+    "Con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura más rápido y sube el riesgo de broca y de estrés en las floraciones de 2027-28; tenlo en cuenta al comprometer volúmenes de la próxima cosecha."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-01",
-    "headline": "IMN: semana del 30 nov al 6 dic con regreso de lluvias y tormentas al Caribe y la Zona Norte desde el jueves; lloviznas en el Valle Central y aguaceros vespertinos en el Pacífico Sur",
+    "asOf": "2026-12-03",
+    "headline": "IMN: del 3 al 7 de diciembre, lluvias en el Caribe y la Zona Norte el fin de semana por alisios acelerados; tormentas vespertinas ocasionales en el Pacífico y el Valle Central",
     "items": [
-      "Tendencia 30 nov–6 dic: Valle Central con máx. 30 °C y mín. 18 °C, lluvias dispersas en las montañas que desde el jueves alcanzan ocasionalmente el valle.",
-      "Zona Norte y Caribe: nublado con lluvias de lunes a miércoles que aumentan desde el jueves; ráfagas de 70 a 90 km/h cerca de las cordilleras central y norte (Monumental, 1 dic).",
-      "Pacífico Sur: poco nublado por la mañana, con aguaceros y tormenta eléctrica por la tarde cerca de las montañas desde el jueves (máx. 33 °C, mín. 7 °C). Diciembre y enero seguirían 2–4 °C más calientes de lo normal por El Niño."
+      "Valle Central: mañanas de poco a parcialmente nubladas, tormentas ocasionales por la tarde que llegan desde el Pacífico y lloviznas nocturnas en las montañas; máx. 31 °C, mín. 15 °C, con ráfagas de 40 a 60 km/h.",
+      "Zona Norte y Caribe: nubosidad variable con lluvias por la mañana y aguaceros nocturnos que pueden ser intensos, sobre todo el fin de semana; ráfagas de 60 a 80 km/h en la cordillera de Guanacaste.",
+      "Pacífico (incluida la zona sur): mañanas despejadas y aguaceros con tormenta por la tarde cerca de la costa y las montañas (máx. 34 °C, mín. 7 °C). Diciembre y enero seguirían 2–4 °C más calientes de lo normal por El Niño."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal (30 nov–6 dic)",
+        "t": "IMN · tendencia semanal (3–7 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
