@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:21Z",
+  "updatedAt": "2026-12-04T11:47:51Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,33 +27,33 @@
     "period": ""
   },
   "impactos": [
-    "Calor y lluvias puntuales por la tarde el 3 y 4 de diciembre (MARN) en Apaneca-Ilamatepec, El Bálsamo-Quezaltepec, Alotepec-Metapán y el oriente: cubre el café en patio a media tarde y pregunta por la humedad del pergamino de Tecapa-Chinameca, Chichontepec y El Bálsamo, que están en plena corta.",
-    "El MARN prevé que diciembre tenga lluvia arriba de lo normal en Usulután, Ahuachapán y Chalatenango: algún chubasco puede interrumpir el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán; pregunta por la humedad del pergamino antes de cerrar lotes.",
+    "Lluvias puntuales por la tarde el 4 y 5 de diciembre (MARN) en Apaneca-Ilamatepec y el norte de Santa Ana y Chalatenango: en plena corta, cubre el café en patio a media tarde y pregunta por la humedad del pergamino antes de cerrar lotes de Apaneca-Ilamatepec y Alotepec-Metapán.",
+    "Calor récord en Chalatenango (38,2 °C el 2 de diciembre) y máximas de 37 °C en San Miguel: el secado en patio avanza rápido en Tecapa-Chinameca, Chichontepec y El Bálsamo, pero conviene vigilar que no se sobreseque ni se agriete el pergamino.",
     "Se esperan 1 o 2 nortes en diciembre (4 a 10 hasta abril): pide información de fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
     "Los beneficios recibieron 13 % menos café al 15 de noviembre (ABECAFE) y el MARN prevé que 2026 cierre como el año más seco en 56 años: respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera), así que conviene asegurar volumen con tiempo.",
     "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 y temperaturas 1–1,5 °C sobre lo normal, la maduración puede adelantarse y dar grano más pequeño y menos denso; pide análisis de criba y densidad en las primeras muestras."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-03",
-    "headline": "MARN: calor y lluvias puntuales el 3 y 4 de diciembre en Apaneca-Ilamatepec, El Bálsamo, el norte (Santa Ana y Chalatenango) y el oriente; diciembre tendría lluvia arriba de lo normal y 1 o 2 nortes",
+    "asOf": "2026-12-04",
+    "headline": "MARN: lluvias puntuales por la tarde el 4 y 5 de diciembre en Apaneca-Ilamatepec y el norte (Santa Ana, Chalatenango, Morazán); Chalatenango marcó récord de 38,2 °C y diciembre tendría lluvia arriba de lo normal",
     "items": [
-      "3–4 dic: lluvias puntuales por la tarde en la cordillera Apaneca-Ilamatepec, El Bálsamo, el norte de Santa Ana, Chalatenango y la zona oriental (Morazán, San Miguel, Usulután); viento de 10 a 20 km/h con ráfagas de hasta 30 km/h en zonas altas; máximas de 32 °C en Santa Ana y 37 °C en San Miguel.",
-      "Perspectiva dic-2026 a abr-2027: diciembre con lluvia arriba de lo normal (11,7 mm frente a 8,8 mm), sobre todo en Usulután, Ahuachapán y Chalatenango; enero y febrero casi secos (0,9 y 0,8 mm).",
-      "Entre 1 y 2 eventos de vientos nortes en diciembre y de 4 a 10 en toda la época seca; temperaturas medias 1–1,5 °C sobre lo normal (2–3 °C en el oriente) y madrugadas frescas."
+      "4–5 dic: mañanas sin lluvia; por la tarde lluvias puntuales en la cordillera Apaneca-Ilamatepec y el norte de Santa Ana, Chalatenango, Cabañas y Morazán (el 5, solo Apaneca-Ilamatepec y norte de Chalatenango); viento de 6 a 17 km/h; máximas de 33 °C en Santa Ana y San Salvador y 37 °C en San Miguel.",
+      "Nueva Concepción (Chalatenango) registró 38,2 °C el 2 de diciembre, récord para el mes desde 1987 (Observatorio de Amenazas).",
+      "Perspectiva de diciembre: lluvia arriba de lo normal (11,7 mm frente a 8,8 mm), sobre todo en Usulután, Ahuachapán y Chalatenango; 1 o 2 eventos de nortes; enero y febrero casi secos."
     ],
     "links": [
       {
+        "t": "MARN · pronóstico 48 h (4–5 dic)",
+        "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
+      },
+      {
+        "t": "El Diario de Hoy · Chalatenango rompe récord de temperatura de hace 39 años",
+        "url": "https://www.elsalvador.com/noticias/nacional/record-temperatura-maxima-diciembre/1307018/2026/"
+      },
+      {
         "t": "Diario El Mundo · diciembre con lluvias arriba del promedio y hasta dos nortes",
         "url": "https://diario.elmundo.sv/nacionales/diciembre-tendra-lluvias-arriba-del-promedio-hasta-dos-eventos-de-vientos-nortes-y-madrugadas-frescas"
-      },
-      {
-        "t": "El Diario de Hoy · diciembre comienza con calor de hasta 39 °C y vientos nortes",
-        "url": "https://www.elsalvador.com/noticias/nacional/temperaturas-viento-clima-diciembre/1306587/2026/"
-      },
-      {
-        "t": "MARN · pronóstico 48 h (3–4 dic)",
-        "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
         "t": "El Diario de Hoy · 2026, el año más seco en 56 años",

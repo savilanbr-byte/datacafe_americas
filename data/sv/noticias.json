@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-03T19:46:21Z",
+  "updatedAt": "2026-12-04T11:47:51Z",
   "items": [
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "El arábica rebota casi 2 % a 271,80 ¢/lb mientras la robusta cae con exportaciones récord de Vietnam",
+      "summary": "El jueves 3 de diciembre el contrato de marzo cerró en 271,80 ¢/lb y la robusta de enero cayó 1,1 % a US$2.920/t; los inventarios certificados de arábica subieron a 327.085 sacos, máximo de más de cuatro meses, y Vietnam exportó 1,67 millones de toneladas de enero a noviembre (+18,3 %). Con más café certificado en Nueva York, el comprador mantiene margen para negociar diferenciales en El Salvador."
+    },
+    {
+      "id": "s34",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-03",
+      "source": "Diario El Salvador (BCR)",
+      "url": "https://diarioelsalvador.com/dedinero/el-salvador-reporta-la-mayor-exportacion-de-cafe-en-13-anos/883492",
+      "title": "BCR: el café exportado de enero a octubre suma US$185,6 millones (+15,4 %), el mayor desde 2014",
+      "summary": "Se vendieron más de 560.100 quintales a un promedio de US$328,3; Estados Unidos compró US$108,1 millones, seguido de Bélgica (US$13,1 M), Reino Unido (US$8,1 M) y Arabia Saudita (US$7,6 M). Son cifras de año calendario del BCR: confirman que el café salvadoreño sostiene precios altos aun con la bolsa a la baja."
+    },
+    {
+      "id": "s35",
+      "scope": "sv",
+      "regiones": [
+        "alotepec-metapan",
+        "apaneca-ilamatepec"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-03",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/record-temperatura-maxima-diciembre/1307018/2026/",
+      "title": "Chalatenango rompe un récord de calor de 1987 con 38,2 °C en diciembre",
+      "summary": "Nueva Concepción marcó 38,2 °C el 2 de diciembre (el récord anterior era 38,0 °C de 1987); el MARN prevé para diciembre máximas promedio de 30,4 °C, 11,7 mm de lluvia (normal: 8,8 mm) y 1 o 2 nortes. El calor acelera el secado en patio, pero hay que vigilar el sobresecado y las lluvias puntuales de la tarde en Alotepec-Metapán y Apaneca-Ilamatepec."
+    },
     {
       "id": "n37",
       "scope": "mundo",
@@ -25,17 +60,6 @@
       "url": "https://diario.elmundo.sv/nacionales/diciembre-tendra-lluvias-arriba-del-promedio-hasta-dos-eventos-de-vientos-nortes-y-madrugadas-frescas",
       "title": "MARN: diciembre tendría lluvia arriba de lo normal, con 1 o 2 nortes y temperaturas sobre el promedio",
       "summary": "La perspectiva climática de diciembre a abril prevé 11,7 mm de lluvia nacional en diciembre (normal: 8,8 mm), más en Usulután, Ahuachapán y Chalatenango, enero y febrero casi secos y de 4 a 10 nortes en la época seca, con El Niño muy fuerte. Algún chubasco en plena corta puede retrasar el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán."
-    },
-    {
-      "id": "s31",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-27",
-      "source": "PDCC (BCR · La Prensa Gráfica)",
-      "url": "https://newsinamerica.com/pdcc/boletin/2026/el-salvador-exporto-un-15-mas-de-cafe-en-octubre/",
-      "title": "BCR: el café exportado de enero a octubre suma US$183,9 millones (+15 %) a un promedio de US$328,3 por quintal",
-      "summary": "El volumen llegó a 560 mil quintales (+4,1 %) y el precio promedio subió cerca de 10 % frente a 2025 (US$296,3); octubre se vendió a US$373,1 por quintal, el segundo más alto del año, y sus ventas en dólares crecieron 26,6 %. Son cifras de año calendario del BCR: muestran que el café salvadoreño mantiene precios altos aun con la bolsa a la baja."
     },
     {
       "id": "n34",
@@ -133,16 +157,6 @@
       "url": "https://perfectdailygrind.com/es/2026/11/27/noticias-de-cafe-global-coffee-awards-mejores-tostadores-europa-2026/",
       "title": "ABECAFE: los beneficios reciben 13 % menos café al inicio de la cosecha 2026-27",
       "summary": "Al 15 de noviembre los beneficios habían recibido 62.988,25 quintales, frente a 72.402,02 a la misma fecha de 2025 (9.413,77 menos); la asociación dice que aún no se puede definir la tendencia de la cosecha. Es una primera señal de menor oferta, en línea con la estimación de 750–800 mil quintales: conviene asegurar volumen con tiempo."
-    },
-    {
-      "id": "n36",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-19",
-      "source": "Daily Coffee News (USDA FAS)",
-      "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
-      "title": "USDA eleva la cosecha de Brasil 2026-27 a un récord de 72,5 millones de sacos, con dudas de calidad",
-      "summary": "El arábica sube a 49,2 millones de sacos (+29,5 %) y la robusta baja a 23,3 millones; las exportaciones llegarían a un récord de 49,07 millones, aunque las lluvias tardías dañaron la calidad del arábica en Minas Gerais y los inventarios finales caen a 3,42 millones. Mucho arábica brasileño presiona la bolsa, pero la menor calidad puede sostener la demanda de lavados centroamericanos de altura."
     }
   ]
 }
