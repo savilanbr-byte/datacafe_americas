@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-03T19:46:25Z",
+  "updatedAt": "2026-12-04T11:55:00Z",
   "items": [
+    {
+      "id": "n52",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "Vietnam exporta 18 % más café en 2026 y el robusta cae 1,1 % en Londres",
+      "summary": "Vietnam embarcó 1,67 M de toneladas (27,8 M de sacas) entre enero y noviembre, +18,3 % interanual, con 102.000 t en noviembre (+15 %), aunque sus ingresos bajaron 5,3 % a US$7.550 M; el robusta de enero cerró el 3-dic en US$2.920/t (−1,1 %). Más robusta vietnamita compite con el conilon brasileño y mantiene la presión sobre sus precios."
+    },
+    {
+      "id": "b95",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-03",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "title": "El dólar salta 1,6 % a R$5,68 por dudas sobre el control del gasto público",
+      "summary": "El dólar comercial cerró el 3-dic en R$5,6790 (+1,64 %) tras reportes de que Lula habría retrocedido en frenar el gasto en salud y educación, mientras el mercado espera medidas fiscales y la nueva conducción económica. Un real más débil sostiene los precios en reales y abarata el café brasileño en dólares, lo que puede animar algo las ventas del productor."
+    },
+    {
+      "id": "b96",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "CEPEA · Cotação do Café",
+      "url": "https://cotacaodocafe.com/historico/",
+      "title": "CEPEA: el arábica se estabiliza en R$1.625 la saca y el conilon sube a R$875",
+      "summary": "El indicador del arábica tipo 6 (bica corrida) quedó el 3-dic en R$1.625,26 (−0,06 %), tras cuatro caídas seguidas, y el conilon tipo 6 subió 0,31 % a R$874,66. Con el dólar a R$5,68 equivalen a unos US$286 y US$154 por saca, los niveles más bajos en dólares de las últimas semanas."
+    },
+    {
+      "id": "n51",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-03",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
+      "title": "El arábica sube 2 % a 271,8 ¢/lb, pero el café brasileño certificado en ICE llega a su máximo en 16 meses",
+      "summary": "Marzo cerró el 3-dic en 271,80 ¢/lb (+1,95 %) por cobertura de cortos y un recorte del agregado del USDA a la exportación de Colombia (de 12,2 a 11,5 M de sacas). Los inventarios certificados subieron a 309.573 sacas (+66 % desde el mínimo del 16-nov), con 207.535 de origen Brasil, y el dólar más fuerte frente al real limitó la subida."
+    },
     {
       "id": "b94",
       "scope": "br",
@@ -18,17 +60,6 @@
       "summary": "El indicador del arábica cerró noviembre en R$1.655 la saca (+3,57 % frente al 30-oct) y el del conilon en R$876 (−9,92 %), con un costo de producción cercano a R$700 que estrecha el margen del productor de robusta. El CEPEA advierte por el calor en São Paulo y Minas durante el cuajado (pegamento) de la safra 2027-28, año de baja del arábica; el dólar más alto podría animar las ventas del productor."
     },
     {
-      "id": "b92",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-02",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
-      "title": "El dólar cierra estable en R$5,59 tras un PIB del tercer trimestre peor de lo esperado",
-      "summary": "El dólar comercial terminó el 2-dic en R$5,5872 (+0,01 %): el PIB cayó 0,4 % en el tercer trimestre frente a una previsión de −0,3 %, y el Banco Central colocó US$2.000 M en subastas de línea. Un real estable mantiene el precio en dólares del café brasileño en torno a los niveles de la semana."
-    },
-    {
       "id": "b93",
       "scope": "br",
       "regiones": [],
@@ -38,16 +69,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
       "title": "Subasta de robusta especial brasileño: el mejor lote se paga a unos US$700 por kilo",
       "summary": "En la subasta del 29-nov, diez lotes (300 kg) de robusta especial recaudaron US$68.595, con un promedio de US$228,65/kg; el lote ganador (90,28 puntos, de Magaiver Pezzin) se vendió a unos US$700/kg. Muestra la prima que ya consigue el conilon de calidad frente a un robusta de bolsa en mínimos."
-    },
-    {
-      "id": "n50",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-reage-em-ny-com-cobertura-de-posicoes-vendidas-apos-dois-dias-de-queda",
-      "title": "El arábica rebota 1,2 % a 266,6 ¢/lb, pero los inventarios certificados suben 60 % desde su mínimo",
-      "summary": "Marzo cerró el 2-dic en 266,60 ¢/lb por cobertura de cortos. Los inventarios certificados en ICE llegaron a 298.370 sacas (+60,1 % desde el mínimo de 27 años del 16-nov), con 193.269 de origen Brasil y 269.464 sacas esperando certificación, el mayor nivel en casi cuatro años: más café brasileño disponible en bolsa limita los rebotes."
     },
     {
       "id": "b89",
@@ -61,17 +82,6 @@
       "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
       "title": "El conilon capixaba cae a R$835 la saca, de los precios más bajos desde 2024",
       "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
-    },
-    {
-      "id": "b88",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "CEPEA · Cotação do Café",
-      "url": "https://cotacaodocafe.com/historico/",
-      "title": "CEPEA: el arábica baja 0,62 % a R$1.626 la saca y el conilon cede a R$872",
-      "summary": "El indicador del arábica tipo 6 (bica corrida) cayó el 2-dic a R$1.626,26 y acumula −3,1 % en la semana; el conilon tipo 6 bajó 0,26 % a R$871,97. Con el dólar a R$5,59 equivalen a unos US$291 y US$156 por saca: el físico sigue cediendo pese al rebote de Nueva York."
     },
     {
       "id": "n47",
@@ -188,16 +198,6 @@
       "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
       "title": "Vietnam: la cosecha de robusta avanza al 15–16 % y el precio al productor cae al menor nivel desde enero de 2024",
       "summary": "En el Altiplano Central pagaban 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; Simexco espera una oferta más pareja y que los productores retengan por debajo de 70.000–72.000 dong. Más presión sobre el robusta y el conilon brasileño hasta fin de año."
-    },
-    {
-      "id": "n43",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "CNN Brasil (Barchart)",
-      "url": "https://www.cnnbrasil.com.br/agro/cafe-arabica-sobe-282-em-nova-york-e-fecha-a-us-270-por-libra-peso/",
-      "title": "El arábica rebota 2,8 % a 270 ¢/lb por lluvias intensas en Minas; el robusta toca un mínimo de tres años",
-      "summary": "El marzo-27 subió 2,82 % el 25-nov tras su mínimo de cinco meses y medio, por el pronóstico de lluvias fuertes en Minas Gerais los próximos 10 días; los inventarios certificados de arábica llegaron a 283.036 sacas, máximo en casi cuatro meses. En Londres el robusta siguió bajando a su menor nivel en tres años, con stocks de 5.771 lotes."
     },
     {
       "id": "b85",
