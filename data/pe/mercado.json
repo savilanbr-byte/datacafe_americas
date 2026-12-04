@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:50:00Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
@@ -13,7 +13,7 @@
       "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-jueves-3-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El jueves 3 de diciembre cerró en S/3,471 según Gestión, sin cambio frente al 2-dic (dato del BCRP); en diciembre va de S/3,471 a S/3,475, tras un noviembre entre S/3,401 y S/3,492. La página de la serie PD04638PD del BCRP no abrió en esta corrida (HTTP 403)."
+      "note": "El jueves 3 de diciembre cerró en S/3,471 según Gestión, sin cambio frente al 2-dic (dato del BCRP); en diciembre va de S/3,471 a S/3,475, tras un noviembre entre S/3,401 y S/3,492. El 4-dic el dólar abrió en S/3,4703 (Bloomberg vía La República). La página de la serie PD04638PD del BCRP no abrió en esta corrida (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–oct 2026",

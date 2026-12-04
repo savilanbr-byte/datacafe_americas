@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:50:00Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -23,22 +23,26 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "La sierra sigue con lluvias de moderadas a extremas hasta el 2 de diciembre (hasta 55 mm/día en la sierra norte) y Cajamarca figura entre las zonas de riesgo muy alto de huaicos: en Cajamarca, Piura y Amazonas la humedad eleva el riesgo de roya y de cortes de vías desde Jaén, San Ignacio y Huancabamba hacia Paita.",
-    "En la selva las lluvias se generalizan: tras un noviembre seco en Huánuco (menos del 70 % de lo normal), el aviso N.° 497 del SENAMHI prevé de 45 a 70 mm/día en la selva central y sur del 3 al 5 de diciembre, lo que alivia el déficit hídrico en plena floración y cuajado en Junín, Pasco, Huánuco, Cusco y Puno; el ENFEN aún espera lluvias normales o menores en la Amazonía hasta enero, así que conviene seguir de cerca el llenado de la cosecha 2027.",
+    "La sierra tuvo lluvias de moderadas a extremas hasta el 2 de diciembre (hasta 55 mm/día en la sierra norte) y Cajamarca figura entre las zonas de riesgo muy alto de huaicos: en Cajamarca, Piura y Amazonas la humedad eleva el riesgo de roya y de cortes de vías desde Jaén, San Ignacio y Huancabamba hacia Paita.",
+    "En la selva las lluvias se generalizan: tras un noviembre seco en Huánuco (menos del 70 % de lo normal), el aviso N.° 497 del SENAMHI prevé de 45 a 70 mm/día en la selva central y sur hasta el 5 de diciembre, y desde el 4 entra un friaje con lluvias severas en Puno, Cusco y Junín. El agua alivia el déficit hídrico en plena floración y cuajado en Junín, Pasco, Huánuco, Cusco y Puno, aunque las tormentas pueden tumbar flor; el ENFEN aún espera lluvias normales o menores en la Amazonía hasta enero, así que conviene seguir de cerca el cuajado de la cosecha 2027.",
     "Un estudio del SENAMHI presentado en San Martín (Diario Voces, 2-dic) proyecta para 2065 menos rendimiento en las zonas bajas (unos 50 kg/ha menos) y más tierras no aptas (63,2 %), y el 89 % de los productores dice haber sufrido olas de calor en floración: para contratos de largo plazo, el café de altura del Alto Mayo y de Jaén y San Ignacio gana peso frente a las zonas bajas.",
     "Con exportaciones de enero a octubre a la baja (166.472 t, −10,4 %, y US$ 1.141 M, −16,4 %, según la JNC), una campaña 2026 corta y riesgos climáticos para 2027, los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-02",
-    "headline": "SENAMHI: aviso N.° 497 de lluvias de moderada a fuerte intensidad en la selva del jueves 3 al sábado 5 de diciembre (hasta 70 mm/día en la selva central y sur), en Amazonas, Cajamarca, San Martín, Junín, Pasco, Huánuco, Cusco y Puno; ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
+    "asOf": "2026-12-03",
+    "headline": "SENAMHI: friaje (aviso N.° 499) desde el viernes 4 de diciembre en la selva sur y central (Puno, Cusco, Junín), con lluvias severas, sobre el aviso N.° 497 de lluvias de moderada a fuerte intensidad en la selva hasta el sábado 5 (hasta 70 mm/día); ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
     "items": [
+      "SENAMHI (aviso N.° 499, vía El Popular, 3-dic): el decimosexto friaje entra el viernes 4 de diciembre por la selva sur y avanza hacia la Amazonía central y norte, con mínimas cerca de 21 °C en la selva sur y 22–23 °C en la central, máximas de 26–28 °C, lluvias severas y más viento en Puno, Cusco, Junín, Madre de Dios y Ucayali.",
       "SENAMHI (aviso N.° 497, vía Exitosa y El Popular, 2-dic): lluvias con descargas eléctricas y ráfagas de viento en la selva del 3 al 5 de diciembre: 35–65 mm/día en la selva norte, 45–70 mm/día en la selva centro y 40–70 mm/día en la selva sur; abarca Amazonas, Cajamarca, Cusco, Huánuco, Junín, Pasco, Puno, San Martín, Loreto, Madre de Dios y Ucayali.",
       "SENAMHI (Andina, 30-nov): lluvias de moderada a extrema intensidad en la sierra hasta el miércoles 2 de diciembre: 5–55 mm/día en la sierra norte, 5–25 mm en la sierra centro y unos 20 mm en la sierra sur, con granizo sobre 2.800 m; Amazonas y San Martín también podrían verse afectados. Indeci cuenta 686 distritos en riesgo de huaicos y deslizamientos, con Cajamarca entre los de riesgo muy alto.",
-      "SENAMHI (Inforegión y Tu Diario Huánuco, 30-nov y 1-dic): Huánuco cerró noviembre con menos del 70 % de la lluvia habitual; el pronóstico estacional de diciembre a febrero da como más probables lluvias normales en Tingo María y Aucayacu (48 %) y en la selva central (40 %), con máximas normales a superiores, y una sierra oriental entre normal y seca.",
       "ENFEN (comunicado N.° 20-2026, 13-nov): El Niño costero extraordinario hasta febrero de 2027 y debilitamiento gradual hasta julio; de noviembre a enero, lluvias sobre lo normal en la costa norte y la sierra norte y central occidental, y normales o inferiores en la sierra centro y suroriental y la Amazonía."
     ],
     "links": [
+      {
+        "t": "SENAMHI · El Popular (3-dic)",
+        "url": "https://elpopular.pe/actualidad/2026/12/03/senamhi-advierte-llegada-del-decimosexto-friaje-desde-el-4-de-diciembre-evento-afectara-el-clima-en-diversas-regiones-del-peru-115749"
+      },
       {
         "t": "SENAMHI · Exitosa (2-dic)",
         "url": "https://www.exitosanoticias.pe/actualidad/senamhi-advierte-lluvias-intensas-selva-5-diciembre-que-regiones-seran-afectadas-n189456"

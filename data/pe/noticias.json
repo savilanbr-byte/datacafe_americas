@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-03T19:50:00Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "items": [
+    {
+      "id": "n34",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "El arábica sube casi 2 % a 271,80 ¢/lb el 3 de diciembre; Vietnam exporta 18,3 % más café en 2026",
+      "summary": "El marzo de NY cerró en 271,80 ¢/lb y la robusta de enero cayó 1,1 % a US$ 2.920/t, mientras los inventarios certificados de arábica subieron a 327.085 sacos, máximo en más de cuatro meses. Vietnam exportó 1,67 millones de t de enero a noviembre (+18,3 %) por US$ 7.550 M (−5,3 %): más oferta de robusta y existencias al alza siguen presionando la bolsa sobre la que se fija el café peruano."
+    },
+    {
+      "id": "p60",
+      "scope": "pe",
+      "regiones": [
+        "puno",
+        "cusco",
+        "junin"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-03",
+      "source": "El Popular · SENAMHI",
+      "url": "https://elpopular.pe/actualidad/2026/12/03/senamhi-advierte-llegada-del-decimosexto-friaje-desde-el-4-de-diciembre-evento-afectara-el-clima-en-diversas-regiones-del-peru-115749",
+      "title": "SENAMHI anuncia friaje desde el 4 de diciembre en la selva sur y central",
+      "summary": "El aviso N.° 499 prevé que el decimosexto friaje entre el 4 de diciembre por la selva sur y avance a la central, con mínimas de 21–23 °C, lluvias severas y más viento en Puno, Cusco, Junín, Madre de Dios y Ucayali, sumado al aviso N.° 497 de lluvias en 11 departamentos hasta el 5. Para la campaña 2027, las tormentas en plena floración de Sandia, La Convención y la selva central pueden afectar el cuajado."
+    },
     {
       "id": "n33",
       "scope": "mundo",
@@ -53,16 +78,6 @@
       "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
       "title": "El arábica rebota 1,2 % el 2 de diciembre, pero los inventarios certificados suben a máximos de 4 meses",
       "summary": "El contrato de marzo subió 3,15 centavos (+1,2 %) y la robusta de enero 25 dólares (+0,85 %); los inventarios de arábica en ICE subieron a 309.573 sacos, desde el mínimo de 27 años de 186.414 del 16 de noviembre. Brasil exportó 287.000 t en octubre (+23 %) y se espera que su arábica 2026 crezca 34,8 %, señales de oferta holgada que presionan los precios fijados en Perú."
-    },
-    {
-      "id": "n31",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "El arábica cae 1,8 % a 263,45 ¢/lb en la primera sesión de diciembre; inventarios certificados en 298.370 sacos",
-      "summary": "El 1-dic el contrato marzo de NY cerró en 263,45 ¢/lb y la robusta de enero en unos US$ 2.927/t (ambos −1,8 %), con clima favorable en Brasil e inventarios certificados en ICE al alza (298.370 sacos). En Vietnam la cosecha 2026/27 iba 15–16 % avanzada al 22-nov y los precios internos bajaron casi 17 % en dos semanas."
     },
     {
       "id": "p54",
@@ -163,16 +178,6 @@
       "url": "https://dealroom.co/news/175151-amazonia-backs-117-indigenous-coffee-farmers-in-peru-with-third-impact-l/",
       "title": "Amazonia Impact Ventures da un tercer préstamo de impacto a la cooperativa Café Orígenes de Cusco",
       "summary": "La cooperativa de 117 caficultores quechuas de la cuenca del Mapacho, junto al Parque Nacional del Manu, recibió un tercer crédito (monto no revelado); vendió cuatro contenedores en 2025 y espera cinco en 2027, y el análisis satelital del fondo no halló pérdida de bosque, un punto a favor para la trazabilidad exigida por la EUDR."
-    },
-    {
-      "id": "n28",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-19",
-      "source": "Daily Coffee News · USDA",
-      "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
-      "title": "USDA eleva la cosecha 2026/27 de Brasil a un récord de 72,5 millones de sacos, con dudas de calidad",
-      "summary": "El informe de la oficina del USDA en Brasilia sube la cosecha a 72,5 millones de sacos de 60 kg (+15,1 %), con 49,2 millones de arábica (+29,5 %), y prevé exportaciones récord de 49,07 millones; las lluvias tardías dañaron la calidad en Minas Gerais y los inventarios finales bajarían a 3,42 millones. Más arábica brasileño compite con el lavado peruano y presiona la bolsa."
     }
   ]
 }
