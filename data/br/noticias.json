@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-04T11:55:00Z",
+  "updatedAt": "2026-12-04T19:55:00Z",
   "items": [
+    {
+      "id": "b98",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "matas-de-minas"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-04",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/",
+      "title": "El exceso de lluvia tumba flores y compromete el arábica 2027 en el Sul de Minas y la Zona da Mata",
+      "summary": "Según RR Consultoria Rural, hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por la caída de flores, y productores hablan de rendimientos 30–40 % menores; la floración irregular anticipa una cosecha 2027 más difícil y de calidad más dispar, lo que sostiene las primas del arábica brasileño."
+    },
+    {
+      "id": "b97",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-04",
+      "source": "A Rede (StoneX)",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728",
+      "title": "StoneX estima la safra 2027-28 en 71,3 M de sacas: arábica −13,7 % y conilon récord",
+      "summary": "Primera estimación de StoneX: 71,3 M de sacas (−7,6 % frente a 77,2 M), con 44,7 M de arábica por la bienalidad negativa, podas y áreas improductivas, y 26,6 M de conilon (+4,7 %), que sería récord; El Niño y la maduración desigual son los riesgos y la revisión sale en marzo de 2027."
+    },
+    {
+      "id": "b99",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-04",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-arabica-reage-em-nova-york-mas-precos-recuam-no-mercado-brasileiro",
+      "title": "El arábica sube 1,3 % en NY en la semana, pero el físico brasileño cede y el conilon cae 3,3 % en Vitória",
+      "summary": "Hasta el 3-dic, marzo en NY pasó de 268,20 a 271,80 ¢/lb, mientras el arábica de buena bebida en el Sul de Minas bajó a R$1.710 la saca (−0,6 %) y el conilon tipo 7 en Vitória a R$870 (−3,3 %), con pocos negocios pese a un dólar 3 % más alto (R$5,68)."
+    },
     {
       "id": "n52",
       "scope": "mundo",
@@ -142,20 +181,6 @@
       "summary": "Al 24-nov los fondos (managed money) tenían un neto comprado de 9.023 contratos de arábica y un neto vendido de 21.164 en robusta; los inventarios certificados de arábica llegaron a 251.230 sacas el 20-nov, máximo en casi cuatro años, y 34 % del café brasileño presentado a clasificación en la ICE fue rechazado en noviembre. En Vietnam el robusta al productor rebotó a ~70.400 dong/kg el 28-nov tras su mínimo desde enero de 2024, con 15–16 % de la cosecha recogida."
     },
     {
-      "id": "b80",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "conilon-es"
-      ],
-      "tag": "Precios",
-      "date": "2026-11-27",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/",
-      "title": "Noviembre: las bolsas caen por la mayor oferta mundial, pero el dólar y la retención del productor sostienen el físico",
-      "summary": "En noviembre el arábica de marzo cayó 2,5 % en Nueva York (a 270 ¢/lb) y el robusta de enero 10,8 % en Londres (a US$2.857/t), mientras el dólar subió 5,4 %; el arábica buena bebida del Sul de Minas ganó 2,4 % (R$1.720 la saca) y el conilon tipo 7 en Vitória perdió 7,2 % (R$900). Los productores, sobre todo los de conilon del ES, venden sin prisa; Safras estima la safra 2026-27 en 73,85 M de sacas."
-    },
-    {
       "id": "b82",
       "scope": "br",
       "regiones": [
@@ -198,30 +223,6 @@
       "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
       "title": "Vietnam: la cosecha de robusta avanza al 15–16 % y el precio al productor cae al menor nivel desde enero de 2024",
       "summary": "En el Altiplano Central pagaban 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; Simexco espera una oferta más pareja y que los productores retengan por debajo de 70.000–72.000 dong. Más presión sobre el robusta y el conilon brasileño hasta fin de año."
-    },
-    {
-      "id": "b85",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Portal do Agronegócio (Rabobank)",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/estoques-de-cafe-sobem-25-5-entre-exportadores-e-rabobank-mantem-safra-em-73-3-milhoes-de-sacas",
-      "title": "Rabobank: los inventarios de los exportadores suben 25,5 % y mantiene la cosecha 2026-27 en 73,3 M de sacas",
-      "summary": "Una encuesta de Rabobank muestra que los exportadores tenían 1,97 M de sacas a fines de mayo (+25,5 %) y los productores encuestados +49 %; el banco mantiene la cosecha 2026-27 en 73,3 M de sacas. El 91 % de los productores ya tiene georreferenciación de sus fincas, clave para cumplir la norma europea contra la deforestación (EUDR)."
-    },
-    {
-      "id": "b68",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas"
-      ],
-      "tag": "Producción",
-      "date": "2026-11-24",
-      "source": "CoffeeTalk (Valor International)",
-      "url": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111440/",
-      "title": "Cooxupé y Cocatrel esperan menos café en 2027 y los costos aprietan al productor",
-      "summary": "Cooxupé prevé una caída de 10 % (unos 7 M de sacas) por el ciclo bienal y El Niño, y Cocatrel de 5–10 % (≈1,9 M frente a 2,2 M); según Campo Futuro, el arábica mecanizado cuesta R$1.237 la saca frente a un precio de R$1.594 y el conilon R$1.059 frente a R$932, es decir, hoy a pérdida. Menor oferta y márgenes estrechos sostienen los precios internos de la safra 2027."
     }
   ]
 }
