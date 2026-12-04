@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:55:00Z",
+  "updatedAt": "2026-12-04T19:47:45Z",
   "items": [
     {
       "id": "n04a",
@@ -32,6 +32,17 @@
       "title": "Cepea: el arábica cerró noviembre con alza de 3,6% y el robusta se hundió casi 10%",
       "summary": "El indicador Cepea/Esalq del arábica tipo 6 cerró el 30 de noviembre en R$1.655,43 por saca de 60 kg (+3,57% frente al 30 de octubre), mientras el robusta tipo 6 cayó 9,92% a R$875,94/saca, cerca del costo estimado de R$700/saca y con pocos negocios a fin de mes. Cepea advierte que el calor de fines de noviembre en São Paulo y Minas Gerais coincide con el cuajado de la cosecha 2027/28 (año de bienalidad negativa), un riesgo a vigilar para la oferta de arábica brasileño del próximo ciclo.",
       "id": "n03a"
+    },
+    {
+      "id": "n04c",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Producción",
+      "date": "2026-12-04",
+      "source": "Portafolio · FNC",
+      "url": "https://www.portafolio.co/economia/agro/produccion-de-cafe-en-colombia-bajo-un-13-en-noviembre-exportaciones-tambien-disminuyeron-507722",
+      "title": "Colombia produjo 1,09 millones de sacos en noviembre, 13 % menos que hace un año",
+      "summary": "Según la FNC, la cosecha de enero a noviembre suma 11,15 millones de sacos (−10 %) y las exportaciones de noviembre bajaron 12 %, a 1,07 millones; en 12 meses van 12,39 millones de sacos. Menos oferta del pico de cosecha principal sostiene diferenciales firmes para el colombiano."
     },
     {
       "id": "n02a",
@@ -259,17 +270,6 @@
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
       "title": "La sequía retrasa la maduración y el corte de la cosecha 2026-2027 en Nicaragua",
       "summary": "Productores de Matagalpa, Jinotega y Nueva Segovia reportan fincas con grano aún verde y esperan más maduración a inicios de diciembre; los compradores locales pagan 4.500–5.000 córdobas por quintal de pergamino y el gobierno mantiene su proyección de 66 millones de latas de café uva (unos 3 millones de quintales oro). El café nuevo nicaragüense llegará más tarde a embarque."
-    },
-    {
-      "scope": "am",
-      "pais": "Guatemala",
-      "tag": "Industria",
-      "date": "2026-11-24",
-      "source": "Anacafé",
-      "url": "https://www.anacafe.org/eligen-a-nuevo-presidente-y-vicepresidente-para-la-junta-directiva-de-anacaf%C3%A9/",
-      "title": "Anacafé elige a Gerardo Flores Castañeda como nuevo presidente",
-      "summary": "La asamblea de Anacafé renovó la mitad de la junta y nombró presidente a Gerardo Flores Castañeda y vicepresidente a Adolfo Boppel Archila, en relevo de Andrés Destarac. En el informe de cierre, Guatemala exportó 4.28 millones de quintales oro en 2025-26 (+15%) por US$1,440.6 millones (+12%). Los compradores tendrán nuevos interlocutores en la gremial al arrancar una cosecha 2026-27 que se prevé menor por El Niño.",
-      "id": "n03i"
     }
   ]
 }
