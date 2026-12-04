@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:41Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,29 +22,33 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (+2,5 °C en Niño 3.4, NOAA 12-nov), el Pacífico sur sigue seco y caluroso (35 a 40 °C en las costas de Chiapas, Oaxaca y Guerrero): en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
-    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec el retiro del frente frío 9 deja de jueves a sábado solo lluvias aisladas, buena ventana para cortar y secar el pergamino en plena cosecha; el domingo 6 vuelven los chubascos con el frente frío 11, así que conviene adelantar el secado.",
-    "En Chiapas (Altos, Norte, Soconusco) siguen chubascos de 5–25 mm toda la semana: vigila humedad y fermento del pergamino y la caída de fruta madura donde falta mano de obra.",
-    "Las heladas de 0 a 5 °C cada madrugada hasta el domingo en las sierras de Puebla (y de Veracruz e Hidalgo) frenan la maduración y la jornada de los cortadores en las partes altas de la Sierra Norte y la Huasteca; revisa daños antes de cerrar contratos.",
-    "Nestlé subió el 2-dic a 53 MXN/kg (desde 43) su pago a los cafeticultores de Chiapas, lo que sube el piso del robusta y debería reactivar la venta del café retenido; en Veracruz la CNOC ve la cereza en 14–16 pesos y teme recortes por la caída del KC. Con el FIX en 19,68 pesos por dólar (3-dic) el peso débil amortigua parte de esa baja."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el Pacífico sur sigue seco y caluroso (35–40 °C en las costas de Chiapas, Oaxaca y Guerrero): en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
+    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec viernes y sábado solo hay lluvias aisladas: buena ventana para cortar y secar el pergamino antes de que el frente frío 11 traiga chubascos desde el domingo 6; conviene adelantar el secado y vigilar el fermento.",
+    "En Chiapas (Soconusco, Altos, Frailesca) siguen chubascos de 5–25 mm, con puntuales de hasta 50 mm el viernes: riesgo de humedad en el pergamino y caída de fruta madura donde faltan cortadores.",
+    "Las heladas de 0 a 5 °C en las partes altas de Puebla y Veracruz (y lluvias en la Huasteca el domingo) frenan la maduración y la jornada de los cortadores en la Sierra Norte y la Huasteca; revisa daños antes de cerrar contratos.",
+    "En precios, Nestlé paga desde el 2-dic 53 MXN/kg por la bola de robusta de Chiapas (antes 43), mientras en Veracruz la cereza convencional sigue en 14–16 pesos y las organizaciones (CNOC, CNC) amenazan con movilizarse si baja; con el FIX en 19,68 pesos por dólar (3-dic) el peso débil amortigua parte de la caída del KC."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-02",
-    "headline": "El frente frío 9 deja de afectar al país desde el jueves 3, pero la humedad y una vaguada mantienen chubascos en Chiapas; siguen las heladas en las sierras de Puebla, Veracruz e Hidalgo y el calor de 35–40 °C en las costas del Pacífico.",
+    "asOf": "2026-12-03",
+    "headline": "El frente frío 11 entra por el noroeste este fin de semana: chubascos en Chiapas el viernes, heladas en las partes altas de Puebla y Veracruz y lluvias en el Golfo y la Huasteca desde el domingo 6, con 35–40 °C en las costas del Pacífico.",
     "items": [
-      "Jueves 3: chubascos de 5–25 mm en Chiapas, Veracruz y Oaxaca, y norte de 50–70 km/h en el istmo de Tehuantepec; heladas de 0 a 5 °C en las sierras de Puebla y Veracruz en la madrugada.",
-      "Viernes 4 a sábado 5: chubascos de 5–25 mm en Chiapas y lluvias aisladas en Veracruz, Oaxaca y Guerrero; heladas de 0 a 5 °C cada madrugada en las sierras de Puebla (e Hidalgo el viernes) y máximas de 35 a 40 °C en las costas de Chiapas, Oaxaca y Guerrero.",
-      "Domingo 6: con el frente frío 11 vuelven los chubascos de 5–25 mm a Veracruz, Puebla, Oaxaca, Chiapas, Hidalgo y San Luis Potosí."
+      "Viernes 4: chubascos de 5–25 mm (puntuales de 25–50 mm) en Chiapas; lluvias aisladas de 0,1–5 mm en Veracruz (Capital y Las Montañas), Puebla (Sierra Nororiental), Oaxaca y Guerrero; heladas en las sierras de Puebla en la madrugada.",
+      "Sábado 5: lluvias aisladas en Veracruz y Oaxaca, chubascos en Chiapas y heladas de 0 a 5 °C en las partes altas de Puebla.",
+      "Domingo 6: chubascos de 5–25 mm en Veracruz, Puebla, Oaxaca, Chiapas, Hidalgo y San Luis Potosí; heladas en las sierras de Puebla y Veracruz y máximas de 35–40 °C en las costas de Chiapas, Oaxaca y Guerrero; el lunes 7 el frente queda sobre el Golfo de México."
     ],
     "links": [
       {
-        "t": "SMN · pronóstico extendido a 96 horas (aviso 336, 2-dic, 14:00 h)",
-        "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas"
+        "t": "Infobae · frente frío 11, pronóstico del SMN del 4 al 6-dic (3-dic)",
+        "url": "https://www.infobae.com/mexico/2026/12/03/frente-frio-11-entrara-en-mexico-este-fin-de-semana-como-sera-el-clima-del-viernes-4-al-domingo-6-de-diciembre/"
       },
       {
-        "t": "El Financiero · frente frío 10 y heladas (2-dic)",
-        "url": "https://elfinanciero.com.mx/estados/2026/12/02/alerta-por-frente-frio-10-que-estados-seran-afectados-hoy-con-temperaturas-bajo-cero"
+        "t": "Heraldo de México · frente frío 11 el domingo 6 (3-dic)",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/3/frente-frio-11-avanza-sobre-la-mesa-del-norte-este-domingo-6-de-diciembre-que-estados-tendran-diluvios-y-heladas-2927598.html"
+      },
+      {
+        "t": "SMN · pronóstico extendido a 96 horas",
+        "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas"
       }
     ]
   },

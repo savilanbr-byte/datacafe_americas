@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:41Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "items": [
     {
       "id": "n36",
@@ -10,6 +10,49 @@
       "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
       "title": "En Brasil el robusta cae casi 10 % en noviembre y el arábica sube 3,6 %, según Cepea",
       "summary": "El indicador Cepea del robusta cerró el 30-nov en 875,94 reales por saco (−9,9 % en el mes, con costos de unos 700) y el del arábica en 1.655,43 (+3,6 %); el USDA subió la cosecha de Brasil 2026-27 a 72,5 M sacos. El robusta barato de Brasil y Vietnam sigue presionando a la industria soluble que compra en México."
+    },
+    {
+      "id": "n37",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-03",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "El arábica sube casi 2 % y el robusta cae por las exportaciones récord de Vietnam",
+      "summary": "El 3-dic el marzo de arábica cerró en 271,80 ¢/lb (+casi 2 %) y el enero de robusta en 2.920 USD/t (−1,1 %); los inventarios certificados de ICE subieron a 327.085 sacos, máximo en más de cuatro meses, y Vietnam exportó 1,67 M t de enero a noviembre (+18,3 %). Más café en bolsa y robusta barato pesan sobre el precio del convencional y del robusta mexicano."
+    },
+    {
+      "id": "m57",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Los Ángeles Press · CNC",
+      "url": "https://losangelespress.org/mexico-de-conciencia/2026/dec/03/caficultores-denuncian-que-nestle-baja-precios-y-amenaza-con-importar-16961.html",
+      "title": "La CNC dice que la cereza se paga a 15–16 pesos en Veracruz, por debajo del costo de 22–24",
+      "summary": "José Luis Tejeda, de la Unión Nacional de Productores de Café de la CNC, dijo en Xalapa que la cereza se paga a 15–16 pesos por kilo cuando producirla y cortarla cuesta 22–24, acusó a Nestlé de bajar precios y amenazar con importar, y pidió instalar la Comisión de Referencia de Precios que prevé la Ley de Cafeticultura. La presión gremial puede endurecer la negociación en campo en Veracruz."
+    },
+    {
+      "id": "m59",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "chiapas-altos",
+        "chiapas-frailesca",
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "guerrero"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-03",
+      "source": "Infobae · SMN",
+      "url": "https://www.infobae.com/mexico/2026/12/03/frente-frio-11-entrara-en-mexico-este-fin-de-semana-como-sera-el-clima-del-viernes-4-al-domingo-6-de-diciembre/",
+      "title": "Frente frío 11: chubascos en Chiapas, heladas en la sierra de Puebla y calor de 35–40 °C en el Pacífico",
+      "summary": "El SMN prevé chubascos de 5–25 mm en Chiapas el viernes 4, lluvias aisladas en Veracruz, Oaxaca y Guerrero, heladas de 0 a 5 °C en las partes altas de Puebla el sábado y domingo, y lluvias en Veracruz, Puebla, Oaxaca e Hidalgo el domingo 6, con máximas de 35–40 °C en las costas de Chiapas, Oaxaca y Guerrero. Ventana corta para secar pergamino en Veracruz antes del domingo."
     },
     {
       "id": "m56",
@@ -26,16 +69,6 @@
       "summary": "Tras las protestas en Tapachula, Nestlé acordó pagar 53 pesos por kilo en la cosecha 2026-27 (antes 43; los productores pedían 55, con costos de unos 45) y cambiar la metodología para no fijar el precio solo con las bolsas de Nueva York y Londres; una mesa con los gobiernos federal y estatal arranca en enero. Sube el piso del robusta en Chiapas y debería liberar el café retenido."
     },
     {
-      "id": "n35",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
-      "title": "El arábica rebota 1,2 % mientras los inventarios de ICE suben a 309.573 sacos",
-      "summary": "El marzo de arábica cerró +3,15 ¢/lb y el enero de robusta +25 USD/t el 2-dic; los inventarios certificados de ICE llegaron a 309.573 sacos, máximo en 4,25 meses (desde 186.414 a mediados de noviembre), con 269.464 sacos más en espera de clasificación. Más café disponible en bolsa limita los rebotes del KC."
-    },
-    {
       "id": "m55",
       "scope": "mx",
       "regiones": [
@@ -47,6 +80,19 @@
       "url": "https://www.meganoticias.mx/xalapa/noticia/advierten-riesgo-de-ca%C3%ADda-en-precios-del-caf%C3%A9-veracruzano/794369",
       "title": "La CNOC advierte que los compradores podrían bajar el precio del café en Veracruz en plena cosecha",
       "summary": "Fernando Celis (CNOC) dijo el 2-dic que la cereza se paga a 14–16 pesos por kilo en Veracruz (12 hace unas semanas) y advirtió movilizaciones si los compradores la bajan en plena cosecha; las organizaciones piden que al menos 70 % del café consumido sea mexicano, con cupos a las importaciones (el robusta de Vietnam a México subió 1.000 % y el de Brasil 108 % en octubre). Espera presión de los productores sobre los precios de compra en campo."
+    },
+    {
+      "id": "m58",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-02",
+      "source": "Quadratín Veracruz",
+      "url": "https://veracruz.quadratin.com.mx/cafetaleros-exigen-precios-justos-y-advierten-sobre-abandono-a-cafetales/",
+      "title": "Coatepec pasó de unas 10.000 a 3.000 hectáreas de café, alertan organizaciones de Veracruz",
+      "summary": "Las organizaciones cafetaleras de Veracruz reportan la cereza convencional en 14–16 pesos por kilo en la zona centro y advierten abandono de cafetales: en Coatepec quedan unas 3.000 de las 10.000 hectáreas que había. Piden a SADER y Economía un mecanismo de precios, limitar las importaciones de robusta y apoyos contra la roya; menos superficie implica menos oferta de altura veracruzana a mediano plazo."
     },
     {
       "id": "m52",
@@ -125,29 +171,6 @@
       "url": "https://www.tradingview.com/news/barchart:c265a50d4094b:0-coffee-prices-fall-on-expectations-of-abundant-supplies/",
       "title": "El robusta cae 3,3 % a un mínimo de 2,75 años y Conab sube la cosecha de Brasil a 67,6 M sacos",
       "summary": "El viernes 20 el arábica de marzo bajó 7,50 ¢/lb (−2,72 %) y el robusta de enero 97 USD/t (−3,26 %), después de que Conab elevara su estimado de Brasil 2026 a 67,6 M sacos (arábica +34,8 %); los fondos llevan su posición corta en robusta al máximo de casi 4 años y hay 251 230 sacos esperando clasificación en ICE. Presión adicional sobre el precio en pesos del café mexicano, sobre todo del robusta."
-    },
-    {
-      "id": "m38",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco"
-      ],
-      "tag": "Producción",
-      "date": "2026-11-19",
-      "source": "Revista Flow · AMECAFÉ",
-      "url": "https://revistaflow.com/cafe-mexicano-en-riesgo-chiapas-preve-caida-de-40-en-su-cosecha-por-sequia-y-falta-de-trabajadores/",
-      "title": "AMECAFÉ prevé que la cosecha de la Costa-Sierra de Chiapas caiga hasta 40 %",
-      "summary": "Según Rigoberto Galindo (AMECAFÉ), la sequía y la falta de cortadores llevarían la cosecha 2026-27 de la Costa-Sierra de Chiapas de unos 1,5 millones a 900 mil quintales. Menos oferta del Soconusco y la Sierra puede encarecer el pergamino de la región y complicar el cumplimiento de contratos."
-    },
-    {
-      "id": "n24",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-19",
-      "source": "Barchart · Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/arabica-coffee-rebounds-smaller-exports-165842123.html",
-      "title": "El USDA recorta a 11,5 millones de sacos la exportación de Colombia y el arábica rebota",
-      "summary": "El USDA FAS bajó 6 % su estimado de exportación de Colombia para 2026-27 (11,5 M sacos) y el arábica subió 1,4 % el 19-nov, mientras el robusta tocó un mínimo de 2,75 años; menos lavados colombianos sostiene la demanda de suaves de México y Centroamérica."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:41Z",
+  "updatedAt": "2026-12-04T11:48:29Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio FIX de Banxico",
@@ -32,7 +32,7 @@
       "asOf": "2026-12-02",
       "source": "CNOC · Meganoticias",
       "url": "https://www.meganoticias.mx/xalapa/noticia/advierten-riesgo-de-ca%C3%ADda-en-precios-del-caf%C3%A9-veracruzano/794369",
-      "note": "El 2-dic Fernando Celis (CNOC, Comisión de Precios del Café de Veracruz) dijo que las compras en Veracruz van de 14 a 16 pesos, frente a 12 unas semanas antes, y advirtió que las empresas podrían bajar los pagos en plena cosecha; el 12-nov en Huatusco se pagaba de 14,20 a 16,10 y la CNOC pide un mínimo de 16. En Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). Robusta: el 2-dic Nestlé acordó con productores de Chiapas subir su pago de 43 a 53 MXN/kg para 2026-27 (pedían 55–60, con un costo de unos 45) y cambiar la metodología para no fijarlo solo con las bolsas; una mesa tripartita arranca en enero."
+      "note": "El 2-dic Fernando Celis (CNOC, Comisión de Precios del Café de Veracruz) dijo que las compras en Veracruz van de 14 a 16 pesos, frente a 12 unas semanas antes, y advirtió que las empresas podrían bajar los pagos en plena cosecha; el 12-nov en Huatusco se pagaba de 14,20 a 16,10 y la CNOC pide un mínimo de 16. El 3-dic la Unión Nacional de Productores de Café de la CNC reportó la cereza en 15–16 pesos y calcula un costo de 22–24 pesos por kilo. En Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). Robusta: el 2-dic Nestlé acordó con productores de Chiapas subir su pago de 43 a 53 MXN/kg para 2026-27 (pedían 55–60, con un costo de unos 45) y cambiar la metodología para no fijarlo solo con las bolsas; una mesa tripartita arranca en enero."
     },
     "expo": {
       "label": "Otros Suaves (OIC) · noviembre",
