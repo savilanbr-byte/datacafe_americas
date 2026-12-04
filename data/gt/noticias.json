@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T19:46:22Z",
+  "updatedAt": "2026-12-04T11:47:51Z",
   "items": [
+    {
+      "id": "n33",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-03",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "Arábica sube casi 2 % a 271,80 ¢/lb pese a inventarios en máximo de cuatro meses; el robusta cae por Vietnam",
+      "summary": "El 3-dic el arábica de marzo cerró en 271,80 ¢/lb con inventarios certificados de ICE en 327.085 sacos, y el robusta de enero bajó 1,1 % a US$2.920/t tras exportaciones de Vietnam de 1,67 M t en enero–noviembre (+18,3 %). Inventarios al alza mantienen presión sobre los diferenciales para café guatemalteco."
+    },
+    {
+      "id": "g37",
+      "scope": "gt",
+      "regiones": [
+        "nuevo-oriente",
+        "acatenango"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-03",
+      "source": "INSIVUMEH",
+      "url": "https://insivumeh.gob.gt/insivumeh-presenta-resultados-del-foro-hidrologico-de-america-central-para-el-periodo-de-diciembre-de-2026-a-marzo-2027/",
+      "title": "Foro Hidrológico: ríos de Oriente y la Bocacosta tendrán caudales muy bajos hasta marzo de 2027",
+      "summary": "El INSIVUMEH prevé el río Ostúa (Jutiapa) en categoría \"muy bajo\" de diciembre a marzo (0,6 a 0,4 m³/s, como en 2009-2010) y el Coyolate en 4,7 m³/s en diciembre, también \"muy bajo\". Menos agua complica el beneficio húmedo en plena cosecha."
+    },
     {
       "id": "g35",
       "scope": "gt",
@@ -13,16 +37,6 @@
       "url": "https://www.natureworldnews.com/articles/74204/20261202/climate-change-could-cut-coffee-quality-value-study-guatemalan-farms-finds.htm",
       "title": "Estudio en 17 fincas de Antigua: el clima más cálido y seco ya baja la puntuación en taza",
       "summary": "Un estudio liderado por el Smithsonian (Frontiers in Plant Science, 2-dic) halló que la puntuación media de taza de 17 fincas de Antigua bajó de 85,1 a 84,2 entre 2015 y 2021, lo que estima equivale a cerca de 13,6 % menos en el precio alcanzable. Para compradores de especialidad, conviene catar cada lote de la región en lugar de asumir el perfil histórico."
-    },
-    {
-      "id": "n30",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "Arábica y robusta caen cerca de 1,8 % al arrancar diciembre; los inventarios certificados suben a 298.370 sacos",
-      "summary": "El arábica de marzo cerró el 1-dic en 263,45 ¢/lb y el robusta de enero en 2.927 US$/t, con clima en general favorable en Brasil y la cosecha de Vietnam al 15–16 % (22-nov). Más café brasileño certificado en ICE resta soporte al precio de referencia para fijar contratos de Guatemala."
     },
     {
       "id": "g36",
@@ -38,16 +52,6 @@
       "url": "https://lahora.gt/nacionales/jveliz/2026/12/02/guatemala-tendra-18-menos-lluvia-durante-la-epoca-seca-de-2027-advierte-perspectiva-climatica-now",
       "title": "Perspectiva climática: la época seca de diciembre a marzo traería 18 % menos lluvia y 1,3 °C más de calor",
       "summary": "El Foro del Clima de América Central prevé 172 mm frente a 211 mm normales en dic-2026 a mar-2027, con déficit de 30 % en el Caribe y 21 % en la Franja Transversal del Norte, enero y febrero 30–35 % bajo lo normal y el Occidente 1,7 °C más cálido; se esperan 14 frentes fríos con posibles heladas en el Altiplano. Para el café implica secado favorable pero más estrés hídrico en floración y llenado del grano de 2027-28."
-    },
-    {
-      "id": "n32",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
-      "title": "Arábica rebota 1,2 % aunque los inventarios certificados de ICE suben a máximo de 4 meses",
-      "summary": "El arábica de marzo cerró +3,15 ¢/lb (+1,2 %) y el robusta de enero +25 US$/t el 2-dic; los inventarios de arábica en ICE subieron a 309.573 sacos y hay 269.464 sacos esperando clasificación. Brasil proyecta 48,21 M sacos de arábica en 2026 (+34,8 %), lo que mantiene la presión bajista de fondo."
     },
     {
       "id": "n31",

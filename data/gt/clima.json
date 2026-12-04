@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:22Z",
+  "updatedAt": "2026-12-04T11:47:51Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -30,16 +30,17 @@
     "Con El Niño fuerte, Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
     "Cobán, San Marcos, Fraijanes y Nuevo Oriente cosechan ahora; con cielos despejados y alta radiación el secado en patio mejora, pero en Alta Verapaz siguen las lloviznas: pide humedad del pergamino al recibir y vigila fruta caída y sobremadurez.",
     "El frío sigue en el Altiplano y la perspectiva prevé 14 frentes fríos con posibles heladas hasta marzo: pregunta por daños de frío o viento en fincas altas de Huehuetenango, San Marcos, Atitlán y Acatenango.",
-    "La época seca vendría 18 % más seca y 1,3 °C más cálida (enero y febrero 30–35 % bajo lo normal): las tardías (Huehuetenango, Antigua, Acatenango) pueden madurar rápido y concentrar el corte, y la floración de 2027 quedaría bajo estrés; Anacafé advirtió pérdidas de 5–15 % si persiste el déficit.",
+    "La época seca vendría 18 % más seca en el norte y el Caribe (enero −30 %, febrero −35 %) y los ríos de Oriente y la Bocacosta con caudales muy bajos hasta marzo: en Cobán y Nuevo Oriente pregunta por agua para el beneficio húmedo; las tardías (Huehuetenango, Antigua, Acatenango) pueden madurar rápido y concentrar el corte, y la floración de 2027 quedaría bajo estrés (Anacafé advirtió pérdidas de 5–15 %).",
     "El calor de El Niño favorece la broca: pide a los proveedores su plan de manejo y revisa el rendimiento de oro por pergamino y el porcentaje de grano brocado."
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-12-02",
-    "headline": "Época seca dic-2026 a mar-2027 con 18 % menos lluvia y +1,3 °C (Foro del Clima de América Central); esta semana, cielos despejados con frío de noche y madrugada en el Altiplano y lloviznas en el norte y el Caribe",
+    "asOf": "2026-12-03",
+    "headline": "Época seca dic-2026 a mar-2027 más seca y cálida por El Niño (−18 % de lluvia en el norte y el Caribe) y ríos con caudales muy bajos hasta marzo; frío de noche en Occidente y el Altiplano",
     "items": [
       "INSIVUMEH (2-dic): presión atmosférica debilitada, cielos mayormente despejados y alta radiación solar en la mayor parte del país; nublados y posibles lloviznas en el norte y el Caribe, viento del norte moderado en el Altiplano Central y los valles de Oriente, y frío nocturno en Occidente, la Franja Transversal del Norte y el Altiplano Central.",
-      "Perspectiva climática dic-2026 a mar-2027 (Foro del Clima de América Central, 2-dic): 172 mm de lluvia frente a 211 mm normales (−18 %), con −30 % en el Caribe y −21 % en la Franja Transversal del Norte; enero −30 % y febrero −35 %; temperatura media +1,3 °C (Occidente +1,7 °C) y 14 frentes fríos con posibles heladas en Occidente y el Altiplano Central.",
+      "Perspectiva climática dic-2026 a mar-2027 (Foro del Clima de América Central e INSIVUMEH, 2–3-dic): 172 mm frente a 211 mm normales (−18 %) en el norte y el Caribe; 46 % del territorio con lluvia bajo lo normal (Caribe −30 %, Franja Transversal del Norte −21 %), mientras Pacífico, Bocacosta, Altiplano y Oriente seguirían cerca de lo normal; enero −30 % y febrero −35 %; Caribe y FTN +1,7 a +2,3 °C.",
+      "Foro Hidrológico (INSIVUMEH, 3-dic): el río Ostúa (Jutiapa) seguiría \"muy bajo\" de diciembre a marzo (0,6 a 0,4 m³/s, como en 2009-2010) y el Coyolate (Suchitepéquez) \"muy bajo\" en diciembre y enero; el San Pedro (Petén) caería a \"muy bajo\" en marzo.",
       "MAGA (28-nov, con pronóstico del INSIVUMEH): alertó por mínimas de menos de 5 °C en 99 municipios de Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango, con el café entre los cultivos expuestos; recomienda revisar flores, brotes y frutos tras el frío."
     ],
     "links": [
@@ -50,6 +51,14 @@
       {
         "t": "Perspectiva climática dic-2026 a mar-2027 (La Hora, 2-dic)",
         "url": "https://lahora.gt/nacionales/jveliz/2026/12/02/guatemala-tendra-18-menos-lluvia-durante-la-epoca-seca-de-2027-advierte-perspectiva-climatica-now"
+      },
+      {
+        "t": "Meses más secos y cálidos por El Niño (Publinews, 3-dic)",
+        "url": "https://www.publinews.gt/noticias/2026/12/03/guatemala-enfrentara-meses-mas-secos-y-calidos-por-influencia-de-el-nino/"
+      },
+      {
+        "t": "Foro Hidrológico dic-2026 a mar-2027 (INSIVUMEH, 3-dic)",
+        "url": "https://insivumeh.gob.gt/insivumeh-presenta-resultados-del-foro-hidrologico-de-america-central-para-el-periodo-de-diciembre-de-2026-a-marzo-2027/"
       },
       {
         "t": "MAGA: riesgo para cultivos en 99 municipios (Infobae, 28-nov)",
