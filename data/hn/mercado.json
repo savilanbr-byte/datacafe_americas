@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03T19:46:25Z",
+  "updatedAt": "2026-12-04T11:48:52Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.9087,
+      "value": 26.9137,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": -0.0008,
+      "change": 0.005,
       "chgDec": 4,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "source": "BCH · El Heraldo",
-      "url": "https://www.elheraldo.hn/economia/precio-dolar-jueves-3-diciembre-lempira-registra-nueva-apreciacion-frente-dolar-EL32822350",
+      "url": "https://www.elheraldo.hn/economia/asi-cotiza-dolar-para-este-viernes-4-diciembre-honduras-LK32835079",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,9087 y venta L27,0432 para el jueves 3; baja L0,0008 frente al miércoles 2 (L26,9095): leve apreciación del lempira. Variación interanual del lempira: 2,65 % al 23-oct (La Tribuna)."
+      "note": "Compra L26,9137 y venta L27,0483 para el viernes 4; sube L0,0050 frente al jueves 3 (L26,9087): leve depreciación del lempira. Variación interanual del lempira: 2,65 % al 23-oct (La Tribuna)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
@@ -34,7 +34,7 @@
       "asOf": "2026-09-30",
       "source": "IHCAFE · El Heraldo",
       "url": "https://www.elheraldo.hn/economia/ventas-cafe-honduras-sumaron-2-285-millones-dolares-ano-cosecha-2025-2026-FD32206425",
-      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados."
+      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27 al 27-nov (IHCAFE, El Heraldo 3-dic): 136.441 qq, −16 % interanual, por US$38,6 M a US$283,09/qq."
     },
     "expoValor": {
       "label": "Divisas cosecha 2025-26",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:46:25Z",
+  "updatedAt": "2026-12-04T11:48:52Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -28,19 +28,19 @@
   },
   "impactos": [
     "Predominan días secos y frescos: buen momento para el secado al sol en Montecillos, Comayagua y Copán; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
-    "En el oriente y el norte (El Paraíso y Agalta) vuelven los chubascos de la tarde: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
+    "En Agalta (Olancho, Yoro) y el oriente siguen lluvias aisladas de la tarde: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
     "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
     "La cosecha arrancó desigual y el gobierno admite escasez de recolectores justo antes del pico (diciembre a febrero concentra 80–85 % del corte): crece el riesgo de grano sobremaduro o caído; revisa la calidad de los primeros lotes.",
     "Con dos o tres frentes fríos esperados en diciembre, cada uno traerá días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho cuando sube el corte: programa retiros y exige secadoras o patios techados en esas zonas."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-03",
-    "headline": "COPECO/Cenaos: el jueves 3 sigue mayormente seco, con noches y madrugadas frescas; el viento del este deja chubascos débiles a moderados por la tarde en el oriente, el norte y parte del centro",
+    "asOf": "2026-12-04",
+    "headline": "COPECO: el viernes 4 sigue mayormente seco, con lluvias aisladas por humedad del Caribe en el oriente y el norte (Gracias a Dios, Olancho, Colón) y madrugadas frescas",
     "items": [
-      "Lluvias y chubascos débiles a moderados, con actividad eléctrica aislada, por la tarde en el oriente (El Paraíso, Olancho), el norte y parte del centro; el resto del país, estable.",
-      "Zonas cafetaleras frescas: Intibucá entre 15 y 21 °C, Copán entre 19 y 27 °C, El Paraíso entre 18 y 27 °C, Yoro entre 19 y 28 °C; Olancho hasta 31 °C y Comayagua y La Paz hasta 30 °C.",
-      "Temporada de frentes fríos abierta: el Cenaos espera entre siete y ocho frentes de diciembre a marzo, dos o tres en diciembre, con el centro y el sur más secos de lo normal."
+      "Mayor probabilidad de lluvias aisladas en Gracias a Dios, Olancho y Colón; el resto del país, estable.",
+      "Noches entre 20 y 22 °C y madrugadas entre 18 y 19 °C en la mayoría de departamentos; La Esperanza, Intibucá, cerca de 15 °C al amanecer.",
+      "Temporada de frentes fríos abierta: el Cenaos espera dos o tres frentes en diciembre, con el centro y el sur más secos de lo normal."
     ],
     "links": [
       {
@@ -48,8 +48,8 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (2-dic)",
-        "url": "https://www.radiohrn.hn/temperaturas-frescas-y-lluvias-en-honduras-pronostico-del-clima-este-jueves-2026-12-02"
+        "t": "Radio HRN (3-dic)",
+        "url": "https://www.radiohrn.hn/clima-en-honduras-en-que-departamentos-se-esperan-lluvias-este-viernes"
       },
       {
         "t": "La Prensa (30-nov)",

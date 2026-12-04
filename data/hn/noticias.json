@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-03T19:46:25Z",
+  "updatedAt": "2026-12-04T11:48:52Z",
   "items": [
+    {
+      "id": "h38",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-03",
+      "source": "El Heraldo · IHCAFE",
+      "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619",
+      "title": "La cosecha 2026-27 arranca con 16 % menos exportación y precios 22 % más bajos",
+      "summary": "Del 1 de octubre al 27 de noviembre Honduras exportó 136.441 quintales (−16 %) por US$38,6 millones, a un precio promedio de US$283,09 por quintal frente a US$361,46 un año antes; las ventas pactadas caen 44,9 % (330.022 qq). Apenas se ha cumplido el 1,9 % de la meta de 7 millones: hay oferta disponible para cerrar contratos, con un mercado mucho más barato que el del ciclo pasado."
+    },
+    {
+      "id": "h39",
+      "scope": "hn",
+      "regiones": [
+        "el-paraiso",
+        "opalaca",
+        "copan"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-03",
+      "source": "El Informativo · SAG",
+      "url": "https://www.elinformativo.hn/archivos/136406",
+      "title": "La SAG entrega seis secadoras solares a cooperativas cafetaleras",
+      "summary": "La SAG invierte L3 millones en seis secadoras solares (más de 150 quintales cada una) para más de 528 caficultores organizados de El Paraíso, Francisco Morazán, Choluteca, Lempira y Ocotepeque, además del fertilizante entregado a más de 83.700 productores. Más capacidad de secado en cooperativas ayuda a mantener la humedad del pergamino dentro de norma en pleno corte."
+    },
     {
       "id": "n38",
       "scope": "mundo",
@@ -135,27 +161,6 @@
       "url": "https://www.elespanol.com/viajes/cocinillas-gastro/actualidad-gastronomica/20261121/mejor-cafe-mundo-llega-honduras-elegido-roma-cientos-candidatos/1003744467005_0.html",
       "title": "Un café hondureño de Finca Piedra Parada gana el «Best of the Best» del premio Ernesto Illy",
       "summary": "Denis Rolando, de Finca Piedra Parada, ganó en Roma el máximo galardón del Ernesto Illy International Coffee Award 2026 entre 27 finalistas de nueve países, con lotes de la cosecha 2025-26. Refuerza la visibilidad de los microlotes hondureños de alta gama ante tostadores y compradores de especiales."
-    },
-    {
-      "id": "n28",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-19",
-      "source": "Barchart (Yahoo Finanzas)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/arabica-coffee-rebounds-smaller-exports-165842123.html",
-      "title": "El arábica rebota tras el recorte del USDA a las exportaciones de Colombia; la robusta sigue en mínimos",
-      "summary": "El USDA bajó a 11,5 M de sacos las exportaciones colombianas 2026-27 (−6 %) y el arábica de marzo subió 1,4 %, mientras la robusta de enero cayó 1,7 % a su menor nivel en 2,75 años por la cosecha de Vietnam y el real brasileño en mínimos de 19 meses. Los inventarios certificados de arábica en ICE (186.414 sacos) están en su nivel más bajo en 27 años, lo que sostiene los diferenciales de los lavados centroamericanos como el hondureño."
-    },
-    {
-      "id": "h28",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-11-19",
-      "source": "Revista EyN · BCH",
-      "url": "https://www.revistaeyn.com/centroamericaymundo/exportaciones-de-honduras-crecieron-76-a-septiembre-impulsadas-por-el-cafe-AO32691881",
-      "title": "BCH: el café sigue al frente de las exportaciones a septiembre, con más volumen y menos precio",
-      "summary": "A septiembre de 2026 el café sumó US$2.089,4 millones (35,4 % de las mercancías generales), US$27,2 millones menos que en 2025: el volumen creció 14,7 % pero el precio promedio cayó 13,9 %. Destinos principales: EE. UU., Alemania y Bélgica; confirma que el ingreso por quintal viene a la baja al arrancar 2026-27."
     }
   ]
 }
