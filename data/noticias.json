@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-03T19:50:00Z",
+  "updatedAt": "2026-12-04T11:55:00Z",
   "items": [
+    {
+      "id": "n04a",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-04",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452034/vietnam-coffee-prices-rebound",
+      "title": "Vietnam: el robusta en finca repunta a 72.800-74.000 dong/kg con un tercio de la cosecha recogida",
+      "summary": "El precio al productor en las Tierras Altas Centrales subió desde 69.200-70.000 dong/kg la semana previa, mientras el robusta de marzo cerró en US$2.921/t; la cosecha terminaría en enero, lo que mantiene oferta abundante de robusta en el corto plazo."
+    },
+    {
+      "id": "n04b",
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Divisas",
+      "date": "2026-12-03",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/peru/sol-peruano-resiste-el-fortalecimiento-global-del-dolar-y-mantiene-el-tipo-de-cambio-en-s347-l-ultimas-noticia/",
+      "title": "El dólar toca máximo de 21 meses: el peso colombiano cae 1,74 % y el real 1,01 %, mientras el sol se queda en S/3,471",
+      "summary": "El índice DXY subió a 105,06 ante la expectativa de un alza de 25 puntos básicos de la Reserva Federal en diciembre; el peso mexicano cedió 0,90 %. Monedas locales más débiles abaratan en dólares el café de Colombia, Brasil y México."
+    },
     {
       "scope": "am",
       "pais": "Brasil",
@@ -11,16 +32,6 @@
       "title": "Cepea: el arábica cerró noviembre con alza de 3,6% y el robusta se hundió casi 10%",
       "summary": "El indicador Cepea/Esalq del arábica tipo 6 cerró el 30 de noviembre en R$1.655,43 por saca de 60 kg (+3,57% frente al 30 de octubre), mientras el robusta tipo 6 cayó 9,92% a R$875,94/saca, cerca del costo estimado de R$700/saca y con pocos negocios a fin de mes. Cepea advierte que el calor de fines de noviembre en São Paulo y Minas Gerais coincide con el cuajado de la cosecha 2027/28 (año de bienalidad negativa), un riesgo a vigilar para la oferta de arábica brasileño del próximo ciclo.",
       "id": "n03a"
-    },
-    {
-      "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-12-03",
-      "source": "Báo Lào Cai",
-      "url": "https://baolaocai.vn/gia-ca-phe-hom-nay-3122026-trong-nuoc-dong-loat-giam-the-gioi-di-xuong-post916014.html",
-      "title": "Vietnam: el robusta en finca ronda 72.300-73.500 dong/kg en plena cosecha",
-      "summary": "El precio interno del robusta en Tây Nguyên bajó 500 dong/kg el 3 de diciembre, a entre 72.300 y 73.500 dong/kg (Đắk Lắk y Gia Lai en 73.400). Sigue algo por encima del mínimo de cerca de 70.000 dong de finales de noviembre. El avance de la cosecha 2026/27 sigue presionando los precios, lo que anticipa mayor oferta exportable de robusta en las próximas semanas.",
-      "id": "n03p"
     },
     {
       "id": "n02a",
@@ -65,17 +76,6 @@
       "title": "El conilon capixaba cae a R$835 por saca, su nivel más bajo desde inicios de 2024",
       "summary": "El 1 de diciembre la cooperativa Cooabriel negoció el conilon tipo 7 a R$835 por saca de 60 kg, pese a una quiebra estimada de 20% en la cosecha 2026 de Espírito Santo (estado que produce cerca del 70% del conilon brasileño); el USDA recortó su previsión de conilon de Brasil de 24,4 a 23,3 millones de sacas. Para compradores de robusta, Brasil ofrece hoy precios mucho más bajos que en el pico de más de R$2.000/saca, con productores presionados en margen.",
       "id": "n03b"
-    },
-    {
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-12-02",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/02/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-2-de-diciembre/",
-      "title": "El peso colombiano se recupera: dólar cierra en $3.468,40",
-      "summary": "El dólar cerró el 2 de diciembre en un promedio de $3.468,40, $22,20 por debajo de la TRM de $3.490,60 y con una caída de 2,25% en la semana, mientras el mercado sigue el trámite de la Ley de Rescate (ajuste 2027 reducido a $38,3 billones) y descuenta un alza de 25 pb de la Fed en diciembre. Un peso algo más firme encarece marginalmente el café colombiano en dólares tras la fuerte devaluación de noviembre.",
-      "id": "n03e"
     },
     {
       "scope": "am",
