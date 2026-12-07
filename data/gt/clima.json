@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:46:33Z",
+  "updatedAt": "2026-12-07T11:58:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -35,13 +35,13 @@
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "headline": "Época seca dic-2026 a mar-2027 más seca y cálida por El Niño (−18 % de lluvia en el norte y el Caribe) y ríos con caudales muy bajos hasta marzo; frío de noche en Occidente y el Altiplano",
     "items": [
       "INSIVUMEH (2-dic): presión atmosférica debilitada, cielos mayormente despejados y alta radiación solar en la mayor parte del país; nublados y posibles lloviznas en el norte y el Caribe, viento del norte moderado en el Altiplano Central y los valles de Oriente, y frío nocturno en Occidente, la Franja Transversal del Norte y el Altiplano Central.",
+      "INSIVUMEH (La Hora, 4-dic): ya llegaron al menos 2 frentes fríos y faltan 14 hasta marzo (4 en diciembre, 4 en enero, 3 en febrero y 3 en marzo); enero traería las temperaturas más bajas del año en el Altiplano Central y Occidente, con posibles heladas, y lluvia 18 % bajo lo normal en Petén, la Franja Transversal del Norte y el Caribe.",
       "Perspectiva climática dic-2026 a mar-2027 (Foro del Clima de América Central e INSIVUMEH, 2–3-dic): 172 mm frente a 211 mm normales (−18 %) en el norte y el Caribe; 46 % del territorio con lluvia bajo lo normal (Caribe −30 %, Franja Transversal del Norte −21 %), mientras Pacífico, Bocacosta, Altiplano y Oriente seguirían cerca de lo normal; enero −30 % y febrero −35 %; Caribe y FTN +1,7 a +2,3 °C.",
-      "Foro Hidrológico (INSIVUMEH, 3-dic): el río Ostúa (Jutiapa) seguiría \"muy bajo\" de diciembre a marzo (0,6 a 0,4 m³/s, como en 2009-2010) y el Coyolate (Suchitepéquez) \"muy bajo\" en diciembre y enero; el San Pedro (Petén) caería a \"muy bajo\" en marzo.",
-      "MAGA (28-nov, con pronóstico del INSIVUMEH): alertó por mínimas de menos de 5 °C en 99 municipios de Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango, con el café entre los cultivos expuestos; recomienda revisar flores, brotes y frutos tras el frío."
+      "Foro Hidrológico (INSIVUMEH, 3-dic): el río Ostúa (Jutiapa) seguiría \"muy bajo\" de diciembre a marzo (0,6 a 0,4 m³/s, como en 2009-2010) y el Coyolate (Suchitepéquez) \"muy bajo\" en diciembre y enero; el San Pedro (Petén) caería a \"muy bajo\" en marzo."
     ],
     "links": [
       {
@@ -51,6 +51,10 @@
       {
         "t": "Perspectiva climática dic-2026 a mar-2027 (La Hora, 2-dic)",
         "url": "https://lahora.gt/nacionales/jveliz/2026/12/02/guatemala-tendra-18-menos-lluvia-durante-la-epoca-seca-de-2027-advierte-perspectiva-climatica-now"
+      },
+      {
+        "t": "Frentes fríos: cuántos faltan en 2026-27 (La Hora, 4-dic)",
+        "url": "https://lahora.gt/nacionales/ypena/2026/12/04/frentes-frios-en-guatemala-cuantos-faltan-para-la-temporada-2026-2027-now/"
       },
       {
         "t": "Meses más secos y cálidos por El Niño (Publinews, 3-dic)",

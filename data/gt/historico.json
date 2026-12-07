@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:46:33Z",
+  "updatedAt": "2026-12-07T11:58:00Z",
   "series": {
     "kc1": {
       "points": [
@@ -217,6 +217,10 @@
         [
           "2026-12-03",
           270.6
+        ],
+        [
+          "2026-12-04",
+          267.45
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -439,6 +443,10 @@
         [
           "2026-12-03",
           2920.0
+        ],
+        [
+          "2026-12-04",
+          2900.0
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",
@@ -573,6 +581,10 @@
         [
           "2026-12-04",
           7.6541
+        ],
+        [
+          "2026-12-07",
+          7.6497
         ]
       ],
       "note": "Tipo de cambio de referencia del Banguat. La serie arranca el 26-oct-2026 y suma un dato por actualización.",
