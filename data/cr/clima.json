@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:46:54Z",
+  "updatedAt": "2026-12-07T11:48:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,11 +22,11 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, tendrán mañanas secas útiles para patios, pero tormentas ocasionales por la tarde y ráfagas de 40–60 km/h: riesgo de fruta caída y de rehumedecer café en secado; pide humedad final antes de cerrar lotes.",
-    "Zona Norte y Turrialba entran a un fin de semana lluvioso, con aguaceros nocturnos intensos y ráfagas fuertes en la cordillera de Guanacaste: secado al sol más lento y más dependencia de secadoras mecánicas.",
-    "Pérez Zeledón y Coto Brus, en plena recolección, mantienen el patrón de mañanas despejadas y tormentas vespertinas: se puede recolectar, pero conviene vigilar el secado y la calidad de los lotes de la zona sur.",
-    "Los Santos abre oficialmente su cosecha este fin de semana con tiempo mayormente seco en las montañas del Pacífico: buen inicio para lotes SHB; el volumen fuerte llegará en enero.",
-    "Con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura más rápido y sube el riesgo de broca y de estrés en las floraciones de 2027-28; tenlo en cuenta al comprometer volúmenes de la próxima cosecha."
+    "Valle Central y Valle Occidental siguen en pico de recolección con mañanas secas y alisios moderados: buen secado al sol, aunque las ráfagas de 40–60 km/h en las montañas y alguna tormenta vespertina pueden botar fruta madura y rehumedecer patios; pide humedad final antes de cerrar lotes.",
+    "Zona Norte y Turrialba salen de un fin de semana con lluvias por los alisios: el secado al sol se atrasa y los beneficios dependen más de secadoras mecánicas; vigila calidad y plazos de entrega de esos lotes.",
+    "Pérez Zeledón y Coto Brus, en la recta final de su pico, mantienen mañanas despejadas y aguaceros vespertinos aislados en el Pacífico Sur: recolección normal, pero conviene revisar el secado de los lotes de la zona sur.",
+    "Los Santos abrió oficialmente su cosecha del 4 al 6 de diciembre con tiempo mayormente seco: buen arranque para lotes SHB; el volumen fuerte llegará en enero.",
+    "Con El Niño fuerte a muy fuerte y un diciembre-febrero más caliente y con menos lluvia en el Caribe y la Zona Norte, la fruta madura más rápido y sube el riesgo de broca y de estrés en las floraciones de 2027-28; tenlo en cuenta al comprometer volúmenes de la próxima cosecha."
   ],
   "avisos": {
     "source": "IMN",
@@ -41,6 +41,10 @@
       {
         "t": "IMN · tendencia semanal (3–7 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
+      },
+      {
+        "t": "Diario Extra · IMN: alisios moderados y lluvias dispersas el domingo 6-dic",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-asi-estara-el-tiempo-este-primer-domingo-de-diciembre/"
       },
       {
         "t": "Monumental · IMN no descarta más lluvias y tormentas esta semana (1 dic)",

@@ -1,16 +1,26 @@
 {
-  "updatedAt": "2026-12-04T19:46:54Z",
+  "updatedAt": "2026-12-07T11:48:00Z",
   "items": [
     {
-      "id": "n71",
+      "id": "n73",
       "scope": "cr",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-03",
+      "date": "2026-12-06",
       "source": "The Tico Times",
-      "url": "https://ticotimes.net/2026/12/03/costa-rica-dollar-record-low-442-88-colones-central-bank",
-      "title": "El dólar marca otro mínimo histórico en Monex (₡442,88) pese a una compra de US$89 millones del BCCR",
-      "summary": "El 2 de diciembre el Banco Central hizo su segunda mayor compra diaria de la historia (US$89,2 millones), tras un récord de US$405,9 millones en noviembre; el dólar acumula una caída de 10,9 % en 2026. Cada dólar de diferencial rinde menos colones al productor, lo que sigue presionando la liquidación 2026-27 y las negociaciones en dólares."
+      "url": "https://ticotimes.net/2026/12/06/costa-rica-central-bank-record-dollar-purchases-2026",
+      "title": "El BCCR suma compras récord de US$1.795,6 millones en 2026 y aun así el dólar sigue en mínimos",
+      "summary": "El Monex cerró en ₡442,47 el 3 de diciembre, tercer mínimo histórico seguido, con una caída cercana al 11 % en el año pese a compras récord del Banco Central (US$405,9 millones solo en noviembre). La referencia de compra bajó a ₡438,12 el 7 de diciembre: cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
+    },
+    {
+      "id": "n74",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-06",
+      "source": "Bloomberg · BusinessMirror",
+      "url": "https://businessmirror.com.ph/2026/12/06/heavy-rains-hurt-arabica-prospects-in-brazils-coffee-heartland/",
+      "title": "El exceso de lluvia daña la próxima cosecha de arábica en Minas Gerais",
+      "summary": "Consultores estiman que hasta 60 % de las zonas afectadas en Sul de Minas y Zona da Mata podría perder la mitad de su potencial, y StoneX prevé que el arábica de Brasil caiga 14 % a 44,7 millones de sacos; el arábica cedió 1,7 % en la semana. Un recorte en Brasil sostendría la base NY y daría más poder de negociación a los lavados de Costa Rica."
     },
     {
       "id": "n72",
@@ -86,6 +96,16 @@
       "summary": "El IMN prevé que el refuerzo de los alisios traiga lluvias más intensas desde el miércoles-jueves hasta el fin de semana, con ráfagas de 70 a 90 km/h en las cordilleras. Interrumpe el secado al sol en Turrialba y la Zona Norte y puede adelantar la caída de fruta madura en el Valle Central."
     },
     {
+      "id": "n75",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-01",
+      "source": "The European Post",
+      "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
+      "title": "El reglamento europeo de deforestación (EUDR) se aplica al café desde el 30 de diciembre, sin nuevo aplazamiento",
+      "summary": "Los operadores grandes y medianos de la UE deberán presentar la declaración de diligencia debida con datos de origen libres de deforestación posterior a 2020; las aduanas podrán retener envíos sin referencia y las multas llegan al 4 % de la facturación en la UE. Para vender café costarricense a Europa desde enero, los compradores pedirán la geolocalización de las fincas al beneficio o exportador."
+    },
+    {
       "id": "n64",
       "scope": "cr",
       "regiones": [
@@ -146,27 +166,6 @@
       "url": "https://observador.cr/costa-rica-tendra-un-lunes-caluroso-y-con-pocas-lluvias-temperaturas-llegaran-a-35-c-en-guanacaste/",
       "title": "IMN: semana caliente y casi sin lluvia; solo el Pacífico Sur conserva chubascos cortos por la tarde",
       "summary": "El lunes 23 Liberia llegó a 35,4 °C y Alajuela a 30,7 °C; el IMN prevé una época seca especialmente cálida por El Niño y posibles déficits de lluvia en el Caribe y el este de la Zona Norte. Buen secado al sol en el Valle Central; en Pérez Zeledón y Coto Brus aún conviene vigilar la humedad de los lotes."
-    },
-    {
-      "id": "n53",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-11-21",
-      "source": "Global Agriculture",
-      "url": "https://www.global-agriculture.com/global-agriculture/brazils-coffee-export-surge-and-weak-real-pull-global-prices-in-opposite-directions/",
-      "title": "Brasil exporta 23 % más café en octubre y el real cerca de mínimos de 19 meses alienta más ventas",
-      "summary": "Brasil embarcó 287.000 t en octubre; Vietnam subió 61 % sus exportaciones y proyecta 2,1 millones de t de robusta en 2026-27. Más oferta de origen competidor pesa sobre los diferenciales de lavados centroamericanos."
-    },
-    {
-      "id": "n51",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-20",
-      "source": "Infobae · UNED",
-      "url": "https://www.infobae.com/costa-rica/2026/11/20/dolar-por-debajo-de-450-y-tasas-de-interes-estables-uned-anticipa-como-cerrara-la-economia-de-costa-rica-en-2026/",
-      "title": "La UNED prevé que el dólar cierre 2026 por debajo de ₡450 por la oferta estacional de divisas",
-      "summary": "Con la referencia del BCCR en ₡442,56 (compra) y ₡448,34 (venta), la UNED anticipa un colón fuerte a fin de año, lo que reduce los colones que recibe el productor y presiona la liquidación de la cosecha 2026-27."
     }
   ]
 }
