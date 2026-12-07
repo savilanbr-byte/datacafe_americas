@@ -22,20 +22,20 @@
   },
   "forecastSource": {
     "name": "MET Norway · Yr",
-    "period": "5 al 11 de diciembre",
+    "period": "8 al 14 de diciembre",
     "url": "https://www.yr.no/"
   },
   "impactos": [
-    "México y Centroamérica: semana seca en Antigua (~2 mm), Tarrazú (~4 mm), Matagalpa (~7 mm), Tapachula (~9 mm) y Santa Ana (~9 mm), con algo más en Marcala (~11 mm) y Boquete (~17 mm). Buen tiempo para el corte y el secado en el pico de cosecha, pero la sequía de El Niño sigue retrasando la maduración en Nicaragua y Honduras y recortando volumen en Chiapas y Guatemala: asegura cupos temprano.",
-    "Colombia y Venezuela: Chinchiná tendría lluvia los 7 días (~200 mm) en pleno cierre de la cosecha principal de Caldas: espera demoras en la recolección y el secado y revisa la humedad del pergamino; Boconó queda relativamente seco (~11 mm), favorable para recoger y secar.",
-    "Perú, Ecuador y Bolivia: lluvia casi diaria en Jaén (~79 mm) y Loja (~78 mm) y moderada en Caranavi (~39 mm), útil para el llenado del grano de la próxima cosecha; con El Niño fuerte, vigila lluvias intensas en el norte de Perú y el sur de Ecuador y posibles cortes de vías hacia Paita y Guayaquil.",
-    "Brasil: Varginha acumularía ~136 mm en 7 días de lluvia, buena humedad para el llenado del arábica 2027/28 pero con suelos encharcados y riesgo de enfermedades; Linhares queda casi seca (~10 mm) y con calor (máximas de ~31 °C), atención al estrés del conilon en Espírito Santo.",
-    "Calidad: el tiempo seco en Centroamérica favorece el secado pero también la broca y el sobresecado al sol, mientras que las lluvias persistentes en el Eje Cafetero obligan a revisar humedad, moho y taza de los lotes colombianos antes de cerrar compras."
+    "México y Centroamérica: semana casi seca en Antigua (~1 mm), Santa Ana (~1 mm) y Tapachula (~3 mm), con algo de lluvia en Matagalpa (~7 mm), Boquete y Tarrazú (~8 mm) y Marcala (~10 mm). Buenas condiciones para el corte y el secado en el pico de cosecha, pero la sequía de El Niño ya recortó volumen en Chiapas, Veracruz, Guatemala y El Salvador y retrasa la maduración en Nicaragua y Honduras: asegura cupos temprano.",
+    "Colombia y Venezuela: Chinchiná tendría lluvia los 7 días (~69 mm), menos que la semana pasada pero justo en el pico de recolección de Caldas (7–13 de diciembre): espera demoras en el secado y revisa la humedad del pergamino; Boconó sigue relativamente seco (~11 mm), favorable para recoger y secar.",
+    "Perú, Ecuador y Bolivia: lluvia diaria en Jaén (~70 mm), Caranavi (~59 mm) y Loja (~41 mm), útil para la floración y el llenado de la próxima cosecha; con El Niño fuerte, vigila lluvias intensas en el norte de Perú y el sur de Ecuador y posibles cortes de vías hacia Paita y Guayaquil.",
+    "Brasil: Varginha acumularía ~65 mm con lluvia los 7 días, buena humedad para el llenado del arábica 2027/28 tras las fuertes lluvias de fin de mes; Linhares sigue casi seca (~3 mm) y con calor (máximas de ~33 °C), atención al estrés hídrico del conilon en Espírito Santo.",
+    "Calidad: el tiempo seco en Centroamérica favorece el secado al sol pero también la broca y el sobresecado, mientras que la lluvia diaria en el Eje Cafetero obliga a revisar humedad, moho y taza de los lotes colombianos antes de cerrar compras."
   ],
   "regions": [
     {
       "dept": "México",
-      "p7": 8.5,
+      "p7": 3.4,
       "place": "Tapachula, Chiapas",
       "region": "mexico",
       "tmax": 33,
@@ -43,47 +43,47 @@
     },
     {
       "dept": "Guatemala",
-      "p7": 2.2,
+      "p7": 0.9,
       "place": "Antigua",
       "region": "guatemala",
-      "tmax": 25,
+      "tmax": 26,
       "tmin": 14
     },
     {
       "dept": "Honduras",
-      "p7": 11.4,
+      "p7": 10.4,
       "place": "Marcala, La Paz",
       "region": "honduras",
       "tmax": 25,
-      "tmin": 15
+      "tmin": 16
     },
     {
       "dept": "El Salvador",
-      "p7": 9.1,
+      "p7": 1.0,
       "place": "Santa Ana",
       "region": "el-salvador",
       "tmax": 31,
-      "tmin": 22
-    },
-    {
-      "dept": "Nicaragua",
-      "p7": 7.3,
-      "place": "Matagalpa",
-      "region": "nicaragua",
-      "tmax": 27,
       "tmin": 21
     },
     {
+      "dept": "Nicaragua",
+      "p7": 6.7,
+      "place": "Matagalpa",
+      "region": "nicaragua",
+      "tmax": 26,
+      "tmin": 20
+    },
+    {
       "dept": "Costa Rica",
-      "p7": 3.9,
+      "p7": 8.3,
       "place": "San Marcos de Tarrazú",
       "region": "costa-rica",
       "tmax": 24,
-      "tmin": 15
+      "tmin": 16
     },
     {
       "dept": "Panamá",
-      "p7": 17.3,
+      "p7": 8.2,
       "place": "Boquete, Chiriquí",
       "region": "panama",
       "tmax": 24,
@@ -91,39 +91,39 @@
     },
     {
       "dept": "Colombia",
-      "p7": 199.7,
+      "p7": 68.5,
       "place": "Chinchiná, Caldas",
       "region": "colombia",
-      "tmax": 25,
+      "tmax": 27,
       "tmin": 18
     },
     {
       "dept": "Venezuela",
-      "p7": 10.5,
+      "p7": 10.6,
       "place": "Boconó, Trujillo",
       "region": "venezuela",
-      "tmax": 25,
-      "tmin": 16
+      "tmax": 26,
+      "tmin": 17
     },
     {
       "dept": "Ecuador",
-      "p7": 78.2,
+      "p7": 41.0,
       "place": "Loja",
       "region": "ecuador",
       "tmax": 22,
-      "tmin": 14
+      "tmin": 15
     },
     {
       "dept": "Perú",
-      "p7": 78.9,
+      "p7": 70.4,
       "place": "Jaén, Cajamarca",
       "region": "peru",
-      "tmax": 28,
+      "tmax": 29,
       "tmin": 22
     },
     {
       "dept": "Bolivia",
-      "p7": 39.4,
+      "p7": 58.5,
       "place": "Caranavi, La Paz",
       "region": "bolivia",
       "tmax": 30,
@@ -131,20 +131,20 @@
     },
     {
       "dept": "Brasil",
-      "p7": 135.5,
+      "p7": 64.8,
       "place": "Varginha, Sul de Minas",
       "region": "brasil-arabica",
-      "tmax": 24,
-      "tmin": 18
+      "tmax": 28,
+      "tmin": 19
     },
     {
       "dept": "Brasil",
-      "p7": 9.5,
+      "p7": 2.8,
       "place": "Linhares, Espírito Santo",
       "region": "brasil-conilon",
-      "tmax": 31,
-      "tmin": 24
+      "tmax": 33,
+      "tmin": 25
     }
   ],
-  "updatedAt": "2026-12-04T19:47:45Z"
+  "updatedAt": "2026-12-07T11:54:58Z"
 }

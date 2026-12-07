@@ -27,34 +27,34 @@
     ]
   },
   "fx": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "base": "USD",
     "rates": {
-      "BRL": 5.61644,
-      "COP": 3469.772467,
-      "MXN": 19.681736,
-      "GTQ": 7.652089,
-      "HNL": 26.92844,
-      "NIO": 36.824322,
-      "CRC": 442.961153,
-      "VES": 935.4819,
-      "PEN": 3.479633,
-      "BOB": 11.938125
+      "BRL": 5.700385,
+      "COP": 3528.28128,
+      "MXN": 19.76577,
+      "GTQ": 7.659456,
+      "HNL": 26.876138,
+      "NIO": 36.828415,
+      "CRC": 443.52001,
+      "VES": 936.3518,
+      "PEN": 3.483989,
+      "BOB": 12.007715
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
   },
   "items": {
     "cot": {
-      "asOf": "2026-11-24",
-      "change": -3333,
+      "asOf": "2026-12-01",
+      "change": -1332,
       "dec": 0,
       "label": "Fondos (managed money) neto",
-      "note": "Largos 28.915 · cortos 23.225. Neto comprado, baja por quinta semana (informe publicado el 30-nov por el feriado de Acción de Gracias).",
+      "note": "Largos 27.344 · cortos 22.986. Neto comprado, baja por sexta semana: los fondos quedan casi neutrales.",
       "source": "CFTC COT",
       "unit": "contratos",
       "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
-      "value": 5690
+      "value": 4358
     },
     "expoBR": {
       "asOf": "2026-10-31",
@@ -78,15 +78,15 @@
       "value": 131.41
     },
     "icestocks": {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Miércoles 2-dic: máximo de 4,25 meses (Barchart). 269.464 sacos esperando clasificación",
-      "source": "Barchart",
+      "note": "Jueves 3-dic: máximo de más de 4 meses; 228.921 sacos de origen brasileño (máximo de 17 meses, SOU News)",
+      "source": "Comunicaffe",
       "unit": "sacos",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-finish-higher-mild-192034322.html",
-      "value": 309573,
-      "change": 11203,
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "value": 327085,
+      "change": 17512,
       "chgDec": 0
     },
     "icoBN": {
@@ -266,5 +266,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-04T19:47:45Z"
+  "updatedAt": "2026-12-07T11:54:58Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:50:54Z",
+  "updatedAt": "2026-12-07T11:54:58Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -174,27 +174,27 @@
   "estado": {
     "brasil-arabica": {
       "ajusteSemanas": 0,
-      "volumen": "alto",
-      "resumen": "Cosecha 2026 terminada y alta (Conab 48,21 M sacos de arábica). Para 2027 la floración se adelantó un mes en Sul de Minas y Mogiana (recolección podría empezar en mayo), pero Cooxupé estima 10 % menos de potencial por floraciones irregulares.",
-      "fecha": "2026-11-13",
-      "fuente": "Portal do Agronegócio · Cooxupé",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-2027-florada-antecipada-exige-atencao-a-nutricao-e-ao-pegamento-dos-frutos"
+      "volumen": "bajo",
+      "resumen": "Cosecha 2026 terminada (Conab 48,21 M sacos de arábica). Para 2027/28 StoneX calcula el arábica en 44,7 M sacos (−13,7 %) por floraciones desuniformes y exceso de lluvia en Sul de Minas y Zona da Mata; Cooxupé ya estimaba 10 % menos de potencial.",
+      "fecha": "2026-12-04",
+      "fuente": "A Rede · StoneX",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
     },
     "brasil-conilon": {
       "ajusteSemanas": 0,
-      "volumen": null,
-      "resumen": "Conab estima el conilon de Espírito Santo 2026 en 12,1 M sacas (−14,3 %); Cepea ve potencial para una buena cosecha 2027 en el estado, menos favorable en Rondônia.",
-      "fecha": "2026-11-06",
-      "fuente": "Comunicaffè · Cepea",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
+      "volumen": "alto",
+      "resumen": "Para 2027/28 StoneX proyecta un conilon récord de 26,6 M sacos (+4,7 %), con Espírito Santo en 18,9 M (+9,9 %) y Rondônia en baja.",
+      "fecha": "2026-12-04",
+      "fuente": "A Rede · StoneX",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
     },
     "honduras": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El corte arrancó en zonas bajas (bajo 1.000 msnm) del oriente; faltan unos 30.000 cortadores. IHCAFE mantiene 7,0 M sacos de 46 kg para 2026-27, por debajo de los 7,3 M exportados en 25-26.",
-      "fecha": "2026-11-26",
-      "fuente": "Proceso Digital · IHCAFE",
-      "url": "https://proceso.hn/productores-del-oriente-de-honduras-llaman-a-30000-corteros-en-inicio-de-temporada-cafetalera/"
+      "resumen": "El corte avanza de forma irregular y con escasez de cortadores; van ~138.000 quintales exportados y diciembre–febrero concentraría el 80–85 % de la producción. Meta de ~7 millones de quintales, por debajo de los 7,3 M del ciclo anterior.",
+      "fecha": "2026-12-01",
+      "fuente": "Diario Roatán",
+      "url": "https://diarioroatan.com/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-el-ano-cafetalero-2026-2027/"
     },
     "el-salvador": {
       "ajusteSemanas": 0,
@@ -223,18 +223,18 @@
     "colombia": {
       "ajusteSemanas": 3,
       "volumen": "bajo",
-      "resumen": "La cosecha principal va tarde: en Caldas el pico se espera del 7 al 13 de diciembre (antes, fines de sep–inicios de oct) y faltan recolectores. Producción de octubre 1,114 M sacos (−8 %); 12 meses 12,56 M (−15 %).",
-      "fecha": "2026-11-15",
-      "fuente": "BC Noticias · Comité de Cafeteros de Caldas",
-      "url": "https://www.bcnoticias.com.co/cosecha-cafetera-en-caldas-tendra-su-pico-en-diciembre-y-buscan-recolectores-en-cauca-y-narino/"
+      "resumen": "La cosecha principal va tarde: en Caldas el pico se espera del 7 al 13 de diciembre y faltan recolectores. Producción de noviembre 1,09 M sacos (−13 %); oct–nov 2,21 M (−11 %).",
+      "fecha": "2026-12-06",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/"
     },
     "costa-rica": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Productores esperan cosecha 10–15 % menor a lo estimado por El Niño; fertilización retrasada ~30 días. Faltan recolectores.",
-      "fecha": "2026-11-03",
-      "fuente": "Tico Times",
-      "url": "https://ticotimes.net/2026/11/03/costa-rica-el-nino-coffee-harvest-farm-losses"
+      "resumen": "Los Santos (Tarrazú) abrió la cosecha 2026-27 el 4–6 de diciembre, en su calendario habitual. Productores esperan 10–15 % menos de lo estimado por El Niño y faltan recolectores.",
+      "fecha": "2026-12-03",
+      "fuente": "Delfino.cr",
+      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota"
     },
     "nicaragua": {
       "ajusteSemanas": 2,
@@ -254,6 +254,60 @@
     }
   },
   "reportes": [
+    {
+      "id": "a32",
+      "fecha": "2026-12-06",
+      "region": "colombia",
+      "tipo": "noticia",
+      "texto": "Producción de 1,09 M sacos en noviembre (−13 %); el año cafetero (oct–nov) suma 2,21 M sacos (−11 %).",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/"
+    },
+    {
+      "id": "a29",
+      "fecha": "2026-12-04",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "StoneX proyecta el arábica 2027/28 en 44,7 M sacos (−13,7 %), con el Cerrado Mineiro en 5,8 M (−34,5 %) y floraciones desuniformes que podrían seguir en diciembre y enero.",
+      "fuente": "A Rede · StoneX",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+    },
+    {
+      "id": "a30",
+      "fecha": "2026-12-04",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "Consultores estiman que hasta el 60 % de las áreas de Sul de Minas y Zona da Mata podría perder la mitad de su potencial por el exceso de lluvia en la floración.",
+      "fuente": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
+    },
+    {
+      "id": "a31",
+      "fecha": "2026-12-04",
+      "region": "brasil-conilon",
+      "tipo": "noticia",
+      "texto": "StoneX proyecta un conilon récord de 26,6 M sacos en 2027/28 (+4,7 %), con Espírito Santo en 18,9 M (+9,9 %).",
+      "fuente": "A Rede · StoneX",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+    },
+    {
+      "id": "a34",
+      "fecha": "2026-12-03",
+      "region": "costa-rica",
+      "tipo": "noticia",
+      "texto": "Los Santos (Tarrazú), cerca del 50 % de la producción nacional, abrió la cosecha 2026-27 del 4 al 6 de diciembre, en su calendario habitual.",
+      "fuente": "Delfino.cr",
+      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota"
+    },
+    {
+      "id": "a33",
+      "fecha": "2026-12-01",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "El corte arrancó irregular (adelantado en unas zonas, retrasado en otras); van ~138.000 quintales exportados y se espera que dic–feb concentre el 80–85 % de la producción, con meta de ~7 millones de quintales.",
+      "fuente": "Diario Roatán",
+      "url": "https://diarioroatan.com/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-el-ano-cafetalero-2026-2027/"
+    },
     {
       "id": "a26",
       "fecha": "2026-11-29",
@@ -469,42 +523,6 @@
       "texto": "Chiapas: el indicador Otros Suaves cayó 8,8% en septiembre, a 329,44 ¢/lb.",
       "fuente": "Alerta Chiapas",
       "url": "https://alertachiapas.com/2026/10/12/precio-cafe-chiapas-cae-septiembre-oic/"
-    },
-    {
-      "id": "a4",
-      "fecha": "2026-10-09",
-      "region": "brasil-arabica",
-      "tipo": "noticia",
-      "texto": "Brasil exportó 3,894 M sacos en septiembre (+3,1%); jul–sep acumula 11,21 M (+15,5%).",
-      "fuente": "Cecafé",
-      "url": "https://www.cecafe.com.br/sem-categoria/exportacao-cafe-39-mi-sacas-setembro-20261009/"
-    },
-    {
-      "id": "a5",
-      "fecha": "2026-10-09",
-      "region": "colombia",
-      "tipo": "noticia",
-      "texto": "La producción del año cafetero 25/26 cayó 15%, a 12,65 M sacos.",
-      "fuente": "El Universal",
-      "url": "https://www.eluniversal.com.co/colombia/2026/10/09/produccion-de-cafe-en-colombia-cayo-15-en-el-ano-cafetero-2025-2026/"
-    },
-    {
-      "id": "a6",
-      "fecha": "2026-09-29",
-      "region": "el-salvador",
-      "tipo": "noticia",
-      "texto": "Se esperan 750–800 mil quintales en 26-27 tras 89 días secos por El Niño.",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/09/29/cosecha-de-cafe-en-el-salvador-se-acerca-a-maximos-de-una-decada/"
-    },
-    {
-      "id": "a7",
-      "fecha": "2026-09-16",
-      "region": "guatemala",
-      "tipo": "noticia",
-      "texto": "Anacafé: la falta de lluvias podría recortar entre 5% y 15% la cosecha 2026-27.",
-      "fuente": "Prensa Libre",
-      "url": "https://www.prensalibre.com/economia/exportaciones-de-cafe-crecen-pero-preocupa-deficit-de-lluvia-que-se-reflejaria-en-cosecha-2026-2027/"
     }
   ]
 }
