@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:48:00Z",
+  "updatedAt": "2026-12-07T11:48:53Z",
   "series": {
     "kc1": {
       "points": [
@@ -217,6 +217,10 @@
         [
           "2026-12-03",
           270.6
+        ],
+        [
+          "2026-12-04",
+          267.45
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -439,6 +443,10 @@
         [
           "2026-12-03",
           2920.0
+        ],
+        [
+          "2026-12-04",
+          2900.0
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",
@@ -605,6 +613,10 @@
         [
           "2026-12-04",
           26.9137
+        ],
+        [
+          "2026-12-07",
+          26.9144
         ]
       ],
       "note": "Compra del BCH del 28-sep al 6-oct y tipo de cambio de referencia (compra) desde el 20-oct. Suma un dato por actualización.",

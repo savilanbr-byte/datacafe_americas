@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T19:48:00Z",
+  "updatedAt": "2026-12-07T11:48:53Z",
   "items": [
+    {
+      "id": "n40",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-07",
+      "source": "Comunicaffe · StoneX",
+      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
+      "title": "StoneX prevé que Brasil coseche 71,3 M de sacos en 2027-28, con menos arábica y robusta récord",
+      "summary": "En su primer estimado, StoneX calcula 71,3 millones de sacos para Brasil en 2027-28 (−7,6 % frente al récord de 2026-27): 44,7 M de arábica (−13,7 %, por año de baja bienal y podas) y 26,6 M de robusta (+4,7 %, máximo histórico). Un Brasil con menos arábica dentro de un año da soporte a los precios de los lavados como el hondureño para contratos a plazo."
+    },
     {
       "id": "n39",
       "scope": "mundo",
@@ -104,16 +114,6 @@
       "summary": "La Coordinadora de Mujeres Campesinas de La Paz (Comucap), con 502 socias y 650 hectáreas en ocho municipios entre Marcala y Chinacla, vende café con certificación orgánica y de comercio justo (desde 2018) a la UE, EE. UU. y México, unos 30 contenedores al año. Es una fuente de lotes certificados de Montecillos con trazabilidad de grupo."
     },
     {
-      "id": "n32",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Barchart (TradingView)",
-      "url": "https://www.tradingview.com/news/barchart:a05e31572094b:0-heavy-rains-in-brazil-boost-arabica-coffee-prices/",
-      "title": "Lluvias fuertes en Brasil levantan el arábica, pero suben las existencias certificadas",
-      "summary": "El arábica de marzo sube 7 puntos (+2,7 %) por lluvias intensas en Brasil, mientras las existencias certificadas en ICE llegan a 272.868 sacos (máximo en 3,75 meses), con 152.903 sacos de café brasileño, y el real toca su nivel más bajo en 1,75 años. Más oferta brasileña en bolsa presiona los diferenciales de los centroamericanos lavados."
-    },
-    {
       "id": "h31",
       "scope": "hn",
       "regiones": [
@@ -150,27 +150,6 @@
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
       "title": "La sequía retrasa la cosecha de café 2026-27 en Nicaragua",
       "summary": "En Las Segovias, Matagalpa y Jinotega la falta de lluvia frenó la maduración y el corte pleno se espera a inicios de diciembre; el Gobierno estima unos 3 millones de quintales oro y el precio promedio de exportación de enero a septiembre fue US$285,60 por quintal. El vecino del sur llega tarde y con menos café: puede sostener la demanda de lavados centroamericanos como el hondureño en el primer trimestre."
-    },
-    {
-      "id": "n37",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-22",
-      "source": "CMB News",
-      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-firm-despite-global-robusta-sell-off",
-      "title": "La robusta cae casi 10 % en la semana a mínimos de tres años con la cosecha de Vietnam en marcha",
-      "summary": "Londres bajó a unos US$2.881/t mientras la cosecha 2026-27 avanza en Dak Lak y el precio en finca vietnamita cayó de más de 83.000 a unos 72.000 VND/kg; Vietnam exportó 108.800 t en octubre (+50 %). Un robusta barato resta soporte al arábica y presiona los diferenciales de los centroamericanos de menor calidad."
-    },
-    {
-      "id": "h24",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Cafés especiales",
-      "date": "2026-11-21",
-      "source": "El Español",
-      "url": "https://www.elespanol.com/viajes/cocinillas-gastro/actualidad-gastronomica/20261121/mejor-cafe-mundo-llega-honduras-elegido-roma-cientos-candidatos/1003744467005_0.html",
-      "title": "Un café hondureño de Finca Piedra Parada gana el «Best of the Best» del premio Ernesto Illy",
-      "summary": "Denis Rolando, de Finca Piedra Parada, ganó en Roma el máximo galardón del Ernesto Illy International Coffee Award 2026 entre 27 finalistas de nueve países, con lotes de la cosecha 2025-26. Refuerza la visibilidad de los microlotes hondureños de alta gama ante tostadores y compradores de especiales."
     }
   ]
 }

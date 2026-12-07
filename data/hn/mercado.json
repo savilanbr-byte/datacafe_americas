@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04T19:48:00Z",
+  "updatedAt": "2026-12-07T11:48:53Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.9137,
+      "value": 26.9144,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": 0.005,
+      "change": 0.0007,
       "chgDec": 4,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "BCH · El Heraldo",
-      "url": "https://www.elheraldo.hn/economia/asi-cotiza-dolar-para-este-viernes-4-diciembre-honduras-LK32835079",
+      "url": "https://www.elheraldo.hn/economia/a-cuanto-cotiza-el-dolar-lempiras-honduras-lunes-7-diciembre-MM32855801",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,9137 y venta L27,0483 para el viernes 4; sube L0,0050 frente al jueves 3 (L26,9087): leve depreciación del lempira. Variación interanual del lempira: 2,65 % al 23-oct (La Tribuna)."
+      "note": "Compra L26,9144 y venta L27,0490 para el lunes 7; sube L0,0007 frente al viernes 4 (L26,9137): el lempira sigue casi estable. Variación interanual del lempira: 2,65 % al 23-oct (La Tribuna)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
