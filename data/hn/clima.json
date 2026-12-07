@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:48:53Z",
+  "updatedAt": "2026-12-07T19:46:42Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -36,10 +36,10 @@
   "avisos": {
     "source": "COPECO",
     "asOf": "2026-12-04",
-    "headline": "COPECO: el viernes 4 sigue mayormente seco, con lluvias aisladas por humedad del Caribe en el oriente y el norte (Gracias a Dios, Olancho, Colón) y madrugadas frescas",
+    "headline": "COPECO: fin de semana y lunes 7 mayormente estables y secos, con lloviznas débiles y aisladas, sin tormentas eléctricas y con noches y madrugadas frescas por el viento del noreste",
     "items": [
-      "Mayor probabilidad de lluvias aisladas en Gracias a Dios, Olancho y Colón; el resto del país, estable.",
-      "Noches entre 20 y 22 °C y madrugadas entre 18 y 19 °C en la mayoría de departamentos; La Esperanza, Intibucá, cerca de 15 °C al amanecer.",
+      "Sin nubosidad de tormenta ni actividad eléctrica en el país; solo lloviznas débiles y aisladas en la madrugada, la tarde o la noche (pronóstico del 4-dic, válido hasta el lunes 7).",
+      "Máximas de 27 a 30 °C en el valle de Sula; noches y madrugadas más frescas por el flujo del noreste.",
       "Temporada de frentes fríos abierta: el Cenaos espera dos o tres frentes en diciembre, con el centro y el sur más secos de lo normal."
     ],
     "links": [
@@ -48,8 +48,8 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (3-dic)",
-        "url": "https://www.radiohrn.hn/clima-en-honduras-en-que-departamentos-se-esperan-lluvias-este-viernes"
+        "t": "La Prensa (4-dic)",
+        "url": "https://www.laprensa.hn/sanpedro/lluvias-debiles-noches-frescas-fin-de-semana-EK32839863"
       },
       {
         "t": "La Prensa (30-nov)",
