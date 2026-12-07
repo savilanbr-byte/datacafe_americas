@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:47:30Z",
+  "updatedAt": "2026-12-07T11:48:41Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -141,10 +141,10 @@
     "sul-de-minas": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Cooxupé prevé −10 % (≈7 M de sacas) y Cocatrel −5 a −10 % para la safra 2027 (año de baja); Minasul reporta caída de frutos por las lluvias récord, y la primera ZCAS puede dejar de 200 a 300 mm más hasta el 5-dic.",
-      "fecha": "2026-11-27",
-      "fuente": "CoffeeTalk · Climatempo",
-      "url": "https://aquinoticias.com/2026/11/primeira-zcas-da-temporada-pode-provocar-chuva-de-ate-100-mm-no-es/"
+      "resumen": "El exceso de lluvia tumba flores: RR Consultoria Rural ve hasta 60 % de las áreas con pérdida de la mitad del potencial y productores hablan de −30 a −40 % en 2027 (Cooxupé ya preveía −10 %); siguieron más de 140 mm del 5 al 7-dic.",
+      "fecha": "2026-12-04",
+      "fuente": "Bloomberg Línea · Climatempo",
+      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
     },
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
@@ -185,9 +185,44 @@
       "fecha": "2026-11-27",
       "fuente": "INMET",
       "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
+    },
+    "matas-de-minas": {
+      "ajusteSemanas": 0,
+      "volumen": "bajo",
+      "resumen": "Como en el Sul de Minas, las lluvias intensas causan caída de flores; RR Consultoria Rural estima que hasta 60 % de las áreas podría perder la mitad del potencial de 2027.",
+      "fecha": "2026-12-04",
+      "fuente": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
     }
   },
   "reportes": [
+    {
+      "id": "b23",
+      "fecha": "2026-12-07",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "Climatempo: más de 140 mm entre el 5 y el 7-dic en zonas de Minas y São Paulo, con tormentas fuertes en el centro-sur de Minas, el Triângulo y la Zona da Mata hasta el 9-dic.",
+      "fuente": "Agrimídia (Climatempo)",
+      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/"
+    },
+    {
+      "id": "b22",
+      "fecha": "2026-12-04",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "RR Consultoria Rural: hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por caída de flores; productores hablan de rendimientos 30–40 % menores en 2027.",
+      "fuente": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
+    },
+    {
+      "id": "b21",
+      "fecha": "2026-12-04",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "StoneX estima la safra 2027-28 en 71,3 M de sacas (−7,6 %): arábica 44,7 M (−13,7 %) y conilon récord de 26,6 M (+4,7 %).",
+      "fuente": "A Rede (StoneX)",
+      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+    },
     {
       "id": "b16",
       "fecha": "2026-11-28",

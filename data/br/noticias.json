@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-04T19:55:00Z",
+  "updatedAt": "2026-12-07T11:48:41Z",
   "items": [
+    {
+      "id": "b100",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "oeste-bahia",
+        "planalto-bahia"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-07",
+      "source": "Agrimídia (Climatempo)",
+      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/",
+      "title": "Más de 140 mm en el fin de semana en Minas y São Paulo, y siguen las tormentas; Bahia, seca y caliente",
+      "summary": "Climatempo reporta acumulados de más de 140 mm entre el 5 y el 7-dic en zonas de Minas Gerais y São Paulo, con tormentas fuertes el lunes en el Triângulo, el centro-sur de Minas y la Zona da Mata y lluvia por la tarde hasta el 9-dic; el interior de Bahia sigue con tiempo seco y calor intenso. Más agua sobre cafetales ya saturados prolonga el riesgo de caída de flores y enfermedades en el arábica 2027."
+    },
+    {
+      "id": "n53",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/agro/brasil-pode-ter-safra-recorde-de-cafe-mas-estoques-baixos-mantem-mercado-volatil/",
+      "title": "La cosecha récord de Brasil no bastaría para rehacer los inventarios de la bolsa",
+      "summary": "Sucafina dice que buena parte del café extra de 2026-27 es natural que no cumple las especificaciones de ICE y que los inventarios no volverían a los 2–4 M de sacas habituales; la aprobación en la clasificación osciló entre 28 % y 80 %, y mucho café certificado no tiene la documentación del EUDR, que rige desde el 30-dic. Hedgepoint prevé volatilidad muy alta."
+    },
+    {
+      "id": "b101",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-04",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+      "title": "El dólar cierra la semana en R$5,71, con alza de 3,5 % por el riesgo fiscal",
+      "summary": "El dólar comercial subió 0,51 % el 4-dic a R$5,7081 y acumuló +3,50 % en la semana, por la cautela ante el paquete de ajuste fiscal que el gobierno llevará al Congreso y por un dato de empleo de EE. UU. muy débil. El real más débil sostiene los precios internos y abarata el café brasileño en dólares."
+    },
+    {
+      "id": "b102",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-04",
+      "source": "Guaíra News (Brasil 61 · CEPEA)",
+      "url": "https://www.guairanews.com/2026/12/04/acucar-cafe-milho-cotacoes-4-dezembro-2026/",
+      "title": "CEPEA: tercera caída seguida del arábica, a R$1.617 la saca; el conilon baja a R$872",
+      "summary": "El indicador del arábica tipo 6 (bica corrida) cayó 0,52 % el 4-dic a R$1.616,84 y suma −2,33 % en diciembre; el conilon cedió 0,35 % a R$871,58. Con el dólar a R$5,71 equivalen a unos US$283 y US$153 por saca."
+    },
     {
       "id": "b98",
       "scope": "br",
@@ -49,28 +99,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
       "title": "Vietnam exporta 18 % más café en 2026 y el robusta cae 1,1 % en Londres",
       "summary": "Vietnam embarcó 1,67 M de toneladas (27,8 M de sacas) entre enero y noviembre, +18,3 % interanual, con 102.000 t en noviembre (+15 %), aunque sus ingresos bajaron 5,3 % a US$7.550 M; el robusta de enero cerró el 3-dic en US$2.920/t (−1,1 %). Más robusta vietnamita compite con el conilon brasileño y mantiene la presión sobre sus precios."
-    },
-    {
-      "id": "b95",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-03",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
-      "title": "El dólar salta 1,6 % a R$5,68 por dudas sobre el control del gasto público",
-      "summary": "El dólar comercial cerró el 3-dic en R$5,6790 (+1,64 %) tras reportes de que Lula habría retrocedido en frenar el gasto en salud y educación, mientras el mercado espera medidas fiscales y la nueva conducción económica. Un real más débil sostiene los precios en reales y abarata el café brasileño en dólares, lo que puede animar algo las ventas del productor."
-    },
-    {
-      "id": "b96",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-03",
-      "source": "CEPEA · Cotação do Café",
-      "url": "https://cotacaodocafe.com/historico/",
-      "title": "CEPEA: el arábica se estabiliza en R$1.625 la saca y el conilon sube a R$875",
-      "summary": "El indicador del arábica tipo 6 (bica corrida) quedó el 3-dic en R$1.625,26 (−0,06 %), tras cuatro caídas seguidas, y el conilon tipo 6 subió 0,31 % a R$874,66. Con el dólar a R$5,68 equivalen a unos US$286 y US$154 por saca, los niveles más bajos en dólares de las últimas semanas."
     },
     {
       "id": "n51",
@@ -181,23 +209,6 @@
       "summary": "Al 24-nov los fondos (managed money) tenían un neto comprado de 9.023 contratos de arábica y un neto vendido de 21.164 en robusta; los inventarios certificados de arábica llegaron a 251.230 sacas el 20-nov, máximo en casi cuatro años, y 34 % del café brasileño presentado a clasificación en la ICE fue rechazado en noviembre. En Vietnam el robusta al productor rebotó a ~70.400 dong/kg el 28-nov tras su mínimo desde enero de 2024, con 15–16 % de la cosecha recogida."
     },
     {
-      "id": "b82",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "matas-de-minas",
-        "cerrado-mineiro",
-        "mogiana",
-        "montanhas-es"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-27",
-      "source": "Aqui Notícias (Climatempo)",
-      "url": "https://aquinoticias.com/2026/11/primeira-zcas-da-temporada-pode-provocar-chuva-de-ate-100-mm-no-es/",
-      "title": "Primera ZCAS de la temporada: hasta 300 mm en el Sul de Minas y la Zona da Mata del 29-nov al 5-dic",
-      "summary": "Climatempo prevé que la Zona de Convergencia del Atlántico Sur (ZCAS) deje de 200 a 300 mm en el Sul de Minas y la Zona da Mata y de 50 a 100 mm en el centro y sur del Espírito Santo en la primera semana de diciembre. Más agua en pleno cuajado de la safra 2027, en zonas donde las cooperativas ya reportan caída de frutos por exceso de lluvia."
-    },
-    {
       "id": "b84",
       "scope": "br",
       "regiones": [
@@ -213,16 +224,6 @@
       "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5",
       "title": "INMET: diciembre con lluvia sobre el promedio en Minas y São Paulo, pero calor y déficit en el oeste de Bahia",
       "summary": "El pronóstico de diciembre del INMET trae lluvias por encima del promedio en gran parte de Minas Gerais y São Paulo, con temperaturas hasta +1,5 °C (más en el Sul de Minas); en el centro-oeste de Bahia el calor superaría +2 °C con déficit de lluvia en el extremo oeste y el centro-sur, y el centro-norte de Rondônia tendría menos lluvia de lo normal. El norte del ES también estaría más caliente que lo habitual."
-    },
-    {
-      "id": "n49",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-27",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
-      "title": "Vietnam: la cosecha de robusta avanza al 15–16 % y el precio al productor cae al menor nivel desde enero de 2024",
-      "summary": "En el Altiplano Central pagaban 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; Simexco espera una oferta más pareja y que los productores retengan por debajo de 70.000–72.000 dong. Más presión sobre el robusta y el conilon brasileño hasta fin de año."
     }
   ]
 }

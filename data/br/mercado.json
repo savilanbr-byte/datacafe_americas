@@ -1,20 +1,19 @@
 {
-  "updatedAt": "2026-12-04T19:55:00Z",
+  "updatedAt": "2026-12-07T11:48:41Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
-      "value": 5.679,
+      "value": 5.7081,
       "dec": 4,
       "unit": "BRL/USD",
-      "change": 0.0918,
-      "changePct": 1.64,
+      "change": 0.0291,
+      "changePct": 0.51,
       "chgDec": 4,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
-      "liveT": "Banco Central",
-      "note": "Subió 1,64 % en la tarde del 3-dic tras la noticia de que Lula habría desistido de contener el gasto en salud y educación, en medio de la espera de medidas fiscales."
+      "liveT": "Banco Central"
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
@@ -31,35 +30,35 @@
     },
     "cepeaA": {
       "label": "Indicador CEPEA/ESALQ · arábica",
-      "value": 1625.26,
+      "value": 1616.84,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": -0.06,
-      "asOf": "2026-12-03",
-      "fx": 5.679,
-      "fxSrc": "dólar comercial del 3-dic (cierre)",
+      "changePct": -0.52,
+      "asOf": "2026-12-04",
+      "fx": 5.7081,
+      "fxSrc": "dólar comercial del 4-dic (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Casi estable el 3-dic (−0,06 %) en R$1.625,26, con −2,4 % en la semana, presionado por la cosecha récord y los inventarios crecientes en ICE; con el dólar a R$5,68 equivale a unos US$286 por saca.",
-      "change": -1.0
+      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Tercera caída seguida el 4-dic (−0,52 %) a R$1.616,84; acumula −2,33 % en diciembre por la mayor oferta mundial. Con el dólar a R$5,71 equivale a unos US$283 por saca.",
+      "change": -8.42
     },
     "cepeaR": {
       "label": "Indicador CEPEA/ESALQ · robusta (conilon)",
-      "value": 874.66,
+      "value": 871.58,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": 0.31,
-      "asOf": "2026-12-03",
-      "fx": 5.679,
-      "fxSrc": "dólar comercial del 3-dic (cierre)",
+      "changePct": -0.35,
+      "asOf": "2026-12-04",
+      "fx": 5.7081,
+      "fxSrc": "dólar comercial del 4-dic (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Subió 0,31 % el 3-dic a R$874,66 (+0,5 % en la semana), cerca de los menores niveles desde 2024 mientras avanza la cosecha de Vietnam; unos US$154 por saca.",
-      "change": 2.69
+      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Cedió 0,35 % el 4-dic a R$871,58, cerca de los menores niveles desde 2024 mientras avanza la cosecha de Vietnam; unos US$153 por saca.",
+      "change": -3.08
     },
     "prod": {
       "label": "Cosecha 2026 (Conab)",

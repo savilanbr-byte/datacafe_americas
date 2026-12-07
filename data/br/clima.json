@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:55:00Z",
+  "updatedAt": "2026-12-07T11:48:41Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,40 +22,32 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Minas y São Paulo siguen en pleno cuajado (pegamento) de la safra 2027-28 y el exceso de lluvia ya pasa factura: RR Consultoria Rural calcula que hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por caída de flores, y StoneX ve el arábica en 44,7 M de sacas (−13,7 %); las tormentas con granizo de la ZCAS hasta el 5-dic suman riesgo de enfermedades y de maduración desigual.",
-    "En el Espírito Santo (conilon) y el centro-norte de Minas sigue el calor de más de 35 °C con poca lluvia; aunque RaboResearch ve buen cuajado de la florada de agosto, Embrapa advierte que El Niño puede traer calor y sequía al norte capixaba hasta inicios de 2027.",
-    "Bahia es la zona más expuesta en diciembre: el INMET prevé déficit de lluvia y temperaturas más de 2 °C sobre lo normal en el oeste (riego del Cerrado baiano) y el centro-sur (Planalto); Rondônia recibe hasta 100 mm esta semana, aunque el mes vendría algo seco en su centro-norte.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) será el riesgo de precio de la cosecha 2027; hoy sobra oferta (Conab 67,6 M de sacas en 2026, USDA 190 M en el mundo, inventarios certificados en ICE altos), y con el dólar en R$5,68 (3-dic) el conilon queda en ~US$154 la saca y el arábica en ~US$286, niveles todavía atractivos para cubrir antes de que el mercado incorpore las pérdidas de floración."
+    "Minas y São Paulo siguen en pleno cuajado (pegamento) de la safra 2027-28 bajo lluvias excesivas: tras la ZCAS llegaron más de 140 mm del 5 al 7-dic y siguen tormentas; RR Consultoria Rural ve hasta 60 % de las áreas del Sul de Minas y la Zona da Mata con pérdida de la mitad del potencial, y StoneX ya calcula el arábica en 44,7 M de sacas (−13,7 %). Espere más enfermedades, maduración desigual y calidad dispar en 2027.",
+    "En el Espírito Santo (conilon) la lluvia sigue cerca o por debajo del promedio y con calor en el norte; aunque la florada de agosto cuajó bien, El Niño puede traer calor y sequía hasta inicios de 2027. StoneX proyecta conilon récord de 26,6 M de sacas, lo que mantiene presión sobre el robusta brasileño.",
+    "Bahia es la zona más expuesta en diciembre: déficit de lluvia y calor intenso en el oeste (riego del Cerrado baiano) y el centro-sur (Planalto); Rondônia recibe tormentas irregulares tras un noviembre seco con broca temprana.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) será el próximo riesgo para la cosecha 2027. Hoy sobra café (Conab 67,6 M de sacas en 2026, inventarios de ICE en recuperación) y con el dólar en R$5,71 (4-dic) el arábica CEPEA equivale a ~US$283 y el conilon a ~US$153 por saca: niveles atractivos para cubrir antes de que el mercado incorpore las pérdidas de floración."
   ],
   "avisos": {
-    "source": "INMET · Climatempo · Canal Rural",
-    "asOf": "2026-12-01",
-    "headline": "La ZCAS sigue dejando tormentas en Minas: el INMET avisa de hasta 50 mm diarios el 1 y 2-dic, con un frente frío en São Paulo; el norte de Minas y el Espírito Santo siguen calientes",
+    "source": "Climatempo · INMET",
+    "asOf": "2026-12-07",
+    "headline": "Siguen las lluvias fuertes en Minas y São Paulo (más de 140 mm entre el 5 y el 7-dic) y el exceso de agua ya daña las flores del arábica; Bahia sigue seca y caliente",
     "items": [
-      "INMET (1-dic): aviso amarillo de tormenta el 1 y el 2-dic en el Triângulo Mineiro, la Zona da Mata y el sur del Espírito Santo, con hasta 50 mm por día, vientos de 40 a 60 km/h y granizo; un frente frío llega a São Paulo y Minas entre el 2 y el 4-dic.",
-      "Climatempo (27-nov): la primera ZCAS de la temporada dejaría de 200 a 300 mm en el Sul de Minas y la Zona da Mata y de 150 a 200 mm en el Triângulo entre el 29-nov y el 5-dic; el norte de Minas sigue más caliente y con menos lluvia.",
-      "Climatempo e INMET, diciembre: lluvia sobre el promedio en el Sul de Minas, la Zona da Mata, el Triângulo y todo São Paulo; cerca o algo por debajo del promedio y más calor en el norte del Espírito Santo; poca lluvia y calor intenso en Bahia (déficit y más de +2 °C en el oeste y centro-sur); algo seco en el centro-norte de Rondônia, con más lluvia en el sur del estado."
+      "Climatempo (7-dic): acumulados de más de 140 mm del 5 al 7-dic en zonas de Minas y São Paulo; tormentas de moderadas a fuertes el lunes en el Triângulo, el oeste y centro-sur de Minas y la Zona da Mata, y lluvia por la tarde y noche el 8 y 9-dic, que llega también al Espírito Santo.",
+      "Bloomberg Línea (4-dic): RR Consultoria Rural calcula que hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por caída de flores; productores hablan de rendimientos 30–40 % menores en la safra 2027.",
+      "INMET y Climatempo, diciembre: lluvia sobre el promedio en el Sul de Minas, la Zona da Mata, el Triângulo y São Paulo; cerca o por debajo del promedio en el Espírito Santo y el norte y este de Minas; déficit y calor intenso en el extremo oeste y el centro-sur de Bahia; tormentas irregulares en el oeste de Rondônia."
     ],
     "links": [
       {
-        "t": "O Tempo · avisos del INMET (1-dic)",
-        "url": "https://otempo.com.br/brasil/2026/12/1/dezembro-comeca-com-frente-fria-calor-e-risco-de-temporais-no-sul-e-no-sudeste-saiba-o-que-esperar"
+        "t": "Agrimídia · alerta de lluvia (Climatempo, 7-dic)",
+        "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/"
+      },
+      {
+        "t": "Bloomberg Línea · lluvias y arábica (4-dic)",
+        "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
       },
       {
         "t": "INMET · clima de diciembre",
         "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
-      },
-      {
-        "t": "Aqui Notícias · ZCAS (Climatempo)",
-        "url": "https://aquinoticias.com/2026/11/primeira-zcas-da-temporada-pode-provocar-chuva-de-ate-100-mm-no-es/"
-      },
-      {
-        "t": "Floresta Notícias · semana 30-nov (Canal Rural)",
-        "url": "https://www.florestanoticias.com/2026/11/28/dezembro-comeca-com-chuvas-de-ate-100-mm-e-calorao-em-parte-do-pais/"
-      },
-      {
-        "t": "CoffeeTalk · Cooxupé y Cocatrel",
-        "url": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111440/"
       },
       {
         "t": "Climatempo · El Niño en diciembre",
