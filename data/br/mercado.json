@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:48:41Z",
+  "updatedAt": "2026-12-07T19:46:43Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -17,15 +17,15 @@
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
-      "value": 5.6934,
+      "value": 5.6706,
       "dec": 4,
       "unit": "BRL/USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "BCB · API Olinda (PTAX)",
-      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-01-2026'&@dataFinalCotacao='12-04-2026'&$format=json",
-      "note": "PTAX de venta del 4-dic (boletín de las 13:09): +1,55 % frente a R$5,6065 del 3-dic, tras el salto del dólar por las dudas fiscales.",
-      "change": 0.0869,
-      "changePct": 1.55,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-03-2026'&@dataFinalCotacao='12-07-2026'&$format=json",
+      "note": "PTAX de venta del 7-dic (boletín de las 13:08): −0,40 % frente a R$5,6934 del 4-dic, a la espera de las decisiones de tasas del Copom y la Fed el 9-dic.",
+      "change": -0.0228,
+      "changePct": -0.4,
       "chgDec": 4
     },
     "cepeaA": {
