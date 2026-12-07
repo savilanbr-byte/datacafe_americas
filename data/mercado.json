@@ -1,28 +1,28 @@
 {
   "curve": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 267.95
+        "value": 269.4
       },
       {
         "contract": "May-27",
-        "value": 262.4
+        "value": 263.2
       },
       {
         "contract": "Jul-27",
-        "value": 257.9
+        "value": 258.05
       },
       {
         "contract": "Sep-27",
-        "value": 253.8
+        "value": 253.35
       },
       {
         "contract": "Dic-27",
-        "value": 248.9
+        "value": 248.25
       }
     ]
   },
@@ -78,15 +78,15 @@
       "value": 131.41
     },
     "icestocks": {
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Jueves 3-dic: máximo de más de 4 meses; 228.921 sacos de origen brasileño (máximo de 17 meses, SOU News)",
-      "source": "Comunicaffe",
+      "note": "Viernes 4-dic: máximo desde el 14 de julio; +50.443 sacos en la semana; 248.173 sacos en revisión, todos de Brasil",
+      "source": "ADM Investor Services",
       "unit": "sacos",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "value": 327085,
-      "change": 17512,
+      "url": "https://www.admis.com/cotton-climbs-on-india-demand/",
+      "value": 335712,
+      "change": 8627,
       "chgDec": 0
     },
     "icoBN": {
@@ -110,14 +110,14 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-03",
-      "changePct": 1.25,
+      "asOf": "2026-12-04",
+      "changePct": -1.2,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 243
+      "value": 240
     },
     "icoOM": {
       "asOf": "2026-11-30",
@@ -144,53 +144,53 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 267.45,
-      "change": -4.35,
+      "value": 267.8,
+      "change": -0.15,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 4-dic (página histórica de Investing); cierre anterior 271,80 (liquidación del 3-dic). Liquidación de Mar-27: 267,95. Dic-26 en período de entrega: 271,95.",
-      "changePct": -1.6
+      "note": "Cierre del 7-dic (página histórica de Investing); cierre anterior 267,95. Liquidación de Mar-27 en la página de contratos: 269,40 (+1,45). Dic-26 en período de entrega: 273,10.",
+      "changePct": -0.06
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 262.4,
-      "change": -3.45,
+      "value": 263.2,
+      "change": 0.8,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 4-dic (página de contratos de Investing)"
+      "note": "Liquidación del 7-dic (página de contratos de Investing)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 257.9,
-      "change": -3.35,
+      "value": 258.05,
+      "change": 0.15,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 4-dic (página de contratos de Investing)"
+      "note": "Liquidación del 7-dic (página de contratos de Investing)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 253.8,
+      "value": 253.35,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 4-dic (página de contratos de Investing)",
-      "change": -3.25
+      "note": "Liquidación del 7-dic (página de contratos de Investing)",
+      "change": -0.45
     },
     "prodMundo": {
       "asOf": "2026-07-02",
@@ -204,17 +204,17 @@
       "value": 189.67
     },
     "robusta": {
-      "asOf": "2026-12-04",
-      "change": -20.0,
-      "changePct": -0.68,
+      "asOf": "2026-12-07",
+      "change": -120.0,
+      "changePct": -4.14,
       "contract": "Ene-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2900.0,
-      "note": "Cierre del 4-dic; cierre anterior 2.920"
+      "value": 2780.0,
+      "note": "Cierre del 7-dic; cierre anterior 2.900"
     },
     "stocksMundo": {
       "asOf": "2026-07-02",
@@ -266,5 +266,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-07T11:54:58Z"
+  "updatedAt": "2026-12-07T19:50:00Z"
 }
