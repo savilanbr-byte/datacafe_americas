@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:49:00Z",
+  "updatedAt": "2026-12-07T19:47:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -28,10 +28,10 @@
   },
   "impactos": [
     "La sequía de El Niño retrasa la maduración en Jinotega, Matagalpa y Las Segovias: muchas fincas siguen con el grano verde y esperan el corte pleno en las primeras semanas de diciembre (La Prensa, 24-nov). Cuenta con embarques de la nueva cosecha más tarde de lo usual.",
-    "El INETER prevé para la semana del 30 de noviembre días calurosos y madrugadas frescas, sin lluvias relevantes (25–28 °C en las zonas altas de Jinotega y Matagalpa): buen secado al sol del pergamino donde ya se corta, pero si la maduración llega de golpe en diciembre faltarán cortadores (se paga C$100–120 por lata más comida) y subirá el riesgo de fruta sobremadura o caída.",
+    "El INETER prevé para la semana del 7 de diciembre cielo despejado, sin lluvias importantes y noches frescas (máximas de 34–36 °C fuera de Occidente): buen secado al sol del pergamino donde ya se corta en Jinotega y Matagalpa, pero el déficit de lluvia sigue y, si la maduración llega de golpe, faltarán cortadores (se paga C$100–120 por lata más comida) y subirá el riesgo de fruta sobremadura o caída.",
     "Con El Niño fuerte a muy fuerte (NOAA, +2,5 °C en Niño 3.4 al 12-nov), los productores temen la antracnosis por falta de humedad, sobre todo en Nueva Segovia: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
-    "El Caribe Sur (robusta) tuvo lluvias ligeras a moderadas, tormentas y oleaje por un sistema de bajas presiones, con zarpes suspendidos en el Caribe desde el 30 de noviembre: más riesgo de humedad en el secado y de demoras en el transporte por la costa. El robusta de Londres cerró el 4-dic en US$2.900/t (−0,7 %), aún cerca del mínimo de tres años de fines de noviembre, así que el margen del robusta de Nueva Guinea sigue estrecho."
+    "En el Caribe Sur (robusta) el INETER prevé lluvias débiles a moderadas, rachas de hasta 40 km/h y oleaje de hasta 2 m esta semana: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa. El robusta de Londres cayó 3,8 % el 7-dic, a su nivel más bajo en semana y media por la oferta vietnamita, así que el margen del robusta de Nueva Guinea sigue estrecho."
   ],
   "regions": [
     {
@@ -117,17 +117,21 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-11-30",
-    "headline": "INETER: semana del 30 de noviembre calurosa de día y fresca en la noche y la madrugada, por altas presiones; sin fenómenos relevantes previstos.",
+    "asOf": "2026-12-07",
+    "headline": "INETER: semana del 7 de diciembre calurosa y despejada por altas presiones, sin acumulados de lluvia importantes y con noches frescas.",
     "items": [
-      "Temperaturas máximas: 33–36 °C en el Pacífico, 28–33 °C en el Norte y Centro y 25–28 °C en las zonas altas de Jinotega y Matagalpa.",
-      "Vientos de 10–30 km/h y olas de 0,5–1,5 m; precaución para embarcaciones pequeñas en el litoral sur del Caribe y del Pacífico.",
-      "El boletín diario del 30-nov prevé solo lluvias ligeras, sobre todo en la franja costera."
+      "Máximas de hasta 37 °C en León y Chinandega y de 34–36 °C en el resto del país; las horas más calurosas, de 1 a 4 de la tarde.",
+      "Lluvias débiles a moderadas solo en la Costa Caribe; en el Pacífico apenas chubascos aislados y cortos.",
+      "Rachas de viento de hasta 40 km/h y oleaje de hasta 2 m en el Caribe Sur y el istmo de Rivas: precaución para embarcaciones pequeñas."
     ],
     "links": [
       {
-        "t": "El Diario Nica · INETER",
-        "url": "https://eldiarionica.com/2026/11/30/nicaragua-tendra-dias-calurosos-y-noches-frescas-durante-esta-semana/"
+        "t": "Nueva Ya · INETER",
+        "url": "https://nuevaya.com.ni/nacionales/ineter-pronostica-semana-calurosa-en-nicaragua/"
+      },
+      {
+        "t": "Radio Nicaragua · INETER",
+        "url": "https://radionicaragua.com.ni/ineter-pronostica-una-semana-calurosa-y-fuertes-vientos/"
       },
       {
         "t": "INETER",

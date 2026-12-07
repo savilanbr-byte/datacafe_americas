@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:49:00Z",
+  "updatedAt": "2026-12-07T19:47:00Z",
   "items": [
     {
       "id": "ni22",
@@ -58,15 +58,26 @@
       "summary": "Es el cuarto año seguido sin ajuste anual (desde enero de 2024), con el objetivo declarado de estabilizar la inflación. Para comprar café en Nicaragua, los costos en córdobas (cortadores a C$100–120 por lata, pergamino a C$4.500–5.000 por quintal) se convierten al mismo tipo de cambio toda la cosecha 2026-27."
     },
     {
-      "id": "ni39",
+      "id": "ni41",
       "scope": "ni",
       "regiones": [],
       "tag": "Clima",
-      "date": "2026-11-30",
-      "source": "El Diario Nica (INETER)",
-      "url": "https://eldiarionica.com/2026/11/30/nicaragua-tendra-dias-calurosos-y-noches-frescas-durante-esta-semana/",
-      "title": "INETER: semana calurosa y madrugadas frescas, con 25–28 °C en las zonas altas de Jinotega y Matagalpa",
-      "summary": "Un sistema de altas presiones dejará esta semana máximas de 33–36 °C en el Pacífico y 28–33 °C en el Norte y Centro, sin fenómenos relevantes. El tiempo seco favorece el secado del pergamino, pero sigue el déficit de lluvia que retrasa la maduración en el norte."
+      "date": "2026-12-07",
+      "source": "Nueva Ya (INETER)",
+      "url": "https://nuevaya.com.ni/nacionales/ineter-pronostica-semana-calurosa-en-nicaragua/",
+      "title": "INETER: semana despejada y sin lluvias importantes, con máximas de hasta 37 °C",
+      "summary": "Por altas presiones, el INETER prevé esta semana hasta 37 °C en León y Chinandega y 34–36 °C en el resto del país, con lluvias solo débiles a moderadas en el Caribe y oleaje de hasta 2 m. El tiempo seco ayuda a secar el pergamino, pero prolonga el déficit de lluvia que retrasó la maduración en el norte."
+    },
+    {
+      "id": "ni42",
+      "scope": "ni",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-07",
+      "source": "Despacho 505",
+      "url": "https://despacho505.com/nacionales/72119-aranceles-estados-unidos-nicaragua-subiran-22-5-enero-derechos-humanos/",
+      "title": "El arancel de EE. UU. a Nicaragua sube a 22,5 % en enero; el café quedó exento del recargo de julio",
+      "summary": "Desde el 24-jul-2026 Nicaragua paga 12,5 % (de cuya orden se eximió el café, la carne, el oro y el azúcar dentro de cuota) y desde el 1-ene-2027 se suma 10 % para los productos que no cumplen las reglas de origen del DR-CAFTA, hasta 22,5 % (27,5 % en 2028). La nota no aclara si el café queda exento del nuevo tramo: conviene confirmar con el importador el tratamiento arancelario de los embarques a EE. UU. desde enero."
     },
     {
       "id": "n38",
@@ -77,16 +88,6 @@
       "url": "https://www.brecorder.com/news/40451222/robusta-coffee-heads-further-away-from-3-year-low",
       "title": "El robusta se aleja de su mínimo de tres años y el arábica sube 4,2 %",
       "summary": "El robusta subió 3,7 % a US$2.936 por tonelada tras tocar el miércoles un mínimo de tres años de US$2.709, y el arábica ganó 4,2 % a US$2,7120 por libra después de su mínimo de cinco meses; en Vietnam los caficultores se resisten a vender y venderían como máximo 35 % de la cosecha antes del Tet si los precios no se recuperan. El rebote de NY mejora algo el precio para fijar contratos de café nicaragüense en plena entrada de la cosecha."
-    },
-    {
-      "id": "n41",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "El arábica cae 1,8 % en el arranque de diciembre y los inventarios certificados suben a 298.370 sacos",
-      "summary": "El 1-dic el arábica de marzo cerró en 263,45 ¢/lb (−1,8 %) y el robusta de enero en US$2.919–2.927/t, con buen clima para la nueva cosecha brasileña y más lotes certificados en ICE (298.370 sacos). En Vietnam la cosecha iba 15–16 % al 22-nov y los productores retienen ventas tras una caída de casi 17 % del precio local: presión bajista para los precios fijados con NY."
     },
     {
       "id": "n45",
@@ -117,6 +118,16 @@
       "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
       "title": "StoneX prevé que Brasil coseche 71,3 M de sacos en 2027-28, con el arábica 13,7 % abajo",
       "summary": "En su primera estimación para 2027-28, StoneX calcula 44,7 M de sacos de arábica (−13,7 %, por el año bajo del ciclo bienal y podas) y un récord de 26,6 M de robusta (+4,7 %); advierte floraciones irregulares y calor por encima de lo normal en diciembre y enero. Menos arábica brasileño en 2027 daría soporte a NY y a la demanda de lavados centroamericanos como el de Nicaragua."
+    },
+    {
+      "id": "n46",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Wisevoter (Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
+      "title": "El arábica sube 0,6 % y el robusta cae 3,8 %; los inventarios de ICE llegan a 335.712 sacos",
+      "summary": "El 7-dic el arábica de marzo ganó 0,62 % por un dólar débil, mientras el robusta de enero cayó 3,82 % a un mínimo de semana y media por la oferta de Vietnam (cosecha récord de 33,2 M de sacos según el USDA; exportaciones de noviembre +15 %). Los inventarios certificados de arábica subieron a 335.712 sacos, máximo de 4,5 meses, con 269.464 sacos más en espera de clasificación: presión sobre NY al fijar precios del café nicaragüense."
     }
   ]
 }
