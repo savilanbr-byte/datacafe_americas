@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:48:38Z",
+  "updatedAt": "2026-12-07T19:47:05Z",
   "items": [
     {
       "id": "n35",
@@ -23,6 +23,34 @@
       "url": "https://ahora.com.pe/regional/consejo-regional-halla-dinero-revertido-cemento-perdido-y-metas-atrasadas-en",
       "title": "Proyecto cafetalero del Gobierno Regional de Huánuco va 30 puntos por debajo de su meta",
       "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
+    },
+    {
+      "id": "p64",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "huanuco",
+        "cusco",
+        "junin",
+        "amazonas",
+        "puno"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-07",
+      "source": "Alliance for Coffee Excellence",
+      "url": "https://allianceforcoffeeexcellence.org/peru-2026/",
+      "title": "Taza de Excelencia Perú 2026: la subasta de los lotes ganadores es el 8 de diciembre",
+      "summary": "Un geisha lavado de Finca La Esperanza (Cajamarca) encabeza con 91,71 puntos, seguido de Palma Pampa (Huánuco, 91,45); 30 puestos de Cajamarca, Huánuco, Cusco, Junín, Amazonas y Puno van a subasta el 8-dic y la de ganadores nacionales corre del 7 al 11. Los precios que salgan marcarán la referencia del microlote peruano para 2027."
+    },
+    {
+      "id": "n36",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Wisevoter · Barchart",
+      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
+      "title": "El arábica sube 0,6 % y la robusta cae 3,8 % el 7 de diciembre",
+      "summary": "El dólar débil impulsó coberturas en el arábica de marzo, mientras la robusta de enero tocó mínimos de 1,5 semanas por la oferta de Vietnam (exportó 102.000 t en noviembre, +15 %). Los inventarios certificados de ICE suben a 335.712 sacos, máximo de 4,5 meses, y hay 269.464 sacos en espera de clasificación."
     },
     {
       "id": "p61",
@@ -109,14 +137,18 @@
       "summary": "El estudio del proyecto ENANDES estima para 2065 unos 50 kg/ha menos en las zonas bajas, tierras no aptas que pasan de 61,4 % a 63,2 % y ganancias de 100–150 kg/ha en la parte alta del Alto Mayo; el 89 % de los productores reporta olas de calor en floración. Una cooperativa de San Juan del Mayo tiene 40.000 kg de café por procesar y unas 25 parcelas inundadas."
     },
     {
-      "id": "n32",
-      "scope": "mundo",
-      "tag": "Mercado",
+      "id": "p63",
+      "scope": "pe",
+      "regiones": [
+        "junin",
+        "pasco"
+      ],
+      "tag": "Eventos",
       "date": "2026-12-02",
-      "source": "Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
-      "title": "El arábica rebota 1,2 % el 2 de diciembre, pero los inventarios certificados suben a máximos de 4 meses",
-      "summary": "El contrato de marzo subió 3,15 centavos (+1,2 %) y la robusta de enero 25 dólares (+0,85 %); los inventarios de arábica en ICE subieron a 309.573 sacos, desde el mínimo de 27 años de 186.414 del 16 de noviembre. Brasil exportó 287.000 t en octubre (+23 %) y se espera que su arábica 2026 crezca 34,8 %, señales de oferta holgada que presionan los precios fijados en Perú."
+      "source": "AgroPerú · Devida",
+      "url": "https://www.agroperu.pe/expocafe-peru-organizaciones-del-desarrollo-alternativo-alcanzaron-ventas-por-s-124-078/",
+      "title": "Organizaciones del desarrollo alternativo cierran S/ 1,87 millones en compromisos en Expocafé 2026",
+      "summary": "En la feria del 26 al 29 de noviembre en Lima, 18 organizaciones apoyadas por Devida vendieron S/ 124.078 en directo y pactaron S/ 1.870.678 con 10 compradores; lideraron COCLA (S/ 504.200), Tropical Products (S/ 439.600) y las Mujeres Cafetaleras de Villa Rica (S/ 405.768)."
     },
     {
       "id": "p54",
@@ -169,19 +201,6 @@
       "url": "https://inforegion.pe/peru-y-la-union-europea-evaluan-avances-y-desafios-a-poco-mas-de-un-mes-de-la-entrada-en-vigor-del-reglamento-contra-la-deforestacion/",
       "title": "La UE descarta otra postergación del reglamento antideforestación (EUDR) para el café peruano",
       "summary": "En un foro en Lima (25-nov), la Delegación de la UE afirmó que el EUDR se aplicará desde el 1 de enero de 2027 para grandes operadores y el 30 de junio de 2027 para pequeños; la UE compra cerca del 40 % del café y cacao peruano y el Midagri ya geolocalizó 213.000 parcelas. Para comprar café peruano con destino a Europa, la trazabilidad por parcela pasa a ser condición de contrato desde enero."
-    },
-    {
-      "id": "p59",
-      "scope": "pe",
-      "regiones": [
-        "cusco"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-11-24",
-      "source": "Dealroom · Amazonia Impact Ventures",
-      "url": "https://dealroom.co/news/175151-amazonia-backs-117-indigenous-coffee-farmers-in-peru-with-third-impact-l/",
-      "title": "Amazonia Impact Ventures da un tercer préstamo de impacto a la cooperativa Café Orígenes de Cusco",
-      "summary": "La cooperativa de 117 caficultores quechuas de la cuenca del Mapacho, junto al Parque Nacional del Manu, recibió un tercer crédito (monto no revelado); vendió cuatro contenedores en 2025 y espera cinco en 2027, y el análisis satelital del fondo no halló pérdida de bosque, un punto a favor para la trazabilidad exigida por la EUDR."
     }
   ]
 }
