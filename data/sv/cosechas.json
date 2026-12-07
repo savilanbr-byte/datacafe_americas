@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:46:12Z",
+  "updatedAt": "2026-12-07T11:48:01Z",
   "temporada": "2026-27",
   "fuente": "OIC · CSC",
   "url": "https://www.ico.org/documents/cy2015-16/Presentations/7.2 EL SALVADOR.pdf",
@@ -77,8 +77,26 @@
       "nota": ""
     }
   ],
-  "estado": {},
+  "estado": {
+    "apaneca-ilamatepec": {
+      "ajusteSemanas": 0,
+      "volumen": null,
+      "resumen": "A inicios de diciembre la corta avanza en las faldas del Ilamatepec con más de 50 cortadores por finca, en línea con el calendario típico (noviembre a marzo).",
+      "fecha": "2026-12-07",
+      "fuente": "Diario El Salvador",
+      "url": "https://diarioelsalvador.com/depais/la-seguridad-devuelve-la-tranquilidad-a-las-cortas-en-fincas-cafetaleras/884438"
+    }
+  },
   "reportes": [
+    {
+      "id": "s6",
+      "fecha": "2026-12-07",
+      "region": "apaneca-ilamatepec",
+      "tipo": "noticia",
+      "texto": "Corta en marcha en la finca San Ángelo (faldas del Ilamatepec, Santa Ana) con más de 50 cortadores; algunos recogen unas 10 arrobas diarias.",
+      "fuente": "Diario El Salvador",
+      "url": "https://diarioelsalvador.com/depais/la-seguridad-devuelve-la-tranquilidad-a-las-cortas-en-fincas-cafetaleras/884438"
+    },
     {
       "id": "s5",
       "fecha": "2026-11-21",
@@ -107,15 +125,6 @@
       "url": "https://diario.elmundo.sv/economia/isc-inicia-gira-de-capacitacion-en-cordilleras-cafetaleras-ante-el-arranque-de-la-cosecha-2026-2027"
     },
     {
-      "id": "s2",
-      "fecha": "2026-09-29",
-      "region": "El Salvador",
-      "tipo": "noticia",
-      "texto": "La Asociación Cafetalera espera 750–800 mil quintales en 2026-27 tras 89 días secos en cuatro periodos por El Niño; las lluvias recientes mitigaron parte del daño.",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/09/29/cosecha-de-cafe-en-el-salvador-se-acerca-a-maximos-de-una-decada/"
-    },
-    {
       "id": "s3",
       "fecha": "2026-10-02",
       "region": "El Salvador",
@@ -123,6 +132,15 @@
       "texto": "La cosecha 2025-26 cerró en 963.650 quintales oro uva (+12,2 %), la mayor desde 2012-13.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/el-salvador/2026/10/02/la-produccion-de-cafe-de-el-salvador-creceria-122-hasta-963650-quintales-en-2025-2026/"
+    },
+    {
+      "id": "s2",
+      "fecha": "2026-09-29",
+      "region": "El Salvador",
+      "tipo": "noticia",
+      "texto": "La Asociación Cafetalera espera 750–800 mil quintales en 2026-27 tras 89 días secos en cuatro periodos por El Niño; las lluvias recientes mitigaron parte del daño.",
+      "fuente": "Prensa Latina",
+      "url": "https://www.prensa-latina.cu/2026/09/29/cosecha-de-cafe-en-el-salvador-se-acerca-a-maximos-de-una-decada/"
     }
   ]
 }
