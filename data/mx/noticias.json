@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:49:22Z",
+  "updatedAt": "2026-12-07T19:47:00Z",
   "items": [
     {
       "id": "m62",
@@ -18,6 +18,17 @@
       "url": "https://www.proceso.com.mx/nacional/2026/12/7/llega-otra-semana-helada-por-frente-frio-11-y-masas-de-aire-polar-384972.html",
       "title": "Semana de lluvias fuertes, norte y heladas en las zonas cafeteras del Golfo",
       "summary": "El SMN prevé 75–150 mm el lunes 7 y el jueves 10 en el sur de Veracruz, el norte de Chiapas y el este de Oaxaca, norte con rachas de hasta 110 km/h y heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca. En pleno corte, sube el riesgo de fruta caída y pergamino húmedo en Veracruz y la Sierra Norte."
+    },
+    {
+      "id": "m64",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-07",
+      "source": "Viva la Noticia · USDA",
+      "url": "https://vivalanoticia.mx/mexico-pierde-16-de-su-superficie-cafetalera-en-dos-decadas-productores-enfrentan-crisis-de-rentabilidad",
+      "title": "México pierde 16 % de su superficie cafetalera en 20 años",
+      "summary": "La superficie con café pasó de 780.000 hectáreas en 2006 a unas 658.000 proyectadas para 2026, y el USDA estima la cosecha 2026-27 en 4,135 millones de sacos de 60 kg (248.100 t de oro); 60 % de los cafetales son viejos y menos de 10 % de los productores tiene crédito, seguro o asistencia técnica. Para el comprador, la oferta exportable seguirá limitada y concentrada."
     },
     {
       "id": "m60",
@@ -180,17 +191,6 @@
       "url": "https://alertachiapas.com/2026/11/25/chiapas-cafe-precio-kilo-oic-octubre/",
       "title": "El café de Chiapas vale 28 pesos menos por kilo que hace un año",
       "summary": "Con el indicador Otros Suaves de la OIC en 334,99 ¢/lb en octubre (−17 % anual, frente a 403,79), el café verde de tipo chiapaneco equivale a unos 135,90 MXN/kg contra 163,97 un año antes, con el peso casi igual en promedio (18,40 por dólar). El peso más débil de noviembre amortigua parte de esa caída para quien compra en pesos."
-    },
-    {
-      "id": "m44",
-      "scope": "mx",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-11-23",
-      "source": "Investing.com México",
-      "url": "https://mx.investing.com/news/forex-news/precio-del-dolar-hoy-peso-mexicano-celebra-regreso-de-huang-a-nvidia-por-que-3860091",
-      "title": "El peso cae 3,3 % en una semana y toca su nivel más débil desde junio de 2025",
-      "summary": "El dólar llegó a 19,26 pesos el 23-nov tras la mayor caída semanal del peso desde marzo, ante la apuesta de que la Fed suba la tasa al menos 25 puntos el 9 de diciembre; el real brasileño también se debilitó a 6,00 por dólar. Un peso más débil sube el precio en pesos al productor y abarata el café mexicano en dólares para el comprador."
     }
   ]
 }
