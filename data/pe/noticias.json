@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-04T19:46:41Z",
+  "updatedAt": "2026-12-07T11:48:38Z",
   "items": [
+    {
+      "id": "n35",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-07",
+      "source": "Comunicaffe · StoneX",
+      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
+      "title": "StoneX prevé que Brasil coseche 71,3 millones de sacos en 2027/28, con 13,7 % menos arábica",
+      "summary": "La primera estimación de StoneX para 2027/28 da 71,3 millones de sacos (−7,6 % frente al récord de 2026/27): 44,7 millones de arábica (−13,7 %, por el año bajo del ciclo bienal y las podas) y un récord de 26,6 millones de robusta (+4,7 %). Menos arábica brasileño para 2027 puede dar soporte a la bolsa de NY y a la demanda de lavados suaves como el peruano."
+    },
+    {
+      "id": "p62",
+      "scope": "pe",
+      "regiones": [
+        "huanuco"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-07",
+      "source": "Diario Ahora",
+      "url": "https://ahora.com.pe/regional/consejo-regional-halla-dinero-revertido-cemento-perdido-y-metas-atrasadas-en",
+      "title": "Proyecto cafetalero del Gobierno Regional de Huánuco va 30 puntos por debajo de su meta",
+      "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
+    },
+    {
+      "id": "p61",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "piura",
+        "san-martin",
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-04",
+      "source": "Exitosa · SENAMHI",
+      "url": "https://www.exitosanoticias.pe/exitosa-peru/senamhi-alerta-lluvias-extremas-33-provincias-ocho-regiones-costa-selva-proximas-24-horas-n189659",
+      "title": "SENAMHI declara alerta roja por lluvias extremas en Jaén, Moyobamba y Leoncio Prado",
+      "summary": "Del 4 a la 1:00 p. m. del 5 de diciembre, el SENAMHI previó lluvias de hasta extrema intensidad en 33 provincias de ocho regiones, entre ellas Jaén (Cajamarca), Huancabamba (Piura), Moyobamba, Lamas y otras siete provincias de San Martín, y Leoncio Prado (Huánuco). Para quien compra, pesan los riesgos de cortes de vías hacia Paita y de humedad en el café almacenado, además de la roya en plena floración."
+    },
     {
       "id": "n34",
       "scope": "mundo",
@@ -130,41 +169,6 @@
       "url": "https://inforegion.pe/peru-y-la-union-europea-evaluan-avances-y-desafios-a-poco-mas-de-un-mes-de-la-entrada-en-vigor-del-reglamento-contra-la-deforestacion/",
       "title": "La UE descarta otra postergación del reglamento antideforestación (EUDR) para el café peruano",
       "summary": "En un foro en Lima (25-nov), la Delegación de la UE afirmó que el EUDR se aplicará desde el 1 de enero de 2027 para grandes operadores y el 30 de junio de 2027 para pequeños; la UE compra cerca del 40 % del café y cacao peruano y el Midagri ya geolocalizó 213.000 parcelas. Para comprar café peruano con destino a Europa, la trazabilidad por parcela pasa a ser condición de contrato desde enero."
-    },
-    {
-      "id": "p55",
-      "scope": "pe",
-      "regiones": [
-        "pasco",
-        "cajamarca"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-11-26",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/peru/2026/11/27/the-best-peruvian-roaster-2026-ya-tiene-a-su-nuevo-campeon-asi-quedo-el-podio-del-torneo-nacional-de-tostadores-de-cafe/",
-      "title": "Villa Rica corona al campeón de The Best Peruvian Roaster 2026",
-      "summary": "El torneo de tostadores, organizado por Moali en Villa Rica (Pasco) el 21 y 22 de noviembre, lo ganó Michael Barriga (Lima); completaron el podio tostadores de Jaén (Cajamarca) y Villa Rica. La primera edición oficial del campeonato nacional se prevé para 2027."
-    },
-    {
-      "id": "p47",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Eventos",
-      "date": "2026-11-26",
-      "source": "Agraria",
-      "url": "https://agraria.pe/noticias/expocafe-busca-promover-la-productividad-y-competitividad-de-43542",
-      "title": "Arranca Expocafé Perú 2026 en Lima con más de 170 expositores y 12 gobiernos regionales",
-      "summary": "La 15.ª edición de la feria de la Cámara Peruana del Café y Cacao va del 26 al 29 de noviembre en Casa Prado (Miraflores), con más de 170 expositores entre organizaciones cafetaleras y mipymes, más de 100 marcas peruanas y unos 12 mil visitantes esperados. Es la última vitrina del año para contactar cooperativas y cerrar lotes de cafés especiales antes de la campaña 2027."
-    },
-    {
-      "id": "n26",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "Finway · Bloomberg",
-      "url": "https://finway.com.ua/en/arabica-futures-fall-as-inventories-rise-19/",
-      "title": "El arábica cae 2 % por el mayor salto diario de inventarios certificados en ICE desde 1998",
-      "summary": "El 24 de noviembre las existencias certificadas de arábica subieron 19 % en un día, a más de 268.000 sacos (cinco alzas seguidas, tras el mínimo desde 1999 a inicios de mes), con casi 250.000 sacos más en espera de clasificación, y el contrato más activo perdió hasta 2 %. Con el café brasileño llegando a la bolsa, la presión sobre el precio base de NY se suma a la de la cosecha récord de Brasil para fijaciones de café peruano."
     },
     {
       "id": "p59",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:47:20Z",
+  "updatedAt": "2026-12-07T11:48:38Z",
   "temporada": "2026",
   "fuente": "Gestión · Agraria",
   "url": "https://gestion.pe/economia/cafe-se-tomaria-frio-exportaciones-peruanas-se-alejarian-de-un-record-en-2026-noticia/",
@@ -208,6 +208,33 @@
     }
   },
   "reportes": [
+    {
+      "id": "p12",
+      "fecha": "2026-12-07",
+      "region": "huanuco",
+      "tipo": "noticia",
+      "texto": "El proyecto cafetalero del Gobierno Regional de Huánuco va con 63,64 % de avance físico frente al 94,38 % previsto y recién reparte 3.225 sacos de fertilizante entre 2.991 caficultores en plena floración.",
+      "fuente": "Diario Ahora",
+      "url": "https://ahora.com.pe/regional/consejo-regional-halla-dinero-revertido-cemento-perdido-y-metas-atrasadas-en"
+    },
+    {
+      "id": "p13",
+      "fecha": "2026-12-02",
+      "region": "san-martin",
+      "tipo": "noticia",
+      "texto": "En San Martín, el 89 % de los productores reporta olas de calor en floración y una cooperativa de San Juan del Mayo tiene 40.000 kg de café por procesar y unas 25 parcelas inundadas.",
+      "fuente": "Diario Voces · SENAMHI",
+      "url": "https://diariovoces.com.pe/cambio-climatico-afecta-al-cafe-en-san-martin-el-clima-ha-quebrado-el-calendario-agricola/"
+    },
+    {
+      "id": "p14",
+      "fecha": "2026-12-01",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "JNC: exportación de café verde ene–oct de 166.472 t (−10,4 %) por US$ 1.141 M (−16,4 %), acopio promedio de S/ 16 por kg en 2026 y producción esperada de unas 270 mil t en 2027.",
+      "fuente": "Agraria · JNC",
+      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569"
+    },
     {
       "id": "p10",
       "fecha": "2026-11-29",
