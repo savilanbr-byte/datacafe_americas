@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:47:18Z",
+  "updatedAt": "2026-12-07T11:49:22Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -127,10 +127,10 @@
     "veracruz": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "El corte avanza en Huatusco y las Altas Montañas con la cereza a 14–16 MXN/kg; en Córdoba arrancó lento por el exceso de lluvia, y los productores esperan una cosecha menor (hasta 40 % menos en Zongolica–Córdoba).",
-      "fecha": "2026-11-13",
+      "resumen": "El corte avanza en Huatusco y las Altas Montañas con la cereza a 15,50–17 MXN/kg (3-dic); los productores esperan una cosecha menor (hasta 40 % menos en Zongolica–Córdoba) y esta semana lluvias fuertes y norte pueden frenar el corte y el secado.",
+      "fecha": "2026-12-04",
       "fuente": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/cafe-cereza-alcanza-los-16-10-pesos-por-kilo-en-las-altas-montanas/"
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/"
     },
     "chiapas-soconusco": {
       "ajusteSemanas": 0,
@@ -143,10 +143,10 @@
     "robusta-chiapas": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El corte de robusta avanza en el Soconusco; tras la marcha del 23-nov contra Nestlé (43 MXN/kg frente a 50 el año pasado), la mesa con la SADER del 27-nov terminó sin acuerdo y sigue el 2-dic.",
-      "fecha": "2026-11-29",
-      "fuente": "NX Noticias",
-      "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/"
+      "resumen": "El corte de robusta avanza en el Soconusco; tras las protestas, Nestlé acordó el 2-dic pagar 53 MXN/kg por la bola seca (antes 43), lo que debería liberar el café retenido.",
+      "fecha": "2026-12-02",
+      "fuente": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/02/nestle-sube-53-pesos-kilo-cafe-caficultores-chiapas"
     }
   },
   "reportes": [
@@ -284,6 +284,33 @@
       "texto": "La mesa con Nestlé y la SADER del 27-nov terminó sin acuerdo: los productores del Soconusco dicen recibir 43 MXN/kg con un costo de 45 y el diálogo sigue el 2-dic.",
       "fuente": "NX Noticias",
       "url": "https://nxnoticias.com/protestan-cafetaleros-chiapas-contra-nestle-bajos-precios/"
+    },
+    {
+      "id": "r16",
+      "fecha": "2026-12-02",
+      "region": "robusta-chiapas",
+      "tipo": "noticia",
+      "texto": "Nestlé acordó en Tapachula pagar 53 pesos por kilo de bola seca de robusta en la cosecha 2026-27 (antes 43; los productores pedían 55–60), con mesa de seguimiento en enero.",
+      "fuente": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/02/nestle-sube-53-pesos-kilo-cafe-caficultores-chiapas"
+    },
+    {
+      "id": "r17",
+      "fecha": "2026-12-03",
+      "region": "robusta-golfo",
+      "tipo": "noticia",
+      "texto": "Productores de Veracruz piden a Nestlé 60 pesos por kilo de robusta y el gobierno federal abrirá una mesa de negociación, aún sin fecha.",
+      "fuente": "Al Calor Político",
+      "url": "https://www.alcalorpolitico.com/informacion/federacion-respaldara-a-cafetaleros-veracruzanos-en-negociacion-con-nestle-sheinbaum-454386.html"
+    },
+    {
+      "id": "r18",
+      "fecha": "2026-12-04",
+      "region": "veracruz",
+      "tipo": "noticia",
+      "texto": "En la región de Huatusco la cereza se pagaba el 3-dic a 15,50–17 pesos por kilo según el centro de compra.",
+      "fuente": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/"
     }
   ]
 }

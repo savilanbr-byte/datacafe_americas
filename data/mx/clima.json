@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:50:00Z",
+  "updatedAt": "2026-12-07T11:49:22Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,29 +22,25 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el Pacífico sur sigue seco y caluroso (35–40 °C en las costas de Chiapas, Oaxaca y Guerrero): en el Soconusco, la Sierra y Guerrero la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra de Chiapas; espera lotes irregulares y menos oferta.",
-    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec viernes y sábado solo hay lluvias aisladas: buena ventana para cortar y secar el pergamino antes de que el frente frío 11 traiga chubascos desde el domingo 6; conviene adelantar el secado y vigilar el fermento.",
-    "En Chiapas (Soconusco, Altos, Frailesca) siguen chubascos de 5–25 mm, con puntuales de hasta 50 mm el viernes: riesgo de humedad en el pergamino y caída de fruta madura donde faltan cortadores.",
-    "Las heladas de 0 a 5 °C en las partes altas de Puebla y Veracruz (y lluvias en la Huasteca el domingo) frenan la maduración y la jornada de los cortadores en la Sierra Norte y la Huasteca; revisa daños antes de cerrar contratos.",
-    "En precios, Nestlé paga desde el 2-dic 53 MXN/kg por la bola de robusta de Chiapas (antes 43), mientras en Veracruz la cereza convencional sigue en 14–16 pesos y las organizaciones (CNOC, CNC) amenazan con movilizarse si baja; con el FIX en 19,74 pesos por dólar (4-dic) el peso débil amortigua parte de la caída del KC."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el Pacífico sigue seco y caluroso (35–40 °C en Guerrero y las costas): en el Soconusco, la Sierra de Chiapas y Atoyac la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra; espera lotes irregulares y poca oferta.",
+    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec esta semana llueve fuerte (50–150 mm en el centro y sur, con norte de hasta 110 km/h el jueves 10) en pleno corte: riesgo de caída de fruta madura, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
+    "Las heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca y las lluvias del norte de Puebla frenan la maduración y la jornada de los cortadores en la Sierra Norte, la Huasteca y la Mazateca; revisa daños en fruta antes de cerrar contratos.",
+    "En el norte de Chiapas (Altos, Norte y Selva) se esperan 75–150 mm el lunes y el jueves, lo que complica el secado al sol en el arranque del corte; el Soconusco y la Frailesca siguen más secos.",
+    "En precios, la cereza se paga a 15,50–17 MXN/kg en Huatusco (3-dic) y Nestlé subió a 53 MXN/kg la bola de robusta; con el FIX en 19,74 pesos por dólar (4-dic) el peso débil amortigua la caída del KC, pero el clima puede encarecer el café bien secado."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-03",
-    "headline": "El frente frío 11 entra por el noroeste este fin de semana: chubascos en Chiapas el viernes, heladas en las partes altas de Puebla y Veracruz y lluvias en el Golfo y la Huasteca desde el domingo 6, con 35–40 °C en las costas del Pacífico.",
+    "asOf": "2026-12-07",
+    "headline": "Semana fría y lluviosa en el Golfo: el frente frío 11 y masas de aire polar traen de 75 a 150 mm al sur de Veracruz, norte de Chiapas y este de Oaxaca el lunes 7 y el jueves 10, norte con rachas de 70–110 km/h y heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca; Guerrero sigue seco con 35–40 °C.",
     "items": [
-      "Viernes 4: chubascos de 5–25 mm (puntuales de 25–50 mm) en Chiapas; lluvias aisladas de 0,1–5 mm en Veracruz (Capital y Las Montañas), Puebla (Sierra Nororiental), Oaxaca y Guerrero; heladas en las sierras de Puebla en la madrugada.",
-      "Sábado 5: lluvias aisladas en Veracruz y Oaxaca, chubascos en Chiapas y heladas de 0 a 5 °C en las partes altas de Puebla.",
-      "Domingo 6: chubascos de 5–25 mm en Veracruz, Puebla, Oaxaca, Chiapas, Hidalgo y San Luis Potosí; heladas en las sierras de Puebla y Veracruz y máximas de 35–40 °C en las costas de Chiapas, Oaxaca y Guerrero; el lunes 7 el frente queda sobre el Golfo de México."
+      "Lunes 7: 75–150 mm en el sur de Veracruz y el norte de Chiapas, 50–75 mm en el este de Oaxaca y 5–25 mm en Puebla; norte de 70–90 km/h en Veracruz y el Istmo; heladas de 0 a 5 °C en las sierras de Veracruz, Puebla e Hidalgo.",
+      "Martes 8 y miércoles 9: 50–75 mm en el centro y sur de Veracruz, norte de Chiapas y este de Oaxaca; 25–50 mm en el norte de Puebla el miércoles; heladas de 0 a 5 °C en las sierras de Veracruz, Puebla, Oaxaca y San Luis Potosí.",
+      "Jueves 10: nuevo pulso de 75–150 mm en el sur de Veracruz, norte de Chiapas y este de Oaxaca, 50–75 mm en el norte y sureste de Puebla y 5–25 mm en Hidalgo y San Luis Potosí, con norte de 90–110 km/h; en Guerrero solo calor de 35–40 °C."
     ],
     "links": [
       {
-        "t": "Infobae · frente frío 11, pronóstico del SMN del 4 al 6-dic (3-dic)",
-        "url": "https://www.infobae.com/mexico/2026/12/03/frente-frio-11-entrara-en-mexico-este-fin-de-semana-como-sera-el-clima-del-viernes-4-al-domingo-6-de-diciembre/"
-      },
-      {
-        "t": "Heraldo de México · frente frío 11 el domingo 6 (3-dic)",
-        "url": "https://heraldodemexico.com.mx/nacional/2026/12/3/frente-frio-11-avanza-sobre-la-mesa-del-norte-este-domingo-6-de-diciembre-que-estados-tendran-diluvios-y-heladas-2927598.html"
+        "t": "Proceso · otra semana helada por el frente frío 11, pronóstico del SMN del 7 al 10-dic (7-dic)",
+        "url": "https://www.proceso.com.mx/nacional/2026/12/7/llega-otra-semana-helada-por-frente-frio-11-y-masas-de-aire-polar-384972.html"
       },
       {
         "t": "SMN · pronóstico extendido a 96 horas",

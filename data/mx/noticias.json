@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-04T19:50:00Z",
+  "updatedAt": "2026-12-07T11:49:22Z",
   "items": [
+    {
+      "id": "m62",
+      "scope": "mx",
+      "regiones": [
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "chiapas-altos",
+        "robusta-golfo"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-07",
+      "source": "Proceso · SMN",
+      "url": "https://www.proceso.com.mx/nacional/2026/12/7/llega-otra-semana-helada-por-frente-frio-11-y-masas-de-aire-polar-384972.html",
+      "title": "Semana de lluvias fuertes, norte y heladas en las zonas cafeteras del Golfo",
+      "summary": "El SMN prevé 75–150 mm el lunes 7 y el jueves 10 en el sur de Veracruz, el norte de Chiapas y el este de Oaxaca, norte con rachas de hasta 110 km/h y heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca. En pleno corte, sube el riesgo de fruta caída y pergamino húmedo en Veracruz y la Sierra Norte."
+    },
+    {
+      "id": "m60",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-04",
+      "source": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/",
+      "title": "La cereza sube hasta 17 pesos por kilo en la región de Huatusco",
+      "summary": "El jueves 3 los centros de compra de Huatusco pagaban de 15,50 pesos (Chocamán) a 17 (AMSA, Cobisa, Totutla, Tenampa) por kilo de cereza, con el arábica de Nueva York en 270,60. Es el precio más alto de la cosecha, por encima del mínimo de 16 que pide la CNOC."
+    },
+    {
+      "id": "m61",
+      "scope": "mx",
+      "regiones": [
+        "veracruz",
+        "robusta-golfo"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Al Calor Político",
+      "url": "https://www.alcalorpolitico.com/informacion/federacion-respaldara-a-cafetaleros-veracruzanos-en-negociacion-con-nestle-sheinbaum-454386.html",
+      "title": "Sheinbaum respaldará a los cafetaleros de Veracruz que piden 60 pesos por kilo a Nestlé",
+      "summary": "La presidenta dijo que la SADER y la Secretaría de Economía acompañarán la negociación de los productores de Veracruz, que piden 60 pesos por kilo tras el acuerdo de 53 en Chiapas (unos 600 millones de pesos más en compras en cinco estados), y confirmó que seguirá el fertilizante gratuito; aún no hay fecha para la mesa. Posible nuevo alza del piso del robusta en el Golfo."
+    },
+    {
+      "id": "m63",
+      "scope": "mx",
+      "regiones": [
+        "puebla"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Meganoticias Puebla",
+      "url": "https://www.meganoticias.mx/puebla/noticia/caficultores-de-puebla-recibir%C3%A1n-23-por-ciento-m%C3%A1s-por-kilogramo-de-caf%C3%A9/794915",
+      "title": "Los cafeticultores de Puebla también recibirán 53 pesos por kilo de Nestlé",
+      "summary": "El aumento de 43 a 53 pesos por kilo (+23,3 %) para la cosecha 2026-27 incluye a los productores de la Sierra Norte y Nororiental de Puebla, tercer estado cafetalero con más de 71.000 hectáreas; pedían 55–60 pesos y rechazaron una oferta previa de 48. Sube la referencia del robusta poblano frente a otros compradores."
+    },
     {
       "id": "n36",
       "scope": "mundo",
@@ -33,26 +91,6 @@
       "url": "https://losangelespress.org/mexico-de-conciencia/2026/dec/03/caficultores-denuncian-que-nestle-baja-precios-y-amenaza-con-importar-16961.html",
       "title": "La CNC dice que la cereza se paga a 15–16 pesos en Veracruz, por debajo del costo de 22–24",
       "summary": "José Luis Tejeda, de la Unión Nacional de Productores de Café de la CNC, dijo en Xalapa que la cereza se paga a 15–16 pesos por kilo cuando producirla y cortarla cuesta 22–24, acusó a Nestlé de bajar precios y amenazar con importar, y pidió instalar la Comisión de Referencia de Precios que prevé la Ley de Cafeticultura. La presión gremial puede endurecer la negociación en campo en Veracruz."
-    },
-    {
-      "id": "m59",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "chiapas-altos",
-        "chiapas-frailesca",
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "guerrero"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-03",
-      "source": "Infobae · SMN",
-      "url": "https://www.infobae.com/mexico/2026/12/03/frente-frio-11-entrara-en-mexico-este-fin-de-semana-como-sera-el-clima-del-viernes-4-al-domingo-6-de-diciembre/",
-      "title": "Frente frío 11: chubascos en Chiapas, heladas en la sierra de Puebla y calor de 35–40 °C en el Pacífico",
-      "summary": "El SMN prevé chubascos de 5–25 mm en Chiapas el viernes 4, lluvias aisladas en Veracruz, Oaxaca y Guerrero, heladas de 0 a 5 °C en las partes altas de Puebla el sábado y domingo, y lluvias en Veracruz, Puebla, Oaxaca e Hidalgo el domingo 6, con máximas de 35–40 °C en las costas de Chiapas, Oaxaca y Guerrero. Ventana corta para secar pergamino en Veracruz antes del domingo."
     },
     {
       "id": "m56",
@@ -119,24 +157,6 @@
       "summary": "Dicen que la ley sigue sin lineamientos ni comisiones al entrar a su segundo ciclo, así que no hay regulación de precios ni control de importaciones, y que Producción para el Bienestar y Sembrando Vida no alcanzan. Reconocen la mediación de la SADER en el precio del robusta con Nestlé; para el comprador, el marco de precios sigue sin reglas claras esta cosecha."
     },
     {
-      "id": "m51",
-      "scope": "mx",
-      "regiones": [
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "chiapas-altos",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-29",
-      "source": "Infobae · SMN",
-      "url": "https://www.infobae.com/mexico/2026/11/29/primera-tormenta-invernal-en-mexico-en-que-estados-habra-frio-bajo-cero-y-posible-nieve/",
-      "title": "Frente frío 9: heladas en las sierras de Puebla e Hidalgo y norte en Veracruz en plena cosecha",
-      "summary": "El SMN prevé madrugadas de −5 a 0 °C con heladas en las sierras de Puebla e Hidalgo, de 0 a 5 °C en las de Veracruz y Oaxaca, y 25–50 mm de lluvia en Puebla, Oaxaca y Guerrero el domingo, con norte en Veracruz el lunes 30. Puede frenar el corte y el secado en las zonas altas."
-    },
-    {
       "id": "n31",
       "scope": "mundo",
       "tag": "Mercado",
@@ -171,16 +191,6 @@
       "url": "https://mx.investing.com/news/forex-news/precio-del-dolar-hoy-peso-mexicano-celebra-regreso-de-huang-a-nvidia-por-que-3860091",
       "title": "El peso cae 3,3 % en una semana y toca su nivel más débil desde junio de 2025",
       "summary": "El dólar llegó a 19,26 pesos el 23-nov tras la mayor caída semanal del peso desde marzo, ante la apuesta de que la Fed suba la tasa al menos 25 puntos el 9 de diciembre; el real brasileño también se debilitó a 6,00 por dólar. Un peso más débil sube el precio en pesos al productor y abarata el café mexicano en dólares para el comprador."
-    },
-    {
-      "id": "n25",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-20",
-      "source": "Barchart · TradingView",
-      "url": "https://www.tradingview.com/news/barchart:c265a50d4094b:0-coffee-prices-fall-on-expectations-of-abundant-supplies/",
-      "title": "El robusta cae 3,3 % a un mínimo de 2,75 años y Conab sube la cosecha de Brasil a 67,6 M sacos",
-      "summary": "El viernes 20 el arábica de marzo bajó 7,50 ¢/lb (−2,72 %) y el robusta de enero 97 USD/t (−3,26 %), después de que Conab elevara su estimado de Brasil 2026 a 67,6 M sacos (arábica +34,8 %); los fondos llevan su posición corta en robusta al máximo de casi 4 años y hay 251 230 sacos esperando clasificación en ICE. Presión adicional sobre el precio en pesos del café mexicano, sobre todo del robusta."
     }
   ]
 }
