@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:47:49Z",
+  "updatedAt": "2026-12-07T11:49:00Z",
   "items": [
     {
       "id": "ni22",
@@ -69,26 +69,6 @@
       "summary": "Un sistema de altas presiones dejará esta semana máximas de 33–36 °C en el Pacífico y 28–33 °C en el Norte y Centro, sin fenómenos relevantes. El tiempo seco favorece el secado del pergamino, pero sigue el déficit de lluvia que retrasa la maduración en el norte."
     },
     {
-      "id": "n34",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-24",
-      "source": "InvestNews (Bloomberg)",
-      "url": "https://investnews.com.br/economia/cafe-arabica-alta-estoques-28-anos",
-      "title": "El arábica toca mínimo de cinco meses tras el mayor salto diario de inventarios ICE desde 1998",
-      "summary": "El 24-nov el contrato más negociado de arábica llegó a caer 2,2 % luego de que los inventarios certificados de ICE subieran 19 % a más de 268.000 sacos (quinta alza seguida), con casi 250.000 sacos más esperando certificación. Se diluye el soporte que daban los inventarios mínimos: para comprar café nicaragüense, más presión bajista en NY en plena cosecha."
-    },
-    {
-      "id": "n36",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-25",
-      "source": "Wisevoter (Barchart)",
-      "url": "https://wisevoter.com/world/2026/11/25/arabica-coffee-rises-brazil-rain-short-covering",
-      "title": "El arábica rebota 2,8 % por lluvias en Minas Gerais y el robusta cae a mínimo de tres años",
-      "summary": "El 25-nov el arábica de marzo subió 7,40 ¢ (+2,82 %) desde un mínimo de 5,25 meses por cobertura de cortos ante lluvias de hasta 36,9 mm previstas en Minas Gerais, mientras el robusta tocó un mínimo de tres años. Los inventarios certificados de arábica de ICE subieron a 283.036 sacos (máximo de 3,75 meses) y Vietnam proyecta 2,1 M t de robusta en 2026-27 (+5 %): NY sigue volátil para fijar precio del café nicaragüense."
-    },
-    {
       "id": "n38",
       "scope": "mundo",
       "tag": "Mercado",
@@ -109,6 +89,16 @@
       "summary": "El 1-dic el arábica de marzo cerró en 263,45 ¢/lb (−1,8 %) y el robusta de enero en US$2.919–2.927/t, con buen clima para la nueva cosecha brasileña y más lotes certificados en ICE (298.370 sacos). En Vietnam la cosecha iba 15–16 % al 22-nov y los productores retienen ventas tras una caída de casi 17 % del precio local: presión bajista para los precios fijados con NY."
     },
     {
+      "id": "n45",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-02",
+      "source": "Birr Metrics",
+      "url": "https://birrmetrics.com/coffee-exporters-have-28-days-before-europes-new-coffee-import-requirements-take-effect/",
+      "title": "El reglamento europeo contra la deforestación (EUDR) se aplica al café desde el 30 de diciembre",
+      "summary": "Tras dos aplazamientos, desde el 30-dic-2026 los importadores grandes y medianos de la UE deben presentar la debida diligencia con la geolocalización de las parcelas y prueba de que no hubo deforestación después del 31-dic-2020 (las micro y pequeñas empresas, desde el 30-jun-2027); los lotes sin trazabilidad podrían quedar fuera del mercado europeo. Para comprar café de Nicaragua con destino a Europa, conviene exigir ya los polígonos o puntos GPS de las fincas y la trazabilidad por lote de cooperativas y beneficios."
+    },
+    {
       "id": "n43",
       "scope": "mundo",
       "tag": "Mercado",
@@ -117,6 +107,16 @@
       "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
       "title": "El arábica sube casi 2 % pero los inventarios de ICE llegan a 327.085 sacos; Vietnam presiona al robusta",
       "summary": "El 3-dic el arábica de marzo cerró en 271,80 ¢/lb (+casi 2 %) mientras los inventarios certificados subieron a 327.085 sacos, máximo en más de cuatro meses; el robusta de enero cayó 1,1 % a US$2.920/t porque Vietnam exportó 1,67 M t entre enero y noviembre (+18,3 %). Más inventario certificado y robusta barato restan soporte a los precios de compra del café nicaragüense."
+    },
+    {
+      "id": "n44",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-07",
+      "source": "Comunicaffe (StoneX)",
+      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
+      "title": "StoneX prevé que Brasil coseche 71,3 M de sacos en 2027-28, con el arábica 13,7 % abajo",
+      "summary": "En su primera estimación para 2027-28, StoneX calcula 44,7 M de sacos de arábica (−13,7 %, por el año bajo del ciclo bienal y podas) y un récord de 26,6 M de robusta (+4,7 %); advierte floraciones irregulares y calor por encima de lo normal en diciembre y enero. Menos arábica brasileño en 2027 daría soporte a NY y a la demanda de lavados centroamericanos como el de Nicaragua."
     }
   ]
 }
