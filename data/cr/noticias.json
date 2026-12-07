@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-07T11:48:00Z",
+  "updatedAt": "2026-12-07T19:47:05Z",
   "items": [
+    {
+      "id": "n77",
+      "scope": "cr",
+      "regiones": [
+        "valle-central",
+        "valle-occidental",
+        "zona-norte"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-07",
+      "source": "Diario Extra · IMN",
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-imn-advierte-por-aumento-de-rafagas-durante-la-semana/",
+      "title": "IMN: semana seca con alisios de 30 a 60 km/h y ráfagas de hasta 80 km/h, que se refuerzan con un sistema frontal",
+      "summary": "Para el lunes 7 el IMN prevé pocas lluvias en casi todo el país (solo aguaceros muy localizados en el Pacífico Central y Sur) y vientos que se intensificarán en la segunda mitad de la semana; la época seca ya está establecida. Buen secado al sol en pleno pico del Valle Central y Occidental, pero las ráfagas en las montañas pueden botar fruta madura."
+    },
+    {
+      "id": "n76",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Wisevoter · Barchart",
+      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
+      "title": "El arábica sube 0,6 % por un dólar débil, mientras el robusta cae 3,8 % y los inventarios de ICE tocan máximo de 4,5 meses",
+      "summary": "El marzo de arábica se recuperó por cobertura de cortos y el enero de robusta bajó a mínimo de 1,5 semanas por la oferta de Vietnam; los inventarios certificados de arábica subieron a 335.712 sacos y las lluvias en Minas Gerais llegaron al 102 % del promedio. Inventarios crecientes mantienen la base NY contenida: buen momento para fijar precio en lavados de Costa Rica, con diferenciales que se negocian con más calma."
+    },
     {
       "id": "n73",
       "scope": "cr",
@@ -36,16 +61,6 @@
       "summary": "CoopeDota, que agrupa a más de 1.200 familias, organiza la apertura con catas de microlotes de exportación y recorridos por cafetales en la zona de la Denominación de Origen Café Tarrazú (Tarrazú, Dota y León Cortés). Marca el inicio de la recolección en la principal región de SHB; el grueso de la oferta de Los Santos llegará en enero."
     },
     {
-      "id": "n67",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
-      "title": "El arábica rebota 1,2 % mientras los inventarios certificados de ICE suben a 309.573 sacos, máximo de 4,25 meses",
-      "summary": "El marzo de arábica cerró +3,15 ¢ y el enero de robusta +25 US$/t el 2 de diciembre, pero los inventarios de ICE siguen creciendo (269.464 sacos esperan clasificación) y Brasil proyecta +34,8 % de arábica en 2026. El rebote es técnico: la presión de oferta sigue y favorece negociar diferenciales para Costa Rica con base NY baja."
-    },
-    {
       "id": "n68",
       "scope": "cr",
       "regiones": [],
@@ -79,21 +94,6 @@
       "url": "https://www.infobae.com/costa-rica/2026/12/03/costa-rica-destina-mas-de-usd-12-millones-para-recuperar-la-produccion-agricola-afectada-por-el-huracan-rafael/",
       "title": "Gobierno reporta avance del apoyo de ₡2.064 millones a 13.093 caficultores golpeados por las lluvias de 2024",
       "summary": "Ya se entregaron unos 18.000 quintales de fertilizante y 8.500 litros de insumos contra plagas y enfermedades a cerca de 2.700 productores de Tarrazú y León Cortés, donde las pérdidas del café se estimaron en ₡23.000 millones. La recuperación de los cafetales de Los Santos llega justo cuando arranca su cosecha."
-    },
-    {
-      "id": "n65",
-      "scope": "cr",
-      "regiones": [
-        "zona-norte",
-        "turrialba",
-        "valle-central"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-01",
-      "source": "Monumental · IMN",
-      "url": "https://www.monumental.co.cr/2026/12/01/imn-no-descarta-mas-lluvias-y-tormentas-electricas-para-el-resto-de-la-semana/",
-      "title": "IMN: vuelven las lluvias y tormentas al Caribe y la Zona Norte desde el jueves, con lloviznas en el Valle Central",
-      "summary": "El IMN prevé que el refuerzo de los alisios traiga lluvias más intensas desde el miércoles-jueves hasta el fin de semana, con ráfagas de 70 a 90 km/h en las cordilleras. Interrumpe el secado al sol en Turrialba y la Zona Norte y puede adelantar la caída de fruta madura en el Valle Central."
     },
     {
       "id": "n75",
