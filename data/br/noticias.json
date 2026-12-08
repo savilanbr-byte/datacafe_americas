@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-07T19:46:43Z",
+  "updatedAt": "2026-12-08T11:47:50Z",
   "items": [
+    {
+      "id": "b103",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-07",
+      "source": "Money Times",
+      "url": "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
+      "title": "El dólar baja a R$5,69 tras el segundo paquete fiscal, antes del Copom y la Fed",
+      "summary": "El dólar comercial cerró el 7-dic en R$5,6914 (−0,30 %) tras tocar R$5,634 en la mañana; el nuevo paquete limita el gasto real a 1,8 % y el mercado espera que el Copom mantenga la Selic en 13,75 % el 9-dic. Un real algo más firme reduce la presión vendedora del productor y sostiene los diferenciales."
+    },
+    {
+      "id": "b105",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "matas-de-minas",
+        "cerrado-mineiro",
+        "mogiana",
+        "conilon-es",
+        "planalto-bahia",
+        "oeste-bahia"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-07",
+      "source": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026",
+      "title": "INMET: más de 150 mm hasta el 14-dic en el Sul de Minas y la Zona da Mata; seco en el norte del ES y en Bahia",
+      "summary": "Para el 7 al 14-dic el INMET prevé más de 150 mm en el sur de Minas y la Zona da Mata, 70–100 mm en São Paulo y 40–70 mm en el Triângulo, contra menos de 10 mm en el centro-norte del Espírito Santo y lluvia inexpresiva en el interior de Bahia. Más agua sobre suelos saturados aumenta el riesgo de caída de flores y frutos recién cuajados (chumbinhos) del arábica 2027."
+    },
+    {
+      "id": "n55",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Wisevoter (Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
+      "title": "El arábica sube 0,6 % y el robusta se hunde 3,8 % por la oferta de Vietnam",
+      "summary": "El 7-dic el arábica de marzo ganó 0,62 % por cobertura de cortos con el dólar débil, mientras el robusta de enero cayó 3,82 %; los inventarios certificados de arábica en ICE llegaron a 335.712 sacas (máximo de 4,5 meses) y hay 269.464 en espera de clasificación. Vietnam exportó 15 % más en noviembre y el USDA prevé su cosecha 2026-27 en un récord de 33,2 M de sacas."
+    },
     {
       "id": "b100",
       "scope": "br",
@@ -40,15 +80,15 @@
       "summary": "Sucafina dice que buena parte del café extra de 2026-27 es natural que no cumple las especificaciones de ICE y que los inventarios no volverían a los 2–4 M de sacas habituales; la aprobación en la clasificación osciló entre 28 % y 80 %, y mucho café certificado no tiene la documentación del EUDR, que rige desde el 30-dic. Hedgepoint prevé volatilidad muy alta."
     },
     {
-      "id": "b101",
+      "id": "b104",
       "scope": "br",
       "regiones": [],
-      "tag": "Divisas",
+      "tag": "Mercado",
       "date": "2026-12-04",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-      "title": "El dólar cierra la semana en R$5,71, con alza de 3,5 % por el riesgo fiscal",
-      "summary": "El dólar comercial subió 0,51 % el 4-dic a R$5,7081 y acumuló +3,50 % en la semana, por la cautela ante el paquete de ajuste fiscal que el gobierno llevará al Congreso y por un dato de empleo de EE. UU. muy débil. El real más débil sostiene los precios internos y abarata el café brasileño en dólares."
+      "source": "Vesper (Sucafina)",
+      "url": "https://vespertool.com/news/brazilian-farmers-hold-back-coffee-sales-into-the-holidays/",
+      "title": "Sucafina: los productores brasileños frenan las ventas hasta pasadas las fiestas",
+      "summary": "Según Sucafina, los caficultores están bien capitalizados y aplazan ventas para no pagar impuesto sobre la renta de 2026; la estabilización del real tras el nombramiento del nuevo ministro de Hacienda sostiene los diferenciales brasileños. Espere poca oferta física y primas firmes hasta enero."
     },
     {
       "id": "b102",
@@ -161,33 +201,6 @@
       "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
     },
     {
-      "id": "n47",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-01",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40451439/raw-sugar-up-robusta-coffee-heads-further-away-from-3-year-lows",
-      "title": "El robusta se aleja de su mínimo de tres años y el arábica sigue presionado por la cosecha brasileña",
-      "summary": "El 1-dic el robusta subía 0,1 % a US$2.925/t (la semana pasada tocó US$2.709, mínimo de tres años) porque los productores de Vietnam retienen ventas, mientras el arábica cedía 1,4 % a 271,4 ¢/lb, cerca de su mínimo de cinco meses. Pesan la gran cosecha brasileña esperada y el alza de los inventarios certificados; el real más firme da algo de soporte."
-    },
-    {
-      "id": "b90",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas",
-        "mogiana",
-        "montanhas-es"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-01",
-      "source": "O Tempo (INMET · Climatempo)",
-      "url": "https://otempo.com.br/brasil/2026/12/1/dezembro-comeca-com-frente-fria-calor-e-risco-de-temporais-no-sul-e-no-sudeste-saiba-o-que-esperar",
-      "title": "INMET: aviso de tormentas de hasta 50 mm diarios en Minas el 1 y 2-dic, con frente frío en São Paulo",
-      "summary": "El INMET mantiene aviso amarillo de tormenta en el Triângulo, la Zona da Mata y el sur del Espírito Santo, con hasta 50 mm por día; un frente frío llega a São Paulo y Minas entre el 2 y el 4-dic, mientras el norte de Minas sigue más caliente y seco. Más lluvia sobre suelos saturados en plena fase de cuajado (pegamento) de la safra 2027."
-    },
-    {
       "id": "n48",
       "scope": "mundo",
       "tag": "Producción",
@@ -207,23 +220,6 @@
       "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/30/cafe-brasileiro-so-entra-europa-prova-area-sem-desmate",
       "title": "Desde el 30-dic el café brasileño solo entra a la UE con prueba de área sin deforestación (EUDR)",
       "summary": "La norma europea rige para operadores grandes y medianos desde el 30 de diciembre y para los pequeños desde el 30-jun-2027; la UE recibió 51,2 % del café de Brasil en 2024. Para comprar con destino a Europa conviene exigir ya la geolocalización de las fincas a cooperativas y exportadores."
-    },
-    {
-      "id": "b84",
-      "scope": "br",
-      "regiones": [
-        "oeste-bahia",
-        "planalto-bahia",
-        "sul-de-minas",
-        "rondonia",
-        "conilon-es"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-27",
-      "source": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5",
-      "title": "INMET: diciembre con lluvia sobre el promedio en Minas y São Paulo, pero calor y déficit en el oeste de Bahia",
-      "summary": "El pronóstico de diciembre del INMET trae lluvias por encima del promedio en gran parte de Minas Gerais y São Paulo, con temperaturas hasta +1,5 °C (más en el Sul de Minas); en el centro-oeste de Bahia el calor superaría +2 °C con déficit de lluvia en el extremo oeste y el centro-sur, y el centro-norte de Rondônia tendría menos lluvia de lo normal. El norte del ES también estaría más caliente que lo habitual."
     }
   ]
 }
