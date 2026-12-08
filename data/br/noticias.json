@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T11:47:50Z",
+  "updatedAt": "2026-12-08T19:47:00Z",
   "items": [
     {
-      "id": "b103",
+      "id": "b106",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-07",
-      "source": "Money Times",
-      "url": "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
-      "title": "El dólar baja a R$5,69 tras el segundo paquete fiscal, antes del Copom y la Fed",
-      "summary": "El dólar comercial cerró el 7-dic en R$5,6914 (−0,30 %) tras tocar R$5,634 en la mañana; el nuevo paquete limita el gasto real a 1,8 % y el mercado espera que el Copom mantenga la Selic en 13,75 % el 9-dic. Un real algo más firme reduce la presión vendedora del productor y sostiene los diferenciales."
+      "date": "2026-12-08",
+      "source": "DCI",
+      "url": "https://www.dci.com.br/economia/dolar-hoje/dolar-sobe-mais-de-1-e-chega-a-r-575-com-incertezas-fiscais-e-expectativa-por-juros/",
+      "title": "El dólar salta más de 1 % y ronda R$5,77 por dudas sobre el paquete fiscal, en la víspera del Copom y la Fed",
+      "summary": "El 8-dic el dólar al contado subía hasta cerca de R$5,77 (+1,6 %) y la PTAX de venta quedó en R$5,7726 (+1,80 %): el mercado duda de que el Congreso apruebe el ajuste de unos R$100.000 M y ajusta posiciones antes de las decisiones de tasas del 9-dic. Un real más débil sube el precio en reales y puede animar las ventas del productor, hoy retraídas."
     },
     {
       "id": "b105",
