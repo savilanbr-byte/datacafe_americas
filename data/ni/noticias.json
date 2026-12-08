@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-07T19:47:00Z",
+  "updatedAt": "2026-12-08T11:46:51Z",
   "items": [
-    {
-      "id": "ni22",
-      "scope": "ni",
-      "regiones": [
-        "nueva-segovia",
-        "madriz",
-        "esteli"
-      ],
-      "tag": "Producción",
-      "date": "2026-11-07",
-      "source": "Canal 4",
-      "url": "https://www.canal4.com.ni/zonas-cafetaleras-de-esteli-madriz-y-nueva-segovia-bajo-resguardo-del-ejercito-de-nicaragua/",
-      "title": "Las Segovias proyectan más de 585.000 quintales en la cosecha 2026-27",
-      "summary": "Al lanzar el plan de seguridad en Estelí, Madriz y Nueva Segovia, el Ejército citó una proyección de más de 585.000 quintales en más de 57.000 manzanas y con más de 4.000 productores. Es la zona de cosecha más tardía (diciembre a marzo): ahí estará la oferta de cafés de altura."
-    },
     {
       "id": "ni26",
       "scope": "ni",
