@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:47:00Z",
+  "updatedAt": "2026-12-08T11:55:00Z",
   "items": [
     {
       "id": "m62",
@@ -42,6 +42,19 @@
       "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/",
       "title": "La cereza sube hasta 17 pesos por kilo en la región de Huatusco",
       "summary": "El jueves 3 los centros de compra de Huatusco pagaban de 15,50 pesos (Chocamán) a 17 (AMSA, Cobisa, Totutla, Tenampa) por kilo de cereza, con el arábica de Nueva York en 270,60. Es el precio más alto de la cosecha, por encima del mínimo de 16 que pide la CNOC."
+    },
+    {
+      "id": "m65",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-04",
+      "source": "SDP Noticias",
+      "url": "https://www.sdpnoticias.com/estados/veracruz-y-federacion-impulsan-produccion-y-comercializacion-del-cafe/",
+      "title": "Veracruz abre viveros de café resistente a la roya y la federación libera 32 millones para plagas",
+      "summary": "La Sedarpa instaló viveros en Zongolica y Martínez de la Torre (1,8 millones de pesos, más de 500.000 plantas al año) y la federación liberó 32,2 millones de pesos para la campaña contra plagas del cafeto en 24.341 hectáreas de ocho estados; Alimentación para el Bienestar ya compra café directo a cooperativas de Veracruz. Es renovación a mediano plazo: no cambia la oferta de esta cosecha."
     },
     {
       "id": "m61",
@@ -176,21 +189,6 @@
       "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds",
       "title": "Vietnam: el robusta en finca sube a 71.000–73.400 VND/kg con el rebote de Londres",
       "summary": "En pleno pico de cosecha en las Tierras Altas Centrales, el robusta local se recuperó a 71.000–73.400 VND/kg y el FOB sin lavar quedó en 4,03–4,17 EUR/kg, con Londres entre 2.857 y 2.946 USD/t tras su mínimo de tres años; los agricultores venden con cautela, lo que da algo de piso al robusta que compite con el de Chiapas y el Golfo."
-    },
-    {
-      "id": "m47",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "chiapas-frailesca",
-        "chiapas-altos"
-      ],
-      "tag": "Precios",
-      "date": "2026-11-25",
-      "source": "Alerta Chiapas · OIC",
-      "url": "https://alertachiapas.com/2026/11/25/chiapas-cafe-precio-kilo-oic-octubre/",
-      "title": "El café de Chiapas vale 28 pesos menos por kilo que hace un año",
-      "summary": "Con el indicador Otros Suaves de la OIC en 334,99 ¢/lb en octubre (−17 % anual, frente a 403,79), el café verde de tipo chiapaneco equivale a unos 135,90 MXN/kg contra 163,97 un año antes, con el peso casi igual en promedio (18,40 por dólar). El peso más débil de noviembre amortigua parte de esa caída para quien compra en pesos."
     }
   ]
 }
