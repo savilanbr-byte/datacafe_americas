@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-07T19:50:00Z",
+  "updatedAt": "2026-12-08T11:52:44Z",
   "items": [
+    {
+      "id": "a6",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA FAS",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam",
+      "summary": "El agregado del USDA en Hanói estima 33,2 millones de sacos para 2026-27 (+4,7 %), 32 millones de robusta, y exportaciones de 30,5 millones. Más robusta vietnamita sigue presionando Londres y el diferencial frente al conilon."
+    },
     {
       "id": "n07c",
       "scope": "am",
@@ -13,14 +23,26 @@
       "summary": "En la clasificación para ICE la aprobación osciló entre 28 % y 80 % porque buena parte del café nuevo es natural y no cumple la norma, y la EUDR entra en vigor el 30-dic con mucho stock sin trazabilidad. Los diferenciales de cafés lavados y trazables seguirían firmes."
     },
     {
-      "id": "n07h",
-      "scope": "mundo",
-      "tag": "Producción",
+      "id": "a4",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Cafés especiales",
       "date": "2026-12-07",
-      "source": "VOV",
-      "url": "http://vov.vn/thi-truong/gia-ca-phe-hom-nay-712-gia-ca-phe-the-gioi-giam-post1356055.vov",
-      "title": "Vietnam lleva cerca de 40 % cosechado y el robusta en finca baja a 71.700–73.000 dong/kg",
-      "summary": "El precio al productor en el Altiplano Central cayó 500 dong por kilo con la cosecha cerca del 40 %, y el robusta enero cerró el viernes en US$2.903/t. La oferta abundante de robusta abarata los blends y presiona a los arábicas de menor calidad."
+      "source": "AgroRevenda · Cooxupé",
+      "url": "https://agrorevenda.com.br/revista/pocos-de-caldas-mg-vence-especialissimo-2026-da-cooxupe",
+      "title": "Un café de Poços de Caldas gana el Especialíssimo 2026 de Cooxupé con 91,71 puntos",
+      "summary": "Participaron 3.623 lotes (185.794 sacas) y cuatro superaron los 90 puntos. Muestra que el Sul de Minas tiene oferta de especiales pese a los problemas de calidad de la cosecha 2026."
+    },
+    {
+      "id": "a5",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Regulación",
+      "date": "2026-12-07",
+      "source": "DatamarNews · Cecafé",
+      "url": "https://datamarnews.com/noticias/brazilian-agribusiness-eu-deforestation-regulation/",
+      "title": "Brasil llega al EUDR con una plataforma de trazabilidad que cubre 265.000 caficultores",
+      "summary": "La plataforma del sector, hecha con Serasa Experian, reúne 60 empresas y cooperativas que suman el 99 % de las exportaciones de café. Para compradores europeos, el origen Brasil debería tener menos fricción documental desde el 30 de diciembre."
     },
     {
       "id": "n07g",
@@ -54,17 +76,6 @@
       "url": "https://www.portafolio.co/economia/agro/produccion-de-cafe-en-colombia-bajo-un-13-en-noviembre-exportaciones-tambien-disminuyeron-507722",
       "title": "Colombia produjo 1,09 millones de sacos en noviembre, 13 % menos que hace un año",
       "summary": "Según la FNC, la cosecha de enero a noviembre suma 11,15 millones de sacos (−10 %) y las exportaciones de noviembre bajaron 12 %, a 1,07 millones; en 12 meses van 12,39 millones de sacos. Menos oferta del pico de cosecha principal sostiene diferenciales firmes para el colombiano."
-    },
-    {
-      "id": "n02a",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-12-04",
-      "source": "La República",
-      "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "title": "El precio interno del café en Colombia baja a $2.130.000 por carga",
-      "summary": "El precio base del pergamino seco cayó $40.000 (−1,84 %) el 4 de diciembre, a $2.130.000 por carga, con el arábica en Nueva York a la baja y el peso más fuerte en la semana. Para el comprador, el café colombiano se abarata en pesos mientras el diferencial sigue firme."
     },
     {
       "id": "n07a",
@@ -110,26 +121,26 @@
       "summary": "El 3 de diciembre los inventarios certificados llegaron a 327.085 sacos, máximo de más de cuatro meses (309.573 el día anterior). La reposición rápida, sobre todo con café brasileño, limita las subidas del contrato C."
     },
     {
-      "id": "n07j",
+      "id": "a1",
       "scope": "am",
-      "pais": "Brasil",
-      "tag": "Divisas",
+      "pais": "Bolivia",
+      "tag": "Cafés especiales",
       "date": "2026-12-04",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "title": "El dólar supera los R$5,70 y sube 3,5 % en la semana",
-      "summary": "El dólar comercial cerró el viernes en R$5,708 tras cinco alzas seguidas, por la incertidumbre fiscal en Brasil. Un real débil anima la venta del productor brasileño y presiona los precios en Nueva York y los diferenciales de Brasil."
+      "source": "Opinión (Bolivia) · ABI",
+      "url": "https://www.opinion.com.bo/pais/cafe-paceno-alcanza-precio-record-us-75-libra-subasta-internacional/202612041202231000085.html",
+      "title": "Un café de Caranavi marca récord de US$75 por libra en la subasta del Café Presidencial 2026",
+      "summary": "El lote ganador, de la comunidad Bolinda (Caranavi), se vendió a US$75 la libra en la subasta internacional, con pujas que arrancaron en unos US$11 por libra. Confirma la demanda por microlotes de los Yungas, aunque en volúmenes muy pequeños."
     },
     {
-      "id": "n07l",
+      "id": "a3",
       "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
+      "pais": "Guatemala",
+      "tag": "Clima",
       "date": "2026-12-04",
-      "source": "Noticias RCN",
-      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-4-de-diciembre-1088769",
-      "title": "El dólar repunta en Colombia y cierra en $3.523",
-      "summary": "El dólar cerró el viernes en $3.523,08 y la TRM quedó en $3.517,43 (+1,41 % diario, pero −3,12 % en la semana). El peso fuerte en la semana reduce el ingreso en pesos del caficultor y puede endurecer las ofertas de los exportadores."
+      "source": "Comunicaffe · Frontiers in Plant Science",
+      "url": "https://www.comunicaffe.com/climate-change-threatens-not-only-coffee-production-volumes-but-also-cup-quality/",
+      "title": "Estudio liga el calor nocturno con la caída de calidad del café de Antigua",
+      "summary": "En 17 fincas de Antigua (cosechas 2015–2021) la puntuación media bajó de 85,1 a 84,2 puntos y el precio indicativo de US$2,50 a US$2,16 por libra (−13,6 %), sobre todo por mínimas más altas y estrés hídrico. Conviene vigilar la consistencia de taza de esa región."
     },
     {
       "scope": "am",
@@ -177,17 +188,6 @@
     },
     {
       "scope": "am",
-      "pais": "Brasil",
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "A Gazeta",
-      "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
-      "title": "El conilon capixaba cae a R$835 por saca, su nivel más bajo desde inicios de 2024",
-      "summary": "El 1 de diciembre la cooperativa Cooabriel negoció el conilon tipo 7 a R$835 por saca de 60 kg, pese a una quiebra estimada de 20% en la cosecha 2026 de Espírito Santo (estado que produce cerca del 70% del conilon brasileño); el USDA recortó su previsión de conilon de Brasil de 24,4 a 23,3 millones de sacas. Para compradores de robusta, Brasil ofrece hoy precios mucho más bajos que en el pico de más de R$2.000/saca, con productores presionados en margen.",
-      "id": "n03b"
-    },
-    {
-      "scope": "am",
       "pais": "Panamá",
       "tag": "Logística",
       "date": "2026-12-02",
@@ -230,6 +230,17 @@
       "summary": "La Coordinadora Nacional de Organizaciones Cafetaleras reporta pagos de 14 a 16 pesos/kg al arranque de la cosecha 2026-27 y advierte movilizaciones si bajan más. La materia prima sale barata, pero con riesgo de conflicto social y presión para limitar importaciones."
     },
     {
+      "id": "a2",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Agricultura",
+      "date": "2026-12-02",
+      "source": "CNN Brasil · Reuters",
+      "url": "https://www.cnnbrasil.com.br/agro/colombia-comecara-a-plantar/",
+      "title": "Colombia sembrará desde 2027 Fronterra, un arábica para zonas bajas",
+      "summary": "La FNC presentó Fronterra, variedad resistente a la roya para 800–1.200 msnm, que según el gremio podría abrir unos 5,2 millones de hectáreas; la cosecha actual se estima en 12,5 millones de sacos. Es una apuesta de mediano plazo por más oferta colombiana."
+    },
+    {
       "scope": "am",
       "pais": "Honduras",
       "tag": "Exportaciones",
@@ -260,17 +271,6 @@
       "title": "Panamá crea comisión interinstitucional para cumplir la norma europea antideforestación",
       "summary": "El Decreto Ejecutivo 18, publicado en Gaceta Oficial el 18 de noviembre, crea la Comisión Nacional Interinstitucional EUDR (MIDA, MiAmbiente y MICI). Su tarea es orientar a productores y exportadores de café, cacao, palma y madera para cumplir el Reglamento (UE) 2023/1115. Es un paso hacia la trazabilidad y geolocalización que exigirán los importadores europeos de café panameño.",
       "id": "n03k"
-    },
-    {
-      "scope": "am",
-      "pais": "El Salvador",
-      "tag": "Exportaciones",
-      "date": "2026-11-27",
-      "source": "PDCC (con datos del BCR, vía La Prensa Gráfica)",
-      "url": "https://newsinamerica.com/pdcc/boletin/2026/el-salvador-exporto-un-15-mas-de-cafe-en-octubre/",
-      "title": "El Salvador vende 15% más café hasta octubre y el quintal llega a US$373",
-      "summary": "Según el BCR, las exportaciones de café sumaron US$183.9 millones entre enero y octubre de 2026 (+15%), con unos 560,000 quintales (+4.1%) a un precio promedio de US$328.3 por quintal (US$296.3 un año antes). En octubre el precio llegó a US$373.1 por quintal. El café salvadoreño mantiene precios altos de exportación aunque su volumen apenas crece.",
-      "id": "n03j"
     }
   ]
 }
