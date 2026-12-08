@@ -1,28 +1,28 @@
 {
   "curve": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 269.4
+        "value": 269.95
       },
       {
         "contract": "May-27",
-        "value": 263.2
+        "value": 263.7
       },
       {
         "contract": "Jul-27",
-        "value": 258.05
+        "value": 258.95
       },
       {
         "contract": "Sep-27",
-        "value": 253.35
+        "value": 254.3
       },
       {
         "contract": "Dic-27",
-        "value": 248.25
+        "value": 249.05
       }
     ]
   },
@@ -110,8 +110,8 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-04",
-      "changePct": -1.2,
+      "asOf": "2026-12-07",
+      "changePct": -0.13,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
@@ -144,53 +144,53 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 269.4,
-      "change": 1.45,
+      "value": 269.95,
+      "change": 0.55,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 7-dic (página histórica de Investing); cierre anterior 267,95. Intradía del 8-dic: ~266,9 (−0,9 %).",
-      "changePct": 0.54
+      "note": "Cierre del 8-dic (Investing.com, KCH7); cierre anterior 269,40. Rango del día 264,08–271,63.",
+      "changePct": 0.2
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 263.2,
-      "change": 0.8,
+      "value": 263.7,
+      "change": 0.5,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 7-dic (página de contratos de Investing)"
+      "note": "Liquidación del 8-dic (página de contratos de Investing)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 258.05,
-      "change": 0.15,
+      "value": 258.95,
+      "change": 0.9,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 7-dic (página de contratos de Investing)"
+      "note": "Liquidación del 8-dic (página de contratos de Investing)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 253.35,
+      "value": 254.3,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Liquidación del 7-dic (página de contratos de Investing)",
-      "change": -0.45
+      "note": "Liquidación del 8-dic (página de contratos de Investing)",
+      "change": 0.95
     },
     "prodMundo": {
       "asOf": "2026-07-02",
@@ -204,17 +204,17 @@
       "value": 189.67
     },
     "robusta": {
-      "asOf": "2026-12-07",
-      "change": -120.0,
-      "changePct": -4.14,
+      "asOf": "2026-12-08",
+      "change": -57.0,
+      "changePct": -2.05,
       "contract": "Ene-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2780.0,
-      "note": "Cierre del 7-dic; cierre anterior 2.900"
+      "value": 2723.0,
+      "note": "Cierre del 8-dic; cierre anterior 2.780"
     },
     "stocksMundo": {
       "asOf": "2026-07-02",
@@ -266,5 +266,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-08T11:52:44Z"
+  "updatedAt": "2026-12-08T19:47:01Z"
 }
