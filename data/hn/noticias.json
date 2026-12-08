@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:46:42Z",
+  "updatedAt": "2026-12-08T11:48:38Z",
   "items": [
     {
       "id": "n40",
@@ -12,6 +12,20 @@
       "summary": "En su primer estimado, StoneX calcula 71,3 millones de sacos para Brasil en 2027-28 (−7,6 % frente al récord de 2026-27): 44,7 M de arábica (−13,7 %, por año de baja bienal y podas) y 26,6 M de robusta (+4,7 %, máximo histórico). Un Brasil con menos arábica dentro de un año da soporte a los precios de los lavados como el hondureño para contratos a plazo."
     },
     {
+      "id": "h40",
+      "scope": "hn",
+      "regiones": [
+        "agalta",
+        "el-paraiso"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-07",
+      "source": "Hondudiario · COPECO",
+      "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/",
+      "title": "COPECO descarta frente frío esta semana y la temporada seca avanza hacia el interior",
+      "summary": "Solo un frente frío ha entrado al país (finales de noviembre); para esta semana COPECO prevé condiciones estables y mayormente secas, con lluvias moderadas solo en Gracias a Dios, Colón y sectores de Olancho (Catacamas, Patuca) y temperaturas aún menos frescas que otros años. Buena ventana de secado al sol en el centro y occidente en plena subida del corte; en Olancho conviene vigilar la humedad del pergamino."
+    },
+    {
       "id": "n39",
       "scope": "mundo",
       "tag": "Mercado",
@@ -20,6 +34,16 @@
       "url": "https://brecorder.com/news/40452033/london-cocoa-turns-lower-after-setting-six-week-high",
       "title": "Vietnam acelera su cosecha y la robusta baja a US$2.900 por tonelada",
       "summary": "La robusta cedió 0,7 % a US$2.900/t y el arábica subió 0,75 % a 268,6 ¢/lb; Vietnam lleva cerca de un tercio de la cosecha, que terminaría en enero, y exportó 1,67 M t en once meses (+18,3 %). Más oferta de robusta mantiene presión sobre los precios y los diferenciales del café hondureño."
+    },
+    {
+      "id": "n41",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "Las existencias certificadas de arábica en ICE suben a máximos de cuatro meses y Vietnam exporta 18 % más",
+      "summary": "El marzo de arábica cerró en 271,80 ¢/lb (+casi 2 %) el 3-dic, mientras las existencias certificadas en ICE subieron a 327.085 sacos; la robusta de enero bajó 1,1 % a US$2.920/t. Vietnam exportó 1,67 M de toneladas entre enero y noviembre (+18,3 %): más oferta disponible que presiona los diferenciales de los lavados centroamericanos."
     },
     {
       "id": "h38",
@@ -46,16 +70,6 @@
       "url": "https://www.elinformativo.hn/archivos/136406",
       "title": "La SAG entrega seis secadoras solares a cooperativas cafetaleras",
       "summary": "La SAG invierte L3 millones en seis secadoras solares (más de 150 quintales cada una) para más de 528 caficultores organizados de El Paraíso, Francisco Morazán, Choluteca, Lempira y Ocotepeque, además del fertilizante entregado a más de 83.700 productores. Más capacidad de secado en cooperativas ayuda a mantener la humedad del pergamino dentro de norma en pleno corte."
-    },
-    {
-      "id": "n38",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Barchart (Yahoo Finanzas)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-finish-higher-mild-192034322.html",
-      "title": "El arábica sube 1,2 % por cobertura de cortos, aunque las existencias certificadas en ICE tocan máximos de cuatro meses",
-      "summary": "El marzo de arábica cerró +3,15 ¢ (+1,2 %) y la robusta de enero +25 US$/t el 2-dic; las existencias de arábica en ICE subieron a 309.573 sacos (desde el mínimo de 27 años de 186.414 a mediados de noviembre) y Conab elevó la cosecha de Brasil a 67,6 M de sacos. Más café certificado presiona los diferenciales de los lavados centroamericanos como el hondureño."
     },
     {
       "id": "h37",
