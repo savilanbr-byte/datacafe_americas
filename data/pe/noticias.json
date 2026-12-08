@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-07T19:47:05Z",
+  "updatedAt": "2026-12-08T11:47:20Z",
   "items": [
+    {
+      "id": "n37",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
+      "summary": "El agregado del USDA en Hanói estima 33,2 millones de sacos (+4,7 %), con 32 millones de robusta (+4,9 %) y 1,2 millones de arábica, y exportaciones de 30,5 millones de sacos tras el récord de 30,1 millones en 2025/26 (+19 %). Más robusta vietnamita sigue presionando la bolsa de Londres y, por arrastre, la de NY sobre la que se fija el café peruano."
+    },
     {
       "id": "n35",
       "scope": "mundo",
@@ -122,19 +132,6 @@
       "url": "https://www.exitosanoticias.pe/actualidad/senamhi-advierte-lluvias-intensas-selva-5-diciembre-que-regiones-seran-afectadas-n189456",
       "title": "SENAMHI alerta lluvias de hasta 70 mm al día en la selva del 3 al 5 de diciembre",
       "summary": "El aviso N.° 497 prevé lluvias de moderada a fuerte intensidad con 35–65 mm/día en la selva norte y 45–70 mm/día en la selva central y sur, en zonas cafetaleras de Amazonas, Cajamarca, San Martín, Junín, Pasco, Huánuco, Cusco y Puno. Las lluvias alivian el déficit hídrico de noviembre en floración, pero pueden cortar vías y elevar la humedad en bodegas."
-    },
-    {
-      "id": "p58",
-      "scope": "pe",
-      "regiones": [
-        "san-martin"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-02",
-      "source": "Diario Voces · SENAMHI",
-      "url": "https://diariovoces.com.pe/cambio-climatico-afecta-al-cafe-en-san-martin-el-clima-ha-quebrado-el-calendario-agricola/",
-      "title": "SENAMHI proyecta menos rendimiento de café en las zonas bajas de San Martín por el cambio climático",
-      "summary": "El estudio del proyecto ENANDES estima para 2065 unos 50 kg/ha menos en las zonas bajas, tierras no aptas que pasan de 61,4 % a 63,2 % y ganancias de 100–150 kg/ha en la parte alta del Alto Mayo; el 89 % de los productores reporta olas de calor en floración. Una cooperativa de San Juan del Mayo tiene 40.000 kg de café por procesar y unas 25 parcelas inundadas."
     },
     {
       "id": "p63",
