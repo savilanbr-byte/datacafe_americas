@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T11:48:38Z",
+  "updatedAt": "2026-12-08T19:46:34Z",
   "items": [
+    {
+      "id": "n42",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "El USDA eleva a 33,2 M de sacos la cosecha récord de Vietnam y prevé exportar 30,5 M",
+      "summary": "El USDA calcula 33,2 millones de sacos para Vietnam en 2026-27 (+4,7 %), de ellos 32 M de robusta, y exportaciones récord de 30,5 M de sacos tras 30,1 M en 2025-26 (+19 %). Más robusta en el mercado presiona los precios de los cafés de menor calidad y los blends, y resta poder de negociación a los diferenciales de los lavados hondureños de bajío."
+    },
     {
       "id": "n40",
       "scope": "mundo",
@@ -154,16 +164,6 @@
       "url": "https://www.revistaeyn.com/centroamericaymundo/trump-propone-aranceles-a-14-socios-comerciales-y-caen-los-futuros-de-wall-street-AC32748338",
       "title": "EE. UU. propone aranceles a 14 socios, con Vietnam al 20 %; Centroamérica queda fuera de esta ronda",
       "summary": "La USTR propuso aranceles bajo la Sección 301 a 14 economías (China, UE, Japón, Corea del Sur y Vietnam, este al 20 %), que no se aplicarían antes de enero de 2027; Honduras no está en la lista y mantiene el arancel vigente del 10 %. Si se aplica, la robusta vietnamita se encarecería en EE. UU., mientras el café hondureño no cambia de trato."
-    },
-    {
-      "id": "n35",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-24",
-      "source": "Infobae · La Prensa (Nicaragua)",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
-      "title": "La sequía retrasa la cosecha de café 2026-27 en Nicaragua",
-      "summary": "En Las Segovias, Matagalpa y Jinotega la falta de lluvia frenó la maduración y el corte pleno se espera a inicios de diciembre; el Gobierno estima unos 3 millones de quintales oro y el precio promedio de exportación de enero a septiembre fue US$285,60 por quintal. El vecino del sur llega tarde y con menos café: puede sostener la demanda de lavados centroamericanos como el hondureño en el primer trimestre."
     }
   ]
 }
