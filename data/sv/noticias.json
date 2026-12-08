@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:47:00Z",
+  "updatedAt": "2026-12-08T11:47:21Z",
   "items": [
     {
       "id": "n40",
@@ -70,6 +70,17 @@
       "summary": "Nueva Concepción marcó 38,2 °C el 2 de diciembre (el récord anterior era 38,0 °C de 1987); el MARN prevé para diciembre máximas promedio de 30,4 °C, 11,7 mm de lluvia (normal: 8,8 mm) y 1 o 2 nortes. El calor acelera el secado en patio, pero hay que vigilar el sobresecado y las lluvias puntuales de la tarde en Alotepec-Metapán y Apaneca-Ilamatepec."
     },
     {
+      "id": "s37",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-03",
+      "source": "El Diario de Hoy",
+      "url": "https://www.eldiariodehoy.com/noticias/nacionales/asamblea-suspension-de-embargos-cafe/102610/2026/",
+      "title": "La Asamblea prorroga hasta el 1 de enero de 2028 la suspensión de embargos por créditos cafetaleros",
+      "summary": "Con 60 votos se extendió por cuarta vez la medida vigente desde enero de 2022, que protege a los caficultores con deudas del Fondo de Emergencia para el Café (FEC) y del FICAFE. Da un año más de respiro financiero a los productores y reduce el riesgo de que fincas proveedoras salgan de producción en plena cosecha."
+    },
+    {
       "id": "n37",
       "scope": "mundo",
       "tag": "Mercado",
@@ -137,17 +148,6 @@
       "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-nuevos-mercados-mexico/1305732/2026/",
       "title": "El ISC y el consulado en Tapachula presentan café salvadoreño a compradores de Chiapas",
       "summary": "Se mostraron variedades Pacamara, Pacas, Cuscatleco e Ilamatepec de cinco cordilleras; aún no hay contratos, pero se prepara una misión de compradores mexicanos a El Salvador, lo que podría sumar competencia por los lotes de altura."
-    },
-    {
-      "id": "s24",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-11-23",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/el-salvador/2026/11/24/presupuesto-estatal-de-agricultura-de-2027-buscara-ampliar-la-produccion-nacional-el-riego-y-la-ayuda-climatica-en-el-salvador/",
-      "title": "El MAG pide US$189,2 millones para 2027 e incluye la caficultura en su programa de aumento de la producción",
-      "summary": "El presupuesto agrícola de 2027 incluye recursos para el café dentro del programa de Aumento de la Producción, sin detallar el monto; el MAG reporta 7.400 caficultores atendidos y una cosecha 2025-26 de 964.017 quintales (+12,28 %)."
     }
   ]
 }

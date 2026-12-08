@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:47:00Z",
+  "updatedAt": "2026-12-08T11:47:21Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,29 +27,29 @@
     "period": ""
   },
   "impactos": [
-    "El MARN prevé lluvias puntuales por la tarde el 7 y 8 de diciembre en Apaneca-Ilamatepec, y el martes también en El Bálsamo y Tecapa-Chinameca: con la corta en marcha en las faldas del Ilamatepec, cubre el café en patio a media tarde y pide la humedad del pergamino antes de cerrar lotes.",
-    "Máximas de 37 °C en San Miguel y 36 °C en Nueva Concepción (tras el récord de 38,2 °C del 2 de diciembre): el secado en patio avanza rápido en Tecapa-Chinameca, Chichontepec y Cacahuatique, pero vigila el sobresecado y el pergamino agrietado.",
-    "Ráfagas de hasta 40 km/h en zonas altas y 1 o 2 nortes esperados en diciembre: pide información de fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG apenas arranca.",
-    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027, el año más seco en 56 años y 13 % menos café recibido en beneficios al 15 de noviembre (ABECAFE), se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
+    "Martes con lluvias puntuales por la tarde en el norte de Santa Ana, Chalatenango y Morazán y miércoles sin lluvia: buen par de días para el secado en patio; en Alotepec-Metapán y Cacahuatique cubre el café a media tarde del martes.",
+    "Máximas de 38–39 °C en San Miguel, Nueva Concepción y La Unión (tras el récord de 38,2 °C del 2 de diciembre): el secado avanza rápido en Tecapa-Chinameca, Chichontepec y Cacahuatique, pero vigila el sobresecado y el pergamino agrietado; pide la humedad antes de cerrar lotes.",
+    "Ráfagas de hasta 40 km/h en zonas altas y 1 o 2 nortes esperados en diciembre: pide información de fruta caída en fincas altas de Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG está arrancando.",
+    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
     "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-07",
-    "headline": "MARN: ambiente cálido con lluvias puntuales por la tarde el 7 y 8 de diciembre en Apaneca-Ilamatepec, y el martes también en El Bálsamo y Tecapa-Chinameca; ráfagas de hasta 40 km/h en zonas altas",
+    "asOf": "2026-12-08",
+    "headline": "MARN: calor de hasta 39 °C el 8 y 9 de diciembre, con lluvias puntuales solo el martes por la tarde en el norte de Santa Ana, Chalatenango, Morazán y La Unión; ráfagas de hasta 40 km/h",
     "items": [
-      "7 dic: tarde parcialmente nublada con lluvias puntuales en la cordillera Apaneca-Ilamatepec y el norte de Santa Ana, Chalatenango y Morazán; noche sin lluvia en el centro y occidente. Viento de 10 a 20 km/h con ráfagas de hasta 35 km/h; máximas de 31–32 °C en San Salvador y Santa Ana y 37 °C en San Miguel.",
-      "8 dic: madrugada y mañana despejadas; por la tarde lluvias puntuales en las cordilleras Apaneca-Ilamatepec y El Bálsamo y en la sierra Tecapa-Chinameca. Ráfagas de hasta 40 km/h, más fuertes en zonas altas.",
-      "Causa: flujo del este con humedad del Caribe y una vaguada sobre Centroamérica; la perspectiva de diciembre prevé lluvia arriba de lo normal (11,7 mm frente a 8,8 mm) y 1 o 2 nortes."
+      "8 dic: mañana mayormente despejada; por la tarde lluvias puntuales en el norte de Santa Ana, Chalatenango, Morazán y La Unión, sin lluvia por la noche. Máximas de 34 °C en San Salvador y Santa Ana, 38 °C en San Miguel y 39 °C en Nueva Concepción y La Unión.",
+      "9 dic: sin lluvias en todo el país; tarde parcialmente nublada. Viento de 10 a 20 km/h con ráfagas ocasionales de hasta 40 km/h; mínimas de 21–22 °C.",
+      "Causa: flujo del este acelerado y una vaguada; la perspectiva de diciembre prevé lluvia arriba de lo normal (11,7 mm frente a 8,8 mm) y 1 o 2 nortes."
     ],
     "links": [
       {
-        "t": "MARN · pronóstico 48 h (7–8 dic)",
+        "t": "MARN · pronóstico 48 h (8–9 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
-        "t": "El Diario de Hoy · calor de 38 °C y lluvias puntuales (5–6 dic)",
-        "url": "https://www.elsalvador.com/noticias/nacional/lluvias-calor-medio-ambiente/1307275/2026/"
+        "t": "El Diario de Hoy · calor y lluvias puntuales (7 dic)",
+        "url": "https://www.elsalvador.com/noticias/nacional/calor-lluvia-el-salvador/1307403/2026/"
       },
       {
         "t": "Diario El Mundo · diciembre con lluvias arriba del promedio y hasta dos nortes",
