@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-08T11:47:21Z",
+  "updatedAt": "2026-12-08T19:46:24Z",
   "items": [
+    {
+      "id": "s38",
+      "scope": "sv",
+      "regiones": [
+        "alotepec-metapan",
+        "apaneca-ilamatepec",
+        "cacahuatique"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-08",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-pronostico-meteorologico/1307581/2026/",
+      "title": "MARN: vientos nortes con ráfagas de hasta 60 km/h del 10 al 12 de diciembre",
+      "summary": "El MARN prevé viento de 10 a 25 km/h con ráfagas de 40 a 60 km/h desde el jueves 10 hasta la madrugada del sábado 12, con tardes de hasta 39 °C en el oriente y madrugadas frescas. En plena corta del café de altura, conviene preguntar por fruta caída y proteger el café en patio."
+    },
     {
       "id": "n40",
       "scope": "mundo",
