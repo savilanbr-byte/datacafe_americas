@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:47:05Z",
+  "updatedAt": "2026-12-08T11:55:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,7 +22,7 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, entran en una semana seca y caliente: excelente secado al sol, pero las ráfagas de hasta 80 km/h en las montañas pueden botar fruta madura; pide fecha de recolección y humedad final al cerrar lotes.",
+    "Valle Central y Valle Occidental, en pico de recolección, siguen con tiempo seco y caliente: excelente secado al sol, pero las ráfagas de hasta 90 km/h en el norte y fuertes en las montañas pueden botar fruta madura; pide fecha de recolección y humedad final al cerrar lotes.",
     "Zona Norte y Turrialba dejan atrás las lluvias de los alisios del fin de semana pasado y la época seca ya está establecida: el secado al sol se normaliza, aunque conviene revisar la calidad de los lotes secados con atraso la semana anterior.",
     "Pérez Zeledón y Coto Brus, en la recta final de su pico, solo verían aguaceros aislados y débiles en el Pacífico Sur: recolección y secado normales.",
     "Los Santos acaba de abrir su cosecha con tiempo seco: buen arranque para lotes SHB; el volumen fuerte llegará en enero.",
@@ -31,16 +31,20 @@
   "avisos": {
     "source": "IMN",
     "asOf": "2026-12-07",
-    "headline": "IMN: semana del 7 de diciembre con época seca establecida, mucho viento y calor; los alisios se refuerzan en la segunda mitad con un sistema frontal",
+    "headline": "IMN: época seca establecida con alisios fuertes; ráfagas de hasta 90 km/h en el norte el martes 8 y más viento en la segunda mitad de la semana por un sistema frontal",
     "items": [
       "Todo el país: pocas lluvias; solo aguaceros muy localizados y débiles en el Pacífico Central y Sur, y lloviznas dispersas de madrugada en el Caribe.",
-      "Viento: alisios de 30 a 60 km/h con ráfagas de hasta 80 km/h el lunes 7, sobre todo en el Pacífico Norte y Central y las montañas; se intensificarán en la segunda mitad de la semana por un sistema frontal.",
+      "Viento: alisios de 30 a 60 km/h, con ráfagas de hasta 90 km/h en el norte el martes 8 y fuertes en Guanacaste, el Valle Central y las montañas; se intensificarían en la segunda mitad de la semana por un sistema frontal.",
       "Temperaturas: ambiente caliente, con más de 38 °C en algunas zonas costeras; diciembre y enero seguirían 2–4 °C más calientes de lo normal por El Niño."
     ],
     "links": [
       {
         "t": "IMN · tendencia semanal",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
+      },
+      {
+        "t": "Diario Extra · Ráfagas de hasta 90 km/h este martes (7 dic)",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-de-hasta-90-km-h-este-martes/"
       },
       {
         "t": "Diario Extra · IMN advierte por aumento de ráfagas durante la semana (7 dic)",

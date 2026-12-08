@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T19:47:05Z",
+  "updatedAt": "2026-12-08T11:55:00Z",
   "items": [
     {
-      "id": "n77",
+      "id": "n78",
       "scope": "cr",
       "regiones": [
         "valle-central",
@@ -12,9 +12,9 @@
       "tag": "Clima",
       "date": "2026-12-07",
       "source": "Diario Extra · IMN",
-      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-imn-advierte-por-aumento-de-rafagas-durante-la-semana/",
-      "title": "IMN: semana seca con alisios de 30 a 60 km/h y ráfagas de hasta 80 km/h, que se refuerzan con un sistema frontal",
-      "summary": "Para el lunes 7 el IMN prevé pocas lluvias en casi todo el país (solo aguaceros muy localizados en el Pacífico Central y Sur) y vientos que se intensificarán en la segunda mitad de la semana; la época seca ya está establecida. Buen secado al sol en pleno pico del Valle Central y Occidental, pero las ráfagas en las montañas pueden botar fruta madura."
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-de-hasta-90-km-h-este-martes/",
+      "title": "IMN: martes seco con ráfagas de hasta 90 km/h en el norte y viento fuerte en el Valle Central",
+      "summary": "Una masa de aire seco deja cielos despejados y casi sin lluvia; las ráfagas llegarían a 90 km/h en el norte y serían fuertes en Guanacaste, el Valle Central y las montañas, con máximas de 23–31 °C en el Valle Central y 36 °C en Guanacaste. Buen secado al sol, pero más riesgo de fruta caída en fincas expuestas en pleno pico de recolección."
     },
     {
       "id": "n76",
@@ -150,22 +150,6 @@
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
       "title": "La sequía por El Niño retrasa la cosecha 2026-27 de Nicaragua y reduce la demanda de cortadores",
       "summary": "La maduración va lenta en las zonas productoras; el país prevé unos 3 millones de quintales oro y su precio promedio de exportación bajó de más de US$300 en enero a US$169,10 por quintal en septiembre. Para Costa Rica, que depende en parte de recolectores nicaragüenses, conviene vigilar si el retraso cambia su llegada."
-    },
-    {
-      "id": "n50",
-      "scope": "cr",
-      "regiones": [
-        "zona-norte",
-        "perez-zeledon",
-        "coto-brus",
-        "valle-central"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-23",
-      "source": "El Observador · IMN",
-      "url": "https://observador.cr/costa-rica-tendra-un-lunes-caluroso-y-con-pocas-lluvias-temperaturas-llegaran-a-35-c-en-guanacaste/",
-      "title": "IMN: semana caliente y casi sin lluvia; solo el Pacífico Sur conserva chubascos cortos por la tarde",
-      "summary": "El lunes 23 Liberia llegó a 35,4 °C y Alajuela a 30,7 °C; el IMN prevé una época seca especialmente cálida por El Niño y posibles déficits de lluvia en el Caribe y el este de la Zona Norte. Buen secado al sol en el Valle Central; en Pérez Zeledón y Coto Brus aún conviene vigilar la humedad de los lotes."
     }
   ]
 }
