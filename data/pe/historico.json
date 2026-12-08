@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:47:20Z",
+  "updatedAt": "2026-12-08T19:47:49Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP",
@@ -403,7 +403,7 @@
         ],
         [
           "2026-12-07",
-          267.8
+          269.4
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:47:20Z",
+  "updatedAt": "2026-12-08T19:47:49Z",
   "items": [
     {
       "id": "n37",
@@ -10,6 +10,46 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
       "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
       "summary": "El agregado del USDA en Hanói estima 33,2 millones de sacos (+4,7 %), con 32 millones de robusta (+4,9 %) y 1,2 millones de arábica, y exportaciones de 30,5 millones de sacos tras el récord de 30,1 millones en 2025/26 (+19 %). Más robusta vietnamita sigue presionando la bolsa de Londres y, por arrastre, la de NY sobre la que se fija el café peruano."
+    },
+    {
+      "id": "p64",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "huanuco",
+        "cusco",
+        "junin",
+        "amazonas",
+        "puno"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-08",
+      "source": "Alliance for Coffee Excellence",
+      "url": "https://allianceforcoffeeexcellence.org/peru-2026/",
+      "title": "Taza de Excelencia Perú 2026: el lote ganador de San Ignacio se vende a US$ 206 la libra",
+      "summary": "En la subasta del 8 de diciembre, los 34 lotes de 30 fincas sumaron US$ 885.762 con un promedio de US$ 46,26/lb; el Geisha lavado de Fidel Huancas (Finca La Esperanza, Chirinos, San Ignacio; 91,71 puntos) alcanzó US$ 206/lb. La subasta de ganadores nacionales sigue hasta el 11 de diciembre."
+    },
+    {
+      "id": "p65",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "piura",
+        "huanuco",
+        "junin",
+        "pasco",
+        "puno",
+        "amazonas",
+        "san-martin",
+        "cusco",
+        "ayacucho"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-08",
+      "source": "Infobae · SENAMHI · Indeci",
+      "url": "https://www.infobae.com/peru/2026/12/08/lluvias-en-peru-emiten-alerta-roja-por-posible-activacion-de-quebradas-en-ocho-regiones-hasta-el-9-de-diciembre/",
+      "title": "Alerta roja por quebradas en Jaén, San Ignacio, Huancabamba y Leoncio Prado; huaico corta la vía a Quillabamba",
+      "summary": "Indeci, con base en el SENAMHI, fijó alerta roja del 8 al 9 de diciembre en zonas cafeteras de Cajamarca, Piura y Huánuco, y naranja en Chanchamayo, Satipo, Oxapampa y Sandia, con lluvias de hasta 90 mm/día en la sierra sur; un huaico el 7 interrumpió la carretera Cusco–Quillabamba. Prever demoras en el acopio y los despachos de fin de año."
     },
     {
       "id": "n35",
@@ -33,24 +73,6 @@
       "url": "https://ahora.com.pe/regional/consejo-regional-halla-dinero-revertido-cemento-perdido-y-metas-atrasadas-en",
       "title": "Proyecto cafetalero del Gobierno Regional de Huánuco va 30 puntos por debajo de su meta",
       "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
-    },
-    {
-      "id": "p64",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "huanuco",
-        "cusco",
-        "junin",
-        "amazonas",
-        "puno"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-07",
-      "source": "Alliance for Coffee Excellence",
-      "url": "https://allianceforcoffeeexcellence.org/peru-2026/",
-      "title": "Taza de Excelencia Perú 2026: la subasta de los lotes ganadores es el 8 de diciembre",
-      "summary": "Un geisha lavado de Finca La Esperanza (Cajamarca) encabeza con 91,71 puntos, seguido de Palma Pampa (Huánuco, 91,45); 30 puestos de Cajamarca, Huánuco, Cusco, Junín, Amazonas y Puno van a subasta el 8-dic y la de ganadores nacionales corre del 7 al 11. Los precios que salgan marcarán la referencia del microlote peruano para 2027."
     },
     {
       "id": "n36",
@@ -112,26 +134,6 @@
       "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
       "title": "Brasil: el arábica físico sube 3,6 % en noviembre y la robusta cae 9,9 %, según Cepea",
       "summary": "Al 30 de noviembre, el indicador Cepea del arábica tipo 6 quedó en R$ 1.655,43 por saco de 60 kg (+3,57 % frente al 30-oct) y el de robusta en R$ 875,94 (−9,92 %), cerca de su costo de unos R$ 700; el USDA eleva la cosecha brasileña 2026/27 a 72,5 millones de sacos."
-    },
-    {
-      "id": "p57",
-      "scope": "pe",
-      "regiones": [
-        "amazonas",
-        "cajamarca",
-        "san-martin",
-        "junin",
-        "pasco",
-        "huanuco",
-        "cusco",
-        "puno"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-02",
-      "source": "Exitosa · SENAMHI",
-      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-advierte-lluvias-intensas-selva-5-diciembre-que-regiones-seran-afectadas-n189456",
-      "title": "SENAMHI alerta lluvias de hasta 70 mm al día en la selva del 3 al 5 de diciembre",
-      "summary": "El aviso N.° 497 prevé lluvias de moderada a fuerte intensidad con 35–65 mm/día en la selva norte y 45–70 mm/día en la selva central y sur, en zonas cafetaleras de Amazonas, Cajamarca, San Martín, Junín, Pasco, Huánuco, Cusco y Puno. Las lluvias alivian el déficit hídrico de noviembre en floración, pero pueden cortar vías y elevar la humedad en bodegas."
     },
     {
       "id": "p63",
