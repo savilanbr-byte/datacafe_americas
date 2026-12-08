@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T11:55:00Z",
+  "updatedAt": "2026-12-08T19:47:32Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio FIX de Banxico",
-      "value": 19.8195,
+      "value": 19.9158,
       "dec": 4,
       "unit": "MXN/USD",
-      "change": 0.0768,
+      "change": 0.0963,
       "chgDec": 4,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "source": "Banxico",
       "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
       "liveUrl": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",

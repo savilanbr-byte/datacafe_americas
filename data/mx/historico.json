@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:55:00Z",
+  "updatedAt": "2026-12-08T19:47:32Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio FIX",
@@ -137,6 +137,10 @@
         [
           "2026-12-07",
           19.8195
+        ],
+        [
+          "2026-12-08",
+          19.9158
         ]
       ],
       "note": "FIX de Banxico. La serie arranca el 20-oct-2026 y suma un dato por actualización.",
@@ -370,7 +374,7 @@
         ],
         [
           "2026-12-07",
-          267.8
+          269.4
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",

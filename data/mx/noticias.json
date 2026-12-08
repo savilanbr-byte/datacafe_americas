@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:55:00Z",
+  "updatedAt": "2026-12-08T19:47:32Z",
   "items": [
     {
       "id": "m62",
@@ -29,6 +29,16 @@
       "url": "https://vivalanoticia.mx/mexico-pierde-16-de-su-superficie-cafetalera-en-dos-decadas-productores-enfrentan-crisis-de-rentabilidad",
       "title": "México pierde 16 % de su superficie cafetalera en 20 años",
       "summary": "La superficie con café pasó de 780.000 hectáreas en 2006 a unas 658.000 proyectadas para 2026, y el USDA estima la cosecha 2026-27 en 4,135 millones de sacos de 60 kg (248.100 t de oro); 60 % de los cafetales son viejos y menos de 10 % de los productores tiene crédito, seguro o asistencia técnica. Para el comprador, la oferta exportable seguirá limitada y concentrada."
+    },
+    {
+      "id": "n39",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-07",
+      "source": "Barchart · Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
+      "title": "El robusta cae 3,8 % a mínimo de 1,5 semanas y los inventarios de arábica en ICE suben a 335.712 sacos",
+      "summary": "El 7-dic el arábica de marzo subió 0,6 % y el robusta de enero cayó 3,8 % por la oferta de Vietnam, que exportó 102.000 t en noviembre (+15 %) y apunta a una cosecha récord de 33,2 M sacos (USDA); los inventarios certificados de arábica llegaron a 335.712 sacos, máximo de 4,5 meses, frente al mínimo de 186.414 del 16-nov. Más café disponible en bolsa y un robusta débil restan presión al diferencial del café mexicano."
     },
     {
       "id": "m60",
@@ -155,16 +165,6 @@
       "url": "https://veracruz.quadratin.com.mx/cafetaleros-exigen-precios-justos-y-advierten-sobre-abandono-a-cafetales/",
       "title": "Coatepec pasó de unas 10.000 a 3.000 hectáreas de café, alertan organizaciones de Veracruz",
       "summary": "Las organizaciones cafetaleras de Veracruz reportan la cereza convencional en 14–16 pesos por kilo en la zona centro y advierten abandono de cafetales: en Coatepec quedan unas 3.000 de las 10.000 hectáreas que había. Piden a SADER y Economía un mecanismo de precios, limitar las importaciones de robusta y apoyos contra la roya; menos superficie implica menos oferta de altura veracruzana a mediano plazo."
-    },
-    {
-      "id": "n38",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Barchart · Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-finish-higher-mild-192034322.html",
-      "title": "Los inventarios certificados de arábica en ICE suben a su nivel más alto en más de cuatro meses",
-      "summary": "El 2-dic las existencias de arábica en ICE llegaron a 309.573 sacos (desde un mínimo de 186.414 el 16-nov) y el café brasileño en almacenes de ICE a 207.535 sacos, máximo de 16,5 meses, mientras Vietnam exportó 1,57 M t de enero a octubre (+18,8 %). Más café certificado disponible presiona el KC y, con él, el precio base del arábica mexicano."
     },
     {
       "id": "m52",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:55:00Z",
+  "updatedAt": "2026-12-08T19:47:32Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -23,23 +23,27 @@
   },
   "impactos": [
     "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el Pacífico sigue seco y caluroso (35–40 °C en Guerrero y las costas): en el Soconusco, la Sierra de Chiapas y Atoyac la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra; espera lotes irregulares y poca oferta.",
-    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec esta semana llueve fuerte (50–150 mm en el centro y sur, con norte de hasta 110 km/h el jueves 10) en pleno corte: riesgo de caída de fruta madura, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
-    "Las heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca y las lluvias del norte de Puebla frenan la maduración y la jornada de los cortadores en la Sierra Norte, la Huasteca y la Mazateca; revisa daños en fruta antes de cerrar contratos.",
-    "En el norte de Chiapas (Altos, Norte y Selva) se esperan 75–150 mm el lunes y el jueves, lo que complica el secado al sol en el arranque del corte; el Soconusco y la Frailesca siguen más secos.",
-    "En precios, la cereza se paga a 15,50–17 MXN/kg en Huatusco (3-dic) y Nestlé subió a 53 MXN/kg la bola de robusta; con el FIX en 19,82 pesos por dólar (7-dic) el peso débil amortigua la caída del KC, pero el clima puede encarecer el café bien secado."
+    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec el jueves 10 vuelven 75–150 mm con norte de 80–100 km/h y posible granizo, en pleno corte: riesgo de caída de fruta madura, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
+    "Con la nueva masa de aire frío, las heladas bajan a −5 a 0 °C el viernes 11 en las sierras de Puebla, Hidalgo y San Luis Potosí (0 a 5 °C el jueves también en Veracruz y Oaxaca): en la Sierra Norte, la Huasteca y la Mazateca puede haber daño en fruta y hojas y menos jornadas de corte; revisa daños antes de cerrar contratos.",
+    "En el norte de Chiapas (Altos, Norte y Selva) y el norte de Oaxaca se esperan 75–150 mm el martes y el jueves, lo que complica el secado al sol en el arranque del corte; el Soconusco y la Frailesca siguen más secos.",
+    "En precios, la cereza se paga a 15,50–17 MXN/kg en Huatusco (3-dic) y Nestlé subió a 53 MXN/kg la bola de robusta; con el FIX en 19,92 pesos por dólar (8-dic), el más alto en más de un año, el peso débil amortigua la caída del KC, pero el clima puede encarecer el café bien secado."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-07",
-    "headline": "Semana fría y lluviosa en el Golfo: el frente frío 11 y masas de aire polar traen de 75 a 150 mm al sur de Veracruz, norte de Chiapas y este de Oaxaca el lunes 7 y el jueves 10, norte con rachas de 70–110 km/h y heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca; Guerrero sigue seco con 35–40 °C.",
+    "asOf": "2026-12-08",
+    "headline": "El frente frío 11 sigue estacionario en el Golfo y una nueva masa de aire frío entra el miércoles 9: el jueves 10 caerán 75–150 mm en el centro y sur de Veracruz, el norte de Chiapas y el norte y este de Oaxaca, con norte de 80–110 km/h, y el viernes 11 habrá heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y San Luis Potosí.",
     "items": [
-      "Lunes 7: 75–150 mm en el sur de Veracruz y el norte de Chiapas, 50–75 mm en el este de Oaxaca y 5–25 mm en Puebla; norte de 70–90 km/h en Veracruz y el Istmo; heladas de 0 a 5 °C en las sierras de Veracruz, Puebla e Hidalgo.",
-      "Martes 8 y miércoles 9: 50–75 mm en el centro y sur de Veracruz, norte de Chiapas y este de Oaxaca; 25–50 mm en el norte de Puebla el miércoles; heladas de 0 a 5 °C en las sierras de Veracruz, Puebla, Oaxaca y San Luis Potosí.",
-      "Jueves 10: nuevo pulso de 75–150 mm en el sur de Veracruz, norte de Chiapas y este de Oaxaca, 50–75 mm en el norte y sureste de Puebla y 5–25 mm en Hidalgo y San Luis Potosí, con norte de 90–110 km/h; en Guerrero solo calor de 35–40 °C."
+      "Martes 8: 75–150 mm en el sur de Veracruz, el este de Oaxaca y el noroeste de Chiapas; posibles heladas en las zonas altas de Puebla e Hidalgo; rachas de 60–80 km/h en el Istmo.",
+      "Jueves 10: 75–150 mm en el centro y sur de Veracruz, el norte de Chiapas y el norte y este de Oaxaca, 50–75 mm en el norte y sureste de Puebla; posible granizo; norte de 80–100 km/h en Veracruz y 90–110 km/h en el Istmo; madrugada con 0 a 5 °C y heladas en las sierras de San Luis Potosí, Hidalgo, Puebla, Veracruz y Oaxaca.",
+      "Viernes 11: −5 a 0 °C con heladas en las zonas serranas de San Luis Potosí, Hidalgo y Puebla (Huasteca y Sierra Norte); Guerrero sigue sin aviso de lluvias."
     ],
     "links": [
       {
-        "t": "Proceso · otra semana helada por el frente frío 11, pronóstico del SMN del 7 al 10-dic (7-dic)",
+        "t": "Infobae · masa de aire frío, pronóstico del SMN del 8 al 11-dic (8-dic)",
+        "url": "https://www.infobae.com/mexico/2026/12/08/cuando-llegara-la-masa-de-aire-frio-a-mexico-estados-con-heladas-granizo-y-tormenta-negra/"
+      },
+      {
+        "t": "Proceso · otra semana helada por el frente frío 11 (7-dic)",
         "url": "https://www.proceso.com.mx/nacional/2026/12/7/llega-otra-semana-helada-por-frente-frio-11-y-masas-de-aire-polar-384972.html"
       },
       {
