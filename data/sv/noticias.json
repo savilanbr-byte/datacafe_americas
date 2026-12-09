@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:46:24Z",
+  "updatedAt": "2026-12-09T11:46:58Z",
   "items": [
+    {
+      "id": "n41",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "La robusta marca un nuevo mínimo y el arábica sube a 269,95 ¢/lb con inventarios certificados en 375.341 sacos",
+      "summary": "El martes 8 de diciembre el arábica ganó 0,2 % a 269,95 ¢/lb y la robusta de marzo cayó 1,8 % a US$2.728/t, su cuarta baja seguida; los inventarios certificados de ICE subieron a 375.341 sacos (más 180.343 por clasificar), mientras Colombia produjo 1,09 millones de sacos en noviembre (−13 %). Más café certificado en Nueva York mantiene el poder de negociación del comprador, aunque la menor oferta colombiana sostiene el interés por lavados centroamericanos como los de El Salvador."
+    },
     {
       "id": "s38",
       "scope": "sv",
@@ -121,16 +131,6 @@
       "summary": "La perspectiva climática de diciembre a abril prevé 11,7 mm de lluvia nacional en diciembre (normal: 8,8 mm), más en Usulután, Ahuachapán y Chalatenango, enero y febrero casi secos y de 4 a 10 nortes en la época seca, con El Niño muy fuerte. Algún chubasco en plena corta puede retrasar el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán."
     },
     {
-      "id": "n33",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-26",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40450759/robusta-coffee-sets-three-year-low",
-      "title": "La robusta toca un nuevo mínimo de tres años (US$2.709/t) por la cosecha acelerada en Vietnam",
-      "summary": "El 26 de noviembre la robusta de ICE caía 1,65 % a US$2.742/t tras tocar US$2.709, mientras el arábica subía 0,3 % a US$2,634/lb después de un mínimo de cinco meses de US$2,5865; en Vietnam los agricultores aún ganan a estos precios, aunque algunos retienen ventas. Un mercado bajista da margen al comprador para fijar precio del café salvadoreño de la nueva cosecha."
-    },
-    {
       "id": "s27",
       "scope": "sv",
       "regiones": [
@@ -146,23 +146,6 @@
       "url": "https://www.elsalvador.com/noticias/nacional/clima-el-salvador-25-noviembre/1305781/2026/",
       "title": "MARN: tormentas en las cordilleras y nortes con ráfagas de hasta 70 km/h desde la noche del 25 de noviembre",
       "summary": "El MARN previó tormentas por la tarde en El Bálsamo, Apaneca-Ilamatepec y Tecapa-Chinameca, y luego nortes de 10 a 30 km/h con ráfagas de 35 a 60 km/h (hasta 70 km/h en zonas altas del norte, occidente y oriente), que siguen el 26 y 27 sin lluvia. Riesgo de fruta caída en fincas altas y buenas condiciones de secado en patio después."
-    },
-    {
-      "id": "s26",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "el-balsamo-quezaltepec",
-        "alotepec-metapan",
-        "tecapa-chinameca",
-        "cacahuatique"
-      ],
-      "tag": "Exportaciones",
-      "date": "2026-11-24",
-      "source": "El Diario de Hoy",
-      "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-nuevos-mercados-mexico/1305732/2026/",
-      "title": "El ISC y el consulado en Tapachula presentan café salvadoreño a compradores de Chiapas",
-      "summary": "Se mostraron variedades Pacamara, Pacas, Cuscatleco e Ilamatepec de cinco cordilleras; aún no hay contratos, pero se prepara una misión de compradores mexicanos a El Salvador, lo que podría sumar competencia por los lotes de altura."
     }
   ]
 }
