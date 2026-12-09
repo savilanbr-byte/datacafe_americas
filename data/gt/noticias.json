@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:46:41Z",
+  "updatedAt": "2026-12-09T11:47:06Z",
   "items": [
+    {
+      "id": "n36",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "USDA prevé una cosecha récord de 33,2 M de sacos en Vietnam y exportaciones de 30,5 M en 2026-27",
+      "summary": "El USDA estima la producción de Vietnam 2026-27 en 33,2 M de sacos (+4,7 %; 32 M de robusta) tras exportar un récord de 30,1 M en 2025-26 (+19 %). Más oferta de robusta presiona el mercado y resta soporte al arábica que compite con el café lavado guatemalteco."
+    },
     {
       "id": "n35",
       "scope": "mundo",
@@ -118,16 +128,6 @@
       "summary": "Del 27 al 30 de noviembre las mínimas pueden bajar de 5 °C en Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango, con ráfagas de más de 45 km/h en Huehuetenango y Quiché. Para compras de cafés de altura, conviene preguntar por daños en flores, brotes y frutos tras el frío."
     },
     {
-      "id": "n28",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-27",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
-      "title": "Vietnam: el robusta local cae a su menor nivel desde enero de 2024 con el avance de la cosecha",
-      "summary": "Los productores del Altiplano Central vendieron a 69.200–70.000 dong/kg (US$2,68–2,71), frente a 74.200–75.000 una semana antes; al 22-nov se había cosechado el 15–16 % y el robusta de enero cerró en US$2.978/t (−1 %). Un robusta más barato resta soporte a los cafés de mezcla."
-    },
-    {
       "id": "g31",
       "scope": "gt",
       "regiones": [
@@ -151,17 +151,6 @@
       "url": "https://lahora.gt/lh-economia/mherrera/2026/11/25/este-es-el-listado-de-paises-a-los-que-ee-uu-propone-aplicar-nuevos-aranceles-guatemala-no-figura/",
       "title": "Guatemala queda fuera de los nuevos aranceles que propone EE. UU. a 14 economías",
       "summary": "La USTR propuso el 25-nov aranceles de hasta 35 % a 14 economías por sobrecapacidad manufacturera (Vietnam hasta 35 %, India 25 %, China 20 %, UE y Japón 15 %); Guatemala no figura y las tasas son propuestas, con comentarios hasta el 5-ene-2027. Para el exportador guatemalteco no cambia el acceso actual al mercado de EE. UU., su principal destino."
-    },
-    {
-      "id": "g29",
-      "scope": "gt",
-      "regiones": [],
-      "tag": "Industria",
-      "date": "2026-11-24",
-      "source": "Anacafé",
-      "url": "https://www.anacafe.org/eligen-a-nuevo-presidente-y-vicepresidente-para-la-junta-directiva-de-anacafé/",
-      "title": "Anacafé elige a Gerardo Flores Castañeda como nuevo presidente",
-      "summary": "La Junta General de Anacafé (24-nov) eligió a Gerardo Flores Castañeda como presidente y a Adolfo Boppel Archila como vicepresidente por dos años, en relevo de Andrés Destarac; la nueva directiva promete unidades productivas más rentables y seguir con riego, fertirriego y materiales genéticos de robusta. Para el comprador, cambia el interlocutor gremial en plena cosecha 2026-27."
     }
   ]
 }
