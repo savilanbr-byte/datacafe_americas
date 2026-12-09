@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T11:48:10Z",
+  "updatedAt": "2026-12-09T19:52:00Z",
   "items": [
+    {
+      "id": "n09b",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Divisas",
+      "date": "2026-12-09",
+      "source": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/economia/2026/12/09/tasa-de-la-fed-en-cuanto-quedo-hoy-9-de-diciembre/",
+      "title": "La Fed sube su tasa 25 puntos y el peso mexicano se debilita hacia 19,86 por dólar",
+      "summary": "La Reserva Federal elevó por unanimidad su tasa al rango de 4,00 %–4,25 % y el dólar pasó de 19,77 a 19,86 pesos en minutos; el diferencial con Banxico se reduce a 200 puntos base. Un peso más débil abarata en dólares el café mexicano y puede animar la venta de los productores."
+    },
     {
       "id": "n09a",
       "scope": "mundo",
@@ -12,6 +23,17 @@
       "summary": "El marzo de robusta en Londres cayó 1,8 % a 2.728 US$/t por la oferta de Vietnam, que exportó 1,67 millones de toneladas en once meses (+18 %), mientras el arábica subió a 269,95 ¢/lb y los inventarios certificados crecieron a 375.341 sacos con 180.343 más en revisión. Más café disponible en bolsa resta presión a los diferenciales de corto plazo."
     },
     {
+      "id": "n09d",
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Precios",
+      "date": "2026-12-08",
+      "source": "El Búho · Midagri",
+      "url": "https://elbuho.pe/2026/12/el-cafe-cusqueno-alcanzo-precios-record-pero-los-mas-de-25-mil-caficultores-enfrentan-dificultades-para-producir-mas/",
+      "title": "Cusco pagó un récord de S/ 16,6 por kilo de café en 2025, pero su producción cayó 13 %",
+      "summary": "Según el Midagri, el precio al productor cusqueño subió de S/ 11,2 a S/ 16,6 por kilo y el valor de la producción llegó a S/ 420 millones; La Convención y Calca aportan cerca del 8 % del café peruano. La falta de mano de obra para cosechar y la competencia del cacao limitan la oferta de esa zona."
+    },
+    {
       "id": "a6",
       "scope": "mundo",
       "tag": "Producción",
@@ -20,6 +42,17 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
       "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam",
       "summary": "El agregado del USDA en Hanói estima 33,2 millones de sacos para 2026-27 (+4,7 %), 32 millones de robusta, y exportaciones de 30,5 millones. Más robusta vietnamita sigue presionando Londres y el diferencial frente al conilon."
+    },
+    {
+      "id": "n09c",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Producción",
+      "date": "2026-12-07",
+      "source": "El Imparcial · USDA",
+      "url": "https://elimparcial.com/dinero/2026/12/07/la-cosecha-de-cafe-en-mexico-se-ha-reducido-de-780-mil-a-658-mil-hectareas-en-20-anos-y-deja-estancada-la-produccion-en-unos-413-millones-de-sacos-mientras-roya-sequias-falta-de-credito-y-migracion-golpean-los-cultivos-y-aceleran-el-cambio-hacia-robusta",
+      "title": "México cosecha café en 658.000 hectáreas, 16 % menos que hace dos décadas, y produce unos 4,1 millones de sacos",
+      "summary": "Con cifras del USDA, la producción 2026-27 rondaría 4.135.000 sacos de 60 kg, casi igual que en 2006-07, mientras el 60 % de los cafetales es viejo y menos del 10 % de los productores tiene crédito o asistencia técnica. La oferta de arábica mexicano sigue estancada y gana peso el robusta."
     },
     {
       "id": "n07c",
@@ -64,17 +97,6 @@
       "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/",
       "title": "La Unión de Cafeteros anuncia un paro nacional en 2027 por la crisis del sector",
       "summary": "La UCC pide aranceles de hasta 70 % a las importaciones de café (1,57 M sacos en 12 meses) tras una caída de 24 % del precio internacional y una revaluación del peso cercana al 20 %; las exportaciones de noviembre fueron 1,07 M sacos (−12 %). Hay riesgo de disrupciones en la oferta colombiana en 2027."
-    },
-    {
-      "id": "n07k",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Divisas",
-      "date": "2026-12-05",
-      "source": "La Razón de México",
-      "url": "https://www.razon.com.mx/negocios/2026/12/05/dolar-hoy-5-de-diciembre-por-que-el-peso-mexicano-se-acerca-a-las-2000-unidades/",
-      "title": "El peso mexicano se acerca a 20 por dólar antes de la reunión de la Fed",
-      "summary": "Banxico reportó un cierre semanal de 19,8098 pesos por dólar; la Reserva Federal decide el 9 de diciembre y Banxico el 17. Un peso más débil abarata en dólares el café mexicano, pero encarece insumos y crédito al productor."
     },
     {
       "id": "n04c",
@@ -219,17 +241,6 @@
       "id": "n03o"
     },
     {
-      "id": "n07e",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "e-veracruz.mx",
-      "url": "https://e-veracruz.mx/estado/cafe-cae-a-14-pesos-el-kilo-en-veracruz-productores-advierten-protestas-si-baja-mas-el-precio",
-      "title": "El café cereza en Veracruz se paga a 14–16 pesos por kilo y los productores amenazan con protestas",
-      "summary": "La Coordinadora Nacional de Organizaciones Cafetaleras reporta pagos de 14 a 16 pesos/kg al arranque de la cosecha 2026-27 y advierte movilizaciones si bajan más. La materia prima sale barata, pero con riesgo de conflicto social y presión para limitar importaciones."
-    },
-    {
       "id": "a2",
       "scope": "am",
       "pais": "Colombia",
@@ -260,17 +271,6 @@
       "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
       "title": "La UE descarta otro aplazamiento del EUDR: rige el 30 de diciembre",
       "summary": "El reglamento será obligatorio el 30-dic-2026 para operadores grandes y medianos y el 30-jun-2027 para micro y pequeños; la aduana podrá retener embarques sin referencia de debida diligencia. Los lotes con destino a Europa necesitan ya geolocalización y declaración."
-    },
-    {
-      "scope": "am",
-      "pais": "Panamá",
-      "tag": "Regulación",
-      "date": "2026-11-29",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/panama/2026/11/29/panama-crea-la-comision-nacional-interinstitucional-eudr-para-respaldar-exportaciones-a-europa/",
-      "title": "Panamá crea comisión interinstitucional para cumplir la norma europea antideforestación",
-      "summary": "El Decreto Ejecutivo 18, publicado en Gaceta Oficial el 18 de noviembre, crea la Comisión Nacional Interinstitucional EUDR (MIDA, MiAmbiente y MICI). Su tarea es orientar a productores y exportadores de café, cacao, palma y madera para cumplir el Reglamento (UE) 2023/1115. Es un paso hacia la trazabilidad y geolocalización que exigirán los importadores europeos de café panameño.",
-      "id": "n03k"
     }
   ]
 }
