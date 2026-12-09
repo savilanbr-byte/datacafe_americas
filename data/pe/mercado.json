@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:47:49Z",
+  "updatedAt": "2026-12-09T11:47:50Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
@@ -13,7 +13,7 @@
       "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-7-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El lunes 7 de diciembre terminó en S/3,470 (BCRP vía Gestión y El Comercio), −0,008 frente al 4-dic (S/3,478); el martes 8 fue feriado (Inmaculada Concepción) y no hubo sesión. En diciembre va de S/3,470 a S/3,478, tras un noviembre entre S/3,401 y S/3,492. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El lunes 7 de diciembre terminó en S/3,470 (BCRP vía Gestión y El Comercio), −0,008 frente al 4-dic (S/3,478); el martes 8 fue feriado y no hubo sesión, y el cierre del 9 aún no se publica. En diciembre va de S/3,470 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–oct 2026",
@@ -47,15 +47,15 @@
       "note": "Café verde: 166.472 t (3.618.961 quintales) entre enero y octubre de 2026, frente a 185.754 t en ene–oct de 2025 (−10,4 %), según la JNC."
     },
     "prod": {
-      "label": "Producción de agosto 2026 (INEI)",
-      "value": 36.0,
+      "label": "Producción de setiembre 2026 (INEI)",
+      "value": 15.4,
       "dec": 1,
       "unit": "mil t",
-      "changePct": 2.6,
-      "asOf": "2026-10-15",
-      "source": "INEI · MIDAGRI",
-      "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/10-informe-tecnico-produccion-nacional-agosto-2026.pdf",
-      "note": "Café pergamino, +2,57 % frente a agosto de 2025: subieron Cajamarca (+2,9 %), Amazonas (+37 %), Junín (+4,5 %) y Huánuco (+7,9 %); cayeron San Martín (−13,7 %), Cusco (−29,5 %) y Puno (−37,2 %). En 12 meses (set 2025–ago 2026) la producción suma 332 mil t (−4,5 %)."
+      "changePct": 7.0,
+      "asOf": "2026-11-15",
+      "source": "INEI",
+      "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/produccion-nacionalsetiembre2026.pdf",
+      "note": "Café, +6,97 % frente a setiembre de 2025 (14,4 mil t), según el informe técnico de producción nacional N.° 11 del INEI. Por regiones (Panorama Económico Departamental, setiembre 2026): subieron Amazonas (+89,0 %), Huánuco (+74,3 %) y San Martín (+33,1 %); cayeron Cajamarca (−21,3 %) y Piura (−67,4 %). De enero a setiembre de 2026 la producción acumula −1,13 %."
     },
     "est": {
       "label": "Estimado de producción 2026 (JNC)",

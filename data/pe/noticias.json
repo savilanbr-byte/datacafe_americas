@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:47:49Z",
+  "updatedAt": "2026-12-09T11:47:50Z",
   "items": [
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "La robusta toca otro mínimo y el arábica sube a 269,95 ¢/lb; Colombia exporta 12 % menos en noviembre",
+      "summary": "El 8 de diciembre el arábica en ICE subió 0,2 % a 269,95 ¢/lb y la robusta cayó 1,8 % a US$ 2.728 por tonelada, nuevo mínimo, con existencias certificadas de arábica en 375.341 sacos y 180.343 más en espera de certificación. Colombia exportó 1,07 millones de sacos en noviembre (−12 %) y Vietnam 18 % más en once meses: el inventario al alza presiona la bolsa, pero la menor oferta de lavados colombianos sostiene los diferenciales del café peruano."
+    },
     {
       "id": "n37",
       "scope": "mundo",
@@ -75,16 +85,6 @@
       "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
     },
     {
-      "id": "n36",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica sube 0,6 % y la robusta cae 3,8 % el 7 de diciembre",
-      "summary": "El dólar débil impulsó coberturas en el arábica de marzo, mientras la robusta de enero tocó mínimos de 1,5 semanas por la oferta de Vietnam (exportó 102.000 t en noviembre, +15 %). Los inventarios certificados de ICE suben a 335.712 sacos, máximo de 4,5 meses, y hay 269.464 sacos en espera de clasificación."
-    },
-    {
       "id": "p61",
       "scope": "pe",
       "regiones": [
@@ -99,16 +99,6 @@
       "url": "https://www.exitosanoticias.pe/exitosa-peru/senamhi-alerta-lluvias-extremas-33-provincias-ocho-regiones-costa-selva-proximas-24-horas-n189659",
       "title": "SENAMHI declara alerta roja por lluvias extremas en Jaén, Moyobamba y Leoncio Prado",
       "summary": "Del 4 a la 1:00 p. m. del 5 de diciembre, el SENAMHI previó lluvias de hasta extrema intensidad en 33 provincias de ocho regiones, entre ellas Jaén (Cajamarca), Huancabamba (Piura), Moyobamba, Lamas y otras siete provincias de San Martín, y Leoncio Prado (Huánuco). Para quien compra, pesan los riesgos de cortes de vías hacia Paita y de humedad en el café almacenado, además de la roya en plena floración."
-    },
-    {
-      "id": "n34",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "El arábica sube casi 2 % a 271,80 ¢/lb el 3 de diciembre; Vietnam exporta 18,3 % más café en 2026",
-      "summary": "El marzo de NY cerró en 271,80 ¢/lb y la robusta de enero cayó 1,1 % a US$ 2.920/t, mientras los inventarios certificados de arábica subieron a 327.085 sacos, máximo en más de cuatro meses. Vietnam exportó 1,67 millones de t de enero a noviembre (+18,3 %) por US$ 7.550 M (−5,3 %): más oferta de robusta y existencias al alza siguen presionando la bolsa sobre la que se fija el café peruano."
     },
     {
       "id": "p60",
