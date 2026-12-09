@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T11:47:00Z",
+  "updatedAt": "2026-12-09T19:50:00Z",
   "items": [
+    {
+      "id": "m66",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-09",
+      "source": "Imagen de Veracruz",
+      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html",
+      "title": "La cereza llega a 18,50 pesos por kilo en Huatusco pese a una cosecha 30 % menor",
+      "summary": "El 8-dic el promedio de 20 compras de cereza en la región Huatusco–Ixhuatlán fue de 17,60 pesos por kilo, con un máximo de 18,50, mientras se estima unos 30 % menos café en el centro de Veracruz. La escasez sostiene el precio local en pesos aunque el KC siga cerca de mínimos de cinco meses."
+    },
     {
       "id": "n40",
       "scope": "mundo",
@@ -51,19 +64,6 @@
       "summary": "El 7-dic el arábica de marzo subió 0,6 % y el robusta de enero cayó 3,8 % por la oferta de Vietnam, que exportó 102.000 t en noviembre (+15 %) y apunta a una cosecha récord de 33,2 M sacos (USDA); los inventarios certificados de arábica llegaron a 335.712 sacos, máximo de 4,5 meses, frente al mínimo de 186.414 del 16-nov. Más café disponible en bolsa y un robusta débil restan presión al diferencial del café mexicano."
     },
     {
-      "id": "m60",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-04",
-      "source": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/",
-      "title": "La cereza sube hasta 17 pesos por kilo en la región de Huatusco",
-      "summary": "El jueves 3 los centros de compra de Huatusco pagaban de 15,50 pesos (Chocamán) a 17 (AMSA, Cobisa, Totutla, Tenampa) por kilo de cereza, con el arábica de Nueva York en 270,60. Es el precio más alto de la cosecha, por encima del mínimo de 16 que pide la CNOC."
-    },
-    {
       "id": "m65",
       "scope": "mx",
       "regiones": [
@@ -102,16 +102,6 @@
       "url": "https://www.meganoticias.mx/puebla/noticia/caficultores-de-puebla-recibir%C3%A1n-23-por-ciento-m%C3%A1s-por-kilogramo-de-caf%C3%A9/794915",
       "title": "Los cafeticultores de Puebla también recibirán 53 pesos por kilo de Nestlé",
       "summary": "El aumento de 43 a 53 pesos por kilo (+23,3 %) para la cosecha 2026-27 incluye a los productores de la Sierra Norte y Nororiental de Puebla, tercer estado cafetalero con más de 71.000 hectáreas; pedían 55–60 pesos y rechazaron una oferta previa de 48. Sube la referencia del robusta poblano frente a otros compradores."
-    },
-    {
-      "id": "n36",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-03",
-      "source": "Cepea · Comunicaffe",
-      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
-      "title": "En Brasil el robusta cae casi 10 % en noviembre y el arábica sube 3,6 %, según Cepea",
-      "summary": "El indicador Cepea del robusta cerró el 30-nov en 875,94 reales por saco (−9,9 % en el mes, con costos de unos 700) y el del arábica en 1.655,43 (+3,6 %); el USDA subió la cosecha de Brasil 2026-27 a 72,5 M sacos. El robusta barato de Brasil y Vietnam sigue presionando a la industria soluble que compra en México."
     },
     {
       "id": "n37",

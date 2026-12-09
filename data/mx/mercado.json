@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T11:47:00Z",
+  "updatedAt": "2026-12-09T19:50:00Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio FIX de Banxico",
-      "value": 19.9158,
+      "value": 19.759,
       "dec": 4,
       "unit": "MXN/USD",
-      "change": 0.0963,
+      "change": -0.1568,
       "chgDec": 4,
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Banxico",
       "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
       "liveUrl": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
@@ -26,13 +26,13 @@
       "note": "Unos US$30 por quintal (100 lb) sobre la Bolsa de Nueva York para el café convencional de exportación, con el peso en ≈18,60 por dólar (Fernando Celis, CNOC, Comisión de Seguimiento de Precios del Café de Veracruz, 28-oct); antes eran US$35 (13-oct)."
     },
     "precioProd": {
-      "label": "Cereza convencional · Huatusco (Veracruz)",
-      "value": null,
-      "text": "15,5–17 MXN/kg",
-      "asOf": "2026-12-03",
-      "source": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/",
-      "note": "El 3-dic los centros de compra de la región de Huatusco pagaban de 15,50 (San José Neeia, Chocamán) a 17 pesos por kilo (AMSA Beneficio, Cobisa, Totutla, Tenampa), con el KC en 270,60. La CNOC pide un mínimo de 16 pesos y advierte movilizaciones si los compradores bajan el precio en plena cosecha; la Unión Nacional de Productores de Café de la CNC calcula un costo de 22–24 pesos por kilo (3-dic). En Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). Robusta: Nestlé paga 53 MXN/kg por la bola seca con premio (antes 43; incluye 1,20 de premio 4C y 8,80 de apoyo a la productividad) en Chiapas, Veracruz, Puebla, Oaxaca y Guerrero; los productores de Veracruz piden 60 y el gobierno federal abrirá una mesa con Nestlé."
+      "label": "Cereza convencional · Huatusco–Ixhuatlán (Veracruz)",
+      "value": 17.6,
+      "asOf": "2026-12-08",
+      "source": "Imagen de Veracruz",
+      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html",
+      "note": "El 8-dic el promedio de 20 compras en la región Huatusco–Ixhuatlán fue de 17,60 pesos por kilo y el más alto 18,50 (pagado por la unión regional de pequeños productores, arábica de sombra y comercio justo); se estima unos 30 % menos cosecha en el centro de Veracruz. La CNOC pide un mínimo de 16 pesos (el 2-dic se pagaban 14–16 en otras zonas del estado) y la CNC calcula un costo de 22–24 pesos por kilo. En Córdoba a los cortadores se les paga unos 6 pesos por kilo (7-nov). Robusta: Nestlé paga 53 MXN/kg por la bola seca con premio (antes 43) en Chiapas, Veracruz, Puebla, Oaxaca y Guerrero; los productores de Veracruz piden 60.",
+      "dec": 1
     },
     "expo": {
       "label": "Otros Suaves (OIC) · noviembre",
