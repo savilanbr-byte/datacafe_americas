@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:46:34Z",
+  "updatedAt": "2026-12-09T11:46:57Z",
   "items": [
+    {
+      "id": "n43",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "La robusta marca nuevo mínimo histórico y las existencias certificadas de arábica suben a 375.341 sacos",
+      "summary": "El 8-dic el arábica subió 0,2 % a 269,95 ¢/lb mientras la robusta de marzo cayó 1,8 % a un mínimo de US$2.728/t; las existencias certificadas de arábica en ICE subieron a 375.341 sacos (con 180.343 más en espera de certificación) y Colombia produjo 13 % menos en noviembre. En México, Nestlé pactó pagar 53 pesos por kilo a los caficultores de Chiapas. Más inventario en bolsa resta soporte al precio base del café lavado hondureño."
+    },
     {
       "id": "n42",
       "scope": "mundo",
@@ -44,16 +54,6 @@
       "url": "https://brecorder.com/news/40452033/london-cocoa-turns-lower-after-setting-six-week-high",
       "title": "Vietnam acelera su cosecha y la robusta baja a US$2.900 por tonelada",
       "summary": "La robusta cedió 0,7 % a US$2.900/t y el arábica subió 0,75 % a 268,6 ¢/lb; Vietnam lleva cerca de un tercio de la cosecha, que terminaría en enero, y exportó 1,67 M t en once meses (+18,3 %). Más oferta de robusta mantiene presión sobre los precios y los diferenciales del café hondureño."
-    },
-    {
-      "id": "n41",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "Las existencias certificadas de arábica en ICE suben a máximos de cuatro meses y Vietnam exporta 18 % más",
-      "summary": "El marzo de arábica cerró en 271,80 ¢/lb (+casi 2 %) el 3-dic, mientras las existencias certificadas en ICE subieron a 327.085 sacos; la robusta de enero bajó 1,1 % a US$2.920/t. Vietnam exportó 1,67 M de toneladas entre enero y noviembre (+18,3 %): más oferta disponible que presiona los diferenciales de los lavados centroamericanos."
     },
     {
       "id": "h38",
