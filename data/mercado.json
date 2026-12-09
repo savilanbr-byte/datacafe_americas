@@ -27,19 +27,19 @@
     ]
   },
   "fx": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "base": "USD",
     "rates": {
-      "BRL": 5.692859,
-      "COP": 3498.011862,
-      "MXN": 19.820817,
-      "GTQ": 7.644845,
-      "HNL": 26.844301,
-      "NIO": 36.751877,
-      "CRC": 442.792206,
-      "VES": 936.9604,
-      "PEN": 3.472291,
-      "BOB": 12.00958
+      "BRL": 5.729253,
+      "COP": 3509.311257,
+      "MXN": 19.880888,
+      "GTQ": 7.65584,
+      "HNL": 26.895268,
+      "NIO": 36.793929,
+      "CRC": 442.809438,
+      "VES": 937.3539,
+      "PEN": 3.471525,
+      "BOB": 12.081483
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
@@ -78,15 +78,15 @@
       "value": 131.41
     },
     "icestocks": {
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Viernes 4-dic: máximo desde el 14 de julio; +50.443 sacos en la semana; 248.173 sacos en revisión, todos de Brasil",
-      "source": "ADM Investor Services",
+      "note": "Cierre del 8-dic: nuevo máximo desde julio; cambio frente al dato del viernes 4-dic (335.712). Otros 180.343 sacos en revisión para certificación",
+      "source": "Comunicaffe · ICE",
       "unit": "sacos",
-      "url": "https://www.admis.com/cotton-climbs-on-india-demand/",
-      "value": 335712,
-      "change": 8627,
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "value": 375341,
+      "change": 39629,
       "chgDec": 0
     },
     "icoBN": {
@@ -214,7 +214,7 @@
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
       "value": 2723.0,
-      "note": "Cierre del 8-dic; cierre anterior 2.780"
+      "note": "Cierre del 8-dic; cierre anterior 2.780. Intradía 9-dic: 2.776 (+1,95 %)"
     },
     "stocksMundo": {
       "asOf": "2026-07-02",
@@ -266,5 +266,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-08T19:47:01Z"
+  "updatedAt": "2026-12-09T11:48:10Z"
 }
