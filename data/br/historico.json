@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:47:00Z",
+  "updatedAt": "2026-12-09T11:55:00Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -637,6 +637,10 @@
         [
           "2026-12-07",
           5.6914
+        ],
+        [
+          "2026-12-08",
+          5.7245
         ]
       ],
       "note": "Hasta el 15-oct: tipo de referencia del BCE (Frankfurter). Desde el 16-oct: cierre del dólar comercial.",
@@ -811,6 +815,10 @@
         [
           "2026-12-07",
           1653.88
+        ],
+        [
+          "2026-12-08",
+          1641.64
         ]
       ],
       "note": "Indicador diario; la serie arranca el 13-oct-2026 y suma un dato por actualización.",
@@ -981,6 +989,10 @@
         [
           "2026-12-07",
           854.28
+        ],
+        [
+          "2026-12-08",
+          846.21
         ]
       ],
       "note": "Indicador diario; la serie arranca el 9-oct-2026.",
@@ -1216,6 +1228,10 @@
         [
           "2026-12-07",
           267.8
+        ],
+        [
+          "2026-12-08",
+          269.95
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -1447,6 +1463,10 @@
         [
           "2026-12-07",
           2780.0
+        ],
+        [
+          "2026-12-08",
+          2723.0
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",

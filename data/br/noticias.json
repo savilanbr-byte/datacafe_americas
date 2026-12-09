@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:47:00Z",
+  "updatedAt": "2026-12-09T11:55:00Z",
   "items": [
     {
-      "id": "b106",
+      "id": "b107",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
       "date": "2026-12-08",
-      "source": "DCI",
-      "url": "https://www.dci.com.br/economia/dolar-hoje/dolar-sobe-mais-de-1-e-chega-a-r-575-com-incertezas-fiscais-e-expectativa-por-juros/",
-      "title": "El dólar salta más de 1 % y ronda R$5,77 por dudas sobre el paquete fiscal, en la víspera del Copom y la Fed",
-      "summary": "El 8-dic el dólar al contado subía hasta cerca de R$5,77 (+1,6 %) y la PTAX de venta quedó en R$5,7726 (+1,80 %): el mercado duda de que el Congreso apruebe el ajuste de unos R$100.000 M y ajusta posiciones antes de las decisiones de tasas del 9-dic. Un real más débil sube el precio en reales y puede animar las ventas del productor, hoy retraídas."
+      "source": "Agência Brasil (vía ac24horas)",
+      "url": "https://ac24horas.com/2026/12/08/dolar-sobe-a-r-572-com-reacao-ao-pacote-fiscal/",
+      "title": "El dólar cierra en R$5,72 por la desconfianza hacia el paquete fiscal, en la víspera de Copom y Fed",
+      "summary": "El dólar comercial subió 0,53 % a R$5,7245 el 8-dic (llegó a R$5,80 en la mañana) porque el mercado duda de que el Congreso apruebe el paquete de unos R$100.000 M para 2027. Un real más débil anima al productor a vender y abarata el café brasileño en dólares."
     },
     {
       "id": "b105",
