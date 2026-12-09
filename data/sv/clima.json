@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:46:58Z",
+  "updatedAt": "2026-12-09T19:46:27Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -46,6 +46,10 @@
       {
         "t": "El Diario de Hoy · vientos nortes con ráfagas de hasta 60 km/h desde el jueves (8 dic)",
         "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-pronostico-meteorologico/1307581/2026/"
+      },
+      {
+        "t": "La Prensa Gráfica · nortes del jueves 10 al sábado 12 (6 dic)",
+        "url": "https://www.laprensagrafica.com/elsalvador/anuncian-vientos-nortes-en-el-salvador-desde-el-jueves-10-hasta-el-sabado-12-20261206-0032.html"
       },
       {
         "t": "MARN · pronóstico 48 h (8–9 dic)",

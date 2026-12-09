@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:46:58Z",
+  "updatedAt": "2026-12-09T19:46:27Z",
   "items": [
     {
       "id": "n41",
@@ -10,6 +10,27 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "La robusta marca un nuevo mínimo y el arábica sube a 269,95 ¢/lb con inventarios certificados en 375.341 sacos",
       "summary": "El martes 8 de diciembre el arábica ganó 0,2 % a 269,95 ¢/lb y la robusta de marzo cayó 1,8 % a US$2.728/t, su cuarta baja seguida; los inventarios certificados de ICE subieron a 375.341 sacos (más 180.343 por clasificar), mientras Colombia produjo 1,09 millones de sacos en noviembre (−13 %). Más café certificado en Nueva York mantiene el poder de negociación del comprador, aunque la menor oferta colombiana sostiene el interés por lavados centroamericanos como los de El Salvador."
+    },
+    {
+      "id": "n42",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Portal do Agronegócio (Cepea)",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28",
+      "title": "El arábica sube a 272,75 ¢/lb y la robusta corta cuatro bajas; el clima preocupa para la cosecha brasileña 2027-28",
+      "summary": "La mañana del 9 de diciembre el arábica de marzo subía hasta 1 % a 272,75 ¢/lb y la robusta de marzo 1,7 % a US$2.774/t; el Cepea advierte que un El Niño fuerte podría traer sequía y calor en el llenado de grano (enero–marzo) en un año de baja bienal del arábica, mientras StoneX prevé 26,6 millones de sacos récord de robusta en Brasil en 2027. Un riesgo climático en Brasil puede sostener la bolsa y encarecer la fijación de precio del café salvadoreño."
+    },
+    {
+      "id": "s39",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-12-09",
+      "source": "El Diario de Hoy",
+      "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-singapur/1307842/2026/",
+      "title": "La Embajada en Singapur promueve bourbon y pacamara salvadoreños ante tostadores y distribuidores",
+      "summary": "En una catación organizada por la embajada se presentaron cafés bourbon y pacamara a Bero Coffee Singapore (que ya importa café salvadoreño), a las marcas Jaxinn y Paksong Coffee y a la panadería Bakery Brera, que mostró interés en comprarlos; la nota no da volúmenes ni precios. Señala más demanda asiática para los microlotes de especialidad del país."
     },
     {
       "id": "s38",
@@ -104,16 +125,6 @@
       "url": "https://www.eldiariodehoy.com/noticias/nacionales/asamblea-suspension-de-embargos-cafe/102610/2026/",
       "title": "La Asamblea prorroga hasta el 1 de enero de 2028 la suspensión de embargos por créditos cafetaleros",
       "summary": "Con 60 votos se extendió por cuarta vez la medida vigente desde enero de 2022, que protege a los caficultores con deudas del Fondo de Emergencia para el Café (FEC) y del FICAFE. Da un año más de respiro financiero a los productores y reduce el riesgo de que fincas proveedoras salgan de producción en plena cosecha."
-    },
-    {
-      "id": "n37",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "El arábica cierra en 263,45 ¢/lb (−1,8 %) con inventarios certificados en 298.370 sacos",
-      "summary": "El lunes 1 de diciembre el contrato de marzo perdió cerca de 1,8 % y la robusta de enero cayó a US$2.927/t, presionados por el alza de los inventarios certificados de ICE, la gran cosecha brasileña 2026-27 y la cosecha de Vietnam (15–16 % recogida al 22 de noviembre). La bolsa en mínimos de varios meses da margen al comprador para fijar precio del café salvadoreño de la nueva cosecha."
     },
     {
       "id": "s33",
