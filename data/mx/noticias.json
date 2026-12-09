@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T19:47:32Z",
+  "updatedAt": "2026-12-09T11:47:00Z",
   "items": [
+    {
+      "id": "n40",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "El robusta marca otro mínimo en Londres, el arábica sube 0,2 % y Colombia exporta 12 % menos en noviembre",
+      "summary": "El 8-dic el robusta de marzo cayó 1,8 % a 2.728 USD/t (cuarta baja seguida) y el arábica subió 0,2 % a 269,95 ¢/lb, con inventarios certificados en ICE de 375.341 sacos y otros 180.343 en espera de certificación; Colombia produjo 1,09 M sacos en noviembre (−13 %) y exportó 1,07 M (−12 %). Menos café colombiano sostiene la demanda de suaves lavados como el mexicano, mientras el robusta barato contrasta con los 53 MXN/kg (≈2.670 USD/t) que Nestlé acordó pagar en México."
+    },
     {
       "id": "m62",
       "scope": "mx",
@@ -179,16 +189,6 @@
       "url": "https://www.elsoldelsoconusco.com/2026/11/30/exigen-productores-del-soconusco-destrabar-ley-de-cafeticultura-y-atender-crisis-de-precios/",
       "title": "Productores del Soconusco piden aplicar la Ley de Cafeticultura, a casi un año de aprobada",
       "summary": "Dicen que la ley sigue sin lineamientos ni comisiones al entrar a su segundo ciclo, así que no hay regulación de precios ni control de importaciones, y que Producción para el Bienestar y Sembrando Vida no alcanzan. Reconocen la mediación de la SADER en el precio del robusta con Nestlé; para el comprador, el marco de precios sigue sin reglas claras esta cosecha."
-    },
-    {
-      "id": "n31",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-29",
-      "source": "CMB News",
-      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds",
-      "title": "Vietnam: el robusta en finca sube a 71.000–73.400 VND/kg con el rebote de Londres",
-      "summary": "En pleno pico de cosecha en las Tierras Altas Centrales, el robusta local se recuperó a 71.000–73.400 VND/kg y el FOB sin lavar quedó en 4,03–4,17 EUR/kg, con Londres entre 2.857 y 2.946 USD/t tras su mínimo de tres años; los agricultores venden con cautela, lo que da algo de piso al robusta que compite con el de Chiapas y el Golfo."
     }
   ]
 }
