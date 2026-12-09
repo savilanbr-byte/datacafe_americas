@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-08T19:47:00Z",
+  "updatedAt": "2026-12-09T11:48:17Z",
   "items": [
     {
-      "id": "n78",
+      "id": "n79",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "El robusta toca un nuevo mínimo y el arábica sube levemente; Colombia exporta 12 % menos en el año",
+      "summary": "El 8 de diciembre el arábica de diciembre subió 0,2 % a 269,95 ¢/lb, mientras el robusta de marzo cayó 1,8 % a US$2.728/t por la abundante oferta de Vietnam, cuyas exportaciones crecieron 18 % en 11 meses; los inventarios certificados de arábica subieron a 375.341 sacos, con 180.343 más en espera. Colombia produjo 10 % menos y exportó 12 % menos de enero a noviembre: menos competencia de lavados suaves ayuda a sostener los diferenciales de Costa Rica, aunque los inventarios crecientes frenan a NY."
+    },
+    {
+      "id": "n81",
       "scope": "cr",
       "regiones": [
         "valle-central",
-        "valle-occidental",
-        "zona-norte"
+        "zona-norte",
+        "turrialba"
       ],
       "tag": "Clima",
       "date": "2026-12-07",
-      "source": "Diario Extra · IMN",
-      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-rafagas-de-hasta-90-km-h-este-martes/",
-      "title": "IMN: martes seco con ráfagas de hasta 90 km/h en el norte y viento fuerte en el Valle Central",
-      "summary": "Una masa de aire seco deja cielos despejados y casi sin lluvia; las ráfagas llegarían a 90 km/h en el norte y serían fuertes en Guanacaste, el Valle Central y las montañas, con máximas de 23–31 °C en el Valle Central y 36 °C en Guanacaste. Buen secado al sol, pero más riesgo de fruta caída en fincas expuestas en pleno pico de recolección."
-    },
-    {
-      "id": "n76",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica sube 0,6 % por un dólar débil, mientras el robusta cae 3,8 % y los inventarios de ICE tocan máximo de 4,5 meses",
-      "summary": "El marzo de arábica se recuperó por cobertura de cortos y el enero de robusta bajó a mínimo de 1,5 semanas por la oferta de Vietnam; los inventarios certificados de arábica subieron a 335.712 sacos y las lluvias en Minas Gerais llegaron al 102 % del promedio. Inventarios crecientes mantienen la base NY contenida: buen momento para fijar precio en lavados de Costa Rica, con diferenciales que se negocian con más calma."
+      "source": "El Observador · IMN",
+      "url": "https://observador.cr/otro-empuje-frio-se-acerca-al-caribe-que-efectos-tendria-en-costa-rica-y-a-partir-de-cuando/",
+      "title": "IMN: un nuevo empuje frío traerá lluvias al Caribe y la Zona Norte desde el viernes, con ráfagas de más de 80 km/h",
+      "summary": "Tras unos días secos con alisios moderados, el sistema aumentaría desde el viernes 11 la nubosidad y las lluvias en el Caribe, la Zona Norte y el norte y este del Valle Central, con ráfagas que podrían superar los 80 km/h en las montañas. Interrumpe el secado al sol en pleno pico de recolección y aumenta el riesgo de fruta caída en fincas expuestas."
     },
     {
       "id": "n73",
@@ -61,6 +61,32 @@
       "summary": "CoopeDota, que agrupa a más de 1.200 familias, organiza la apertura con catas de microlotes de exportación y recorridos por cafetales en la zona de la Denominación de Origen Café Tarrazú (Tarrazú, Dota y León Cortés). Marca el inicio de la recolección en la principal región de SHB; el grueso de la oferta de Los Santos llegará en enero."
     },
     {
+      "id": "n80",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Precios",
+      "date": "2026-12-02",
+      "source": "ICAFE · Informe LV Congreso",
+      "url": "https://www.icafe.cr/wp-content/uploads/informacion_mercado/informes_actividad/actual/Informe%20Actividad%20Cafetalera.pdf",
+      "title": "ICAFE estima la liquidación final 2025-26 en ₡120.084 por fanega, casi igual a la anterior pese al colón fuerte",
+      "summary": "El informe del ICAFE al LV Congreso Cafetalero ubica el precio rieles de exportación 2025-26 en US$340,40 por 46 kg (+11,8 %), pero el tipo de cambio de la liquidación bajó 7,6 % a ₡466,29, así que el pago promedio quedó en ₡120.084 por fanega (−0,13 %), sujeto a aprobación. Las ventas de exportación cayeron 13,3 % a 1,28 millones de sacos de 46 kg y generaron US$444,9 millones FOB."
+    },
+    {
+      "id": "n82",
+      "scope": "cr",
+      "regiones": [
+        "los-santos",
+        "turrialba",
+        "valle-occidental"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-02",
+      "source": "ICAFE · Informe LV Congreso",
+      "url": "https://www.icafe.cr/wp-content/uploads/informacion_mercado/informes_actividad/actual/Informe%20Actividad%20Cafetalera.pdf",
+      "title": "ICAFE rebaja su estimación de la cosecha 2026-27 a 1,74 millones de fanegas (+9,3 %)",
+      "summary": "La segunda estimación del ICAFE (noviembre) prevé 1.740.132 fanegas, frente al +16,7 % de la primera; el informe advierte que las lluvias irregulares de El Niño en las zonas del Pacífico pueden afectar el peso del grano y la conversión a café oro; la cosecha 2025-26 cerró en 1.591.850 fanegas, con Los Santos −26,8 % y Turrialba −36,5 %, y Valle Occidental +15,5 %. Habrá más café que el año pasado, pero menos de lo esperado: los diferenciales de Costa Rica tienen poco margen para bajar."
+    },
+    {
       "id": "n68",
       "scope": "cr",
       "regiones": [],
@@ -70,17 +96,6 @@
       "url": "https://www.infobae.com/el-salvador/2026/12/02/centroamerica-esta-entre-cadenas-concentradas-y-riesgos-logisticos-para-los-alimentos-segun-la-fao/",
       "title": "La FAO destaca el modelo del ICAFE en su informe mundial sobre cadenas agroalimentarias",
       "summary": "El informe de la FAO publicado el 2 de diciembre usa la cadena del café de Costa Rica como ejemplo: los beneficios concentran las compras y el ICAFE registra contratos, audita costos y rendimientos y supervisa las liquidaciones. Para el comprador, confirma la trazabilidad de precios al productor, aunque advierte poder de compra concentrado en los beneficios."
-    },
-    {
-      "id": "n69",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "The Costa Rican Times",
-      "url": "https://www.costaricantimes.com/costa-rica-coffee-settlement-mill-fanega-2025-2026/79766",
-      "title": "El ICAFE ya cargó las liquidaciones finales por beneficio de la cosecha 2025-26; publicación oficial prevista para el 4 de diciembre",
-      "summary": "El directorio del ICAFE fecha al 27 de noviembre los archivos de liquidación final 2025-26 (regular y Taza de la Excelencia), y una circular previa anticipó su publicación oficial hacia el 4 de diciembre. Con esa cifra se conocerá el precio final por fanega de cada beneficio frente al estimado de ₡117.000."
     },
     {
       "id": "n70",
@@ -140,16 +155,6 @@
       "url": "https://www.puntarenasseoye.com/economia/innovacion-tecnologica-liderara-estrategia-para-hacer-mas-rentable-el-cafe-nacional/",
       "title": "MAG e ICAFE lanzan una agenda nacional para subir la productividad de los cafetales",
       "summary": "Una mesa técnica de seis instituciones (MAG, ICAFE, INTA, SFE, ONS e INA), con comités en las siete regiones, priorizará renovación de cafetales, fertilización según análisis de suelo, vigilancia de la roya y financiamiento acorde al ciclo del café. Responde a costos altos, cosechas cada vez menores y endeudamiento; no trae metas en cifras, así que no cambia la oferta de esta cosecha."
-    },
-    {
-      "id": "n55",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-24",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
-      "title": "La sequía por El Niño retrasa la cosecha 2026-27 de Nicaragua y reduce la demanda de cortadores",
-      "summary": "La maduración va lenta en las zonas productoras; el país prevé unos 3 millones de quintales oro y su precio promedio de exportación bajó de más de US$300 en enero a US$169,10 por quintal en septiembre. Para Costa Rica, que depende en parte de recolectores nicaragüenses, conviene vigilar si el retraso cambia su llegada."
     }
   ]
 }
