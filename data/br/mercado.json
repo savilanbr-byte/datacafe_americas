@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:48:05Z",
+  "updatedAt": "2026-12-10T19:47:11Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -17,15 +17,15 @@
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
-      "value": 5.6853,
+      "value": 5.7344,
       "dec": 4,
       "unit": "BRL/USD",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "BCB · API Olinda (PTAX)",
-      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-07-2026'&@dataFinalCotacao='12-09-2026'&$format=json",
-      "note": "PTAX de venta del 9-dic (boletín de las 13:04): −1,51 % frente a R$5,7726 del 8-dic; el real devolvió buena parte de la suba del día anterior, el día de las decisiones del Copom y la Fed.",
-      "change": -0.0873,
-      "changePct": -1.51,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-08-2026'&@dataFinalCotacao='12-10-2026'&$format=json",
+      "note": "PTAX de venta del 10-dic (boletín de las 13:06): +0,86 % frente a R$5,6853 del 9-dic; el real devuelve parte de la ganancia del día del Copom.",
+      "change": 0.0491,
+      "changePct": 0.86,
       "chgDec": 4
     },
     "cepeaA": {

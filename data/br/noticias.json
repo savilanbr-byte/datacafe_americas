@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-10T11:48:05Z",
+  "updatedAt": "2026-12-10T19:47:11Z",
   "items": [
+    {
+      "id": "b111",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-10",
+      "source": "Três Pontas Studio Live",
+      "url": "https://trespontasstudiolive.com.br/cafe-registra-valorizacao-em-importantes-pracas-do-sul-de-minas-nesta-quinta-feira",
+      "title": "El arábica físico sube en las plazas del Sul de Minas y el Cerrado: hasta R$1.800 en Araguari",
+      "summary": "Al cierre del 9-dic el tipo 6 bebida dura se pagó entre R$1.670 y R$1.730 la saca en el Sul de Minas (Machado +1,76 %, Guaxupé +1,17 %, Campos Gerais +2,09 %) y entre R$1.740 y R$1.800 en Patrocínio y Araguari. Son referencias de cierre, unos R$15–145 por encima del indicador CEPEA, y no siempre los precios efectivamente negociados."
+    },
+    {
+      "id": "n57",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "TipRanks (Reuters)",
+      "url": "https://www.tipranks.com/news/the-fly-commod/brisk-picking-in-vietnam-weighs-on-robusta-coffee-prices",
+      "title": "La cosecha vietnamita, ya cerca de la mitad, vuelve a hundir el robusta hacia su mínimo de tres años",
+      "summary": "El robusta de marzo caía 2,3 % a US$2.722 por tonelada el 10-dic, cerca del mínimo de tres años de US$2.675 del martes, mientras el arábica de marzo cedía 0,2 % a 274,4 ¢/lb. Un operador estima que Vietnam ya recogió alrededor de 50 % de su cosecha en buenas condiciones; para el conilon brasileño implica más presión sobre precios."
+    },
     {
       "id": "b108",
       "scope": "br",
@@ -68,16 +92,6 @@
       "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026",
       "title": "INMET: más de 150 mm hasta el 14-dic en el Sul de Minas y la Zona da Mata; seco en el norte del ES y en Bahia",
       "summary": "Para el 7 al 14-dic el INMET prevé más de 150 mm en el sur de Minas y la Zona da Mata, 70–100 mm en São Paulo y 40–70 mm en el Triângulo, contra menos de 10 mm en el centro-norte del Espírito Santo y lluvia inexpresiva en el interior de Bahia. Más agua sobre suelos saturados aumenta el riesgo de caída de flores y frutos recién cuajados (chumbinhos) del arábica 2027."
-    },
-    {
-      "id": "n55",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Wisevoter (Barchart)",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica sube 0,6 % y el robusta se hunde 3,8 % por la oferta de Vietnam",
-      "summary": "El 7-dic el arábica de marzo ganó 0,62 % por cobertura de cortos con el dólar débil, mientras el robusta de enero cayó 3,82 %; los inventarios certificados de arábica en ICE llegaron a 335.712 sacas (máximo de 4,5 meses) y hay 269.464 en espera de clasificación. Vietnam exportó 15 % más en noviembre y el USDA prevé su cosecha 2026-27 en un récord de 33,2 M de sacas."
     },
     {
       "id": "b100",
@@ -205,16 +219,6 @@
       "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
       "title": "El conilon capixaba cae a R$835 la saca, de los precios más bajos desde 2024",
       "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
-    },
-    {
-      "id": "n48",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-01",
-      "source": "Portal do Agronegócio (USDA · Itaú BBA)",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/safra-mundial-de-cafe-atinge-recorde-de-190-milhoes-de-sacas-e-pressiona-precos-em-2026-27",
-      "title": "USDA: la cosecha mundial 2026-27 llega al récord de 190 M de sacas y deja un excedente de casi 10 M",
-      "summary": "La producción mundial sube 6,1 % y el consumo 3,6 %, con un excedente de 9,9 M de sacas; Vietnam produciría 32,5 M y el agregado en Brasil eleva su estimación a 72,5 M (49,2 M arábica y 23,3 M conilon). Itaú BBA prevé que el arábica mecanizado de Minas baje de R$1.952 a R$1.548 y el conilon del ES de R$1.162 a R$956 por saca."
     },
     {
       "id": "b91",
