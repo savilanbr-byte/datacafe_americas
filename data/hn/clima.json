@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:46:46Z",
+  "updatedAt": "2026-12-10T11:58:00Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Semana estable y mayormente seca, sin frente frío: buena ventana para el secado al sol en Montecillos, Comayagua, Opalaca y Copán justo cuando sube el corte; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
-    "En Agalta (Olancho) siguen lluvias moderadas por el viento del este y en El Paraíso chubascos débiles por la tarde: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
+    "Siguen días mayormente secos y sin frente frío: buena ventana para el secado al sol en Copán, Opalaca, Montecillos y Comayagua justo cuando sube el corte; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
+    "En Agalta (Olancho) y El Paraíso persisten lloviznas aisladas por el viento del este: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
     "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
     "La cosecha arrancó desigual y faltan recolectores justo antes del pico (diciembre a febrero concentra 80–85 % del corte): con calor y días secos la maduración se acelera y crece el riesgo de grano sobremaduro o caído; revisa la calidad de los primeros lotes.",
     "Quedan frentes fríos por venir en la temporada (hasta marzo): cuando entren traerán días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho; programa retiros y exige secadoras o patios techados en esas zonas."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-07",
-    "headline": "COPECO descarta frente frío esta semana: condiciones mayormente secas y la temporada seca avanza gradualmente hacia el interior del país",
+    "asOf": "2026-12-09",
+    "headline": "COPECO/CENAOS: predominan condiciones secas en la mayor parte del país, con lluvias débiles y aisladas en el oriente, el centro y el norte por el viento del este",
     "items": [
-      "Sin frente frío a la vista esta semana; solo uno ha ingresado al país en la temporada (finales de noviembre), según el meteorólogo Víctor Ortega (7-dic).",
-      "El viento del este deja lluvias moderadas en Gracias a Dios, Colón y sectores de Olancho (Catacamas, Patuca); lluvias débiles por la tarde en El Paraíso (≈2 mm) y nada en el sur.",
-      "Temperaturas aún menos frescas que en otros diciembres: máximas de 24 °C en Intibucá (mínima nacional 15 °C), 27 °C en Copán y 28 °C en El Paraíso y Francisco Morazán."
+      "CENAOS no prevé fenómenos meteorológicos extremos; sigue sin entrar un nuevo frente frío.",
+      "Lloviznas aisladas en Francisco Morazán, El Paraíso y Olancho; el occidente (Copán, Santa Bárbara, norte de Cortés) mayormente seco, con baja probabilidad de lluvia. Gracias a Dios, hasta 3 mm.",
+      "Intibucá registra las temperaturas más frescas (máxima 22 °C, mínima 15 °C); Choluteca la más alta, 37 °C."
     ],
     "links": [
       {
@@ -48,12 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (7-dic, semana)",
-        "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/"
+        "t": "Radio HRN (9-dic)",
+        "url": "https://www.radiohrn.hn/clima-honduras-miercoles-9-diciembre-preven-lluvias-para-estas-zonas-2026-12-08"
       },
       {
-        "t": "Hondudiario (7-dic, pronóstico)",
-        "url": "https://www.hondudiario.com/2026/12/07/preven-condiciones-mayormente-secas-y-lluvias-aisladas-en-el-oriente-del-pais/"
+        "t": "Hondudiario (7-dic, semana)",
+        "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/"
       }
     ]
   },
