@@ -1,16 +1,54 @@
 {
-  "updatedAt": "2026-12-09T19:50:00Z",
+  "updatedAt": "2026-12-10T11:48:05Z",
   "items": [
     {
-      "id": "b107",
+      "id": "b108",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-08",
-      "source": "Agência Brasil (vía ac24horas)",
-      "url": "https://ac24horas.com/2026/12/08/dolar-sobe-a-r-572-com-reacao-ao-pacote-fiscal/",
-      "title": "El dólar cierra en R$5,72 por la desconfianza hacia el paquete fiscal, en la víspera de Copom y Fed",
-      "summary": "El dólar comercial subió 0,53 % a R$5,7245 el 8-dic (llegó a R$5,80 en la mañana) porque el mercado duda de que el Congreso apruebe el paquete de unos R$100.000 M para 2027. Un real más débil anima al productor a vender y abarata el café brasileño en dólares."
+      "date": "2026-12-09",
+      "source": "Agência Brasil (vía BM&C News) · Safras & Mercado",
+      "url": "https://bmcnews.com.br/economia/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom/",
+      "title": "El dólar baja 0,70 % a R$5,68 y el Copom mantiene la Selic en 13,75 %",
+      "summary": "El dólar comercial cerró el 9-dic en R$5,6843 (−0,70 %), siguiendo a otras monedas emergentes, el mismo día en que la Fed subió su tasa y el Copom dejó la Selic en 13,75 % por unanimidad, con tono cauto. Un real algo más firme encarece levemente el café brasileño en dólares y puede frenar aún más las ventas del productor."
+    },
+    {
+      "id": "b109",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-09",
+      "source": "Cecafé · Boca",
+      "url": "https://boca.com.br/agronegocio/exportacoes-de-cafe-brasil-crescem-22-3-novembro-2026",
+      "title": "Cecafé: Brasil exporta 4,43 M de sacas en noviembre (+22,3 %), con EE. UU. de vuelta",
+      "summary": "Los envíos de noviembre sumaron 4,43 M de sacas, pero los ingresos cayeron 2,6 % a US$1.513 M por precios más bajos; EE. UU. compró 807.300 sacas (+142 %) tras el fin del arancel. En la safra 2026-27 (jul–nov) van 21,1 M de sacas (+20,8 %) y en el año, 39 M (+5,6 %): hay oferta abundante para embarques cercanos."
+    },
+    {
+      "id": "b110",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "norte-pioneiro"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-09",
+      "source": "Portal do Agronegócio (CEPEA)",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28",
+      "title": "CEPEA: la lluvia ayuda al cuajado (pegamento), pero falta sol y El Niño amenaza el llenado del grano",
+      "summary": "Según el CEPEA, las lluvias de inicios de diciembre favorecen en general la formación de frutos de la safra 2027-28, aunque la nubosidad en Minas, São Paulo y Paraná reduce la luz; El Niño podría traer sequía y calor de enero a marzo, y el arábica 2027-28 viene en año de baja del ciclo bienal. Riesgo alcista para el arábica de 2027."
+    },
+    {
+      "id": "n56",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "El robusta marca un nuevo mínimo en Londres y suben los inventarios certificados de arábica",
+      "summary": "El 8-dic el robusta de marzo cayó 1,8 % a US$2.728/t mientras el arábica de diciembre subió 0,2 % a 269,95 ¢/lb; los inventarios certificados de ICE llegaron a 375.341 sacas, con 180.343 más en evaluación. Colombia produjo 1,09 M de sacas en noviembre (−13 %) y exportó 1,07 M (−12 %)."
     },
     {
       "id": "b105",
@@ -91,17 +129,6 @@
       "summary": "Según Sucafina, los caficultores están bien capitalizados y aplazan ventas para no pagar impuesto sobre la renta de 2026; la estabilización del real tras el nombramiento del nuevo ministro de Hacienda sostiene los diferenciales brasileños. Espere poca oferta física y primas firmes hasta enero."
     },
     {
-      "id": "b102",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-04",
-      "source": "Guaíra News (Brasil 61 · CEPEA)",
-      "url": "https://www.guairanews.com/2026/12/04/acucar-cafe-milho-cotacoes-4-dezembro-2026/",
-      "title": "CEPEA: tercera caída seguida del arábica, a R$1.617 la saca; el conilon baja a R$872",
-      "summary": "El indicador del arábica tipo 6 (bica corrida) cayó 0,52 % el 4-dic a R$1.616,84 y suma −2,33 % en diciembre; el conilon cedió 0,35 % a R$871,58. Con el dólar a R$5,71 equivalen a unos US$283 y US$153 por saca."
-    },
-    {
       "id": "b98",
       "scope": "br",
       "regiones": [
@@ -151,16 +178,6 @@
       "summary": "Vietnam embarcó 1,67 M de toneladas (27,8 M de sacas) entre enero y noviembre, +18,3 % interanual, con 102.000 t en noviembre (+15 %), aunque sus ingresos bajaron 5,3 % a US$7.550 M; el robusta de enero cerró el 3-dic en US$2.920/t (−1,1 %). Más robusta vietnamita compite con el conilon brasileño y mantiene la presión sobre sus precios."
     },
     {
-      "id": "n51",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-03",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
-      "title": "El arábica sube 2 % a 271,8 ¢/lb, pero el café brasileño certificado en ICE llega a su máximo en 16 meses",
-      "summary": "Marzo cerró el 3-dic en 271,80 ¢/lb (+1,95 %) por cobertura de cortos y un recorte del agregado del USDA a la exportación de Colombia (de 12,2 a 11,5 M de sacas). Los inventarios certificados subieron a 309.573 sacas (+66 % desde el mínimo del 16-nov), con 207.535 de origen Brasil, y el dólar más fuerte frente al real limitó la subida."
-    },
-    {
       "id": "b94",
       "scope": "br",
       "regiones": [
@@ -175,17 +192,6 @@
       "url": "https://comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea",
       "title": "CEPEA: pocas ventas a fin de noviembre; el arábica sube 3,6 % en el mes y el conilon cae casi 10 %",
       "summary": "El indicador del arábica cerró noviembre en R$1.655 la saca (+3,57 % frente al 30-oct) y el del conilon en R$876 (−9,92 %), con un costo de producción cercano a R$700 que estrecha el margen del productor de robusta. El CEPEA advierte por el calor en São Paulo y Minas durante el cuajado (pegamento) de la safra 2027-28, año de baja del arábica; el dólar más alto podría animar las ventas del productor."
-    },
-    {
-      "id": "b93",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Cafés especiales",
-      "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "Subasta de robusta especial brasileño: el mejor lote se paga a unos US$700 por kilo",
-      "summary": "En la subasta del 29-nov, diez lotes (300 kg) de robusta especial recaudaron US$68.595, con un promedio de US$228,65/kg; el lote ganador (90,28 puntos, de Magaiver Pezzin) se vendió a unos US$700/kg. Muestra la prima que ya consigue el conilon de calidad frente a un robusta de bolsa en mínimos."
     },
     {
       "id": "b89",

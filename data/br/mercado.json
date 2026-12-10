@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T19:50:00Z",
+  "updatedAt": "2026-12-10T11:48:05Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
-      "value": 5.7245,
+      "value": 5.6843,
       "dec": 4,
       "unit": "BRL/USD",
-      "change": 0.0331,
-      "changePct": 0.58,
+      "change": -0.0402,
+      "changePct": -0.7,
       "chgDec": 4,
-      "asOf": "2026-12-08",
-      "source": "Agência Brasil (vía ac24horas)",
-      "url": "https://ac24horas.com/2026/12/08/dolar-sobe-a-r-572-com-reacao-ao-pacote-fiscal/",
+      "asOf": "2026-12-09",
+      "source": "Agência Brasil (vía BM&C News)",
+      "url": "https://bmcnews.com.br/economia/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom/",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
       "liveT": "Banco Central"
     },
@@ -30,35 +30,35 @@
     },
     "cepeaA": {
       "label": "Indicador CEPEA/ESALQ · arábica",
-      "value": 1641.64,
+      "value": 1655.89,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": -0.74,
-      "asOf": "2026-12-08",
-      "fx": 5.7245,
-      "fxSrc": "dólar comercial del 8-dic (cierre)",
+      "changePct": 0.87,
+      "asOf": "2026-12-09",
+      "fx": 5.6843,
+      "fxSrc": "dólar comercial del 9-dic (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Cedió 0,74 % el 8-dic a R$1.641,64 tras el rebote del día anterior; con el dólar a R$5,72 equivale a unos US$287 por saca.",
-      "change": -12.24
+      "note": "Tipo 6 bebida dura, bica corrida, puesto en São Paulo. Subió 0,87 % el 9-dic a R$1.655,89, en línea con NY; con el dólar a R$5,68 equivale a unos US$291 por saca.",
+      "change": 14.25
     },
     "cepeaR": {
       "label": "Indicador CEPEA/ESALQ · robusta (conilon)",
-      "value": 846.21,
+      "value": 840.06,
       "dec": 2,
       "unit": "BRL/saca",
-      "changePct": -0.94,
-      "asOf": "2026-12-08",
-      "fx": 5.7245,
-      "fxSrc": "dólar comercial del 8-dic (cierre)",
+      "changePct": -0.73,
+      "asOf": "2026-12-09",
+      "fx": 5.6843,
+      "fxSrc": "dólar comercial del 9-dic (cierre)",
       "source": "CEPEA · Cotação do Café",
       "url": "https://cotacaodocafe.com/historico/",
       "liveUrl": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "liveT": "CEPEA",
-      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Cuarta caída en cinco días: −0,94 % el 8-dic a R$846,21, nuevo mínimo desde 2024, con el robusta en Londres en mínimos de tres años; unos US$148 por saca.",
-      "change": -8.07
+      "note": "Tipo 6, criba 13 arriba, puesto en Espírito Santo. Quinta caída en seis días: −0,73 % el 9-dic a R$840,06, nuevo mínimo desde 2024; unos US$148 por saca.",
+      "change": -6.15
     },
     "prod": {
       "label": "Cosecha 2026 (Conab)",
@@ -94,15 +94,15 @@
       "note": "El Espírito Santo bajó 14 %; Rondônia subió 24 %."
     },
     "expoMes": {
-      "label": "Exportación de octubre",
-      "value": 5.33,
+      "label": "Exportación de noviembre",
+      "value": 4.43,
       "dec": 2,
       "unit": "M sacas",
-      "changePct": 28.4,
-      "asOf": "2026-11-11",
-      "source": "Cecafé · Reuters (Investing.com)",
-      "url": "https://br.investing.com/news/commodities-news/exportacao-de-cafe-do-brasil-supera-5-mi-sacas-em-outubro-e-atinge-recorde-diz-cecafe-2124218",
-      "note": "Récord para un octubre: arábica 4,12 M de sacas (+21,6 %), conilon 897.000 (casi el doble) y solubles 309.500. Ingresos US$1.786 M (+7,8 %). Enero–octubre: 34,5 M de sacas (+3,5 %) y US$11.900 M (−6,3 %); los envíos a EE. UU. subieron 119 % en octubre tras el fin del arancel."
+      "changePct": 22.3,
+      "asOf": "2026-12-09",
+      "source": "Cecafé · Boca",
+      "url": "https://boca.com.br/agronegocio/exportacoes-de-cafe-brasil-crescem-22-3-novembro-2026",
+      "note": "4,43 M de sacas frente a 3,62 M en nov-2025: verde 4,12 M (+23,8 %; arábica 3,68 M y conilon 434.600) e industrializado 314.200. Ingresos US$1.513 M (−2,6 %) por un precio medio 20,4 % menor. Enero–noviembre: 39 M de sacas (+5,6 %) y US$13.460 M (−5,7 %); safra 2026-27 (jul–nov): 21,1 M (+20,8 %). EE. UU. compró 807.300 sacas (+142 %)."
     },
     "expoSafra": {
       "label": "Exportación safra 2025-26",
