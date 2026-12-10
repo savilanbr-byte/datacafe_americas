@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:58:00Z",
+  "updatedAt": "2026-12-10T19:46:42Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Siguen días mayormente secos y sin frente frío: buena ventana para el secado al sol en Copán, Opalaca, Montecillos y Comayagua justo cuando sube el corte; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
-    "En Agalta (Olancho) y El Paraíso persisten lloviznas aisladas por el viento del este: el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
+    "Siguen días mayormente secos en el centro y el sur: buena ventana para el secado al sol en Montecillos, Comayagua y Opalaca justo cuando sube el corte; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
+    "El viento del norte trae chubascos al noroccidente, el norte y el oriente (Copán y norte de Santa Bárbara, Agalta y El Paraíso): el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
     "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
     "La cosecha arrancó desigual y faltan recolectores justo antes del pico (diciembre a febrero concentra 80–85 % del corte): con calor y días secos la maduración se acelera y crece el riesgo de grano sobremaduro o caído; revisa la calidad de los primeros lotes.",
     "Quedan frentes fríos por venir en la temporada (hasta marzo): cuando entren traerán días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho; programa retiros y exige secadoras o patios techados en esas zonas."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-09",
-    "headline": "COPECO/CENAOS: predominan condiciones secas en la mayor parte del país, con lluvias débiles y aisladas en el oriente, el centro y el norte por el viento del este",
+    "asOf": "2026-12-10",
+    "headline": "COPECO/CENAOS: viento del norte y noreste deja chubascos débiles a localmente moderados en el noroccidente, el norte y el oriente; el resto del país sigue mayormente seco",
     "items": [
-      "CENAOS no prevé fenómenos meteorológicos extremos; sigue sin entrar un nuevo frente frío.",
-      "Lloviznas aisladas en Francisco Morazán, El Paraíso y Olancho; el occidente (Copán, Santa Bárbara, norte de Cortés) mayormente seco, con baja probabilidad de lluvia. Gracias a Dios, hasta 3 mm.",
-      "Intibucá registra las temperaturas más frescas (máxima 22 °C, mínima 15 °C); Choluteca la más alta, 37 °C."
+      "La masa de aire frío está sobre México y solo tiene efectos indirectos en Honduras; no entra un frente frío. Lluvias más importantes en el norte de Cortés durante la noche.",
+      "Lluvias débiles y aisladas en el centro; ligero descenso de temperatura en los valles del norte y del oriente y algo más de viento en el sur.",
+      "Temperaturas: occidente 30/13 °C, oriente 29/17 °C, región central 28/19 °C; el sur, la zona más caliente, hasta 37 °C."
     ],
     "links": [
       {
@@ -48,12 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (9-dic)",
-        "url": "https://www.radiohrn.hn/clima-honduras-miercoles-9-diciembre-preven-lluvias-para-estas-zonas-2026-12-08"
+        "t": "El Heraldo (10-dic)",
+        "url": "https://www.elheraldo.hn/honduras/vientos-norte-dejaran-lluvias-regiones-honduras-jueves-10-diciembre-CB32885326"
       },
       {
-        "t": "Hondudiario (7-dic, semana)",
-        "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/"
+        "t": "Radio HRN (9-dic, masa de aire frío)",
+        "url": "https://www.radiohrn.hn/los-efectos-que-dejara-en-honduras-una-masa-de-aire-frio-donde-habra-lluvias-2026-12-09"
       }
     ]
   },
