@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:46:31Z",
+  "updatedAt": "2026-12-10T11:46:56Z",
   "items": [
+    {
+      "id": "n83",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "title": "El arábica sube 1,9 % por el rebalanceo de índices y los inventarios certificados de NY tocan máximo de cinco meses",
+      "summary": "El 9 de diciembre el arábica de marzo cerró en 275,00 ¢/lb (+505 puntos) y el robusta de marzo subió 2 % a US$2.785/t; los inventarios certificados de NY llegaron a 381.903 sacos, de los que 345.999 son «bolsas de transición» en Europa sin la documentación completa del EUDR, que tendrán descuento desde 2027. La prisa por mover lotes antes del 30 de diciembre puede dar volatilidad a la base NY con la que se fijan los contratos de Costa Rica."
+    },
     {
       "id": "n79",
       "scope": "mundo",
@@ -25,6 +35,16 @@
       "url": "https://observador.cr/otro-empuje-frio-se-acerca-al-caribe-que-efectos-tendria-en-costa-rica-y-a-partir-de-cuando/",
       "title": "IMN: un nuevo empuje frío traerá lluvias al Caribe y la Zona Norte desde el viernes, con ráfagas de más de 80 km/h",
       "summary": "Tras unos días secos con alisios moderados, el sistema aumentaría desde el viernes 11 la nubosidad y las lluvias en el Caribe, la Zona Norte y el norte y este del Valle Central, con ráfagas que podrían superar los 80 km/h en las montañas. Interrumpe el secado al sol en pleno pico de recolección y aumenta el riesgo de fruta caída en fincas expuestas."
+    },
+    {
+      "id": "n84",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam para 2026-27",
+      "summary": "La producción subiría 4,7 % (32 millones de sacos de robusta, +4,9 %) y las exportaciones llegarían a 30,5 millones, tras el récord de 30,1 millones en 2025-26 (+19 %). Más robusta barato presiona a los blends y limita la prima que la industria paga por los arábicas lavados de Costa Rica."
     },
     {
       "id": "n73",
@@ -134,16 +154,6 @@
       "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/",
       "title": "IMN prevé un diciembre y un enero entre 2 y 4 °C más calientes de lo normal por El Niño",
       "summary": "El calor será mayor en el Pacífico y el Valle Central al arrancar la época seca, con lo más cálido en el Pacífico Norte y la Zona Norte; El Niño podría extenderse hasta julio de 2027. Favorece el secado al sol en plena recolección, pero acelera la maduración y eleva el riesgo de broca y de estrés en las floraciones."
-    },
-    {
-      "id": "n62",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-11-29",
-      "source": "CMB News",
-      "url": "https://commodity-board.com/vietnam-coffee-fob-prices-edge-higher-as-robusta-rebounds",
-      "title": "Vietnam entra en el pico de su cosecha de robusta y los precios FOB suben levemente tras el mínimo de tres años",
-      "summary": "El robusta de Londres operó entre US$2.857 y 2.946/t tras tocar un mínimo de tres años; en las Tierras Altas Centrales el grano se pagó a 71.000–73.400 VND/kg el 27–28 de noviembre y el robusta FOB grado 16 subió a €4,07/kg. Más oferta vietnamita en plena cosecha mantiene presión sobre los diferenciales de los arábicas lavados como los de Costa Rica."
     },
     {
       "id": "n60",

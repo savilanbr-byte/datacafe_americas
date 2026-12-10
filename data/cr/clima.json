@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:46:31Z",
+  "updatedAt": "2026-12-10T11:46:56Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,20 +22,20 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, tienen hasta el jueves tiempo seco ideal para secar al sol; desde el viernes el empuje frío traería nubes y lluvias al norte y este del Valle Central: conviene adelantar el secado de lotes naturales y honey y pedir humedad final al cerrar contratos.",
-    "Zona Norte y Turrialba, de influencia Caribe, volverían a lluvias y nubosidad desde el viernes: más secado mecánico y riesgo de atrasos o defectos en patios; el ICAFE ya advierte que la humedad en esas zonas favorece antracnosis, roya y ojo de gallo.",
-    "Las ráfagas de 60 a 80 km/h en las montañas del norte y del Valle Central pueden botar fruta madura en fincas expuestas en plena recolección.",
+    "Valle Central y Valle Occidental, en pico de recolección, tienen hoy jueves el último día seco para secar al sol; desde esta noche la Onda Fría n.º 6 traería nubes y lluvias al norte y este del Valle Central: conviene adelantar el secado de lotes naturales y honey y pedir humedad final al cerrar contratos.",
+    "Zona Norte y Turrialba, de influencia Caribe, vuelven a lluvias y nubosidad desde la noche del jueves: más secado mecánico y riesgo de atrasos o defectos en patios; el ICAFE ya advierte que la humedad en esas zonas favorece antracnosis, roya y ojo de gallo.",
+    "Las ráfagas de hasta 90 km/h en las montañas del norte de Guanacaste y del Valle Central pueden botar fruta madura en fincas expuestas en plena recolección.",
     "Pérez Zeledón y Coto Brus, en la recta final de su pico, solo verían aguaceros aislados en el Pacífico Sur: recolección y secado normales.",
     "Los Santos arrancó su cosecha con tiempo seco; con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura rápido y de forma dispareja (lo que el ICAFE asocia al déficit hídrico del Pacífico), y sube el riesgo de broca: vigila la uniformidad de la maduración en lotes SHB."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-08",
-    "headline": "IMN: miércoles seco con alisios moderados y ráfagas de hasta 80 km/h; desde el viernes un nuevo empuje frío traería más nubes y lluvia al Caribe, la Zona Norte y el norte y este del Valle Central",
+    "asOf": "2026-12-10",
+    "headline": "IMN: jueves con alisios acelerados y ráfagas de hasta 90 km/h en las montañas; la Onda Fría n.º 6 entra al Caribe esta noche y traerá más nubes y lluvias al Caribe, la Zona Norte y el norte y este del Valle Central",
     "items": [
-      "Miércoles 9: cielo despejado en el Valle Central y el Pacífico, con algún aguacero aislado por la tarde en el Pacífico Sur; parcialmente nublado en el Caribe.",
-      "Viento: 40 a 60 km/h en las partes bajas de las regiones Central y Norte, con ráfagas de hasta 80 km/h en las montañas del Pacífico Norte; con el empuje frío podrían superar los 80 km/h en zonas montañosas.",
-      "Desde el viernes 11 y el fin de semana: más humedad, nubosidad y lluvias, incluso nocturnas, en la vertiente del Caribe, la Zona Norte y el norte y este del Valle Central."
+      "Jueves 10: cielo mayormente despejado a parcialmente nublado en casi todo el país, con lluvias ocasionales en el Caribe y la Zona Norte y chubascos o lloviznas aisladas en el este y norte del Valle Central.",
+      "Viento: ráfagas de 30 a 60 km/h en las partes bajas del Pacífico Norte y el Valle Central y de hasta 90 km/h en zonas montañosas y el norte de Guanacaste.",
+      "Desde la noche del jueves y el viernes 11: la onda fría aumentaría la nubosidad y las lluvias, incluso nocturnas, en la vertiente del Caribe, la Zona Norte y el norte y este del Valle Central."
     ],
     "links": [
       {
@@ -43,12 +43,12 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "Diario Extra · Condiciones para este miércoles (8 dic)",
-        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-conozca-las-condiciones-para-este-miercoles-8/"
+        "t": "Diario Extra · Onda fría #6 afectará al país este jueves (10 dic)",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-onda-fria-6-afectara-al-pais-este-jueves/"
       },
       {
-        "t": "El Observador · Otro empuje frío se acerca al Caribe (7 dic)",
-        "url": "https://observador.cr/otro-empuje-frio-se-acerca-al-caribe-que-efectos-tendria-en-costa-rica-y-a-partir-de-cuando/"
+        "t": "Monumental · Empuje frío incrementará lluvias y ráfagas desde el viernes (7 dic)",
+        "url": "https://www.monumental.co.cr/2026/12/07/empuje-frio-incrementara-las-lluvias-y-las-rafagas-de-viento-a-partir-del-viernes/"
       },
       {
         "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",
