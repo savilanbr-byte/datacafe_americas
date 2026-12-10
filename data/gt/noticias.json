@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:46:30Z",
+  "updatedAt": "2026-12-10T11:47:50Z",
   "items": [
+    {
+      "id": "n37",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "title": "El arábica sube 1,9 % a 275 ¢/lb por el rebalanceo de índices; inventarios certificados en máximo de cinco meses y medio",
+      "summary": "El 9-dic el arábica de marzo liquidó en 275,00 ¢/lb (+505 puntos) y el robusta de marzo subió 2 % a US$2.785/t; los inventarios certificados de ICE llegaron a 381.903 sacos, casi el doble del mínimo de mediados de noviembre, y 345.999 están en Europa sin documentación EUDR completa. Las lluvias en Minas Gerais alivian a Brasil: más oferta disponible presiona los diferenciales de los lavados centroamericanos."
+    },
     {
       "id": "n36",
       "scope": "mundo",
@@ -48,16 +58,6 @@
       "url": "https://vespertool.com/news/brazilian-farmers-hold-back-coffee-sales-into-the-holidays/",
       "title": "Productores de Brasil retienen ventas hasta fin de año; el arábica de marzo cierra la semana casi sin cambios",
       "summary": "Según Sucafina (4-dic), el arábica de marzo terminó la semana 0,3 ¢/lb abajo, el real se estabilizó tras el nombramiento de un nuevo ministro de Hacienda y los productores brasileños, bien capitalizados, frenan ventas también para no pagar impuestos sobre ingresos de 2026; espera un rango estrecho de 10 ¢. Menos oferta brasileña en diciembre da algo de soporte a la bolsa mientras Guatemala vende su cosecha temprana."
-    },
-    {
-      "id": "n33",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-03",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "Arábica sube casi 2 % a 271,80 ¢/lb pese a inventarios en máximo de cuatro meses; el robusta cae por Vietnam",
-      "summary": "El 3-dic el arábica de marzo cerró en 271,80 ¢/lb con inventarios certificados de ICE en 327.085 sacos, y el robusta de enero bajó 1,1 % a US$2.920/t tras exportaciones de Vietnam de 1,67 M t en enero–noviembre (+18,3 %). Inventarios al alza mantienen presión sobre los diferenciales para café guatemalteco."
     },
     {
       "id": "g37",
