@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-10T11:47:25Z",
+  "updatedAt": "2026-12-10T19:46:00Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.47,
+      "value": 3.476,
       "dec": 3,
       "unit": "PEN/USD",
-      "change": -0.008,
+      "change": 0.006,
       "chgDec": 3,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-10",
       "source": "BCRP · Gestión",
-      "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-7-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+      "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-jueves-10-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El lunes 7 de diciembre terminó en S/3,470 (BCRP vía Gestión y El Comercio), −0,008 frente al 4-dic (S/3,478); el 8 y el 9 fueron feriados y el mercado reabre el jueves 10, aún sin cierre al momento de esta actualización. En diciembre va de S/3,470 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El jueves 10 de diciembre terminó en S/3,476 (BCRP vía Gestión), +0,006 frente al lunes 7 (S/3,470); el 8 y el 9 fueron feriados. En diciembre va de S/3,470 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–oct 2026",
