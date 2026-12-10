@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:46:27Z",
+  "updatedAt": "2026-12-10T11:58:00Z",
   "items": [
+    {
+      "id": "n43",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Barchart · Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
+      "title": "El arábica sube 1,9 % y la robusta rebota 2,5 % desde su mínimo de 3 años por compras de fondos indexados",
+      "summary": "El 9 de diciembre el arábica de marzo ganó 5,10 ¢/lb (+1,89 %) y la robusta de enero 68 dólares (+2,50 %), ante la expectativa de Sucafina de que los fondos pasivos compren de 8.000 a 11.000 contratos por el rebalanceo de índices; los inventarios certificados de arábica están en 375.341 sacos, máximo de 5,25 meses, y Vietnam espera una cosecha récord de 33,2 millones de sacos. El rebote es técnico: con inventarios en alza, el comprador conserva margen para negociar diferenciales en El Salvador."
+    },
     {
       "id": "n41",
       "scope": "mundo",
@@ -46,16 +56,6 @@
       "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-pronostico-meteorologico/1307581/2026/",
       "title": "MARN: vientos nortes con ráfagas de hasta 60 km/h del 10 al 12 de diciembre",
       "summary": "El MARN prevé viento de 10 a 25 km/h con ráfagas de 40 a 60 km/h desde el jueves 10 hasta la madrugada del sábado 12, con tardes de hasta 39 °C en el oriente y madrugadas frescas. En plena corta del café de altura, conviene preguntar por fruta caída y proteger el café en patio."
-    },
-    {
-      "id": "n40",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica sube 0,6 % y la robusta cae 3,8 % con inventarios certificados de ICE en máximo de 4,5 meses",
-      "summary": "El lunes 7 de diciembre el arábica de marzo ganaba 0,62 % y la robusta de enero caía 3,82 % a un mínimo de 1,5 semanas; los inventarios certificados de arábica subieron a 335.712 sacos (desde el mínimo de 27 años de 186.414 el 16 de noviembre), con 269.464 sacos esperando clasificación, y el USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam. Más café certificado en Nueva York sigue dando margen al comprador para negociar diferenciales en El Salvador."
     },
     {
       "id": "s36",
@@ -140,23 +140,6 @@
       "url": "https://diario.elmundo.sv/nacionales/diciembre-tendra-lluvias-arriba-del-promedio-hasta-dos-eventos-de-vientos-nortes-y-madrugadas-frescas",
       "title": "MARN: diciembre tendría lluvia arriba de lo normal, con 1 o 2 nortes y temperaturas sobre el promedio",
       "summary": "La perspectiva climática de diciembre a abril prevé 11,7 mm de lluvia nacional en diciembre (normal: 8,8 mm), más en Usulután, Ahuachapán y Chalatenango, enero y febrero casi secos y de 4 a 10 nortes en la época seca, con El Niño muy fuerte. Algún chubasco en plena corta puede retrasar el secado en patio en Tecapa-Chinameca, Apaneca-Ilamatepec y Alotepec-Metapán."
-    },
-    {
-      "id": "s27",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "el-balsamo-quezaltepec",
-        "tecapa-chinameca",
-        "alotepec-metapan",
-        "cacahuatique"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-25",
-      "source": "El Diario de Hoy (MARN)",
-      "url": "https://www.elsalvador.com/noticias/nacional/clima-el-salvador-25-noviembre/1305781/2026/",
-      "title": "MARN: tormentas en las cordilleras y nortes con ráfagas de hasta 70 km/h desde la noche del 25 de noviembre",
-      "summary": "El MARN previó tormentas por la tarde en El Bálsamo, Apaneca-Ilamatepec y Tecapa-Chinameca, y luego nortes de 10 a 30 km/h con ráfagas de 35 a 60 km/h (hasta 70 km/h en zonas altas del norte, occidente y oriente), que siguen el 26 y 27 sin lluvia. Riesgo de fruta caída en fincas altas y buenas condiciones de secado en patio después."
     }
   ]
 }
