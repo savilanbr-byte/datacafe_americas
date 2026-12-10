@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:47:03Z",
+  "updatedAt": "2026-12-10T11:47:25Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -23,22 +23,30 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias fuertes siguen en la sierra y la selva norte: tras la alerta roja del 4 y 5 de diciembre, el SENAMHI e Indeci renovaron la alerta roja por activación de quebradas para Jaén, San Ignacio, Huancabamba y Leoncio Prado hasta el 9, y prevén lluvias extremas en Cajamarca, Piura, Junín, Pasco, Huánuco y Ayacucho del 9 al 11. La humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao; conviene prever demoras en los últimos despachos del año.",
+    "Las lluvias fuertes siguen en la sierra y la selva norte: el SENAMHI renovó la alerta roja por lluvias extremas en Jaén, San Ignacio, Cutervo y Huancabamba del 9 al 10 de diciembre (la tercera en una semana) y mantiene alerta roja hasta el 11 en Cajamarca, Piura, Junín, Pasco, Huánuco y Ayacucho; Indeci advierte quebradas en San Martín. La humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao; conviene prever demoras en los últimos despachos del año.",
     "En la selva central y sur las lluvias se generalizan: hay alerta naranja en Chanchamayo, Satipo, Oxapampa y Sandia, y un huaico cortó el 7 de diciembre la carretera Cusco–Quillabamba, la salida del café de La Convención. El agua alivia el déficit hídrico en plena floración y cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; el ENFEN aún espera lluvias normales o menores en la Amazonía hasta enero, así que conviene seguir de cerca el cuajado.",
     "Un estudio del SENAMHI presentado en San Martín (Diario Voces, 2-dic) proyecta para 2065 menos rendimiento en las zonas bajas (unos 50 kg/ha menos) y más tierras no aptas (63,2 %), y el 89 % de los productores dice haber sufrido olas de calor en floración: para contratos de largo plazo, el café de altura del Alto Mayo y de Jaén y San Ignacio gana peso frente a las zonas bajas.",
     "Con exportaciones de enero a octubre a la baja (166.472 t, −10,4 %, y US$ 1.141 M, −16,4 %, según la JNC), una campaña 2026 corta y riesgos climáticos para 2027, los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-08",
-    "headline": "SENAMHI e Indeci: alerta roja por activación de quebradas del 8 al 9 de diciembre en Jaén, San Ignacio, Huancabamba y Leoncio Prado, y naranja en Chanchamayo, Satipo, Oxapampa y Sandia; un huaico cortó la vía Cusco–Quillabamba. ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
+    "asOf": "2026-12-09",
+    "headline": "SENAMHI: alerta roja por lluvias extremas del 9 al 10 de diciembre en Jaén, San Ignacio, Cutervo y Huancabamba, y alerta roja en 12 regiones (entre ellas Junín, Pasco, Huánuco y Ayacucho) hasta el 11; Indeci advierte quebradas en San Martín. ENFEN mantiene El Niño costero extraordinario hasta febrero de 2027",
     "items": [
-      "SENAMHI (aviso de corto plazo N.° 342) e Indeci (boletín N.° 243-2026, vía Infobae, 8-dic): alerta roja por activación de quebradas desde la 1:00 p. m. del 8 hasta la 1:00 p. m. del 9 de diciembre en 13 provincias de Cajamarca (Jaén y San Ignacio), Huancabamba y Ayabaca (Piura) y 11 de Huánuco (Leoncio Prado, Puerto Inca); naranja en Chanchamayo y Satipo (Junín), Oxapampa (Pasco) y Sandia (Puno); amarilla en Rodríguez de Mendoza, Utcubamba y Bagua (Amazonas), Moyobamba y Rioja (San Martín), La Convención (Cusco) y Huanta y La Mar (Ayacucho). Lluvias de hasta 40 mm/día en la sierra norte y de hasta 90 mm/día en la sierra sur.",
-      "Indeci (vía Infobae, 8-dic): un huaico el 7 de diciembre en Huayopata (La Convención, Cusco) interrumpió la carretera Cusco–Quillabamba en el sector Huamanpata.",
+      "SENAMHI (vía AP Noticias, 9-dic): alerta roja por lluvias de extrema intensidad desde el 9 hasta la 1:00 p. m. del 10 de diciembre en 12 provincias de Cajamarca (entre ellas Jaén, San Ignacio, Cutervo y Chota) y ocho de Piura (Huancabamba, Ayabaca, Morropón y Paita, entre otras).",
       "SENAMHI (aviso N.° 506, vía El Popular, 8-dic): alerta roja por lluvias de hasta extrema intensidad del 9 al 11 de diciembre en 12 regiones, entre ellas Cajamarca, Piura, Junín, Pasco, Huánuco y Ayacucho, con descargas eléctricas y ráfagas de unos 45 km/h.",
-      "SENAMHI (vía Exitosa, 4-dic): alerta roja del 4 al 5 de diciembre en Jaén, Huancabamba, Moyobamba, Lamas y Leoncio Prado, tras el decimosexto friaje (aviso N.° 499) que entró el 4 por la selva sur y central."
+      "Indeci (COEN, vía Diario Voces, 10-dic): San Martín figura entre las regiones con riesgo de activación de quebradas por lluvias en las próximas 24 horas.",
+      "SENAMHI · Indeci (vía Infobae, 8-dic): alerta roja por quebradas del 8 al 9 en Jaén, San Ignacio, Huancabamba y Leoncio Prado, naranja en Chanchamayo, Satipo, Oxapampa y Sandia; un huaico el 7 cortó la carretera Cusco–Quillabamba en Huayopata."
     ],
     "links": [
+      {
+        "t": "SENAMHI · AP Noticias (9-dic)",
+        "url": "https://www.apnoticias.pe/alerta-roja-en-el-norte-senamhi-alerta-lluvias-extremas-en-tumbes-piura-lambayeque-cajamarca-y-la-libertad-1526699"
+      },
+      {
+        "t": "Indeci · Diario Voces (10-dic)",
+        "url": "https://diariovoces.com.pe/indeci-advierte-riesgo-de-activacion-de-quebradas-en-san-martin-por-intensas-lluvias/"
+      },
       {
         "t": "SENAMHI · Indeci · Infobae (8-dic)",
         "url": "https://www.infobae.com/peru/2026/12/08/lluvias-en-peru-emiten-alerta-roja-por-posible-activacion-de-quebradas-en-ocho-regiones-hasta-el-9-de-diciembre/"
@@ -58,14 +66,6 @@
       {
         "t": "SENAMHI · Exitosa (2-dic)",
         "url": "https://www.exitosanoticias.pe/actualidad/senamhi-advierte-lluvias-intensas-selva-5-diciembre-que-regiones-seran-afectadas-n189456"
-      },
-      {
-        "t": "SENAMHI · El Popular (2-dic)",
-        "url": "https://elpopular.pe/actualidad/2026/12/02/alerta-roja-senamhi-advierte-intensas-lluvias-hasta-el-05-de-diciembre-revisa-aqui-que-regiones-estaran-en-riesgo-61934"
-      },
-      {
-        "t": "SENAMHI · Andina (30-nov)",
-        "url": "https://andina.pe/agencia/noticia-cuidado-lluvias-moderadas-a-extremas-persistiran-la-sierra-y-costa-norte-1101939.aspx"
       }
     ]
   },

@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T19:47:03Z",
+  "updatedAt": "2026-12-10T11:47:25Z",
   "items": [
+    {
+      "id": "n39",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "title": "El arábica sube 1,9 % a 275 ¢/lb por el rebalanceo de índices; inventarios de NY en máximos de cinco meses y medio",
+      "summary": "El 9 de diciembre el arábica marzo en ICE cerró en 275,00 ¢/lb (+505 puntos) y la robusta marzo subió 2 % a US$ 2.785 por tonelada, impulsadas por compras técnicas del rebalanceo anual de índices; las existencias certificadas de NY llegaron a 381.903 sacos, más del 90 % en almacenes europeos, a días de que el EUDR entre en vigor el 30 de diciembre. Más inventario certificado limita las subidas de la bolsa, mientras la trazabilidad EUDR pesa cada vez más en los contratos de café peruano para Europa."
+    },
+    {
+      "id": "p66",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "piura"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-09",
+      "source": "AP Noticias · SENAMHI",
+      "url": "https://www.apnoticias.pe/alerta-roja-en-el-norte-senamhi-alerta-lluvias-extremas-en-tumbes-piura-lambayeque-cajamarca-y-la-libertad-1526699",
+      "title": "SENAMHI renueva la alerta roja por lluvias extremas en Jaén, San Ignacio y Huancabamba",
+      "summary": "El SENAMHI fijó alerta roja por lluvias de extrema intensidad desde el 9 hasta la 1:00 p. m. del 10 de diciembre en 12 provincias de Cajamarca, entre ellas Jaén, San Ignacio y Cutervo, y en ocho de Piura, incluida Huancabamba y el puerto de Paita. Es la tercera alerta roja en una semana para el principal núcleo exportador del país: prever demoras en el acopio y en el traslado de los últimos lotes del año hacia Paita."
+    },
     {
       "id": "n38",
       "scope": "mundo",
@@ -85,22 +109,6 @@
       "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
     },
     {
-      "id": "p61",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "san-martin",
-        "huanuco"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-04",
-      "source": "Exitosa · SENAMHI",
-      "url": "https://www.exitosanoticias.pe/exitosa-peru/senamhi-alerta-lluvias-extremas-33-provincias-ocho-regiones-costa-selva-proximas-24-horas-n189659",
-      "title": "SENAMHI declara alerta roja por lluvias extremas en Jaén, Moyobamba y Leoncio Prado",
-      "summary": "Del 4 a la 1:00 p. m. del 5 de diciembre, el SENAMHI previó lluvias de hasta extrema intensidad en 33 provincias de ocho regiones, entre ellas Jaén (Cajamarca), Huancabamba (Piura), Moyobamba, Lamas y otras siete provincias de San Martín, y Leoncio Prado (Huánuco). Para quien compra, pesan los riesgos de cortes de vías hacia Paita y de humedad en el café almacenado, además de la roya en plena floración."
-    },
-    {
       "id": "p60",
       "scope": "pe",
       "regiones": [
@@ -114,16 +122,6 @@
       "url": "https://elpopular.pe/actualidad/2026/12/03/senamhi-advierte-llegada-del-decimosexto-friaje-desde-el-4-de-diciembre-evento-afectara-el-clima-en-diversas-regiones-del-peru-115749",
       "title": "SENAMHI anuncia friaje desde el 4 de diciembre en la selva sur y central",
       "summary": "El aviso N.° 499 prevé que el decimosexto friaje entre el 4 de diciembre por la selva sur y avance a la central, con mínimas de 21–23 °C, lluvias severas y más viento en Puno, Cusco, Junín, Madre de Dios y Ucayali, sumado al aviso N.° 497 de lluvias en 11 departamentos hasta el 5. Para la campaña 2027, las tormentas en plena floración de Sandia, La Convención y la selva central pueden afectar el cuajado."
-    },
-    {
-      "id": "n33",
-      "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-12-03",
-      "source": "Comunicaffe · Cepea",
-      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
-      "title": "Brasil: el arábica físico sube 3,6 % en noviembre y la robusta cae 9,9 %, según Cepea",
-      "summary": "Al 30 de noviembre, el indicador Cepea del arábica tipo 6 quedó en R$ 1.655,43 por saco de 60 kg (+3,57 % frente al 30-oct) y el de robusta en R$ 875,94 (−9,92 %), cerca de su costo de unos R$ 700; el USDA eleva la cosecha brasileña 2026/27 a 72,5 millones de sacos."
     },
     {
       "id": "p63",
