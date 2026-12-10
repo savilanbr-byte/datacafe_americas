@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-10T11:58:00Z",
+  "updatedAt": "2026-12-10T19:47:09Z",
   "items": [
+    {
+      "id": "s40",
+      "scope": "sv",
+      "regiones": [
+        "apaneca-ilamatepec",
+        "alotepec-metapan",
+        "tecapa-chinameca",
+        "cacahuatique"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-10",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/clima-el-salvador-vientos-nortes/1307970/2026/",
+      "title": "MARN: entran los vientos nortes este jueves con ráfagas de 35 a 60 km/h y lluvias aisladas en el occidente y oriente",
+      "summary": "Desde la tarde del 10 de diciembre el viento norte sopla de 10 a 25 km/h con ráfagas de 35 a 60 km/h, más fuertes en las zonas altas del norte, occidente y oriente, con lluvias aisladas en Santa Ana, Chalatenango, San Miguel y La Unión y máximas de hasta 38 °C. En plena corta, pide información de fruta caída en fincas altas y protege el café en patio de chubascos puntuales."
+    },
+    {
+      "id": "n44",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "The Fly · TipRanks",
+      "url": "https://tipranks.com/news/the-fly-commod/brisk-picking-in-vietnam-weighs-on-robusta-coffee-prices",
+      "title": "La cosecha rápida en Vietnam vuelve a presionar la robusta, cerca de su mínimo de tres años",
+      "summary": "El 10 de diciembre la robusta de marzo caía 2,3 % a US$2.722/t, cerca del mínimo de tres años de US$2.675 del martes, y el arábica de marzo bajaba 0,2 % a 274,4 ¢/lb; un comerciante estima que Vietnam ya recogió cerca del 50 % de su cosecha. Una robusta barata limita el soporte al arábica y favorece al comprador al negociar café salvadoreño."
+    },
     {
       "id": "n43",
       "scope": "mundo",
@@ -43,21 +69,6 @@
       "summary": "En una catación organizada por la embajada se presentaron cafés bourbon y pacamara a Bero Coffee Singapore (que ya importa café salvadoreño), a las marcas Jaxinn y Paksong Coffee y a la panadería Bakery Brera, que mostró interés en comprarlos; la nota no da volúmenes ni precios. Señala más demanda asiática para los microlotes de especialidad del país."
     },
     {
-      "id": "s38",
-      "scope": "sv",
-      "regiones": [
-        "alotepec-metapan",
-        "apaneca-ilamatepec",
-        "cacahuatique"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-08",
-      "source": "El Diario de Hoy (MARN)",
-      "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-pronostico-meteorologico/1307581/2026/",
-      "title": "MARN: vientos nortes con ráfagas de hasta 60 km/h del 10 al 12 de diciembre",
-      "summary": "El MARN prevé viento de 10 a 25 km/h con ráfagas de 40 a 60 km/h desde el jueves 10 hasta la madrugada del sábado 12, con tardes de hasta 39 °C en el oriente y madrugadas frescas. En plena corta del café de altura, conviene preguntar por fruta caída y proteger el café en patio."
-    },
-    {
       "id": "s36",
       "scope": "sv",
       "regiones": [
@@ -79,16 +90,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
       "title": "El arábica rebota casi 2 % a 271,80 ¢/lb mientras la robusta cae con exportaciones récord de Vietnam",
       "summary": "El jueves 3 de diciembre el contrato de marzo cerró en 271,80 ¢/lb y la robusta de enero cayó 1,1 % a US$2.920/t; los inventarios certificados de arábica subieron a 327.085 sacos, máximo de más de cuatro meses, y Vietnam exportó 1,67 millones de toneladas de enero a noviembre (+18,3 %). Con más café certificado en Nueva York, el comprador mantiene margen para negociar diferenciales en El Salvador."
-    },
-    {
-      "id": "n39",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Reuters · Business Recorder",
-      "url": "https://www.brecorder.com/news/40452034/vietnam-coffee-prices-rebound",
-      "title": "Vietnam: el robusta en finca repunta a 72.800–74.000 dong/kg con un tercio de la cosecha recogida",
-      "summary": "Los caficultores de las Tierras Altas Centrales vendieron a US$2,82–2,87/kg, frente a 69.200–70.000 dong una semana antes, y la robusta de marzo subió 1 % a US$2.921/t el miércoles; la cosecha terminaría en enero. Una gran oferta de robusta sigue limitando el soporte para los precios del arábica centroamericano."
     },
     {
       "id": "s34",
