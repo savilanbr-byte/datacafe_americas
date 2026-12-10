@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:47:50Z",
+  "updatedAt": "2026-12-10T19:46:35Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia Banguat",
@@ -24,7 +24,7 @@
       "asOf": "2026-01-14",
       "source": "Anacafé · República",
       "url": "https://republica.com/economia/cafe-de-guatemala-cierra-con-precio-historico-usd-344-por-quintal-oro-20261141240",
-      "note": "Récord. 2023-24: US$235,37. Anacafé aún no publica el promedio de registro oficial de 2025-26; Prensa Libre (3-nov) cita un promedio de US$336 por quintal oro en 2025-26 (−2,3 %), cifra que no es el registro oficial. Esperado 2026-27: US$275–300. Prensa Libre (3-nov) cita un promedio de US$336 para 2025-26, sin precisar que sea el de registro de Anacafé; no se usa como referencia hasta que Anacafé lo publique."
+      "note": "Récord. 2023-24: US$235,37. Anacafé aún no publica el promedio de registro oficial de 2025-26; Prensa Libre (3-nov) cita un promedio de US$336 por quintal oro en 2025-26 (−2,3 %), cifra que no es el registro oficial. Esperado 2026-27: US$275–300."
     },
     "expoVol": {
       "label": "Exportación 2025-26 (cierre del año cafetero)",
