@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:46:47Z",
+  "updatedAt": "2026-12-10T11:47:46Z",
   "items": [
     {
       "id": "ni26",
@@ -75,16 +75,6 @@
       "summary": "Tras dos aplazamientos, desde el 30-dic-2026 los importadores grandes y medianos de la UE deben presentar la debida diligencia con la geolocalización de las parcelas y prueba de que no hubo deforestación después del 31-dic-2020 (las micro y pequeñas empresas, desde el 30-jun-2027); los lotes sin trazabilidad podrían quedar fuera del mercado europeo. Para comprar café de Nicaragua con destino a Europa, conviene exigir ya los polígonos o puntos GPS de las fincas y la trazabilidad por lote de cooperativas y beneficios."
     },
     {
-      "id": "n43",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "El arábica sube casi 2 % pero los inventarios de ICE llegan a 327.085 sacos; Vietnam presiona al robusta",
-      "summary": "El 3-dic el arábica de marzo cerró en 271,80 ¢/lb (+casi 2 %) mientras los inventarios certificados subieron a 327.085 sacos, máximo en más de cuatro meses; el robusta de enero cayó 1,1 % a US$2.920/t porque Vietnam exportó 1,67 M t entre enero y noviembre (+18,3 %). Más inventario certificado y robusta barato restan soporte a los precios de compra del café nicaragüense."
-    },
-    {
       "id": "n44",
       "scope": "mundo",
       "tag": "Producción",
@@ -113,6 +103,16 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "El robusta marca un nuevo mínimo y los inventarios de arábica en ICE suben a 375.341 sacos",
       "summary": "El 8-dic el arábica de diciembre subió 0,2 % a 269,95 ¢/lb, pero los inventarios certificados llegaron a 375.341 sacos (más 180.343 en espera de clasificación); el robusta de marzo cayó 1,8 % a US$2.728/t por la oferta de Vietnam, y Colombia produjo 11,15 M de sacos de enero a noviembre (−10 %). Más inventario en NY pesa sobre el precio al fijar contratos de café nicaragüense, aunque la menor oferta colombiana sostiene la demanda de lavados centroamericanos."
+    },
+    {
+      "id": "n48",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Wisevoter (Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
+      "title": "El arábica sube casi 1,9 % y el robusta 2,5 % por compras esperadas de fondos índice",
+      "summary": "El 9-dic el arábica de marzo ganó 5,10 ¢/lb (+1,89 %) y el robusta de enero 68 puntos (+2,5 %), un día después de que el robusta tocara un mínimo de tres años, porque Sucafina prevé que el rebalanceo anual de índices sume entre 8.000 y 11.000 contratos de compra; los inventarios certificados de arábica siguen en máximos de más de cinco meses (375.341 sacos el 8-dic). El rebote es técnico: con más inventario en ICE y Vietnam rumbo a una cosecha récord de 33,2 M de sacos, conviene no dar por hecho que el alza dure al fijar precio del café nicaragüense."
     }
   ]
 }
