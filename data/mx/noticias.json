@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T19:50:00Z",
+  "updatedAt": "2026-12-10T11:47:38Z",
   "items": [
+    {
+      "id": "m67",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-09",
+      "source": "Meganoticias Tuxtla",
+      "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304",
+      "title": "Chiapas cosecha unas 292.000 toneladas de café y sus productores esperan el padrón único de Agricultura",
+      "summary": "Según el INEGI, Chiapas siembra 289.142 ha de café, cosecha 271.925 ha y produce 292.130 t; tras el acuerdo con Nestlé (600 millones de pesos extra para 165.000 productores de cinco estados), Agricultura armará un padrón de productores y busca reducir intermediarios. Productores del Soconusco (Unión Juárez) se quejan del alza en el costo de la mano de obra."
+    },
+    {
+      "id": "n41",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Barchart · Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
+      "title": "El café rebota por compras esperadas de fondos índice; los inventarios de arábica en ICE suben a 375.341 sacos",
+      "summary": "El arábica de marzo subió 5,10 ¢ (+1,9 %) y el robusta de enero 2,5 % el 9-dic, tras su mínimo de tres años, porque Sucafina prevé compras de 8.000–11.000 contratos por el rebalanceo de índices. Los inventarios certificados de arábica llegaron a 375.341 sacos (máximo de 5 meses) y Vietnam exportó 15 % más en noviembre: hay más oferta, lo que frena los diferenciales del café lavado mexicano."
+    },
     {
       "id": "m66",
       "scope": "mx",
@@ -52,16 +76,6 @@
       "url": "https://vivalanoticia.mx/mexico-pierde-16-de-su-superficie-cafetalera-en-dos-decadas-productores-enfrentan-crisis-de-rentabilidad",
       "title": "México pierde 16 % de su superficie cafetalera en 20 años",
       "summary": "La superficie con café pasó de 780.000 hectáreas en 2006 a unas 658.000 proyectadas para 2026, y el USDA estima la cosecha 2026-27 en 4,135 millones de sacos de 60 kg (248.100 t de oro); 60 % de los cafetales son viejos y menos de 10 % de los productores tiene crédito, seguro o asistencia técnica. Para el comprador, la oferta exportable seguirá limitada y concentrada."
-    },
-    {
-      "id": "n39",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El robusta cae 3,8 % a mínimo de 1,5 semanas y los inventarios de arábica en ICE suben a 335.712 sacos",
-      "summary": "El 7-dic el arábica de marzo subió 0,6 % y el robusta de enero cayó 3,8 % por la oferta de Vietnam, que exportó 102.000 t en noviembre (+15 %) y apunta a una cosecha récord de 33,2 M sacos (USDA); los inventarios certificados de arábica llegaron a 335.712 sacos, máximo de 4,5 meses, frente al mínimo de 186.414 del 16-nov. Más café disponible en bolsa y un robusta débil restan presión al diferencial del café mexicano."
     },
     {
       "id": "m65",
