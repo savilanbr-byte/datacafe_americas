@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T19:52:00Z",
+  "updatedAt": "2026-12-10T11:55:00Z",
   "items": [
+    {
+      "id": "n10a",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Exportaciones",
+      "date": "2026-12-09",
+      "source": "Cecafé",
+      "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/",
+      "title": "Brasil embarcó 4,43 millones de sacos en noviembre, 22,3 % más que hace un año",
+      "summary": "Según Cecafé, el año-cosecha 2026/27 suma 21,1 millones de sacos de julio a noviembre (+20,8 %), aunque el ingreso de noviembre bajó 2,6 % a US$1.513 millones por los menores precios; el canéfora acumula 6,5 millones de sacos en el año (+72,6 %). Hay abundante oferta brasileña disponible para cerrar embarques."
+    },
     {
       "id": "n09b",
       "scope": "am",
@@ -97,6 +108,16 @@
       "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/",
       "title": "La Unión de Cafeteros anuncia un paro nacional en 2027 por la crisis del sector",
       "summary": "La UCC pide aranceles de hasta 70 % a las importaciones de café (1,57 M sacos en 12 meses) tras una caída de 24 % del precio internacional y una revaluación del peso cercana al 20 %; las exportaciones de noviembre fueron 1,07 M sacos (−12 %). Hay riesgo de disrupciones en la oferta colombiana en 2027."
+    },
+    {
+      "id": "n10b",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "Vietnam exporta 27,8 millones de sacos en once meses, 18,3 % más",
+      "summary": "Vietnam despachó 1,67 millones de toneladas entre enero y noviembre y unas 102.000 toneladas en noviembre (+15 %), aunque el ingreso cayó 5,3 % a US$7.550 millones. La presión del robusta vietnamita sigue pesando sobre Londres y sobre los conilon brasileños."
     },
     {
       "id": "n04c",
@@ -220,17 +241,6 @@
       "id": "n03f"
     },
     {
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Producción",
-      "date": "2026-12-02",
-      "source": "El Espectador",
-      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/",
-      "title": "Congreso Cafetero: Colombia cierra un año con 12,56 millones de sacos y exportaciones a la baja",
-      "summary": "Al abrir el 95.º Congreso Cafetero, el gerente de la FNC informó que la producción de los últimos 12 meses cayó 14,8% a 12,56 millones de sacos y las exportaciones 11% a 11,8 millones de sacos. Dijo además que la revaluación del peso (la TRM bajó 7,76%) le restó al sector unos COP 4 billones. Para los compradores, la oferta colombiana sigue estrecha, y la FNC destacó que los inventarios certificados de Nueva York y Japón están en mínimos y que la curva de precios lleva invertida desde enero de 2024.",
-      "id": "n03l"
-    },
-    {
       "scope": "mundo",
       "tag": "Exportaciones",
       "date": "2026-12-02",
@@ -239,17 +249,6 @@
       "title": "Etiopía logra un récord de US$1.160 millones en exportaciones de café en cuatro meses",
       "summary": "Según la Autoridad Etíope del Café y el Té, Etiopía exportó 167.800 toneladas en los primeros cuatro meses de su año fiscal 2026/27. Son 24.600 toneladas y US$157,2 millones más que un año antes, y Arabia Saudita, Alemania y China fueron los principales compradores. El mayor flujo de arábicas lavados y naturales etíopes amplía la oferta alternativa para los compradores de cafés suaves.",
       "id": "n03o"
-    },
-    {
-      "id": "a2",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Agricultura",
-      "date": "2026-12-02",
-      "source": "CNN Brasil · Reuters",
-      "url": "https://www.cnnbrasil.com.br/agro/colombia-comecara-a-plantar/",
-      "title": "Colombia sembrará desde 2027 Fronterra, un arábica para zonas bajas",
-      "summary": "La FNC presentó Fronterra, variedad resistente a la roya para 800–1.200 msnm, que según el gremio podría abrir unos 5,2 millones de hectáreas; la cosecha actual se estima en 12,5 millones de sacos. Es una apuesta de mediano plazo por más oferta colombiana."
     },
     {
       "scope": "am",
