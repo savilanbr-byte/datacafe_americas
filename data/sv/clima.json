@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-14T11:47:46Z",
+  "updatedAt": "2026-12-14T19:46:28Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "forecastSource": {
     "name": "MET Norway · Yr",
@@ -30,7 +30,7 @@
     "Segundo evento de nortes del 15 al 20 de diciembre, con ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte: en plena corta del café de altura en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, pide información de fruta caída y asegura el café en patios y toldos expuestos.",
     "Lluvias puntuales el 14 y 15 de diciembre: pueden interrumpir unos días el secado en patio; pregunta por la humedad del pergamino antes de cerrar lotes y evita comprar café rehumedecido.",
     "Con días cálidos y viento seco después del 15, el secado será rápido en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec: vigila el sobresecado y el pergamino agrietado.",
-    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
+    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (Niño 3.4 en +2,3 °C en noviembre, según NOAA) y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
     "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
   ],
   "avisos": {
