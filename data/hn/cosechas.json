@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T19:46:42Z",
+ "updatedAt": "2026-12-14T11:48:24Z",
  "temporada": "2026-27",
  "fuente": "Mercanta",
  "url": "https://coffeehunter.com/our-origins/honduras/",
@@ -96,6 +96,15 @@
   }
  },
  "reportes": [
+  {
+   "id": "h9",
+   "fecha": "2026-12-13",
+   "region": "Honduras",
+   "tipo": "noticia",
+   "texto": "La SAG (ministro Moisés Molina) prevé exportar algo menos que en 2025-26 por El Niño y más roya, con reportes de grano vano en algunas zonas, sin cifras de daño.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
+  },
   {
    "id": "h8",
    "fecha": "2026-12-03",

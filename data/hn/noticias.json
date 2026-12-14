@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-10T19:46:42Z",
+  "updatedAt": "2026-12-14T11:48:24Z",
   "items": [
+    {
+      "id": "n45",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-14",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "La robusta cae a su mínimo de tres años y las existencias certificadas de NY suben a 413.877 sacos",
+      "summary": "El viernes 11 la robusta de marzo cayó 3,5 % a US$2.647/t y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb tras superar los 280 ¢ en la sesión; las existencias certificadas de Nueva York llegaron a 413.877 sacos, máximo de seis meses. Safras & Mercado estima 75,65 M de sacos para Brasil 2026-27 (61 % vendido) e Itaú BBA un superávit mundial: más inventario en bolsa resta soporte al precio base del lavado hondureño; el USDA publica su informe mundial el 16-dic."
+    },
+    {
+      "id": "h41",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-13",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/",
+      "title": "La SAG prevé exportar algo menos de café por El Niño y el aumento de la roya",
+      "summary": "El ministro de Agricultura, Moisés Molina, anticipa una cosecha exportable «ligeramente por debajo» de la anterior, que según sus cifras rondó 7,7 M de quintales producidos y cerca de US$2.200 M por la sequía de El Niño, más incidencia de roya y reportes de grano vano en algunas zonas, sin dar cifras de daño. Para el comprador: más variabilidad de rendimiento y calidad entre lotes; conviene catar y medir rendimiento antes de fijar precio."
+    },
+    {
+      "id": "h43",
+      "scope": "hn",
+      "regiones": [
+        "agalta",
+        "copan"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-11",
+      "source": "Radio HRN · COPECO",
+      "url": "https://www.radiohrn.hn/clima-fin-de-semana-habra-frio-lluvias-calor-esto-pronostica-copeco-2026-12-11",
+      "title": "COPECO: fin de semana seco, vaguada prefrontal el lunes y menos frentes fríos por El Niño",
+      "summary": "Tras lluvias de 10 a 20 mm en Colón y el norte de Olancho (alerta verde, crecidas en Gualaco), COPECO previó un fin de semana seco y fresco y el regreso de la lluvia el lunes 14 al norte y la costa caribe por una vaguada prefrontal; El Niño está reduciendo los frentes fríos de diciembre. Secado favorable en el centro y occidente; en Agalta y el norte de Santa Bárbara, vigilar la humedad del pergamino."
+    },
     {
       "id": "n44",
       "scope": "mundo",
@@ -20,6 +55,19 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "La robusta marca nuevo mínimo histórico y las existencias certificadas de arábica suben a 375.341 sacos",
       "summary": "El 8-dic el arábica subió 0,2 % a 269,95 ¢/lb mientras la robusta de marzo cayó 1,8 % a un mínimo de US$2.728/t; las existencias certificadas de arábica en ICE subieron a 375.341 sacos (con 180.343 más en espera de certificación) y Colombia produjo 13 % menos en noviembre. En México, Nestlé pactó pagar 53 pesos por kilo a los caficultores de Chiapas. Más inventario en bolsa resta soporte al precio base del café lavado hondureño."
+    },
+    {
+      "id": "h42",
+      "scope": "hn",
+      "regiones": [
+        "opalaca"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-08",
+      "source": "El Heraldo",
+      "url": "https://www.elheraldo.hn/hondurenosenelmundo/viene-honduras-cafe-santa-barbara-cumple-10-anos-praga-republica-checa-subasta-navidena-PP32866458",
+      "title": "Café de Finca Jerusalén (Santa Bárbara) cumple diez años en Praga y se subasta en Navidad",
+      "summary": "El tostador checo Cafe Ebel subasta en línea del 7 al 13 de diciembre un lote de 50 kg de Parainema natural y Gesha honey de Finca Jerusalén (1.350–1.600 m), a 590 coronas (L1.531,90) la bolsa de 250 g. Muestra la demanda de microlotes de variedades y procesos especiales de Santa Bárbara con relación directa productor-tostador."
     },
     {
       "id": "n42",
@@ -54,16 +102,6 @@
       "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/",
       "title": "COPECO descarta frente frío esta semana y la temporada seca avanza hacia el interior",
       "summary": "Solo un frente frío ha entrado al país (finales de noviembre); para esta semana COPECO prevé condiciones estables y mayormente secas, con lluvias moderadas solo en Gracias a Dios, Colón y sectores de Olancho (Catacamas, Patuca) y temperaturas aún menos frescas que otros años. Buena ventana de secado al sol en el centro y occidente en plena subida del corte; en Olancho conviene vigilar la humedad del pergamino."
-    },
-    {
-      "id": "n39",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Business Recorder · Reuters",
-      "url": "https://brecorder.com/news/40452033/london-cocoa-turns-lower-after-setting-six-week-high",
-      "title": "Vietnam acelera su cosecha y la robusta baja a US$2.900 por tonelada",
-      "summary": "La robusta cedió 0,7 % a US$2.900/t y el arábica subió 0,75 % a 268,6 ¢/lb; Vietnam lleva cerca de un tercio de la cosecha, que terminaría en enero, y exportó 1,67 M t en once meses (+18,3 %). Más oferta de robusta mantiene presión sobre los precios y los diferenciales del café hondureño."
     },
     {
       "id": "h38",
@@ -123,19 +161,6 @@
       "url": "https://www.laprensa.hn/portada/ingreso-tres-frentes-frios-zonas-lluvias-diciembre-AP32794589",
       "title": "Empieza la temporada de frentes fríos: hasta tres en diciembre y centro y sur más secos",
       "summary": "La temporada oficial de frentes fríos va del 1 de diciembre a la primera o segunda semana de marzo; el meteorólogo Alberto López estima dos o tres frentes en diciembre, con más lluvia en la costa, y la UNAH advierte que las condiciones secas podrían acentuarse en el centro y el sur. Para el pico de cosecha: días de lluvia en el norte que frenan el secado y más estrés hídrico en los cafetales bajos del centro y sur."
-    },
-    {
-      "id": "h33",
-      "scope": "hn",
-      "regiones": [
-        "montecillos"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-11-27",
-      "source": "Contracorriente",
-      "url": "https://contracorriente.red/2026/11/27/las-mujeres-indigenas-lenca-que-combaten-la-violencia-cultivando-cafe-organico-en-el-occidente-de-honduras",
-      "title": "Comucap, cooperativa de mujeres lencas de La Paz, exporta unas 580 toneladas de café orgánico al año",
-      "summary": "La Coordinadora de Mujeres Campesinas de La Paz (Comucap), con 502 socias y 650 hectáreas en ocho municipios entre Marcala y Chinacla, vende café con certificación orgánica y de comercio justo (desde 2018) a la UE, EE. UU. y México, unos 30 contenedores al año. Es una fuente de lotes certificados de Montecillos con trazabilidad de grupo."
     }
   ]
 }

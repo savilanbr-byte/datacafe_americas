@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:46:42Z",
+  "updatedAt": "2026-12-14T11:48:24Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Siguen días mayormente secos en el centro y el sur: buena ventana para el secado al sol en Montecillos, Comayagua y Opalaca justo cuando sube el corte; aprovecha para cerrar compras de pergamino seco con humedad dentro de norma.",
-    "El viento del norte trae chubascos al noroccidente, el norte y el oriente (Copán y norte de Santa Bárbara, Agalta y El Paraíso): el secado en patios abiertos puede quedar irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
-    "El Niño fuerte (+2,5 °C en Niño 3.4) mantiene un fin de año más seco y cálido de lo normal: los cafetales bajos (800–1.100 m) del corredor seco son los más golpeados; espera más grano pequeño y defectos en los lotes de bajío.",
-    "La cosecha arrancó desigual y faltan recolectores justo antes del pico (diciembre a febrero concentra 80–85 % del corte): con calor y días secos la maduración se acelera y crece el riesgo de grano sobremaduro o caído; revisa la calidad de los primeros lotes.",
-    "Quedan frentes fríos por venir en la temporada (hasta marzo): cuando entren traerán días de lluvia en el norte y en las montañas de Santa Bárbara, Yoro y Olancho; programa retiros y exige secadoras o patios techados en esas zonas."
+    "Centro y occidente siguen mayormente secos: buena ventana para el secado al sol en Montecillos, Opalaca, Comayagua y Copán cuando el corte entra en su pico; aprovecha para cerrar pergamino seco con humedad dentro de norma.",
+    "La lluvia se concentra en el norte y el oriente (alerta verde en Colón y norte de Olancho, con crecidas en Gualaco): en Agalta el secado al aire libre queda irregular y los caminos pueden retrasar retiros; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
+    "El lunes 14 una vaguada prefrontal devuelve lluvias al norte y a la costa caribe: en las montañas de Santa Bárbara, Yoro y Olancho programa los retiros y exige patios techados o secadoras.",
+    "El Niño fuerte (+2,5 °C en Niño 3.4) deja un diciembre con menos frentes fríos y más seco y cálido de lo normal: la maduración se acelera en los cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los primeros lotes de bajío.",
+    "La SAG reconoce más roya y reportes de grano vano en algunas zonas: en el pico de la cosecha (diciembre a febrero) conviene catar y medir rendimiento de cada lote antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-10",
-    "headline": "COPECO/CENAOS: viento del norte y noreste deja chubascos débiles a localmente moderados en el noroccidente, el norte y el oriente; el resto del país sigue mayormente seco",
+    "asOf": "2026-12-11",
+    "headline": "COPECO: fin de semana seco y fresco; el lunes 14 una vaguada prefrontal devuelve las lluvias al norte y la costa caribe. El Niño reduce los frentes fríos de diciembre",
     "items": [
-      "La masa de aire frío está sobre México y solo tiene efectos indirectos en Honduras; no entra un frente frío. Lluvias más importantes en el norte de Cortés durante la noche.",
-      "Lluvias débiles y aisladas en el centro; ligero descenso de temperatura en los valles del norte y del oriente y algo más de viento en el sur.",
-      "Temperaturas: occidente 30/13 °C, oriente 29/17 °C, región central 28/19 °C; el sur, la zona más caliente, hasta 37 °C."
+      "Sábado 12 y domingo 13 mayormente secos y estables, con aire fresco por factores estacionales (cielos despejados y viento en calma), no por un frente frío; chubascos débiles por la tarde en el oriente y las montañas del norte y del centro.",
+      "Alerta verde vigente en Colón, norte de Olancho y norte de Cortés; el viernes 11 se esperaron de 10 a 20 mm (máximos de 30 mm) en Colón, Gracias a Dios y el norte de Olancho, con riesgo de crecidas en Gualaco y San Esteban.",
+      "Temperaturas del sábado 12: La Esperanza 22/14 °C, Distrito Central 26/17 °C, Choluteca y Nacaome hasta 38 °C."
     ],
     "links": [
       {
@@ -48,12 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "El Heraldo (10-dic)",
-        "url": "https://www.elheraldo.hn/honduras/vientos-norte-dejaran-lluvias-regiones-honduras-jueves-10-diciembre-CB32885326"
+        "t": "Radio HRN (11-dic, fin de semana y lunes)",
+        "url": "https://www.radiohrn.hn/clima-fin-de-semana-habra-frio-lluvias-calor-esto-pronostica-copeco-2026-12-11"
       },
       {
-        "t": "Radio HRN (9-dic, masa de aire frío)",
-        "url": "https://www.radiohrn.hn/los-efectos-que-dejara-en-honduras-una-masa-de-aire-frio-donde-habra-lluvias-2026-12-09"
+        "t": "Radio HRN (10-dic, alerta verde)",
+        "url": "https://www.radiohrn.hn/cuna-de-alta-presion-dejara-lluvias-estas-zonas-este-viernes-clima-navideno-honduras-2026-12-10"
       }
     ]
   },
