@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:49:14Z",
+  "updatedAt": "2026-12-14T19:47:59Z",
   "temporada": "2026",
   "fuente": "Gestión · Agraria",
   "url": "https://gestion.pe/economia/cafe-se-tomaria-frio-exportaciones-peruanas-se-alejarian-de-un-record-en-2026-noticia/",
@@ -208,6 +208,15 @@
     }
   },
   "reportes": [
+    {
+      "id": "p18",
+      "fecha": "2026-12-14",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "Aduanas (vía FreshFruit): entre enero y noviembre de 2026 se exportaron 205.123 t de café (−10 %) por US$ 1.357,9 M; en noviembre solo 19.292 t (−39 %), señal del cierre de la campaña 2026.",
+      "fuente": "FreshFruit",
+      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/"
+    },
     {
       "id": "p17",
       "fecha": "2026-12-14",

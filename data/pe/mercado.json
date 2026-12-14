@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:49:14Z",
+  "updatedAt": "2026-12-14T19:47:59Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
@@ -16,35 +16,35 @@
       "note": "El viernes 11 de diciembre cerró en S/3,466 (BCRP vía El Comercio), −0,010 frente al jueves 10 (S/3,476); en diciembre va de S/3,466 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
-      "label": "Precio promedio de exportación ene–oct 2026",
-      "value": 315.32,
+      "label": "Precio promedio de exportación ene–nov 2026",
+      "value": 304.52,
       "dec": 2,
       "unit": "USD/quintal",
-      "asOf": "2026-12-01",
-      "source": "JNC · Agraria",
-      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
-      "note": "Quintal de 46 kg (US$ 6,855 por kg): US$ 1.141,1 M ÷ 166,472 millones de kg de café verde, enero a octubre de 2026. En ene–oct de 2025 fue US$ 7,352 por kg (US$ 338,20 el quintal)."
+      "asOf": "2026-12-14",
+      "source": "SUNAT (aduanas) · FreshFruit",
+      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
+      "note": "Quintal de 46 kg (US$ 6,62 por kg, −12 % frente a 2025): US$ 1.357,9 M ÷ 205,123 millones de kg, enero a noviembre de 2026, según aduanas vía FreshFruit. En noviembre solo, US$ 5,35 por kg (US$ 246 el quintal)."
     },
     "expoValor": {
-      "label": "Exportaciones ene–oct 2026",
-      "value": 1141,
+      "label": "Exportaciones ene–nov 2026",
+      "value": 1358,
       "dec": 0,
       "unit": "M USD",
-      "asOf": "2026-12-01",
-      "source": "JNC · Agraria",
-      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
-      "note": "Café verde, enero a octubre de 2026: US$ 1.141,1 M, −16,4 % frente a ene–oct de 2025 (US$ 1.365,7 M), según la JNC. La JNC proyecta cerrar 2026 con US$ 1.505 M (−18,7 %) y 220 mil t (−11 %). Ojo: el dato ene–set de SUNAT vía Gestión (US$ 969 M, −2,9 %) usaba otra base."
+      "asOf": "2026-12-14",
+      "source": "SUNAT (aduanas) · FreshFruit",
+      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
+      "note": "Café, enero a noviembre de 2026: US$ 1.357,9 M, −21 % frente a ene–nov de 2025, según datos de aduanas recopilados por FreshFruit. Solo noviembre: 19.292 t (−39 %) a US$ 5,35 por kg, el precio más bajo desde noviembre de 2024. FreshFruit proyecta cerrar 2026 en US$ 1.430 M; la JNC, con otra base, daba US$ 1.141,1 M a octubre."
     },
     "expoVol": {
-      "label": "Volumen exportado ene–oct 2026",
-      "value": 166.5,
+      "label": "Volumen exportado ene–nov 2026",
+      "value": 205.1,
       "dec": 1,
       "unit": "mil t",
-      "changePct": -10.4,
-      "asOf": "2026-12-01",
-      "source": "JNC · Agraria",
-      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
-      "note": "Café verde: 166.472 t (3.618.961 quintales) entre enero y octubre de 2026, frente a 185.754 t en ene–oct de 2025 (−10,4 %), según la JNC."
+      "changePct": -10.0,
+      "asOf": "2026-12-14",
+      "source": "SUNAT (aduanas) · FreshFruit",
+      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
+      "note": "Café: 205.123 t entre enero y noviembre de 2026 (−10 % frente a ene–nov de 2025), según aduanas vía FreshFruit. Hasta agosto se exportaron 115.611 t (+8 %); de setiembre a noviembre, 89.512 t (−25 %)."
     },
     "prod": {
       "label": "Producción de setiembre 2026 (INEI)",
@@ -69,12 +69,12 @@
     }
   },
   "ref": {
-    "asOf": "2026-12-01",
-    "cosecha": "ene–oct 2026",
-    "periodo": "enero a octubre de 2026",
-    "expo": 315.32,
+    "asOf": "2026-12-14",
+    "cosecha": "ene–nov 2026",
+    "periodo": "enero a noviembre de 2026",
+    "expo": 304.52,
     "qqKg": 46,
-    "fuente": "JNC vía Agraria (valor y volumen de café verde)",
+    "fuente": "SUNAT (aduanas) vía FreshFruit (valor y volumen de café)",
     "nyMeses": [
       [
         "2026-01",
@@ -115,12 +115,16 @@
       [
         "2026-10",
         285.1
+      ],
+      [
+        "2026-11",
+        268.98
       ]
     ],
     "nyFuente": "OIC · promedio mensual (2.ª y 3.ª posición)",
-    "expoUrl": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
-    "nyUrl": "https://ico.org/documents/cy2026-27/cmr-1026-e.pdf",
-    "nota": "Precio calculado con el valor (US$ 1.141,1 M) y el volumen (166.472 t) de café verde de enero a octubre, según la JNC. Buena parte de lo embarcado se fijó meses antes, cuando la bolsa estaba más alta: el diferencial del día puede ser menor."
+    "expoUrl": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
+    "nyUrl": "https://ico.org/documents/cy2026-27/cmr-1126-e.pdf",
+    "nota": "Precio calculado con el valor (US$ 1.357,9 M) y el volumen (205.123 t) de café exportado de enero a noviembre, según aduanas vía FreshFruit (la JNC usa otra base). Buena parte de lo embarcado se fijó meses antes, cuando la bolsa estaba más alta: el diferencial del día puede ser menor."
   },
   "oferta": {
     "title": "Exportación por región · ene–set 2026",

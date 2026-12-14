@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-12-14T11:49:14Z",
+  "updatedAt": "2026-12-14T19:47:59Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
     "Las lluvias no dan tregua en el norte y el centro: tras tres alertas rojas en una semana, el SENAMHI emitió el aviso N.° 510 (12 al 14 de diciembre) y el N.° 515 (15 al 17) con hasta 60 mm/día en la sierra norte, que cubren Cajamarca, Piura, Junín, Pasco y Huánuco. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos de diciembre.",
     "En la selva central y sur, el huaico del 7 de diciembre en la carretera Cusco–Quillabamba recuerda que la salida del café de La Convención es frágil. El agua alivia el déficit hídrico en plena floración y cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
     "Con El Niño costero extraordinario hasta febrero de 2027 (ENFEN) y El Niño fuerte a muy fuerte en el Pacífico central (NOAA), el riesgo de lluvias excesivas en el norte sigue alto todo el verano: para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado este verano.",
-    "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones de enero a octubre a la baja (−10,4 % en volumen), los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
+    "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones de enero a noviembre a la baja (205.123 t, −10 %; en noviembre solo 19.292 t, −39 %, según aduanas), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
