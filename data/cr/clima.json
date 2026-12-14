@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:46:12Z",
+  "updatedAt": "2026-12-14T11:47:50Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,33 +22,33 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, tienen hoy jueves el último día seco para secar al sol; desde esta noche la Onda Fría n.º 6 traería nubes y lluvias al norte y este del Valle Central: conviene adelantar el secado de lotes naturales y honey y pedir humedad final al cerrar contratos.",
-    "Zona Norte y Turrialba, de influencia Caribe, vuelven a lluvias y nubosidad desde la noche del jueves: más secado mecánico y riesgo de atrasos o defectos en patios; el ICAFE ya advierte que la humedad en esas zonas favorece antracnosis, roya y ojo de gallo.",
-    "Las ráfagas de hasta 90 km/h en las montañas del norte de Guanacaste y del Valle Central pueden botar fruta madura en fincas expuestas en plena recolección.",
-    "Pérez Zeledón y Coto Brus, en la recta final de su pico, solo verían aguaceros aislados en el Pacífico Sur: recolección y secado normales.",
-    "Los Santos arrancó su cosecha con tiempo seco; con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la fruta madura rápido y de forma dispareja (lo que el ICAFE asocia al déficit hídrico del Pacífico), y sube el riesgo de broca: vigila la uniformidad de la maduración en lotes SHB."
+    "Valle Central y Valle Occidental, en pico de recolección, recuperan desde el domingo un tiempo más seco tras las lluvias ocasionales del empuje frío n.º 6: buena ventana para el secado al sol de naturales y honey, pero conviene pedir humedad final de los lotes secados entre el 11 y el 12 de diciembre.",
+    "Zona Norte y Turrialba, de influencia Caribe, tuvieron lluvias el viernes y el sábado: más secado mecánico y riesgo de defectos en patio; la humedad favorece antracnosis, roya y ojo de gallo, según ha advertido el ICAFE.",
+    "Los alisios de 70 a 90 km/h, que volverían a reforzarse a mitad de semana, pueden botar fruta madura en fincas expuestas del norte de Guanacaste, Tilarán y los pasos del Valle Central.",
+    "Pérez Zeledón y Coto Brus, en la recta final de su cosecha, siguen sin lluvias importantes en el Pacífico Sur: recolección y secado normales.",
+    "Los Santos arranca su cosecha con tiempo seco; con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la maduración puede ser rápida y dispareja y sube el riesgo de broca: vigila la uniformidad de los lotes SHB."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-10",
-    "headline": "IMN: jueves con alisios acelerados y ráfagas de hasta 90 km/h en las montañas; la Onda Fría n.º 6 entra al Caribe esta noche y traerá más nubes y lluvias al Caribe, la Zona Norte y el norte y este del Valle Central",
+    "asOf": "2026-12-11",
+    "headline": "IMN (tendencia 10–16 dic): el empuje frío n.º 6 trajo lluvias y aguaceros ocasionales al Caribe y la Zona Norte el viernes y el sábado; desde el domingo baja la humedad, pero el viento se intensifica de nuevo a mitad de semana",
     "items": [
-      "Jueves 10: cielo mayormente despejado a parcialmente nublado en casi todo el país, con lluvias ocasionales en el Caribe y la Zona Norte y chubascos o lloviznas aisladas en el este y norte del Valle Central.",
-      "Viento: ráfagas de 30 a 60 km/h en las partes bajas del Pacífico Norte y el Valle Central y de hasta 90 km/h en zonas montañosas y el norte de Guanacaste.",
-      "Desde la noche del jueves y el viernes 11: la onda fría aumentaría la nubosidad y las lluvias, incluso nocturnas, en la vertiente del Caribe, la Zona Norte y el norte y este del Valle Central."
+      "Del viernes 11 al sábado 12: nubosidad y lluvias variables en la Zona Norte (mañanas y noches) y el Caribe, más fuertes el sábado en el centro y sur del Caribe; lluvia ocasional en montañas y el este del Valle Central.",
+      "Viento: alisios de 40 a 65 km/h y de 70 a 90 km/h en montañas y el Pacífico Norte; ráfagas de 70 km/h en pasos del Valle Central y cercanas a 90 km/h en la cordillera de Guanacaste.",
+      "Desde el domingo 13: menos humedad y menos lluvias, con vientos moderados que se intensificarían hacia mitad de semana. Valle Central con máximas de 31 °C y mínimas de 14 °C; Pacífico sin lluvias importantes."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal",
+        "t": "IMN · tendencia semanal (10–16 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
+      },
+      {
+        "t": "La Nación · Fuertes vientos y más lluvias este fin de semana por el empuje frío n.º 6 (11 dic)",
+        "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/"
       },
       {
         "t": "Diario Extra · Onda fría #6 afectará al país este jueves (10 dic)",
         "url": "https://www.diarioextra.com/noticia/clima-costa-rica-onda-fria-6-afectara-al-pais-este-jueves/"
-      },
-      {
-        "t": "Monumental · Empuje frío incrementará lluvias y ráfagas desde el viernes (7 dic)",
-        "url": "https://www.monumental.co.cr/2026/12/07/empuje-frio-incrementara-las-lluvias-y-las-rafagas-de-viento-a-partir-del-viernes/"
       },
       {
         "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:48:00Z",
+  "updatedAt": "2026-12-14T11:47:50Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -138,6 +138,24 @@
     }
   },
   "reportes": [
+    {
+      "id": "r16",
+      "fecha": "2026-12-11",
+      "region": "zona-norte",
+      "tipo": "noticia",
+      "texto": "IMN: el empuje frío n.º 6 trajo lluvias desde la madrugada del 11-dic a la Zona Norte (Ciudad Quesada 19,6–26 °C) y ráfagas cercanas a 90 km/h en la cordillera de Guanacaste.",
+      "fuente": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/"
+    },
+    {
+      "id": "r17",
+      "fecha": "2026-12-11",
+      "region": "valle-central",
+      "tipo": "noticia",
+      "texto": "IMN: ráfagas de hasta 70 km/h en pasos de montaña del Valle Central y posibles lluvias en sectores montañosos el 11-dic; desde el 13-dic baja la humedad.",
+      "fuente": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/"
+    },
     {
       "id": "r14",
       "fecha": "2026-11-28",

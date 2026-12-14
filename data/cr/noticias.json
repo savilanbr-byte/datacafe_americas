@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-10T19:46:12Z",
+  "updatedAt": "2026-12-14T11:47:50Z",
   "items": [
     {
-      "id": "n83",
+      "id": "n85",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-10",
+      "date": "2026-12-14",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
-      "title": "El arábica sube 1,9 % por el rebalanceo de índices y los inventarios certificados de NY tocan máximo de cinco meses",
-      "summary": "El 9 de diciembre el arábica de marzo cerró en 275,00 ¢/lb (+505 puntos) y el robusta de marzo subió 2 % a US$2.785/t; los inventarios certificados de NY llegaron a 381.903 sacos, de los que 345.999 son «bolsas de transición» en Europa sin la documentación completa del EUDR, que tendrán descuento desde 2027. La prisa por mover lotes antes del 30 de diciembre puede dar volatilidad a la base NY con la que se fijan los contratos de Costa Rica."
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "El robusta cae a su mínimo en tres años y el arábica cierra la semana en 273,10 centavos",
+      "summary": "El viernes 11 el robusta de marzo cayó 3,5 % a US$2.647/t por la gran cosecha de Vietnam, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, mientras los inventarios certificados de NY subieron a 413.877 sacos, máximo en seis meses. Más existencias certificadas restan soporte al diferencial que exige el café lavado centroamericano."
     },
     {
-      "id": "n79",
+      "id": "n86",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "El robusta toca un nuevo mínimo y el arábica sube levemente; Colombia exporta 12 % menos en el año",
-      "summary": "El 8 de diciembre el arábica de diciembre subió 0,2 % a 269,95 ¢/lb, mientras el robusta de marzo cayó 1,8 % a US$2.728/t por la abundante oferta de Vietnam, cuyas exportaciones crecieron 18 % en 11 meses; los inventarios certificados de arábica subieron a 375.341 sacos, con 180.343 más en espera. Colombia produjo 10 % menos y exportó 12 % menos de enero a noviembre: menos competencia de lavados suaves ayuda a sostener los diferenciales de Costa Rica, aunque los inventarios crecientes frenan a NY."
+      "tag": "Exportaciones",
+      "date": "2026-12-11",
+      "source": "Comunicaffe · OIC",
+      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+      "title": "OIC: exportaciones mundiales de café verde marcan récord de 123,91 millones de sacos en 2025-26",
+      "summary": "La OIC reporta un superávit de 3 millones de sacos, con arábica a la baja (73,8 millones, −5 %) y robusta al alza (+12,3 %); Centroamérica, el Caribe y México exportaron 16,01 millones de sacos, y Costa Rica 940.000 sacos, a la baja. La menor oferta de arábica lavado sostiene el interés por el café costarricense pese a su poco volumen."
     },
     {
-      "id": "n81",
+      "id": "n88",
       "scope": "cr",
       "regiones": [
-        "valle-central",
         "zona-norte",
+        "valle-central",
         "turrialba"
       ],
       "tag": "Clima",
-      "date": "2026-12-07",
-      "source": "El Observador · IMN",
-      "url": "https://observador.cr/otro-empuje-frio-se-acerca-al-caribe-que-efectos-tendria-en-costa-rica-y-a-partir-de-cuando/",
-      "title": "IMN: un nuevo empuje frío traerá lluvias al Caribe y la Zona Norte desde el viernes, con ráfagas de más de 80 km/h",
-      "summary": "Tras unos días secos con alisios moderados, el sistema aumentaría desde el viernes 11 la nubosidad y las lluvias en el Caribe, la Zona Norte y el norte y este del Valle Central, con ráfagas que podrían superar los 80 km/h en las montañas. Interrumpe el secado al sol en pleno pico de recolección y aumenta el riesgo de fruta caída en fincas expuestas."
+      "date": "2026-12-11",
+      "source": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/",
+      "title": "Empuje frío n.º 6 trae lluvias a la Zona Norte y el Caribe y ráfagas de hasta 90 km/h",
+      "summary": "El IMN previó desde el viernes 11 lluvias desde la madrugada en la Zona Norte, aguaceros en montañas del Caribe y el Valle Central, y ráfagas de 70 km/h en pasos del Valle Central y de 90 km/h en la cordillera de Guanacaste; en el Pacífico no se esperaban lluvias importantes. Para el comprador: riesgo de retrasos en el secado al sol y de fruta caída en fincas expuestas al viento."
     },
     {
-      "id": "n84",
+      "id": "n87",
       "scope": "mundo",
       "tag": "Producción",
-      "date": "2026-12-08",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
-      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam para 2026-27",
-      "summary": "La producción subiría 4,7 % (32 millones de sacos de robusta, +4,9 %) y las exportaciones llegarían a 30,5 millones, tras el récord de 30,1 millones en 2025-26 (+19 %). Más robusta barato presiona a los blends y limita la prima que la industria paga por los arábicas lavados de Costa Rica."
+      "date": "2026-12-07",
+      "source": "Comunicaffe · StoneX",
+      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
+      "title": "StoneX prevé una cosecha brasileña 2027-28 de 71,3 millones de sacos, con el arábica 13,7 % menor",
+      "summary": "La primera estimación de StoneX ve 44,7 millones de sacos de arábica por el año bajo del ciclo bienal, podas y floraciones disparejas, y un récord de 26,6 millones de robusta. Un arábica brasileño más corto en 2027 apoyaría los precios de NY en la segunda mitad de la cosecha costarricense."
     },
     {
       "id": "n73",
@@ -154,17 +154,6 @@
       "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/",
       "title": "IMN prevé un diciembre y un enero entre 2 y 4 °C más calientes de lo normal por El Niño",
       "summary": "El calor será mayor en el Pacífico y el Valle Central al arrancar la época seca, con lo más cálido en el Pacífico Norte y la Zona Norte; El Niño podría extenderse hasta julio de 2027. Favorece el secado al sol en plena recolección, pero acelera la maduración y eleva el riesgo de broca y de estrés en las floraciones."
-    },
-    {
-      "id": "n60",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-11-27",
-      "source": "Puntarenas Se Oye · MAG",
-      "url": "https://www.puntarenasseoye.com/economia/innovacion-tecnologica-liderara-estrategia-para-hacer-mas-rentable-el-cafe-nacional/",
-      "title": "MAG e ICAFE lanzan una agenda nacional para subir la productividad de los cafetales",
-      "summary": "Una mesa técnica de seis instituciones (MAG, ICAFE, INTA, SFE, ONS e INA), con comités en las siete regiones, priorizará renovación de cafetales, fertilización según análisis de suelo, vigilancia de la roya y financiamiento acorde al ciclo del café. Responde a costos altos, cosechas cada vez menores y endeudamiento; no trae metas en cifras, así que no cambia la oferta de esta cosecha."
     }
   ]
 }
