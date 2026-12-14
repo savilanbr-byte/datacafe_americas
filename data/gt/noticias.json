@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-10T19:46:35Z",
+  "updatedAt": "2026-12-14T11:48:22Z",
   "items": [
+    {
+      "id": "g39",
+      "scope": "gt",
+      "regiones": [
+        "huehuetenango",
+        "san-marcos",
+        "atitlan",
+        "acatenango",
+        "antigua",
+        "coban"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-13",
+      "source": "La Hora · INSIVUMEH",
+      "url": "https://lahora.gt/nacionales/hgodinez/2026/12/13/frente-frio-prolongara-el-descenso-de-temperaturas-en-guatemala-hasta-el-lunes/",
+      "title": "Nuevo frente frío desde el 14 de diciembre: posibles heladas en las zonas altas de Occidente",
+      "summary": "El INSIVUMEH prevé que un frente frío entre por el norte el lunes 14-dic, con mínimas de 1 a 3 °C en Occidente y el Altiplano Central, heladas no descartadas en las partes altas y lluvias aisladas en el norte y el Caribe. Para compras en Huehuetenango, San Marcos, Atitlán y Acatenango conviene preguntar por daños de frío en fincas altas; en Cobán, la lluvia puede frenar el secado."
+    },
     {
       "id": "n37",
       "scope": "mundo",
@@ -30,24 +48,6 @@
       "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
       "title": "El arábica de marzo sube 0,6 % por el dólar débil; el robusta cae 3,8 % ante la oferta récord de Vietnam",
       "summary": "El 7-dic el arábica de marzo se recuperó por cobertura de cortos y el robusta de enero tocó su mínimo en 1,5 semanas; los inventarios certificados de arábica en ICE subieron a 335.712 sacos, máximo en 4,5 meses, con 269.464 sacos más en espera de clasificación. Más café certificado en NY presiona el contrato y los diferenciales para cafés lavados de Centroamérica."
-    },
-    {
-      "id": "g38",
-      "scope": "gt",
-      "regiones": [
-        "coban",
-        "nuevo-oriente",
-        "huehuetenango",
-        "san-marcos",
-        "atitlan",
-        "acatenango"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-07",
-      "source": "Guatemala.com · INSIVUMEH",
-      "url": "https://www.guatemala.com/noticias/comunidad/clima-guatemala-7-al-11-diciembre-2026",
-      "title": "Semana del 7 al 11 de diciembre: frentes fríos débiles traen lloviznas al norte y frío de 3 a 5 °C en el Altiplano",
-      "summary": "El INSIVUMEH prevé lloviznas o lluvias con tormenta en Alta Verapaz y el Caribe, lluvias dispersas en montañas de Oriente y mínimas de 3–5 °C en el Altiplano, con máximas de 32–34 °C en los valles de Oriente. En Cobán, en plena cosecha, la humedad complica el secado del pergamino."
     },
     {
       "id": "n34",
