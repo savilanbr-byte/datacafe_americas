@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-14T11:47:50Z",
+  "updatedAt": "2026-12-14T19:46:42Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "impactos": [
     "Valle Central y Valle Occidental, en pico de recolección, recuperan desde el domingo un tiempo más seco tras las lluvias ocasionales del empuje frío n.º 6: buena ventana para el secado al sol de naturales y honey, pero conviene pedir humedad final de los lotes secados entre el 11 y el 12 de diciembre.",
