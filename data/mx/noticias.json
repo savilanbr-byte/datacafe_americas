@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:48:15Z",
+  "updatedAt": "2026-12-14T19:47:11Z",
   "items": [
     {
       "id": "m68",
@@ -30,6 +30,19 @@
       "summary": "El viernes 11-dic el robusta de marzo bajó 3,5 % a 2.647 USD/t y el arábica de marzo 0,9 % a 273,10 ¢/lb, tras superar los 280 ¢ en la sesión; los inventarios certificados de arábica en Nueva York tocaron 413.877 sacos (máximo de seis meses). Brasil lleva vendido el 61 % de su cosecha 2026-27 (67 % hace un año) e Itaú BBA prevé 190 M sacos de producción mundial (+6,1 %), un excedente que presiona a la baja el precio de referencia del café mexicano."
     },
     {
+      "id": "m69",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-10",
+      "source": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/",
+      "title": "La cereza llega a 19,50 pesos por kilo en Ixhuatlán del Café y se acerca a 20 en la región de Huatusco",
+      "summary": "El 10-dic el beneficio AMSA de Ixhuatlán del Café pagó hasta 19,50 pesos por kilo de cereza y en Chocamán 16 (el 8-dic el promedio en Huatusco–Ixhuatlán era 17,60); los productores lo atribuyen a la escasez de café (unos 30 % menos cosecha en el centro de Veracruz), al buen rendimiento y al peso débil. A los cortadores se les pagan unos 6 pesos por kilo; la competencia por la poca cereza encarece el café de Veracruz centro."
+    },
+    {
       "id": "n42",
       "scope": "mundo",
       "tag": "Exportaciones",
@@ -52,19 +65,6 @@
       "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304",
       "title": "Chiapas cosecha unas 292.000 toneladas de café y sus productores esperan el padrón único de Agricultura",
       "summary": "Según el INEGI, Chiapas siembra 289.142 ha de café, cosecha 271.925 ha y produce 292.130 t; tras el acuerdo con Nestlé (600 millones de pesos extra para 165.000 productores de cinco estados), Agricultura armará un padrón de productores y busca reducir intermediarios. Productores del Soconusco (Unión Juárez) se quejan del alza en el costo de la mano de obra."
-    },
-    {
-      "id": "m66",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-09",
-      "source": "Imagen de Veracruz",
-      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html",
-      "title": "La cereza llega a 18,50 pesos por kilo en Huatusco pese a una cosecha 30 % menor",
-      "summary": "El 8-dic el promedio de 20 compras de cereza en la región Huatusco–Ixhuatlán fue de 17,60 pesos por kilo, con un máximo de 18,50, mientras se estima unos 30 % menos café en el centro de Veracruz. La escasez sostiene el precio local en pesos aunque el KC siga cerca de mínimos de cinco meses."
     },
     {
       "id": "m64",

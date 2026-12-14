@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:48:15Z",
+  "updatedAt": "2026-12-14T19:47:11Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -127,10 +127,10 @@
     "veracruz": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "El corte avanza en Huatusco–Ixhuatlán con la cereza a 17,60 MXN/kg de promedio el 8-dic (hasta 18,50) y unos 30 % menos cosecha estimada en el centro del estado; las lluvias y el norte de los frentes 11 y 12 complican el corte y el secado.",
-      "fecha": "2026-12-09",
-      "fuente": "Imagen de Veracruz",
-      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html"
+      "resumen": "El corte avanza en Huatusco–Ixhuatlán con poca cereza (unos 30 % menos cosecha en el centro del estado): el 10-dic se pagaron hasta 19,50 MXN/kg en Ixhuatlán y 16 en Chocamán; las lluvias y el norte de los frentes 11 y 12 complican el corte y el secado.",
+      "fecha": "2026-12-10",
+      "fuente": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/"
     },
     "chiapas-soconusco": {
       "ajusteSemanas": 0,
@@ -329,6 +329,15 @@
       "texto": "Chiapas cosecha 271.925 ha y produce unas 292.130 t de café (INEGI); productores de Unión Juárez se quejan del alza en el costo de la mano de obra para el corte.",
       "fuente": "Meganoticias Tuxtla",
       "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304"
+    },
+    {
+      "id": "r21",
+      "fecha": "2026-12-10",
+      "region": "veracruz",
+      "tipo": "noticia",
+      "texto": "En Ixhuatlán del Café el beneficio AMSA pagó hasta 19,50 pesos por kilo de cereza y en Chocamán 16 el 10-dic, por la escasez de café en las fincas; a los cortadores se les pagan unos 6 pesos por kilo.",
+      "fuente": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/"
     }
   ]
 }
