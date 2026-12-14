@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-10T19:45:34Z",
+  "updatedAt": "2026-12-14T11:48:15Z",
   "items": [
+    {
+      "id": "m68",
+      "scope": "mx",
+      "regiones": [
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "chiapas-altos",
+        "robusta-golfo"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-14",
+      "source": "Proceso · SMN",
+      "url": "https://www.proceso.com.mx/nacional/2026/12/14/frente-frio-12-y-masa-de-aire-polar-azotaran-en-el-arranque-de-las-posadas-385416.html",
+      "title": "El frente frío 12 trae heladas, norte y lluvias fuertes a las zonas cafeteras del Golfo",
+      "summary": "El SMN prevé para el lunes 14 y martes 15 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y San Luis Potosí y norte con rachas de 80–100 km/h en Veracruz y de hasta 110 km/h en el Istmo. Es otra semana difícil para el corte y el secado en Veracruz y la Sierra Norte, mientras la costa del Pacífico sigue seca con 35–40 °C."
+    },
+    {
+      "id": "n43",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-14",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "El robusta cae a su mínimo de tres años y los inventarios de arábica en ICE suben a 413.877 sacos",
+      "summary": "El viernes 11-dic el robusta de marzo bajó 3,5 % a 2.647 USD/t y el arábica de marzo 0,9 % a 273,10 ¢/lb, tras superar los 280 ¢ en la sesión; los inventarios certificados de arábica en Nueva York tocaron 413.877 sacos (máximo de seis meses). Brasil lleva vendido el 61 % de su cosecha 2026-27 (67 % hace un año) e Itaú BBA prevé 190 M sacos de producción mundial (+6,1 %), un excedente que presiona a la baja el precio de referencia del café mexicano."
+    },
+    {
+      "id": "n42",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-10",
+      "source": "Comunicaffe · Cecafé",
+      "url": "https://comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november",
+      "title": "Brasil exporta 22 % más café en noviembre; el robusta crece 68 %",
+      "summary": "Según Cecafé, Brasil embarcó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en enero–noviembre (+5,6 %); el arábica verde del año cae 3,5 % pero el robusta sube 72,6 %, más oferta que presiona a Londres y a la bola de robusta que compra la industria soluble en México."
+    },
     {
       "id": "m67",
       "scope": "mx",
@@ -16,26 +54,6 @@
       "summary": "Según el INEGI, Chiapas siembra 289.142 ha de café, cosecha 271.925 ha y produce 292.130 t; tras el acuerdo con Nestlé (600 millones de pesos extra para 165.000 productores de cinco estados), Agricultura armará un padrón de productores y busca reducir intermediarios. Productores del Soconusco (Unión Juárez) se quejan del alza en el costo de la mano de obra."
     },
     {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-10",
-      "source": "Comunicaffe · Cecafé",
-      "url": "https://comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november",
-      "title": "Brasil exporta 22 % más café en noviembre; el robusta crece 68 %",
-      "summary": "Según Cecafé, Brasil embarcó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en enero–noviembre (+5,6 %); el arábica verde del año cae 3,5 % pero el robusta sube 72,6 %, más oferta que presiona a Londres y a la bola de robusta que compra la industria soluble en México."
-    },
-    {
-      "id": "n41",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
-      "title": "El café rebota por compras esperadas de fondos índice; los inventarios de arábica en ICE suben a 375.341 sacos",
-      "summary": "El arábica de marzo subió 5,10 ¢ (+1,9 %) y el robusta de enero 2,5 % el 9-dic, tras su mínimo de tres años, porque Sucafina prevé compras de 8.000–11.000 contratos por el rebalanceo de índices. Los inventarios certificados de arábica llegaron a 375.341 sacos (máximo de 5 meses) y Vietnam exportó 15 % más en noviembre: hay más oferta, lo que frena los diferenciales del café lavado mexicano."
-    },
-    {
       "id": "m66",
       "scope": "mx",
       "regiones": [
@@ -47,34 +65,6 @@
       "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html",
       "title": "La cereza llega a 18,50 pesos por kilo en Huatusco pese a una cosecha 30 % menor",
       "summary": "El 8-dic el promedio de 20 compras de cereza en la región Huatusco–Ixhuatlán fue de 17,60 pesos por kilo, con un máximo de 18,50, mientras se estima unos 30 % menos café en el centro de Veracruz. La escasez sostiene el precio local en pesos aunque el KC siga cerca de mínimos de cinco meses."
-    },
-    {
-      "id": "n40",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "El robusta marca otro mínimo en Londres, el arábica sube 0,2 % y Colombia exporta 12 % menos en noviembre",
-      "summary": "El 8-dic el robusta de marzo cayó 1,8 % a 2.728 USD/t (cuarta baja seguida) y el arábica subió 0,2 % a 269,95 ¢/lb, con inventarios certificados en ICE de 375.341 sacos y otros 180.343 en espera de certificación; Colombia produjo 1,09 M sacos en noviembre (−13 %) y exportó 1,07 M (−12 %). Menos café colombiano sostiene la demanda de suaves lavados como el mexicano, mientras el robusta barato contrasta con los 53 MXN/kg (≈2.670 USD/t) que Nestlé acordó pagar en México."
-    },
-    {
-      "id": "m62",
-      "scope": "mx",
-      "regiones": [
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "chiapas-altos",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-07",
-      "source": "Proceso · SMN",
-      "url": "https://www.proceso.com.mx/nacional/2026/12/7/llega-otra-semana-helada-por-frente-frio-11-y-masas-de-aire-polar-384972.html",
-      "title": "Semana de lluvias fuertes, norte y heladas en las zonas cafeteras del Golfo",
-      "summary": "El SMN prevé 75–150 mm el lunes 7 y el jueves 10 en el sur de Veracruz, el norte de Chiapas y el este de Oaxaca, norte con rachas de hasta 110 km/h y heladas de 0 a 5 °C cada madrugada en las sierras de Puebla, Veracruz y Oaxaca. En pleno corte, sube el riesgo de fruta caída y pergamino húmedo en Veracruz y la Sierra Norte."
     },
     {
       "id": "m64",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:49:22Z",
+  "updatedAt": "2026-12-14T11:48:15Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -127,10 +127,10 @@
     "veracruz": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "El corte avanza en Huatusco y las Altas Montañas con la cereza a 15,50–17 MXN/kg (3-dic); los productores esperan una cosecha menor (hasta 40 % menos en Zongolica–Córdoba) y esta semana lluvias fuertes y norte pueden frenar el corte y el secado.",
-      "fecha": "2026-12-04",
-      "fuente": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/"
+      "resumen": "El corte avanza en Huatusco–Ixhuatlán con la cereza a 17,60 MXN/kg de promedio el 8-dic (hasta 18,50) y unos 30 % menos cosecha estimada en el centro del estado; las lluvias y el norte de los frentes 11 y 12 complican el corte y el secado.",
+      "fecha": "2026-12-09",
+      "fuente": "Imagen de Veracruz",
+      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html"
     },
     "chiapas-soconusco": {
       "ajusteSemanas": 0,
@@ -311,6 +311,24 @@
       "texto": "En la región de Huatusco la cereza se pagaba el 3-dic a 15,50–17 pesos por kilo según el centro de compra.",
       "fuente": "El Buen Tono",
       "url": "https://www.elbuentono.com.mx/precio-del-cafe-sube-en-la-region-se-cotiza-hasta-en-17-pesos-el-kilo/"
+    },
+    {
+      "id": "r19",
+      "fecha": "2026-12-09",
+      "region": "veracruz",
+      "tipo": "noticia",
+      "texto": "El 8-dic la cereza promedió 17,60 MXN/kg en 20 compras de la región Huatusco–Ixhuatlán (máximo 18,50), con unos 30 % menos cosecha estimada en el centro de Veracruz.",
+      "fuente": "Imagen de Veracruz",
+      "url": "https://imagendeveracruz.mx/veracruz/cafe-cereza-alcanza-los-18.50-pesos-por-kilo-en-la-region-de-huatusco-pese-a-caida-de-30-en-la-cosecha-20261209-0048.html"
+    },
+    {
+      "id": "r20",
+      "fecha": "2026-12-09",
+      "region": "chiapas-soconusco",
+      "tipo": "noticia",
+      "texto": "Chiapas cosecha 271.925 ha y produce unas 292.130 t de café (INEGI); productores de Unión Juárez se quejan del alza en el costo de la mano de obra para el corte.",
+      "fuente": "Meganoticias Tuxtla",
+      "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304"
     }
   ]
 }
