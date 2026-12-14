@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:47:09Z",
+  "updatedAt": "2026-12-14T11:47:46Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -27,36 +27,32 @@
     "period": ""
   },
   "impactos": [
-    "Nortes desde la tarde del jueves 10 hasta la madrugada del sábado 12, con ráfagas de 35 a 60 km/h: buen tiempo para secar en patio, pero asegura el café en patios y toldos expuestos al viento.",
-    "Máximas de 38–39 °C en San Miguel, Nueva Concepción y La Unión (tras el récord de 38,2 °C del 2 de diciembre): el secado avanza rápido en Tecapa-Chinameca, Chichontepec y Cacahuatique, pero vigila el sobresecado y el pergamino agrietado; pide la humedad antes de cerrar lotes.",
-    "Ráfagas más fuertes en las zonas altas del norte, occidente y oriente y lluvias aisladas el 10 de diciembre en Santa Ana, Chalatenango y San Miguel: pide información de fruta caída y cubre el café en patio en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, donde la corta del SHG está arrancando.",
+    "Segundo evento de nortes del 15 al 20 de diciembre, con ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte: en plena corta del café de altura en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, pide información de fruta caída y asegura el café en patios y toldos expuestos.",
+    "Lluvias puntuales el 14 y 15 de diciembre: pueden interrumpir unos días el secado en patio; pregunta por la humedad del pergamino antes de cerrar lotes y evita comprar café rehumedecido.",
+    "Con días cálidos y viento seco después del 15, el secado será rápido en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec: vigila el sobresecado y el pergamino agrietado.",
     "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
     "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-10",
-    "headline": "MARN: los vientos nortes entran la tarde del jueves 10 de diciembre con ráfagas de 35 a 60 km/h y lluvias aisladas en Santa Ana, Chalatenango, San Miguel y La Unión",
+    "asOf": "2026-12-13",
+    "headline": "MARN: nuevos vientos nortes desde el martes 15 hasta el fin de semana del 19 y 20 de diciembre, con ráfagas de 40 a 60 km/h y lluvias puntuales el 14 y 15",
     "items": [
-      "10 dic, tarde: viento norte de 10 a 25 km/h con ráfagas de 35 a 60 km/h, más fuertes en las zonas altas del norte, occidente y oriente; se prolonga hasta la madrugada del sábado 12 (boletín del 7 de diciembre).",
-      "10 dic: lluvias aisladas por la tarde en Santa Ana, Chalatenango, San Miguel y La Unión; máximas de hasta 38 °C en San Miguel, La Unión y Nueva Concepción, 34 °C en Santa Ana y 33 °C en San Salvador; noche fresca y sin lluvia.",
-      "La perspectiva de diciembre prevé lluvia arriba de lo normal (11,7 mm frente a 8,8 mm) y 1 o 2 nortes."
+      "15–20 dic: viento norte sostenido de 15 a 25 km/h con ráfagas de 40 a 60 km/h, más notorio en las zonas altas del occidente, oriente y norte; puede ser mayor donde el relieve acelera el viento.",
+      "14 y 15 dic: lluvias puntuales; sin cambios importantes de temperatura, días cálidos y noches y madrugadas frescas.",
+      "11 dic (frente frío): ráfagas de 35 a 55 km/h y lluvias aisladas en el norte de San Miguel, Morazán y la costa oriental; máximas de 35 °C en San Miguel y La Unión y 27 °C en San Salvador y Santa Ana."
     ],
     "links": [
       {
-        "t": "El Diario de Hoy · vientos nortes de hasta 60 km/h este jueves (10 dic)",
-        "url": "https://www.elsalvador.com/noticias/nacional/clima-el-salvador-vientos-nortes/1307970/2026/"
+        "t": "La Noticia SV · nortes con ráfagas de hasta 60 km/h desde el martes 15 (13 dic)",
+        "url": "https://lanoticiasv.com/medio-ambiente-preve-ingreso-de-vientos-nortes-con-rafagas-de-hasta-60-km-h-a-partir-del-martes/"
       },
       {
-        "t": "Diario El Salvador · nuevo ingreso de vientos nortes para este jueves",
-        "url": "https://diarioelsalvador.com/depais/nuevo-ingreso-de-vientos-nortes-para-este-jueves/885636"
+        "t": "El Diario de Hoy · frente frío mantiene vientos este viernes (11 dic)",
+        "url": "https://www.elsalvador.com/noticias/nacional/clima-viernes-vientos-el-salvador/1308205/2026/"
       },
       {
-        "t": "El Diario de Hoy · vientos nortes con ráfagas de hasta 60 km/h desde el jueves (8 dic)",
-        "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-pronostico-meteorologico/1307581/2026/"
-      },
-      {
-        "t": "MARN · pronóstico 48 h (8–9 dic)",
+        "t": "MARN · pronóstico 48 h",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
