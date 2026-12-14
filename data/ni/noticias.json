@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:46:23Z",
+  "updatedAt": "2026-12-14T11:48:49Z",
   "items": [
     {
       "id": "ni26",
@@ -85,16 +85,6 @@
       "summary": "En su primera estimación para 2027-28, StoneX calcula 44,7 M de sacos de arábica (−13,7 %, por el año bajo del ciclo bienal y podas) y un récord de 26,6 M de robusta (+4,7 %); advierte floraciones irregulares y calor por encima de lo normal en diciembre y enero. Menos arábica brasileño en 2027 daría soporte a NY y a la demanda de lavados centroamericanos como el de Nicaragua."
     },
     {
-      "id": "n46",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Wisevoter (Barchart)",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica sube 0,6 % y el robusta cae 3,8 %; los inventarios de ICE llegan a 335.712 sacos",
-      "summary": "El 7-dic el arábica de marzo ganó 0,62 % por un dólar débil, mientras el robusta de enero cayó 3,82 % a un mínimo de semana y media por la oferta de Vietnam (cosecha récord de 33,2 M de sacos según el USDA; exportaciones de noviembre +15 %). Los inventarios certificados de arábica subieron a 335.712 sacos, máximo de 4,5 meses, con 269.464 sacos más en espera de clasificación: presión sobre NY al fijar precios del café nicaragüense."
-    },
-    {
       "id": "n47",
       "scope": "mundo",
       "tag": "Mercado",
@@ -113,6 +103,16 @@
       "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
       "title": "El arábica sube casi 1,9 % y el robusta 2,5 % por compras esperadas de fondos índice",
       "summary": "El 9-dic el arábica de marzo ganó 5,10 ¢/lb (+1,89 %) y el robusta de enero 68 puntos (+2,5 %), un día después de que el robusta tocara un mínimo de tres años, porque Sucafina prevé que el rebalanceo anual de índices sume entre 8.000 y 11.000 contratos de compra; los inventarios certificados de arábica siguen en máximos de más de cinco meses (375.341 sacos el 8-dic). El rebote es técnico: con más inventario en ICE y Vietnam rumbo a una cosecha récord de 33,2 M de sacos, conviene no dar por hecho que el alza dure al fijar precio del café nicaragüense."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-09",
+      "source": "Cecafé",
+      "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/",
+      "title": "Brasil exportó 4,43 M de sacos en noviembre (+22,3 %) y sus envíos a EE. UU. subieron 142 %",
+      "summary": "Según Cecafé, Brasil embarcó unos 4,43 M de sacos en noviembre de 2026 (frente a 3,62 M un año antes), pero el ingreso bajó 2,6 % a US$1.513 M por precios más bajos; a EE. UU. fueron 807.300 sacos (+142 %) tras el fin de los aranceles al café brasileño, y de enero a noviembre suma 39 M de sacos (+5,6 %). Más café brasileño en EE. UU. compite directamente con los lavados de Nicaragua en su principal mercado y presiona los diferenciales."
     }
   ]
 }
