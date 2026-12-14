@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:54:58Z",
+  "updatedAt": "2026-12-14T11:54:47Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -175,26 +175,26 @@
     "brasil-arabica": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Cosecha 2026 terminada (Conab 48,21 M sacos de arábica). Para 2027/28 StoneX calcula el arábica en 44,7 M sacos (−13,7 %) por floraciones desuniformes y exceso de lluvia en Sul de Minas y Zona da Mata; Cooxupé ya estimaba 10 % menos de potencial.",
-      "fecha": "2026-12-04",
-      "fuente": "A Rede · StoneX",
-      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+      "resumen": "Cosecha 2026 terminada (Conab 48,21 M sacos de arábica). El arábica 2027/28 está en cuajado: StoneX lo calcula en 44,7 M sacos (−13,7 %) por floraciones dañadas por exceso de lluvia; Cepea vigila el llenado de enero a marzo. Solo ~4 % de 2027 está vendido.",
+      "fecha": "2026-12-11",
+      "fuente": "Safras & Mercado · Cepea",
+      "url": "https://safras.com.br/91260-2"
     },
     "brasil-conilon": {
       "ajusteSemanas": 0,
       "volumen": "alto",
-      "resumen": "Para 2027/28 StoneX proyecta un conilon récord de 26,6 M sacos (+4,7 %), con Espírito Santo en 18,9 M (+9,9 %) y Rondônia en baja.",
-      "fecha": "2026-12-04",
-      "fuente": "A Rede · StoneX",
-      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+      "resumen": "Para 2027/28 StoneX proyecta un conilon récord de 26,6 M sacos (+4,7 %); en Espírito Santo se espera mayor potencial y cosecha anticipada, con ~5 % ya vendido.",
+      "fecha": "2026-12-11",
+      "fuente": "Safras & Mercado",
+      "url": "https://safras.com.br/91260-2"
     },
     "honduras": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El corte avanza de forma irregular y con escasez de cortadores; van ~138.000 quintales exportados y diciembre–febrero concentraría el 80–85 % de la producción. Meta de ~7 millones de quintales, por debajo de los 7,3 M del ciclo anterior.",
-      "fecha": "2026-12-01",
-      "fuente": "Diario Roatán",
-      "url": "https://diarioroatan.com/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-el-ano-cafetalero-2026-2027/"
+      "resumen": "Corte en pleno pico (diciembre–febrero concentra 80–85 % de la producción). La SAG prevé una cosecha ligeramente menor que los ~7,7 millones de quintales del ciclo anterior por El Niño y más roya.",
+      "fecha": "2026-12-13",
+      "fuente": "Infobae · SAG",
+      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
     },
     "el-salvador": {
       "ajusteSemanas": 0,
@@ -215,10 +215,10 @@
     "mexico": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Cosecha 2026-27 en marcha: en Veracruz la cereza se pagaba a 14,20–16,10 pesos/kg al 12-nov; en la Costa-Sierra de Chiapas el corte arrancó con un volumen de apenas 60 % del año pasado por sequía y falta de cortadores.",
-      "fecha": "2026-11-18",
-      "fuente": "Cuarto Poder · AMECAFÉ",
-      "url": "https://www.cuartopoder.mx/chiapas/caera-cosecha-de-cafe-a-un-40-/598493"
+      "resumen": "Cosecha 2026-27 en marcha con poco café en las fincas: en las Altas Montañas de Veracruz la cereza ya se paga a 16–19,50 pesos/kg; en la Costa-Sierra de Chiapas el corte arrancó con ~60 % del volumen del año pasado.",
+      "fecha": "2026-12-10",
+      "fuente": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/"
     },
     "colombia": {
       "ajusteSemanas": 3,
@@ -251,9 +251,71 @@
       "fecha": "2026-11-21",
       "fuente": "Diario El Oriental",
       "url": "https://diarioeloriental.com/venezuela-alcanza-1-770-toneladas-de-cafe-exportadas-desde-lara/"
+    },
+    "peru": {
+      "ajusteSemanas": 0,
+      "volumen": "bajo",
+      "resumen": "Campaña 2026 cerrada: la JNC estima 4,08 M sacos frente a 4,75 M en 2025, con cafetales envejecidos (75 % de 15 a 20 años).",
+      "fecha": "2026-12-10",
+      "fuente": "Agraria.pe · JNC",
+      "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611"
     }
   },
   "reportes": [
+    {
+      "id": "a35",
+      "fecha": "2026-12-13",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "La SAG prevé una cosecha 2026-27 ligeramente inferior a los ~7,7 millones de quintales del ciclo anterior por El Niño y un aumento de la roya.",
+      "fuente": "Infobae · SAG",
+      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
+    },
+    {
+      "id": "a36",
+      "fecha": "2026-12-11",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "Safras: solo ~4 % del arábica 2027 está vendido por adelantado y la comercialización de 2026/27 va en 61 %, frenada por la cosecha tardía y problemas de calidad.",
+      "fuente": "Safras & Mercado",
+      "url": "https://safras.com.br/91260-2"
+    },
+    {
+      "id": "a37",
+      "fecha": "2026-12-11",
+      "region": "brasil-conilon",
+      "tipo": "noticia",
+      "texto": "En Espírito Santo ~5 % del conilon 2027 está vendido por adelantado, con mayor potencial y cosecha anticipada; el conilon 2026/27 va 66 % vendido.",
+      "fuente": "Safras & Mercado",
+      "url": "https://safras.com.br/91260-2"
+    },
+    {
+      "id": "a38",
+      "fecha": "2026-12-10",
+      "region": "mexico",
+      "tipo": "noticia",
+      "texto": "En las Altas Montañas de Veracruz el corte avanza con escasez de café en las fincas; la cereza se paga a 16–19,50 pesos/kg.",
+      "fuente": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/"
+    },
+    {
+      "id": "a39",
+      "fecha": "2026-12-10",
+      "region": "peru",
+      "tipo": "noticia",
+      "texto": "La JNC estima la producción peruana de 2026 en 4,08 millones de sacos, frente a 4,75 millones en 2025.",
+      "fuente": "Agraria.pe · JNC",
+      "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611"
+    },
+    {
+      "id": "a40",
+      "fecha": "2026-12-09",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "Cepea: las lluvias de inicios de diciembre favorecen el cuajado del arábica 2027/28, pero la nubosidad limita la luz y preocupa una segunda quincena más seca para el llenado.",
+      "fuente": "Agrolink · Cepea",
+      "url": "https://www.agrolink.com.br/noticias/cafe-cepea--setor-segue-atento-ao-clima-e-ao-enchimento-de-graos_522101.html"
+    },
     {
       "id": "a32",
       "fecha": "2026-12-06",
@@ -298,6 +360,15 @@
       "texto": "Los Santos (Tarrazú), cerca del 50 % de la producción nacional, abrió la cosecha 2026-27 del 4 al 6 de diciembre, en su calendario habitual.",
       "fuente": "Delfino.cr",
       "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota"
+    },
+    {
+      "id": "a41",
+      "fecha": "2026-12-03",
+      "region": "colombia",
+      "tipo": "noticia",
+      "texto": "El Comité de Cafeteros de Caldas ubica el pico de cosecha entre el 7 y el 13 de diciembre (semana 50) y Chinchiná busca más de 7.000 recolectores para unas 2.000 fincas.",
+      "fuente": "La Patria · Comité de Cafeteros de Caldas",
+      "url": "https://www.lapatria.com/economia/en-este-municipio-cafetero-de-caldas-buscan-7-mil-recolectores-para-trabajar-en-2-mil"
     },
     {
       "id": "a33",
@@ -460,69 +531,6 @@
       "texto": "Productores esperan una cosecha 10–15 % menor a la estimada por El Niño; la fertilización se atrasó unos 30 días.",
       "fuente": "Tico Times",
       "url": "https://ticotimes.net/2026/11/03/costa-rica-el-nino-coffee-harvest-farm-losses"
-    },
-    {
-      "id": "a8",
-      "fecha": "2026-10-25",
-      "region": "costa-rica",
-      "tipo": "noticia",
-      "texto": "ICAFE: solo 60 costarricenses inscritos para recolectar (1% de los ~6.000 necesarios); la cosecha está en su punto máximo en Coto Brus.",
-      "fuente": "Monumental",
-      "url": "https://www.monumental.co.cr/2026/10/25/icafe-contabiliza-apenas-60-costarricenses-interesados-en-recolectar-cafe-este-ano/"
-    },
-    {
-      "id": "a9",
-      "fecha": "2026-10-24",
-      "region": "nicaragua",
-      "tipo": "noticia",
-      "texto": "El BCN proyecta más de 66 millones de latas de café uva (~3 M quintales oro) para 2026-27.",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/10/24/nicaragua-proyecta-superar-record-de-exportacion-de-cafe-en-2026/"
-    },
-    {
-      "id": "a10",
-      "fecha": "2026-10-23",
-      "region": "venezuela",
-      "tipo": "noticia",
-      "texto": "El ministro de Agricultura estima un aumento de 15% en la cosecha 2026-27; en Lara se espera cerca de un millón de quintales.",
-      "fuente": "AVN",
-      "url": "https://avn.info.ve/lopez-estima-crecimiento-del-15-en-la-cosecha-de-cafe-venezolano-para-el-periodo-2026-2027/"
-    },
-    {
-      "id": "a11",
-      "fecha": "2026-10-22",
-      "region": "brasil-arabica",
-      "tipo": "noticia",
-      "texto": "Cepea: floración dentro de lo esperado y buen cuajado para la cosecha 2027/28; el calor y un posible El Niño siguen como riesgo.",
-      "fuente": "Folha Agrícola · Cepea",
-      "url": "https://folhaagricola.com.br/2026/10/21/cafe-apesar-do-bom-inicio-da-safra-2027-28-clima-preocupa/"
-    },
-    {
-      "id": "a1",
-      "fecha": "2026-10-13",
-      "region": "mexico",
-      "tipo": "noticia",
-      "texto": "Veracruz: pagos de 7 a 10 pesos por kg de cereza convencional al arranque de la cosecha; la CNOC pide al menos 16 pesos.",
-      "fuente": "El Demócrata",
-      "url": "https://www.eldemocrata.com/842306/cafetaleros-denuncian-caida-de-precios-al-inicio-de-la-cosecha-en-veracruz/"
-    },
-    {
-      "id": "a2",
-      "fecha": "2026-10-13",
-      "region": "honduras",
-      "tipo": "noticia",
-      "texto": "Ihcafé prevé ~7 M quintales de exportación en 2026-27, menos que los 7,3 M del ciclo anterior.",
-      "fuente": "La Prensa",
-      "url": "https://www.laprensa.hn/economia/cafetaleros-hondurenos-preven-menos-exportacion-precio-cafe-AD32316688"
-    },
-    {
-      "id": "a3",
-      "fecha": "2026-10-12",
-      "region": "mexico",
-      "tipo": "noticia",
-      "texto": "Chiapas: el indicador Otros Suaves cayó 8,8% en septiembre, a 329,44 ¢/lb.",
-      "fuente": "Alerta Chiapas",
-      "url": "https://alertachiapas.com/2026/10/12/precio-cafe-chiapas-cae-septiembre-oic/"
     }
   ]
 }
