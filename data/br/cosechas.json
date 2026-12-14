@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:48:41Z",
+  "updatedAt": "2026-12-14T11:50:16Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -149,10 +149,10 @@
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "Lluvia alternada con sol fuerte y calor extremo; el cuajado real se sabrá hacia diciembre (CEPEA).",
-      "fecha": "2026-10-22",
-      "fuente": "Itatiaia",
-      "url": "https://www.itatiaia.com.br/agro/florada-do-cafe-comeca-bem-mas-calor-e-el-nino-acendem-alerta-para-a-safra-aponta-cepea/"
+      "resumen": "CEPEA: la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, aunque la nubosidad reduce la luz en Minas; el riesgo siguiente es el calor de El Niño en el llenado del grano (enero a marzo).",
+      "fecha": "2026-12-09",
+      "fuente": "Portal do Agronegócio (CEPEA)",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28"
     },
     "mogiana": {
       "ajusteSemanas": 0,
@@ -181,10 +181,10 @@
     "oeste-bahia": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El INMET prevé para diciembre déficit de lluvia en el extremo oeste de Bahia y temperaturas más de 2 °C sobre lo normal: más demanda de riego en el cuajado.",
-      "fecha": "2026-11-27",
+      "resumen": "Aviso rojo del INMET por ola de calor del 9 al 14-dic, con hasta 5 °C sobre lo normal en Luís Eduardo Magalhães y São Desidério: más demanda de riego en pleno cuajado (pegamento).",
+      "fecha": "2026-12-09",
       "fuente": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
+      "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias"
     },
     "matas-de-minas": {
       "ajusteSemanas": 0,
@@ -196,6 +196,33 @@
     }
   },
   "reportes": [
+    {
+      "id": "b24",
+      "fecha": "2026-12-11",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "INMET: tras la pausa del fin de semana, un frente frío devuelve la lluvia al Sudeste desde el 15-dic y podría generalizarla el 16 en Minas, São Paulo y Espírito Santo.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/regi%C3%A3o-sul-concentra-as-chuvas-nos-pr%C3%B3ximos-dias-enquanto-frente-fria-pode-ampliar-as-precipita%C3%A7%C3%B5es-no-centro-oeste-e-sudeste-na-pr%C3%B3xima-semana"
+    },
+    {
+      "id": "b25",
+      "fecha": "2026-12-09",
+      "region": "oeste-bahia",
+      "tipo": "noticia",
+      "texto": "INMET: aviso rojo de ola de calor del 9 al 14-dic en el oeste baiano (Luís Eduardo Magalhães, São Desidério, Correntina), con hasta 5 °C sobre lo normal durante cinco días.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias"
+    },
+    {
+      "id": "b26",
+      "fecha": "2026-12-09",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "CEPEA: la lluvia de inicios de diciembre ayuda a la formación de frutos de la safra 2027-28, pero la nubosidad reduce la luz en Minas, São Paulo y Paraná; se espera tiempo más seco en la segunda quincena.",
+      "fuente": "Portal do Agronegócio (CEPEA)",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28"
+    },
     {
       "id": "b23",
       "fecha": "2026-12-07",

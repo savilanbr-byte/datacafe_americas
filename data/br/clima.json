@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:47:11Z",
+  "updatedAt": "2026-12-14T11:50:16Z",
   "enso": {
     "asOf": "2026-11-12",
     "facts": [
@@ -22,37 +22,37 @@
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "impactos": [
-    "Minas y São Paulo siguen en el cuajado (pegamento) de la safra 2027-28 con exceso de agua: tras más de 140 mm del 5 al 7-dic, el INMET prevé otros 150 mm o más hasta el 14-dic en el Sul de Minas y la Zona da Mata. RR Consultoria Rural ve hasta 60 % de esas áreas con pérdida de la mitad del potencial y StoneX ya calcula el arábica 2027 en 44,7 M de sacas (−13,7 %): espere más enfermedades, maduración desigual y calidad dispar en 2027.",
-    "En el Espírito Santo el contraste es fuerte: lluvia de 40–70 mm en las Montanhas (arábica) y menos de 10 mm en el norte conilonero esta semana. Aunque la florada del conilon cuajó bien y StoneX proyecta un récord de 26,6 M de sacas, El Niño puede traer calor y sequía hasta inicios de 2027.",
-    "Bahia es la zona más expuesta: lluvia casi nula en el interior (Planalto y Cerrado baiano, que depende del riego) y calor intenso en diciembre; Rondônia recibe 80–100 mm en el norte tras un noviembre seco con broca temprana.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) será el próximo riesgo, como advierte el CEPEA. Hoy sobra café (Conab 67,6 M de sacas en 2026, exportación récord de 4,43 M en noviembre, inventarios certificados de ICE en 375.000 sacas) y con el dólar en R$5,68 al cierre del 9-dic (PTAX de R$5,73 el 10-dic) el arábica CEPEA equivale a ~US$291 y el conilon a ~US$148 por saca: el conilon sigue en mínimos desde 2024 y el arábica ya reacciona a las pérdidas de floración. En Londres el robusta volvió a caer el 10-dic hacia su mínimo de tres años por la cosecha vietnamita (cerca de 50 % recogida), lo que mantiene presionado al conilon."
+    "Minas y São Paulo siguen en el cuajado (pegamento) de la safra 2027-28 tras un noviembre y un inicio de diciembre muy lluviosos: RR Consultoria Rural ve hasta 60 % de las áreas del Sul de Minas y la Zona da Mata con pérdida de la mitad del potencial y StoneX calcula el arábica 2027 en 44,7 M de sacas (−13,7 %). La pausa de lluvias hasta el 14-dic da algo de sol, pero el INMET prevé su regreso desde el 15: espere más enfermedades, maduración desigual y calidad dispar en 2027.",
+    "En el Espírito Santo, el conilon cuajó bien y StoneX proyecta un récord de 26,6 M de sacas en 2027, pero el norte capixaba sigue con poca lluvia y El Niño puede traer calor y sequía hasta inicios de 2027.",
+    "Bahia es la zona más expuesta al calor: aviso rojo del INMET del 9 al 14-dic en el oeste (Cerrado da Bahia, irrigado), con hasta 5 °C sobre lo normal, lo que encarece el riego en el cuajado; el Planalto y el litoral sur siguen con lluvia escasa. En Rondônia el INMET prevé lluvias irregulares en el norte del país.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) es el próximo riesgo, como advierte el CEPEA. Hoy sobra café: el productor vendió solo 62 % de la safra 2026-27 (Safras), los inventarios certificados de ICE llegaron a 413.877 sacas y el robusta cayó a US$2.647 en Londres. Con el dólar a R$5,75 (11-dic), el arábica CEPEA equivale a ~US$288 y el conilon a ~US$142 por saca, en mínimos desde 2024."
   ],
   "avisos": {
-    "source": "INMET · Climatempo · CEPEA",
-    "asOf": "2026-12-09",
-    "headline": "INMET prevé más de 150 mm del 7 al 14-dic en el Sul de Minas y la Zona da Mata, sobre suelos ya saturados; el norte del Espírito Santo y el interior de Bahia siguen casi sin lluvia",
+    "source": "INMET · CEPEA",
+    "asOf": "2026-12-11",
+    "headline": "Pausa en las lluvias del Sudeste hasta el 14-dic y vuelta desde el 15 con un frente frío; aviso rojo por ola de calor en el oeste de Bahia",
     "items": [
-      "INMET (7-dic, semana 7–14-dic): más de 150 mm en el sur de Minas y la Zona da Mata, 70–100 mm en el centro-sur de Minas y en la mayor parte de São Paulo, 40–70 mm en el Triângulo; 40–80 mm en el noroeste del Paraná y 80–100 mm en el norte de Rondônia.",
-      "INMET: en el Espírito Santo, 40–70 mm en el centro-sur (Montanhas) pero menos de 10 mm en el centro-norte (conilon); en Bahia, lluvia inexpresiva en el interior y hasta 20 mm en el litoral sur.",
-      "Climatempo (7-dic) ya registraba más de 140 mm del 5 al 7-dic en zonas de Minas y São Paulo; RR Consultoria Rural (vía Bloomberg Línea, 4-dic) estima que hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por caída de flores.",
-      "CEPEA (9-dic): las lluvias de inicios de diciembre en general ayudan a la formación de los frutos de la safra 2027-28, pero la nubosidad persistente reduce la luz en Minas, São Paulo y Paraná, y advierte que El Niño puede traer veranillos y calor de enero a marzo, en pleno llenado del grano."
+      "INMET (11-dic): la lluvia fuerte se concentra en el sur (Paraná) el fin de semana; desde el 15-dic un frente frío lleva instabilidad al Sudeste y el 16 la lluvia puede generalizarse en Minas, São Paulo y Espírito Santo. El Nordeste sigue seco y caliente.",
+      "INMET (9-dic): aviso rojo de ola de calor del 9 al 14-dic en el centro y oeste de Bahia (Luís Eduardo Magalhães, São Desidério, Correntina) y el extremo noroeste de Minas, con hasta 5 °C sobre lo normal; Barra llegó a 40,9 °C.",
+      "INMET (8-dic): noviembre cerró con lluvia sobre el promedio desde el sur de Minas hasta la Zona da Mata (anomalías de más de 100 mm; Juiz de Fora 425,6 mm) y más de 200 mm en el centro-sur baiano.",
+      "CEPEA (9-dic): la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, pero la nubosidad reduce la luz en Minas, São Paulo y Paraná; se espera tiempo más seco en la segunda quincena y El Niño puede traer veranillos y calor de enero a marzo."
     ],
     "links": [
       {
+        "t": "INMET · previsión del 11-dic",
+        "url": "https://portal.inmet.gov.br/noticias/regi%C3%A3o-sul-concentra-as-chuvas-nos-pr%C3%B3ximos-dias-enquanto-frente-fria-pode-ampliar-as-precipita%C3%A7%C3%B5es-no-centro-oeste-e-sudeste-na-pr%C3%B3xima-semana"
+      },
+      {
+        "t": "INMET · ola de calor en el Nordeste (9-dic)",
+        "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias"
+      },
+      {
+        "t": "INMET · destaques de noviembre",
+        "url": "https://portal.inmet.gov.br/noticias/nota-sobre-os-destaques-meteorol%C3%B3gicos-de-novembro-de-2026"
+      },
+      {
         "t": "INMET · previsión 7 a 14-dic",
         "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026"
-      },
-      {
-        "t": "Agrimídia · alerta de lluvia (Climatempo, 7-dic)",
-        "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/"
-      },
-      {
-        "t": "Bloomberg Línea · lluvias y arábica (4-dic)",
-        "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
-      },
-      {
-        "t": "INMET · clima de diciembre",
-        "url": "https://portal.inmet.gov.br/noticias/dezembro-como-será-o-clima-no-brasil-5"
       },
       {
         "t": "Portal do Agronegócio · CEPEA y clima (9-dic)",

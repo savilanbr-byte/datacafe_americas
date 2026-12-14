@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-10T19:47:11Z",
+  "updatedAt": "2026-12-14T11:50:16Z",
   "items": [
+    {
+      "id": "n58",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-14",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "El robusta cae 3,5 % a su mínimo de tres años y los inventarios del arábica llegan a máximo de seis meses",
+      "summary": "El viernes 11-dic el robusta de marzo perdió US$96 a US$2.647 por tonelada y el arábica de marzo cedió 0,9 % a 273,10 ¢/lb tras pasar de 280 ¢ en la sesión; los inventarios certificados de ICE subieron a 413.877 sacas. Itaú BBA ve la producción mundial 2026-27 en 190 M de sacas (+6,1 %) frente a un consumo de 180 M."
+    },
+    {
+      "id": "b112",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Mercado",
+      "date": "2026-12-11",
+      "source": "Reuters (vía Investing.com) · Safras & Mercado",
+      "url": "https://br.investing.com/news/commodities-news/vendas-de-cafe-do-brasil-da-safra-2627-avancam-a-62-da-producao-prevista-diz-safras--mercado-2152278",
+      "title": "Safras & Mercado: el productor ya vendió 62 % de la safra 2026-27, por debajo del ritmo habitual",
+      "summary": "Al 9-dic la comercialización avanzó 8 puntos en un mes hasta 62 % de la cosecha prevista, frente a 69 % un año antes y 73 % del promedio de cinco años; las ventas anticipadas de la safra 2027 siguen muy lentas. El productor vende en los repuntes y el comprador participa sin agresividad: hay café disponible, pero el vendedor no persigue precio."
+    },
+    {
+      "id": "b113",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-11",
+      "source": "Times Brasil (CNBC) · BP Money",
+      "url": "https://timesbrasil.com.br/mundo/dolar/dolar-cai-a-r-575-com-alivio-no-exterior-e-aprovacao-do-pacote-fiscal/",
+      "title": "Semana agitada del real: el dólar salta 1,71 % a R$5,78 y luego cede a R$5,75",
+      "summary": "El 10-dic el dólar subió 1,71 % a R$5,7816 por la suba de tasas en EE. UU. y dudas sobre el paquete fiscal; el 11-dic bajó 0,54 % a R$5,7506 con la aprobación del ajuste en el Congreso. Un real más débil sostiene los precios en reales y favorece los negocios de exportación."
+    },
+    {
+      "id": "b115",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "norte-pioneiro"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-11",
+      "source": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/regi%C3%A3o-sul-concentra-as-chuvas-nos-pr%C3%B3ximos-dias-enquanto-frente-fria-pode-ampliar-as-precipita%C3%A7%C3%B5es-no-centro-oeste-e-sudeste-na-pr%C3%B3xima-semana",
+      "title": "INMET: tras una pausa, un frente frío devuelve la lluvia al Sudeste desde el 15-dic",
+      "summary": "Las lluvias fuertes se concentran en el sur (Paraná incluido) el fin de semana; desde el martes 15 los vientos del sur llevan inestabilidad al Sudeste y el 16 la lluvia puede generalizarse, tras tormentas recientes en São Paulo y el Sul de Minas. El Nordeste sigue seco y caliente."
+    },
+    {
+      "id": "b116",
+      "scope": "br",
+      "regiones": [
+        "rondonia"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-11",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/brazilian-amazon-growers-win-all-ten-places-at-the-best-of-canephora-brazil-as-top-lot-sets-us700-per-kilo-record/",
+      "title": "Los robustas amazónicos ganan los diez lugares del primer Best of Canephora Brazil",
+      "summary": "En la subasta del 29-nov en Cacoal, 23 compradores de 12 países pagaron en promedio US$228,65 por kilo y el lote ganador de Rondônia (90,28 puntos) alcanzó el récord de US$700 por kilo; siete de los diez lotes son de Rondônia. Confirma el peso del canephora fino amazónico como origen de especialidad."
+    },
+    {
+      "id": "n59",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-11",
+      "source": "Comunicaffe (OIC)",
+      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+      "title": "OIC: récord de 123,9 M de sacas de café verde exportadas en 2025-26, empujado por el robusta",
+      "summary": "Las exportaciones de verde subieron 1,3 %: el robusta alcanzó un récord de 50,1 M de sacas (+12,3 %) y el arábica bajó 5 % a 73,8 M. Brasil aportó 29,6 M de los Naturales Brasileños y 12,2 % del robusta mundial."
+    },
     {
       "id": "b111",
       "scope": "br",
@@ -24,17 +96,6 @@
       "url": "https://www.tipranks.com/news/the-fly-commod/brisk-picking-in-vietnam-weighs-on-robusta-coffee-prices",
       "title": "La cosecha vietnamita, ya cerca de la mitad, vuelve a hundir el robusta hacia su mínimo de tres años",
       "summary": "El robusta de marzo caía 2,3 % a US$2.722 por tonelada el 10-dic, cerca del mínimo de tres años de US$2.675 del martes, mientras el arábica de marzo cedía 0,2 % a 274,4 ¢/lb. Un operador estima que Vietnam ya recogió alrededor de 50 % de su cosecha en buenas condiciones; para el conilon brasileño implica más presión sobre precios."
-    },
-    {
-      "id": "b108",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-09",
-      "source": "Agência Brasil (vía BM&C News) · Safras & Mercado",
-      "url": "https://bmcnews.com.br/economia/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom/",
-      "title": "El dólar baja 0,70 % a R$5,68 y el Copom mantiene la Selic en 13,75 %",
-      "summary": "El dólar comercial cerró el 9-dic en R$5,6843 (−0,70 %), siguiendo a otras monedas emergentes, el mismo día en que la Fed subió su tasa y el Copom dejó la Selic en 13,75 % por unanimidad, con tono cauto. Un real algo más firme encarece levemente el café brasileño en dólares y puede frenar aún más las ventas del productor."
     },
     {
       "id": "b109",
@@ -65,14 +126,28 @@
       "summary": "Según el CEPEA, las lluvias de inicios de diciembre favorecen en general la formación de frutos de la safra 2027-28, aunque la nubosidad en Minas, São Paulo y Paraná reduce la luz; El Niño podría traer sequía y calor de enero a marzo, y el arábica 2027-28 viene en año de baja del ciclo bienal. Riesgo alcista para el arábica de 2027."
     },
     {
-      "id": "n56",
-      "scope": "mundo",
-      "tag": "Mercado",
+      "id": "b114",
+      "scope": "br",
+      "regiones": [
+        "oeste-bahia",
+        "planalto-bahia"
+      ],
+      "tag": "Clima",
       "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "El robusta marca un nuevo mínimo en Londres y suben los inventarios certificados de arábica",
-      "summary": "El 8-dic el robusta de marzo cayó 1,8 % a US$2.728/t mientras el arábica de diciembre subió 0,2 % a 269,95 ¢/lb; los inventarios certificados de ICE llegaron a 375.341 sacas, con 180.343 más en evaluación. Colombia produjo 1,09 M de sacas en noviembre (−13 %) y exportó 1,07 M (−12 %)."
+      "source": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias",
+      "title": "INMET: aviso rojo por ola de calor en el oeste de Bahia, con hasta 5 °C sobre lo normal",
+      "summary": "El aviso de gran peligro vale del 9 al 14-dic en el centro y oeste baiano (Luís Eduardo Magalhães, São Desidério, Correntina, Formosa do Rio Preto) y el extremo noroeste de Minas; Barra marcó 40,9 °C. En el Cerrado da Bahia, irrigado, sube la demanda de riego en pleno cuajado (pegamento)."
+    },
+    {
+      "id": "n60",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe (USDA)",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "USDA prevé una cosecha récord de 33,2 M de sacas en Vietnam y exportaciones de 30,5 M",
+      "summary": "El agregado del USDA estima la producción vietnamita 2026-27 en 33,2 M de sacas (+4,7 %), con 32 M de robusta, y exportaciones de 30,5 M tras un récord de 30,1 M en 2025-26. Más competencia para el conilon brasileño en los mercados de robusta."
     },
     {
       "id": "b105",
@@ -92,34 +167,6 @@
       "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026",
       "title": "INMET: más de 150 mm hasta el 14-dic en el Sul de Minas y la Zona da Mata; seco en el norte del ES y en Bahia",
       "summary": "Para el 7 al 14-dic el INMET prevé más de 150 mm en el sur de Minas y la Zona da Mata, 70–100 mm en São Paulo y 40–70 mm en el Triângulo, contra menos de 10 mm en el centro-norte del Espírito Santo y lluvia inexpresiva en el interior de Bahia. Más agua sobre suelos saturados aumenta el riesgo de caída de flores y frutos recién cuajados (chumbinhos) del arábica 2027."
-    },
-    {
-      "id": "b100",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas",
-        "mogiana",
-        "oeste-bahia",
-        "planalto-bahia"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-07",
-      "source": "Agrimídia (Climatempo)",
-      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/",
-      "title": "Más de 140 mm en el fin de semana en Minas y São Paulo, y siguen las tormentas; Bahia, seca y caliente",
-      "summary": "Climatempo reporta acumulados de más de 140 mm entre el 5 y el 7-dic en zonas de Minas Gerais y São Paulo, con tormentas fuertes el lunes en el Triângulo, el centro-sur de Minas y la Zona da Mata y lluvia por la tarde hasta el 9-dic; el interior de Bahia sigue con tiempo seco y calor intenso. Más agua sobre cafetales ya saturados prolonga el riesgo de caída de flores y enfermedades en el arábica 2027."
-    },
-    {
-      "id": "n54",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-iniciar-semana-com-poucos-negocios-2",
-      "title": "Los fondos recortan su neto comprado en arábica y NY abre la semana en baja",
-      "summary": "Según la CFTC (al 1-dic), los fondos bajaron su posición neta comprada en el arábica de ICE de 7.476 a 5.977 contratos; el marzo cedía 0,46 % a 266,70 ¢/lb el lunes. En Brasil se esperan pocas ventas: el arábica del Sul de Minas sigue en R$1.710–1.715 y el conilon tipo 7 en Vitória en R$870–880 la saca."
     },
     {
       "id": "n53",
@@ -166,70 +213,6 @@
       "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728",
       "title": "StoneX estima la safra 2027-28 en 71,3 M de sacas: arábica −13,7 % y conilon récord",
       "summary": "Primera estimación de StoneX: 71,3 M de sacas (−7,6 % frente a 77,2 M), con 44,7 M de arábica por la bienalidad negativa, podas y áreas improductivas, y 26,6 M de conilon (+4,7 %), que sería récord; El Niño y la maduración desigual son los riesgos y la revisión sale en marzo de 2027."
-    },
-    {
-      "id": "b99",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "conilon-es"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-04",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-arabica-reage-em-nova-york-mas-precos-recuam-no-mercado-brasileiro",
-      "title": "El arábica sube 1,3 % en NY en la semana, pero el físico brasileño cede y el conilon cae 3,3 % en Vitória",
-      "summary": "Hasta el 3-dic, marzo en NY pasó de 268,20 a 271,80 ¢/lb, mientras el arábica de buena bebida en el Sul de Minas bajó a R$1.710 la saca (−0,6 %) y el conilon tipo 7 en Vitória a R$870 (−3,3 %), con pocos negocios pese a un dólar 3 % más alto (R$5,68)."
-    },
-    {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-04",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "Vietnam exporta 18 % más café en 2026 y el robusta cae 1,1 % en Londres",
-      "summary": "Vietnam embarcó 1,67 M de toneladas (27,8 M de sacas) entre enero y noviembre, +18,3 % interanual, con 102.000 t en noviembre (+15 %), aunque sus ingresos bajaron 5,3 % a US$7.550 M; el robusta de enero cerró el 3-dic en US$2.920/t (−1,1 %). Más robusta vietnamita compite con el conilon brasileño y mantiene la presión sobre sus precios."
-    },
-    {
-      "id": "b94",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "mogiana",
-        "conilon-es"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-03",
-      "source": "Comunicaffe (CEPEA)",
-      "url": "https://comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea",
-      "title": "CEPEA: pocas ventas a fin de noviembre; el arábica sube 3,6 % en el mes y el conilon cae casi 10 %",
-      "summary": "El indicador del arábica cerró noviembre en R$1.655 la saca (+3,57 % frente al 30-oct) y el del conilon en R$876 (−9,92 %), con un costo de producción cercano a R$700 que estrecha el margen del productor de robusta. El CEPEA advierte por el calor en São Paulo y Minas durante el cuajado (pegamento) de la safra 2027-28, año de baja del arábica; el dólar más alto podría animar las ventas del productor."
-    },
-    {
-      "id": "b89",
-      "scope": "br",
-      "regiones": [
-        "conilon-es"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "A Gazeta",
-      "url": "https://www.agazeta.com.br/colunas/abdo-filho/no-preco-mais-baixo-desde-2024-cafe-conilon-impoe-desafio-para-o-produtor-1226",
-      "title": "El conilon capixaba cae a R$835 la saca, de los precios más bajos desde 2024",
-      "summary": "La Cooabriel pagó R$835 por saca de conilon tipo 7 el 1-dic, pese a una cosecha 2026 del Espírito Santo unos 20 % menor; el agregado del USDA bajó su previsión de conilon de Brasil para 2027 de 24,4 a 23,3 M de sacas. Solo el productor con más de 80 sacas/ha y costo bajo R$600 sigue siendo rentable, lo que puede frenar las ventas."
-    },
-    {
-      "id": "b91",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-11-30",
-      "source": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/30/cafe-brasileiro-so-entra-europa-prova-area-sem-desmate",
-      "title": "Desde el 30-dic el café brasileño solo entra a la UE con prueba de área sin deforestación (EUDR)",
-      "summary": "La norma europea rige para operadores grandes y medianos desde el 30 de diciembre y para los pequeños desde el 30-jun-2027; la UE recibió 51,2 % del café de Brasil en 2024. Para comprar con destino a Europa conviene exigir ya la geolocalización de las fincas a cooperativas y exportadores."
     }
   ]
 }
