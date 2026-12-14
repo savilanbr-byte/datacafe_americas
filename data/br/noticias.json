@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:50:16Z",
+  "updatedAt": "2026-12-14T19:48:15Z",
   "items": [
     {
       "id": "n58",
@@ -98,6 +98,21 @@
       "summary": "El robusta de marzo caía 2,3 % a US$2.722 por tonelada el 10-dic, cerca del mínimo de tres años de US$2.675 del martes, mientras el arábica de marzo cedía 0,2 % a 274,4 ¢/lb. Un operador estima que Vietnam ya recogió alrededor de 50 % de su cosecha en buenas condiciones; para el conilon brasileño implica más presión sobre precios."
     },
     {
+      "id": "b117",
+      "scope": "br",
+      "regiones": [
+        "matas-de-minas",
+        "cerrado-mineiro",
+        "sul-de-minas"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-10",
+      "source": "Agência Minas (Emater-MG)",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/agricultor-de-espera-feliz-bate-recorde-e-conquista-o-titulo-de-melhor-cafe-de-minas-gerais-em-2026",
+      "title": "Un natural de Espera Feliz (Matas de Minas) gana el concurso de calidad de Emater-MG con nota récord de 93,54",
+      "summary": "El 23.º Concurso de Calidad de los Cafés de Minas Gerais recibió un récord de 1.982 muestras; las Matas de Minas ganaron ambas categorías (natural 93,54 y descascado/despulpado 92,75), por delante del Cerrado, el Sul de Minas y la Chapada de Minas (87–90,7 puntos). Pese a la lluvia que afectó la calidad media de la safra 2026, hay lotes de altísima puntuación disponibles en la Zona da Mata."
+    },
+    {
       "id": "b109",
       "scope": "br",
       "regiones": [],
@@ -177,17 +192,6 @@
       "url": "https://www.bloomberglinea.com.br/agro/brasil-pode-ter-safra-recorde-de-cafe-mas-estoques-baixos-mantem-mercado-volatil/",
       "title": "La cosecha récord de Brasil no bastaría para rehacer los inventarios de la bolsa",
       "summary": "Sucafina dice que buena parte del café extra de 2026-27 es natural que no cumple las especificaciones de ICE y que los inventarios no volverían a los 2–4 M de sacas habituales; la aprobación en la clasificación osciló entre 28 % y 80 %, y mucho café certificado no tiene la documentación del EUDR, que rige desde el 30-dic. Hedgepoint prevé volatilidad muy alta."
-    },
-    {
-      "id": "b104",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Vesper (Sucafina)",
-      "url": "https://vespertool.com/news/brazilian-farmers-hold-back-coffee-sales-into-the-holidays/",
-      "title": "Sucafina: los productores brasileños frenan las ventas hasta pasadas las fiestas",
-      "summary": "Según Sucafina, los caficultores están bien capitalizados y aplazan ventas para no pagar impuesto sobre la renta de 2026; la estabilización del real tras el nombramiento del nuevo ministro de Hacienda sostiene los diferenciales brasileños. Espere poca oferta física y primas firmes hasta enero."
     },
     {
       "id": "b98",

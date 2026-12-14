@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:50:16Z",
+  "updatedAt": "2026-12-14T19:48:15Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -148,8 +148,8 @@
     },
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
-      "volumen": null,
-      "resumen": "CEPEA: la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, aunque la nubosidad reduce la luz en Minas; el riesgo siguiente es el calor de El Niño en el llenado del grano (enero a marzo).",
+      "volumen": "bajo",
+      "resumen": "CEPEA: la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, aunque la nubosidad reduce la luz en Minas; el riesgo siguiente es el calor de El Niño en el llenado del grano (enero a marzo). StoneX (4-dic) prevé 5,8 M de sacas en 2027-28 (−34,5 %) por bienalidad negativa y podas.",
       "fecha": "2026-12-09",
       "fuente": "Portal do Agronegócio (CEPEA)",
       "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28"
@@ -172,8 +172,8 @@
     },
     "conilon-es": {
       "ajusteSemanas": 0,
-      "volumen": null,
-      "resumen": "RaboResearch ve buen cuajado de la florada de agosto, pero el norte capixaba sigue con calor de más de 35 °C y poca lluvia, y Embrapa advierte riesgo de sequía por El Niño hasta inicios de 2027; el conilon tipo 7 bajó a ~R$835 la saca.",
+      "volumen": "alto",
+      "resumen": "RaboResearch ve buen cuajado de la florada de agosto, pero el norte capixaba sigue con calor de más de 35 °C y poca lluvia, y Embrapa advierte riesgo de sequía por El Niño hasta inicios de 2027; el conilon tipo 7 bajó a ~R$835 la saca. StoneX (4-dic) prevé 18,9 M de sacas en 2027-28 (+9,9 %).",
       "fecha": "2026-11-28",
       "fuente": "Vila Notícias · Canal Rural",
       "url": "https://vilanoticias.com/preco-do-conilon-despenca-no-espirito-santo/"
@@ -249,6 +249,42 @@
       "texto": "StoneX estima la safra 2027-28 en 71,3 M de sacas (−7,6 %): arábica 44,7 M (−13,7 %) y conilon récord de 26,6 M (+4,7 %).",
       "fuente": "A Rede (StoneX)",
       "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728"
+    },
+    {
+      "id": "b27",
+      "fecha": "2026-12-04",
+      "region": "conilon-es",
+      "tipo": "noticia",
+      "texto": "StoneX prevé 18,9 M de sacas de conilon en el Espírito Santo para 2027-28 (+9,9 %) por la recuperación de los cafetales y una carga de frutos sobre el promedio reciente.",
+      "fuente": "StoneX · Boca",
+      "url": "https://boca.com.br/agronegocio/producaobrasileiradecafedeve-ser-de-71-3-milhoes-de-sacas-em-2027-28"
+    },
+    {
+      "id": "b28",
+      "fecha": "2026-12-04",
+      "region": "cerrado-mineiro",
+      "tipo": "noticia",
+      "texto": "StoneX estima el Cerrado Mineiro 2027-28 en 5,8 M de sacas (−34,5 %) por la bienalidad negativa, podas y áreas improductivas.",
+      "fuente": "StoneX · Boca",
+      "url": "https://boca.com.br/agronegocio/producaobrasileiradecafedeve-ser-de-71-3-milhoes-de-sacas-em-2027-28"
+    },
+    {
+      "id": "b29",
+      "fecha": "2026-12-04",
+      "region": "matas-de-minas",
+      "tipo": "noticia",
+      "texto": "StoneX estima las Matas de Minas 2027-28 en 7,8 M de sacas (−24,6 %) y advierte que la floración desigual dificultará la cosecha.",
+      "fuente": "StoneX · Boca",
+      "url": "https://boca.com.br/agronegocio/producaobrasileiradecafedeve-ser-de-71-3-milhoes-de-sacas-em-2027-28"
+    },
+    {
+      "id": "b30",
+      "fecha": "2026-12-04",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "StoneX ve el Sul de Minas 2027-28 en 18,4 M de sacas (+1,7 %), estable pese al año de baja del arábica.",
+      "fuente": "StoneX · Boca",
+      "url": "https://boca.com.br/agronegocio/producaobrasileiradecafedeve-ser-de-71-3-milhoes-de-sacas-em-2027-28"
     },
     {
       "id": "b16",

@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-14T11:50:16Z",
+  "updatedAt": "2026-12-14T19:48:15Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "impactos": [
     "Minas y São Paulo siguen en el cuajado (pegamento) de la safra 2027-28 tras un noviembre y un inicio de diciembre muy lluviosos: RR Consultoria Rural ve hasta 60 % de las áreas del Sul de Minas y la Zona da Mata con pérdida de la mitad del potencial y StoneX calcula el arábica 2027 en 44,7 M de sacas (−13,7 %). La pausa de lluvias hasta el 14-dic da algo de sol, pero el INMET prevé su regreso desde el 15: espere más enfermedades, maduración desigual y calidad dispar en 2027.",
     "En el Espírito Santo, el conilon cuajó bien y StoneX proyecta un récord de 26,6 M de sacas en 2027, pero el norte capixaba sigue con poca lluvia y El Niño puede traer calor y sequía hasta inicios de 2027.",
     "Bahia es la zona más expuesta al calor: aviso rojo del INMET del 9 al 14-dic en el oeste (Cerrado da Bahia, irrigado), con hasta 5 °C sobre lo normal, lo que encarece el riego en el cuajado; el Planalto y el litoral sur siguen con lluvia escasa. En Rondônia el INMET prevé lluvias irregulares en el norte del país.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027, el llenado del grano (enero a abril) es el próximo riesgo, como advierte el CEPEA. Hoy sobra café: el productor vendió solo 62 % de la safra 2026-27 (Safras), los inventarios certificados de ICE llegaron a 413.877 sacas y el robusta cayó a US$2.647 en Londres. Con el dólar a R$5,75 (11-dic), el arábica CEPEA equivale a ~US$288 y el conilon a ~US$142 por saca, en mínimos desde 2024."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA, 10-dic: +2,3 °C en noviembre), el llenado del grano (enero a abril) es el próximo riesgo, como advierte el CEPEA. Hoy sobra café: el productor vendió solo 62 % de la safra 2026-27 (Safras), los inventarios certificados de ICE llegaron a 413.877 sacas y el robusta cayó a US$2.647 en Londres. Con el dólar a R$5,75 (11-dic), el arábica CEPEA equivale a ~US$288 y el conilon a ~US$142 por saca, en mínimos desde 2024."
   ],
   "avisos": {
     "source": "INMET · CEPEA",
