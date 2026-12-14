@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-14T11:54:47Z",
+  "updatedAt": "2026-12-14T19:48:29Z",
   "items": [
+    {
+      "id": "n14k",
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Exportaciones",
+      "date": "2026-12-14",
+      "source": "FreshFruit · Aduanas",
+      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
+      "title": "Perú exporta 205.123 t de café hasta noviembre y su precio promedio cae a US$ 5,35/kg",
+      "summary": "Entre enero y noviembre Perú despachó 205.123 t (−10 %) por US$ 1.357,9 millones (−21 %); en noviembre el volumen cayó 39 % y el precio medio bajó a US$ 5,35/kg, el menor desde noviembre de 2024. Para 2027 se anticipan precios por debajo de US$ 6/kg, lo que abarata el origen para compradores."
+    },
     {
       "id": "n14g",
       "scope": "mundo",
@@ -259,17 +270,6 @@
       "url": "https://www.comunicaffe.com/climate-change-threatens-not-only-coffee-production-volumes-but-also-cup-quality/",
       "title": "Estudio liga el calor nocturno con la caída de calidad del café de Antigua",
       "summary": "En 17 fincas de Antigua (cosechas 2015–2021) la puntuación media bajó de 85,1 a 84,2 puntos y el precio indicativo de US$2,50 a US$2,16 por libra (−13,6 %), sobre todo por mínimas más altas y estrés hídrico. Conviene vigilar la consistencia de taza de esa región."
-    },
-    {
-      "id": "n07f",
-      "scope": "am",
-      "pais": "Costa Rica",
-      "tag": "Eventos",
-      "date": "2026-12-03",
-      "source": "Delfino.cr",
-      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota",
-      "title": "Los Santos abre la cosecha 2026-27 en Santa María de Dota",
-      "summary": "CoopeDota, con más de 1.200 familias, celebró del 4 al 6 de diciembre la apertura de la cosecha en la zona de Los Santos (Tarrazú), que aporta cerca del 50 % de la producción nacional. La recolección arranca en su calendario habitual: las primeras muestras llegarían entre enero y febrero."
     }
   ]
 }
