@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-14T11:48:22Z",
+  "updatedAt": "2026-12-14T19:47:43Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "forecastSource": {
     "name": "MET Norway · Yr",
@@ -27,7 +27,7 @@
     "period": ""
   },
   "impactos": [
-    "Con El Niño fuerte, Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
+    "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027 (NOAA, 10-dic: +2,3 °C en Niño 3.4), Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
     "Cobán, San Marcos, Fraijanes y Nuevo Oriente cosechan ahora; el frente frío del 14-dic trae lluvias aisladas al norte, el Caribe y las Verapaces, lo que frena el secado en patio en Cobán: pide humedad del pergamino al recibir y vigila fruta caída y sobremadurez. En Oriente y la Bocacosta el tiempo sigue seco y cálido.",
     "El INSIVUMEH prevé mínimas de 1 a 3 °C y posibles heladas en las zonas altas de Occidente desde el 14-dic, y quedan unos 14 frentes fríos hasta marzo: pregunta por daños de frío o viento en fincas altas de Huehuetenango, San Marcos, Atitlán y Acatenango antes de cerrar contratos de esos lotes.",
     "La época seca vendría 18 % más seca en el norte y el Caribe (enero −30 %, febrero −35 %) y los ríos de Oriente y la Bocacosta con caudales muy bajos hasta marzo: en Cobán y Nuevo Oriente pregunta por agua para el beneficio húmedo; las tardías (Huehuetenango, Antigua, Acatenango) pueden madurar rápido y concentrar el corte, y la floración de 2027 quedaría bajo estrés (Anacafé advirtió pérdidas de 5–15 %).",
