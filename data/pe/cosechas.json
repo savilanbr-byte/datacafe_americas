@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:47:05Z",
+  "updatedAt": "2026-12-14T11:49:14Z",
   "temporada": "2026",
   "fuente": "Gestión · Agraria",
   "url": "https://gestion.pe/economia/cafe-se-tomaria-frio-exportaciones-peruanas-se-alejarian-de-un-record-en-2026-noticia/",
@@ -208,6 +208,33 @@
     }
   },
   "reportes": [
+    {
+      "id": "p17",
+      "fecha": "2026-12-14",
+      "region": "amazonas",
+      "tipo": "noticia",
+      "texto": "Devida da por primera vez asistencia técnica a 1.299 caficultores de la cuenca del Utcubamba en seis distritos de Utcubamba y Luya, entre ellos Ocumal.",
+      "fuente": "Diario Ahora · Devida",
+      "url": "https://ahora.com.pe/policiales/devida-modelo-cooperativo-caficultores-luya-ocumal"
+    },
+    {
+      "id": "p16",
+      "fecha": "2026-12-11",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "Agrobanco y el Fondo AgroPerú desembolsaron más de S/ 545 millones a más de 20 mil cafetaleros entre enero de 2025 y noviembre de 2026.",
+      "fuente": "Agraria",
+      "url": "https://agraria.pe/noticias/agrobanco-y-agroperu-otorgaron-creditos-a-cafetaleros-por-ma-43628"
+    },
+    {
+      "id": "p15",
+      "fecha": "2026-12-10",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "La JNC estima la cosecha 2026 en 4,08 millones de sacos de 60 kg (unas 245 mil t), frente a 4,75 millones en 2025, y propone renovar 100 mil ha al 2031 porque el 75 % de los cafetales tiene 15 a 20 años.",
+      "fuente": "Agraria · JNC",
+      "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611"
+    },
     {
       "id": "p12",
       "fecha": "2026-12-07",
