@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:48:24Z",
+  "updatedAt": "2026-12-14T19:48:18Z",
   "items": [
     {
       "id": "n45",
@@ -10,6 +10,19 @@
       "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
       "title": "La robusta cae a su mínimo de tres años y las existencias certificadas de NY suben a 413.877 sacos",
       "summary": "El viernes 11 la robusta de marzo cayó 3,5 % a US$2.647/t y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb tras superar los 280 ¢ en la sesión; las existencias certificadas de Nueva York llegaron a 413.877 sacos, máximo de seis meses. Safras & Mercado estima 75,65 M de sacos para Brasil 2026-27 (61 % vendido) e Itaú BBA un superávit mundial: más inventario en bolsa resta soporte al precio base del lavado hondureño; el USDA publica su informe mundial el 16-dic."
+    },
+    {
+      "id": "h44",
+      "scope": "hn",
+      "regiones": [
+        "agalta"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-14",
+      "source": "Hondudiario · COPECO",
+      "url": "https://www.hondudiario.com/2026/12/14/copeco-preve-condiciones-secas-en-la-mayor-parte-del-territorio-nacional/",
+      "title": "COPECO: semana mayormente seca y sin frente frío a la vista",
+      "summary": "COPECO prevé condiciones secas en casi todo el país, con lluvias débiles y aisladas por la tarde en Gracias a Dios, Olancho y el centro por humedad del Caribe; máximas de 28 °C en Copán y El Paraíso, 26/13 °C en Intibucá y hasta 37 °C en Choluteca, y descarta frentes fríos esta semana. Buena ventana de secado al sol en el pico del corte; en Olancho conviene seguir vigilando la humedad del pergamino."
     },
     {
       "id": "h41",
@@ -23,18 +36,14 @@
       "summary": "El ministro de Agricultura, Moisés Molina, anticipa una cosecha exportable «ligeramente por debajo» de la anterior, que según sus cifras rondó 7,7 M de quintales producidos y cerca de US$2.200 M por la sequía de El Niño, más incidencia de roya y reportes de grano vano en algunas zonas, sin dar cifras de daño. Para el comprador: más variabilidad de rendimiento y calidad entre lotes; conviene catar y medir rendimiento antes de fijar precio."
     },
     {
-      "id": "h43",
-      "scope": "hn",
-      "regiones": [
-        "agalta",
-        "copan"
-      ],
-      "tag": "Clima",
+      "id": "n46",
+      "scope": "mundo",
+      "tag": "Exportaciones",
       "date": "2026-12-11",
-      "source": "Radio HRN · COPECO",
-      "url": "https://www.radiohrn.hn/clima-fin-de-semana-habra-frio-lluvias-calor-esto-pronostica-copeco-2026-12-11",
-      "title": "COPECO: fin de semana seco, vaguada prefrontal el lunes y menos frentes fríos por El Niño",
-      "summary": "Tras lluvias de 10 a 20 mm en Colón y el norte de Olancho (alerta verde, crecidas en Gualaco), COPECO previó un fin de semana seco y fresco y el regreso de la lluvia el lunes 14 al norte y la costa caribe por una vaguada prefrontal; El Niño está reduciendo los frentes fríos de diciembre. Secado favorable en el centro y occidente; en Agalta y el norte de Santa Bárbara, vigilar la humedad del pergamino."
+      "source": "Comunicaffe · OIC",
+      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+      "title": "OIC: exportación mundial récord de 123,9 M de sacos en 2025-26, con Honduras a la cabeza de los otros suaves",
+      "summary": "Las exportaciones mundiales de café verde subieron 1,3 % a 123,91 M de sacos en 2025-26: la robusta creció 12,3 % (50,1 M) y el arábica cayó 5 % (73,8 M). Honduras lideró los otros suaves con 5,59 M de sacos (22,3 % del grupo), por delante de Perú y Guatemala: el lavado hondureño gana peso como sustituto del colombiano, cuya exportación cayó 11 %."
     },
     {
       "id": "n44",

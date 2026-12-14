@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-14T11:48:24Z",
+  "updatedAt": "2026-12-14T19:48:18Z",
   "enso": {
-    "asOf": "2026-11-12",
+    "status": "El Niño · fuerte a muy fuerte",
+    "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
+    "asOf": "2026-12-10",
+    "source": "NOAA CPC",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,5 °C",
-        "l": "Anomalía Niño 3.4"
+        "v": "+2,3 °C",
+        "l": "Anomalía Niño 3.4 (noviembre)"
       },
       {
-        "v": ">79%",
+        "v": ">81%",
         "l": "Fuerte o muy fuerte hasta ene–mar 2027"
       },
       {
-        "v": "~60%",
-        "l": "Evento histórico (RONI ≥ +2,5 °C) en oct–dic y nov–ene"
+        "v": "1 en 4",
+        "l": "Evento histórico (RONI ≥ +2,5 °C) en nov–ene"
       }
-    ],
-    "headline": "NOAA mantiene el aviso de El Niño: sigue fortaleciéndose (+2,5 °C en Niño 3.4), será de fuerte a muy fuerte hasta ene–mar 2027 y empezaría a debilitarse a inicios de 2027.",
-    "source": "NOAA CPC",
-    "status": "El Niño · fuerte a muy fuerte",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    ]
   },
   "forecastSource": {
     "name": "MET Norway · Yr",
@@ -27,20 +27,19 @@
     "period": ""
   },
   "impactos": [
-    "Centro y occidente siguen mayormente secos: buena ventana para el secado al sol en Montecillos, Opalaca, Comayagua y Copán cuando el corte entra en su pico; aprovecha para cerrar pergamino seco con humedad dentro de norma.",
-    "La lluvia se concentra en el norte y el oriente (alerta verde en Colón y norte de Olancho, con crecidas en Gualaco): en Agalta el secado al aire libre queda irregular y los caminos pueden retrasar retiros; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
-    "El lunes 14 una vaguada prefrontal devuelve lluvias al norte y a la costa caribe: en las montañas de Santa Bárbara, Yoro y Olancho programa los retiros y exige patios techados o secadoras.",
-    "El Niño fuerte (+2,5 °C en Niño 3.4) deja un diciembre con menos frentes fríos y más seco y cálido de lo normal: la maduración se acelera en los cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los primeros lotes de bajío.",
+    "Semana mayormente seca en el centro y el occidente: buena ventana para el secado al sol en Montecillos, Opalaca, Comayagua y Copán en plena subida del corte; aprovecha para cerrar pergamino seco con humedad dentro de norma.",
+    "Las lluvias débiles se concentran en el oriente (Olancho y Gracias a Dios): en Agalta el secado al aire libre sigue irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
+    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y no hay frente frío a la vista: diciembre más cálido y seco de lo normal acelera la maduración en los cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los lotes de bajío.",
     "La SAG reconoce más roya y reportes de grano vano en algunas zonas: en el pico de la cosecha (diciembre a febrero) conviene catar y medir rendimiento de cada lote antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-11",
-    "headline": "COPECO: fin de semana seco y fresco; el lunes 14 una vaguada prefrontal devuelve las lluvias al norte y la costa caribe. El Niño reduce los frentes fríos de diciembre",
+    "asOf": "2026-12-14",
+    "headline": "COPECO: lunes 14 mayormente seco, lluvias débiles por la tarde en el oriente y el centro y ningún frente frío previsto esta semana",
     "items": [
-      "Sábado 12 y domingo 13 mayormente secos y estables, con aire fresco por factores estacionales (cielos despejados y viento en calma), no por un frente frío; chubascos débiles por la tarde en el oriente y las montañas del norte y del centro.",
-      "Alerta verde vigente en Colón, norte de Olancho y norte de Cortés; el viernes 11 se esperaron de 10 a 20 mm (máximos de 30 mm) en Colón, Gracias a Dios y el norte de Olancho, con riesgo de crecidas en Gualaco y San Esteban.",
-      "Temperaturas del sábado 12: La Esperanza 22/14 °C, Distrito Central 26/17 °C, Choluteca y Nacaome hasta 38 °C."
+      "El viento del este trae humedad del Caribe: lluvias débiles y aisladas por la tarde en Gracias a Dios, Olancho (Catacamas, Patuca) y sectores del centro; llovizna en Tegucigalpa en la mañana.",
+      "Sin frente frío esta semana: solo uno ha entrado (finales de noviembre) y las temperaturas siguen menos frescas que lo habitual para diciembre; CENAOS proyecta de 7 a 8 frentes entre diciembre y marzo, sobre todo en el norte.",
+      "Temperaturas del lunes 14 (máx/mín): Copán 28/18 °C, Intibucá 26/13 °C, El Paraíso 28/18 °C, Comayagua 33/17 °C, Olancho 29/21 °C, Choluteca 37/25 °C."
     ],
     "links": [
       {
@@ -48,12 +47,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (11-dic, fin de semana y lunes)",
-        "url": "https://www.radiohrn.hn/clima-fin-de-semana-habra-frio-lluvias-calor-esto-pronostica-copeco-2026-12-11"
+        "t": "Hondudiario (14-dic)",
+        "url": "https://www.hondudiario.com/2026/12/14/copeco-preve-condiciones-secas-en-la-mayor-parte-del-territorio-nacional/"
       },
       {
-        "t": "Radio HRN (10-dic, alerta verde)",
-        "url": "https://www.radiohrn.hn/cuna-de-alta-presion-dejara-lluvias-estas-zonas-este-viernes-clima-navideno-honduras-2026-12-10"
+        "t": "Azteca Honduras (14-dic, sin frentes fríos)",
+        "url": "https://aztecahonduras.com/honduras-registrara-el-ingreso-de-frentes-frios-durante-esta-semana-esto-aclaro-copeco/"
       }
     ]
   },
