@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:46:42Z",
+  "updatedAt": "2026-12-15T11:46:53Z",
   "items": [
     {
       "id": "n85",
@@ -37,6 +37,16 @@
       "summary": "El IMN previó desde el viernes 11 lluvias desde la madrugada en la Zona Norte, aguaceros en montañas del Caribe y el Valle Central, y ráfagas de 70 km/h en pasos del Valle Central y de 90 km/h en la cordillera de Guanacaste; en el Pacífico no se esperaban lluvias importantes. Para el comprador: riesgo de retrasos en el secado al sol y de fruta caída en fincas expuestas al viento."
     },
     {
+      "id": "n89",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-09",
+      "source": "Comunicaffe · FNC",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "Colombia produce 13 % menos en noviembre y el robusta marca un nuevo mínimo histórico en Londres",
+      "summary": "Colombia cosechó 1,09 millones de sacos en noviembre (−13 %) y acumula 11,15 millones en enero-noviembre (−10 %), mientras los inventarios certificados de arábica subieron a 375.341 sacos. Menos oferta de lavados colombianos sostiene la demanda por cafés suaves centroamericanos como el de Costa Rica, aunque el aumento de inventarios en ICE presiona la bolsa."
+    },
+    {
       "id": "n87",
       "scope": "mundo",
       "tag": "Producción",
@@ -56,16 +66,6 @@
       "url": "https://ticotimes.net/2026/12/06/costa-rica-central-bank-record-dollar-purchases-2026",
       "title": "El BCCR suma compras récord de US$1.795,6 millones en 2026 y aun así el dólar sigue en mínimos",
       "summary": "El Monex cerró en ₡442,47 el 3 de diciembre, tercer mínimo histórico seguido, con una caída cercana al 11 % en el año pese a compras récord del Banco Central (US$405,9 millones solo en noviembre). La referencia de compra bajó a ₡438,12 el 7 de diciembre: cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
-    },
-    {
-      "id": "n74",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-06",
-      "source": "Bloomberg · BusinessMirror",
-      "url": "https://businessmirror.com.ph/2026/12/06/heavy-rains-hurt-arabica-prospects-in-brazils-coffee-heartland/",
-      "title": "El exceso de lluvia daña la próxima cosecha de arábica en Minas Gerais",
-      "summary": "Consultores estiman que hasta 60 % de las zonas afectadas en Sul de Minas y Zona da Mata podría perder la mitad de su potencial, y StoneX prevé que el arábica de Brasil caiga 14 % a 44,7 millones de sacos; el arábica cedió 1,7 % en la semana. Un recorte en Brasil sostendría la base NY y daría más poder de negociación a los lavados de Costa Rica."
     },
     {
       "id": "n72",
@@ -139,21 +139,6 @@
       "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
       "title": "El reglamento europeo de deforestación (EUDR) se aplica al café desde el 30 de diciembre, sin nuevo aplazamiento",
       "summary": "Los operadores grandes y medianos de la UE deberán presentar la declaración de diligencia debida con datos de origen libres de deforestación posterior a 2020; las aduanas podrán retener envíos sin referencia y las multas llegan al 4 % de la facturación en la UE. Para vender café costarricense a Europa desde enero, los compradores pedirán la geolocalización de las fincas al beneficio o exportador."
-    },
-    {
-      "id": "n64",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "zona-norte"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-30",
-      "source": "Monumental · IMN",
-      "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/",
-      "title": "IMN prevé un diciembre y un enero entre 2 y 4 °C más calientes de lo normal por El Niño",
-      "summary": "El calor será mayor en el Pacífico y el Valle Central al arrancar la época seca, con lo más cálido en el Pacífico Norte y la Zona Norte; El Niño podría extenderse hasta julio de 2027. Favorece el secado al sol en plena recolección, pero acelera la maduración y eleva el riesgo de broca y de estrés en las floraciones."
     }
   ]
 }

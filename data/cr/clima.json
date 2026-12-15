@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:46:42Z",
+  "updatedAt": "2026-12-15T11:46:53Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,33 +22,29 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, recuperan desde el domingo un tiempo más seco tras las lluvias ocasionales del empuje frío n.º 6: buena ventana para el secado al sol de naturales y honey, pero conviene pedir humedad final de los lotes secados entre el 11 y el 12 de diciembre.",
-    "Zona Norte y Turrialba, de influencia Caribe, tuvieron lluvias el viernes y el sábado: más secado mecánico y riesgo de defectos en patio; la humedad favorece antracnosis, roya y ojo de gallo, según ha advertido el ICAFE.",
-    "Los alisios de 70 a 90 km/h, que volverían a reforzarse a mitad de semana, pueden botar fruta madura en fincas expuestas del norte de Guanacaste, Tilarán y los pasos del Valle Central.",
-    "Pérez Zeledón y Coto Brus, en la recta final de su cosecha, siguen sin lluvias importantes en el Pacífico Sur: recolección y secado normales.",
-    "Los Santos arranca su cosecha con tiempo seco; con El Niño fuerte a muy fuerte y un diciembre-enero 2–4 °C más caliente, la maduración puede ser rápida y dispareja y sube el riesgo de broca: vigila la uniformidad de los lotes SHB."
+    "Valle Central y Valle Occidental, en pico de recolección, tienen una semana seca y estable: buena ventana para el secado al sol de naturales y honey; las ráfagas de miércoles a viernes en la GAM pueden botar algo de fruta madura en fincas expuestas.",
+    "Zona Norte y Turrialba, de influencia Caribe, podrían tener lluvias ocasionales de miércoles a viernes por el empuje frío n.º 7: prevé más secado mecánico y pide humedad final de los lotes de esos días.",
+    "Pérez Zeledón y Coto Brus, en la recta final de su cosecha, siguen sin lluvias en el Pacífico Sur: recolección y secado normales.",
+    "Los Santos avanza en su cosecha con tiempo seco y caluroso; con El Niño y un diciembre 2–4 °C más caliente de lo normal, la maduración puede ser rápida y dispareja y sube el riesgo de broca: vigila la uniformidad de los lotes SHB.",
+    "El calor y la sequía de Guanacaste (hasta 37 °C) favorecen el secado en Tilarán, pero el viento fuerte de la segunda mitad de la semana puede causar caída de fruta en fincas expuestas."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-11",
-    "headline": "IMN (tendencia 10–16 dic): el empuje frío n.º 6 trajo lluvias y aguaceros ocasionales al Caribe y la Zona Norte el viernes y el sábado; desde el domingo baja la humedad, pero el viento se intensifica de nuevo a mitad de semana",
+    "asOf": "2026-12-14",
+    "headline": "IMN (tendencia 14–20 dic): semana mayormente seca y estable; solo el Caribe y la Zona Norte tendrían lluvias ocasionales entre el miércoles y el viernes, con ráfagas moderadas a fuertes en el Valle Central y Guanacaste por el empuje frío n.º 7",
     "items": [
-      "Del viernes 11 al sábado 12: nubosidad y lluvias variables en la Zona Norte (mañanas y noches) y el Caribe, más fuertes el sábado en el centro y sur del Caribe; lluvia ocasional en montañas y el este del Valle Central.",
-      "Viento: alisios de 40 a 65 km/h y de 70 a 90 km/h en montañas y el Pacífico Norte; ráfagas de 70 km/h en pasos del Valle Central y cercanas a 90 km/h en la cordillera de Guanacaste.",
-      "Desde el domingo 13: menos humedad y menos lluvias, con vientos moderados que se intensificarían hacia mitad de semana. Valle Central con máximas de 31 °C y mínimas de 14 °C; Pacífico sin lluvias importantes."
+      "Valle Central: cielo despejado a parcialmente nublado, con ráfagas moderadas a fuertes en la GAM de miércoles a viernes; temperaturas de 14 a 32 °C.",
+      "Caribe y Zona Norte: lluvias ocasionales posibles de miércoles a viernes (mañanas y noches en el Caribe); máximas de 33 °C en el Caribe y 35 °C en la Zona Norte.",
+      "Pacífico: despejado en el Central y el Sur (20–34 °C); Guanacaste muy caliente (hasta 37 °C) y ventoso en la segunda mitad de la semana."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal (10–16 dic)",
+        "t": "IMN · tendencia semanal (14–20 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "La Nación · Fuertes vientos y más lluvias este fin de semana por el empuje frío n.º 6 (11 dic)",
+        "t": "La Nación · Fuertes vientos y más lluvias por el empuje frío n.º 6 (11 dic)",
         "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/"
-      },
-      {
-        "t": "Diario Extra · Onda fría #6 afectará al país este jueves (10 dic)",
-        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-onda-fria-6-afectara-al-pais-este-jueves/"
       },
       {
         "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",
