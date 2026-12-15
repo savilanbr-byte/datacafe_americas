@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:47:28Z",
+  "updatedAt": "2026-12-15T19:46:55Z",
   "items": [
     {
       "id": "ni43",
@@ -63,6 +63,21 @@
       "url": "https://eldiarionica.com/2026/11/13/nicaragua-celebra-por-primera-vez-el-dia-nacional-del-cafe/",
       "title": "En el primer Día Nacional del Café, el Gobierno espera exportar más de US$1.000 M en 2026",
       "summary": "Con acto central en Matagalpa (Decreto 12-2026), se citaron US$918 M exportados en 2025 y US$691 M de enero a septiembre de 2026 (año calendario), con la expectativa de superar US$1.000 M al cierre de 2026; el sector suma unas 54.000 fincas y más de 235.000 manzanas. La nota anuncia que se otorgaría la indicación geográfica al café de Matagalpa, pero no confirma su entrega; Conatradec esperaba cerrar en US$900 M o más."
+    },
+    {
+      "id": "ni44",
+      "scope": "ni",
+      "regiones": [
+        "nueva-segovia",
+        "madriz",
+        "esteli"
+      ],
+      "tag": "Producción",
+      "date": "2026-11-07",
+      "source": "Canal 4 (Ejército de Nicaragua)",
+      "url": "https://www.canal4.com.ni/zonas-cafetaleras-de-esteli-madriz-y-nueva-segovia-bajo-resguardo-del-ejercito-de-nicaragua/",
+      "title": "El Ejército despliega tropas en las zonas cafetaleras de Estelí, Madriz y Nueva Segovia",
+      "summary": "Con el plan de protección de la cosecha 2026-27, el Ejército prevé en esos tres departamentos más de 585.000 quintales de café (la nota no precisa si es oro), en más de 57.000 manzanas y con más de 4.000 productores. Es una cifra oficial que contrasta con los reportes de productores (La Prensa, 24-nov) de una maduración retrasada por la sequía en Las Segovias."
     },
     {
       "id": "n51",
