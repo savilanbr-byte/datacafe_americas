@@ -23,27 +23,27 @@
   "forecastSource": {
     "name": "MET Norway · Yr",
     "url": "https://www.yr.no/",
-    "period": "15 al 21 de diciembre"
+    "period": "16 al 22 de diciembre"
   },
   "impactos": [
-    "México y Centroamérica: semana seca en Santa Ana (0 mm), Tarrazú (~1 mm), Antigua (~2 mm), Matagalpa y Tapachula (~4 mm), con algo de lluvia solo en Boquete (~11 mm) y Marcala (~19 mm en 5 días). Tiempo ideal para cortar y secar en pleno pico de cosecha, pero la sequía de El Niño ya recortó volumen en Chiapas, Veracruz, Guatemala, El Salvador, Nicaragua y Costa Rica: asegura cupos temprano.",
-    "Colombia y Venezuela: Chinchiná tendría lluvia 6 de 7 días (~31 mm) en el tramo final del pico de recolección de Caldas, que va retrasado: espera secado lento y revisa la humedad del pergamino; Boconó suma ~5 mm, buen tiempo para recoger y secar.",
-    "Perú, Ecuador y Bolivia: lluvia diaria en Caranavi (~117 mm), Loja (~24 mm) y Jaén (~19 mm), favorable para floración y cuajado de la próxima cosecha; con El Niño fuerte, vigila aguaceros en el norte de Perú y el sur de Ecuador y posibles cortes de vías hacia Paita y Guayaquil.",
-    "Brasil: Varginha acumularía ~97 mm con lluvia los 7 días, buena humedad para el llenado del arábica 2027/28 aunque el exceso de agua ya dañó parte de la floración en Sul de Minas; Linhares recibiría ~16 mm con máximas de ~33 °C, alivio parcial para el conilon de Espírito Santo.",
-    "Calidad: el tiempo seco en Centroamérica favorece el secado al sol pero eleva el riesgo de broca y sobresecado; la lluvia casi diaria en el Eje Cafetero obliga a revisar humedad, moho y taza de los lotes colombianos antes de cerrar compras."
+    "México y Centroamérica: otra semana seca en Santa Ana (0 mm), Antigua (~1 mm), Tarrazú (~2 mm), Matagalpa (~4 mm) y Tapachula (~5 mm); solo Marcala (~18 mm en 4 días) y Boquete (~7 mm) verían algo de lluvia. Buen tiempo para cortar y secar en pleno pico de cosecha, pero la sequía de El Niño ya recortó volumen en Chiapas, Guatemala, El Salvador, Nicaragua y Costa Rica: asegura cupos temprano.",
+    "Colombia y Venezuela: Chinchiná tendría lluvia los 7 días (~29 mm) en el tramo final, ya retrasado, de la cosecha principal de Caldas: espera secado lento y revisa la humedad del pergamino; Boconó suma ~10 mm en 3 días, todavía manejable para recoger y secar.",
+    "Perú, Ecuador y Bolivia: lluvia diaria en Caranavi (~125 mm), Jaén (~28 mm) y Loja (~27 mm), favorable para floración y cuajado de la cosecha 2027; con El Niño fuerte, vigila aguaceros en el norte de Perú y el sur de Ecuador y posibles cortes de vías hacia Paita y Guayaquil.",
+    "Brasil: Varginha acumularía ~70 mm con lluvia los 7 días, buena humedad para el llenado del arábica 2027/28 aunque el exceso de agua ya dañó parte de la floración en Sul de Minas; Linhares recibiría solo ~8 mm con máximas de ~34 °C, estrés por calor para el conilon de Espírito Santo.",
+    "Calidad: el tiempo seco en Centroamérica favorece el secado al sol pero eleva el riesgo de broca y sobresecado; la lluvia diaria en el Eje Cafetero obliga a revisar humedad, moho y taza de los lotes colombianos antes de cerrar compras."
   ],
   "regions": [
     {
       "dept": "México",
-      "p7": 4.2,
+      "p7": 4.7,
       "place": "Tapachula, Chiapas",
       "region": "mexico",
       "tmax": 33,
-      "tmin": 25
+      "tmin": 24
     },
     {
       "dept": "Guatemala",
-      "p7": 2.2,
+      "p7": 0.8,
       "place": "Antigua",
       "region": "guatemala",
       "tmax": 25,
@@ -51,23 +51,23 @@
     },
     {
       "dept": "Honduras",
-      "p7": 19.0,
+      "p7": 18.3,
       "place": "Marcala, La Paz",
       "region": "honduras",
-      "tmax": 22,
-      "tmin": 16
+      "tmax": 23,
+      "tmin": 15
     },
     {
       "dept": "El Salvador",
       "p7": 0.0,
       "place": "Santa Ana",
       "region": "el-salvador",
-      "tmax": 31,
+      "tmax": 30,
       "tmin": 21
     },
     {
       "dept": "Nicaragua",
-      "p7": 4.1,
+      "p7": 3.5,
       "place": "Matagalpa",
       "region": "nicaragua",
       "tmax": 27,
@@ -75,15 +75,15 @@
     },
     {
       "dept": "Costa Rica",
-      "p7": 0.6,
+      "p7": 2.3,
       "place": "San Marcos de Tarrazú",
       "region": "costa-rica",
-      "tmax": 25,
+      "tmax": 24,
       "tmin": 16
     },
     {
       "dept": "Panamá",
-      "p7": 11.4,
+      "p7": 7.3,
       "place": "Boquete, Chiriquí",
       "region": "panama",
       "tmax": 24,
@@ -91,7 +91,7 @@
     },
     {
       "dept": "Colombia",
-      "p7": 31.3,
+      "p7": 29.4,
       "place": "Chinchiná, Caldas",
       "region": "colombia",
       "tmax": 28,
@@ -99,15 +99,15 @@
     },
     {
       "dept": "Venezuela",
-      "p7": 5.1,
+      "p7": 10.1,
       "place": "Boconó, Trujillo",
       "region": "venezuela",
       "tmax": 26,
-      "tmin": 17
+      "tmin": 16
     },
     {
       "dept": "Ecuador",
-      "p7": 24.0,
+      "p7": 27.1,
       "place": "Loja",
       "region": "ecuador",
       "tmax": 22,
@@ -115,36 +115,36 @@
     },
     {
       "dept": "Perú",
-      "p7": 18.9,
+      "p7": 27.7,
       "place": "Jaén, Cajamarca",
       "region": "peru",
-      "tmax": 30,
+      "tmax": 29,
       "tmin": 22
     },
     {
       "dept": "Bolivia",
-      "p7": 117.3,
+      "p7": 124.7,
       "place": "Caranavi, La Paz",
       "region": "bolivia",
-      "tmax": 30,
+      "tmax": 31,
       "tmin": 22
     },
     {
       "dept": "Brasil",
-      "p7": 96.6,
+      "p7": 69.7,
       "place": "Varginha, Sul de Minas",
       "region": "brasil-arabica",
       "tmax": 26,
-      "tmin": 19
+      "tmin": 20
     },
     {
       "dept": "Brasil",
-      "p7": 15.6,
+      "p7": 7.6,
       "place": "Linhares, Espírito Santo",
       "region": "brasil-conilon",
-      "tmax": 33,
+      "tmax": 34,
       "tmin": 25
     }
   ],
-  "updatedAt": "2026-12-14T19:48:29Z"
+  "updatedAt": "2026-12-15T12:10:00Z"
 }
