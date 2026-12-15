@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T11:48:22Z",
+  "updatedAt": "2026-12-15T19:47:30Z",
   "items": [
+    {
+      "id": "b121",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "conilon-es"
+      ],
+      "tag": "Exportaciones",
+      "date": "2026-12-15",
+      "source": "Portal do Agronegócio (Secex)",
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil",
+      "title": "Secex: el café sale 23,6 % más rápido en diciembre, pero a un precio 22 % menor; el conilon cede en el Espírito Santo",
+      "summary": "En los primeros nueve días hábiles de diciembre Brasil embarcó 1,77 M de sacas (196.952 por día, +23,6 % frente a dic-2025) por US$604 M, con un precio medio de US$340,83 por saca (−22,3 %). En el físico, el arábica se mantuvo en R$1.700–1.715 en el Sul de Minas y el Cerrado, pero el conilon tipo 7 bajó a R$800–810 en el ES; muchos productores esperan a inicios de 2027 para volver a vender."
+    },
     {
       "id": "n58",
       "scope": "mundo",
