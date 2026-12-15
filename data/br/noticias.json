@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:48:15Z",
+  "updatedAt": "2026-12-15T11:48:22Z",
   "items": [
     {
       "id": "n58",
@@ -12,6 +12,51 @@
       "summary": "El viernes 11-dic el robusta de marzo perdió US$96 a US$2.647 por tonelada y el arábica de marzo cedió 0,9 % a 273,10 ¢/lb tras pasar de 280 ¢ en la sesión; los inventarios certificados de ICE subieron a 413.877 sacas. Itaú BBA ve la producción mundial 2026-27 en 190 M de sacas (+6,1 %) frente a un consumo de 180 M."
     },
     {
+      "id": "b120",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-14",
+      "source": "DGABC (Estadão Conteúdo)",
+      "url": "https://www.dgabc.com.br/Noticia/4374318/dolar-avanca-a-rs-5-77-em-dia-de-valorizacao-global-da-moeda-americana",
+      "title": "El dólar sube 0,41 % a R$5,77, su mayor cierre desde el 25 de noviembre",
+      "summary": "El 14-dic el dólar comercial cerró en R$5,7739 por la expectativa de tasas más altas en EE. UU. y la caída del mineral de hierro. Un real más débil mantiene firmes los precios del café en reales aunque bajen en dólares, lo que puede animar algo la venta del productor."
+    },
+    {
+      "id": "b119",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "matas-de-minas",
+        "mogiana",
+        "montanhas-es",
+        "conilon-es",
+        "planalto-bahia",
+        "bahia-atlantico",
+        "oeste-bahia",
+        "rondonia"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-14",
+      "source": "Revista Cultivar (INMET)",
+      "url": "https://revistacultivar.com.br/noticias/inmet-previsao-do-tempo-entre-os-dias-14-a-21-de-dezembro-de-2026",
+      "title": "INMET: hasta 100 mm en el centro-sur de Minas y São Paulo hasta el 21-dic; seco en el norte del ES y en Bahia",
+      "summary": "La previsión semanal del INMET da 80–100 mm en el centro-sur de Minas y São Paulo, menos de 20 mm en el centro-sur del ES y lluvia casi nula en el norte capixaba y el centro-este de Bahia; en el norte de Rondônia, 60–80 mm. Vuelve la humedad al arábica en pleno cuajado (pegamento), mientras el conilon capixaba y el café baiano siguen dependiendo del riego."
+    },
+    {
+      "id": "b118",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-14",
+      "source": "O Corvo-Veloz (Epamig · Procafé)",
+      "url": "https://www.ocorvoveloz.com.br/2026/12/cafe-novembro-foi-o-mais-chuvoso-em.html",
+      "title": "Sul de Minas: noviembre fue el mes más lluvioso en tres años y Procafé prevé una safra 2027 por debajo del promedio",
+      "summary": "La estación de Epamig en Três Pontas midió 311 mm en noviembre (177 mm en 2025) y Lavras quedó 193 % sobre su promedio; según Procafé, la flor no se desarrolló bien y puede momificarse. Un productor de Três Pontas calcula una caída de 30 % a 50 %, señal de menos arábica del Sul de Minas en 2027."
+    },
+    {
       "id": "b112",
       "scope": "br",
       "regiones": [],
@@ -21,34 +66,6 @@
       "url": "https://br.investing.com/news/commodities-news/vendas-de-cafe-do-brasil-da-safra-2627-avancam-a-62-da-producao-prevista-diz-safras--mercado-2152278",
       "title": "Safras & Mercado: el productor ya vendió 62 % de la safra 2026-27, por debajo del ritmo habitual",
       "summary": "Al 9-dic la comercialización avanzó 8 puntos en un mes hasta 62 % de la cosecha prevista, frente a 69 % un año antes y 73 % del promedio de cinco años; las ventas anticipadas de la safra 2027 siguen muy lentas. El productor vende en los repuntes y el comprador participa sin agresividad: hay café disponible, pero el vendedor no persigue precio."
-    },
-    {
-      "id": "b113",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-11",
-      "source": "Times Brasil (CNBC) · BP Money",
-      "url": "https://timesbrasil.com.br/mundo/dolar/dolar-cai-a-r-575-com-alivio-no-exterior-e-aprovacao-do-pacote-fiscal/",
-      "title": "Semana agitada del real: el dólar salta 1,71 % a R$5,78 y luego cede a R$5,75",
-      "summary": "El 10-dic el dólar subió 1,71 % a R$5,7816 por la suba de tasas en EE. UU. y dudas sobre el paquete fiscal; el 11-dic bajó 0,54 % a R$5,7506 con la aprobación del ajuste en el Congreso. Un real más débil sostiene los precios en reales y favorece los negocios de exportación."
-    },
-    {
-      "id": "b115",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas",
-        "mogiana",
-        "norte-pioneiro"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-11",
-      "source": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/regi%C3%A3o-sul-concentra-as-chuvas-nos-pr%C3%B3ximos-dias-enquanto-frente-fria-pode-ampliar-as-precipita%C3%A7%C3%B5es-no-centro-oeste-e-sudeste-na-pr%C3%B3xima-semana",
-      "title": "INMET: tras una pausa, un frente frío devuelve la lluvia al Sudeste desde el 15-dic",
-      "summary": "Las lluvias fuertes se concentran en el sur (Paraná incluido) el fin de semana; desde el martes 15 los vientos del sur llevan inestabilidad al Sudeste y el 16 la lluvia puede generalizarse, tras tormentas recientes en São Paulo y el Sul de Minas. El Nordeste sigue seco y caliente."
     },
     {
       "id": "b116",
@@ -155,6 +172,16 @@
       "summary": "El aviso de gran peligro vale del 9 al 14-dic en el centro y oeste baiano (Luís Eduardo Magalhães, São Desidério, Correntina, Formosa do Rio Preto) y el extremo noroeste de Minas; Barra marcó 40,9 °C. En el Cerrado da Bahia, irrigado, sube la demanda de riego en pleno cuajado (pegamento)."
     },
     {
+      "id": "n61",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "Colombia produce y exporta 12–13 % menos en noviembre; Vietnam ya exportó 27,8 M de sacas en el año",
+      "summary": "La producción colombiana de noviembre fue de 1,09 M de sacas (−13 %) y las exportaciones de 1,07 M (−12 %); en enero–noviembre, 11,15 M producidas (−10 %). Vietnam exportó 27,83 M de sacas en once meses (+18 %), y en Chiapas Nestlé acordó pagar 53 pesos por kilo."
+    },
+    {
       "id": "n60",
       "scope": "mundo",
       "tag": "Producción",
@@ -165,25 +192,6 @@
       "summary": "El agregado del USDA estima la producción vietnamita 2026-27 en 33,2 M de sacas (+4,7 %), con 32 M de robusta, y exportaciones de 30,5 M tras un récord de 30,1 M en 2025-26. Más competencia para el conilon brasileño en los mercados de robusta."
     },
     {
-      "id": "b105",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "matas-de-minas",
-        "cerrado-mineiro",
-        "mogiana",
-        "conilon-es",
-        "planalto-bahia",
-        "oeste-bahia"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-07",
-      "source": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026",
-      "title": "INMET: más de 150 mm hasta el 14-dic en el Sul de Minas y la Zona da Mata; seco en el norte del ES y en Bahia",
-      "summary": "Para el 7 al 14-dic el INMET prevé más de 150 mm en el sur de Minas y la Zona da Mata, 70–100 mm en São Paulo y 40–70 mm en el Triângulo, contra menos de 10 mm en el centro-norte del Espírito Santo y lluvia inexpresiva en el interior de Bahia. Más agua sobre suelos saturados aumenta el riesgo de caída de flores y frutos recién cuajados (chumbinhos) del arábica 2027."
-    },
-    {
       "id": "n53",
       "scope": "mundo",
       "tag": "Mercado",
@@ -192,31 +200,6 @@
       "url": "https://www.bloomberglinea.com.br/agro/brasil-pode-ter-safra-recorde-de-cafe-mas-estoques-baixos-mantem-mercado-volatil/",
       "title": "La cosecha récord de Brasil no bastaría para rehacer los inventarios de la bolsa",
       "summary": "Sucafina dice que buena parte del café extra de 2026-27 es natural que no cumple las especificaciones de ICE y que los inventarios no volverían a los 2–4 M de sacas habituales; la aprobación en la clasificación osciló entre 28 % y 80 %, y mucho café certificado no tiene la documentación del EUDR, que rige desde el 30-dic. Hedgepoint prevé volatilidad muy alta."
-    },
-    {
-      "id": "b98",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "matas-de-minas"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-04",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/",
-      "title": "El exceso de lluvia tumba flores y compromete el arábica 2027 en el Sul de Minas y la Zona da Mata",
-      "summary": "Según RR Consultoria Rural, hasta 60 % de las áreas del Sul de Minas y la Zona da Mata podría perder la mitad de su potencial por la caída de flores, y productores hablan de rendimientos 30–40 % menores; la floración irregular anticipa una cosecha 2027 más difícil y de calidad más dispar, lo que sostiene las primas del arábica brasileño."
-    },
-    {
-      "id": "b97",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-04",
-      "source": "A Rede (StoneX)",
-      "url": "https://arede.info/cotidiano/697455/safra-de-cafe-no-brasil-deve-cair-76-em-202728",
-      "title": "StoneX estima la safra 2027-28 en 71,3 M de sacas: arábica −13,7 % y conilon récord",
-      "summary": "Primera estimación de StoneX: 71,3 M de sacas (−7,6 % frente a 77,2 M), con 44,7 M de arábica por la bienalidad negativa, podas y áreas improductivas, y 26,6 M de conilon (+4,7 %), que sería récord; El Niño y la maduración desigual son los riesgos y la revisión sale en marzo de 2027."
     }
   ]
 }
