@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:48:26Z",
+  "updatedAt": "2026-12-15T19:47:29Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP",
@@ -180,6 +180,10 @@
         ],
         [
           "2026-12-14",
+          3.477
+        ],
+        [
+          "2026-12-15",
           3.477
         ]
       ],
