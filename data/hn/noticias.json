@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:48:18Z",
+  "updatedAt": "2026-12-15T11:47:36Z",
   "items": [
     {
       "id": "n45",
@@ -64,6 +64,19 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "La robusta marca nuevo mínimo histórico y las existencias certificadas de arábica suben a 375.341 sacos",
       "summary": "El 8-dic el arábica subió 0,2 % a 269,95 ¢/lb mientras la robusta de marzo cayó 1,8 % a un mínimo de US$2.728/t; las existencias certificadas de arábica en ICE subieron a 375.341 sacos (con 180.343 más en espera de certificación) y Colombia produjo 13 % menos en noviembre. En México, Nestlé pactó pagar 53 pesos por kilo a los caficultores de Chiapas. Más inventario en bolsa resta soporte al precio base del café lavado hondureño."
+    },
+    {
+      "id": "h45",
+      "scope": "hn",
+      "regiones": [
+        "opalaca"
+      ],
+      "tag": "Regulación",
+      "date": "2026-12-09",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com/2026/12/09/los-datos-que-exige-europa-para-frenar-la-deforestacion-abren-credito-a-pequenos-cafetaleros-en-honduras/",
+      "title": "Los datos de trazabilidad del EUDR abren crédito a pequeños caficultores de Santa Bárbara",
+      "summary": "Un «Marketplace de Garantías» de ODEF, Confianza, el Beneficio Río Frío y la GIZ usa los datos de geolocalización exigidos por la regla europea contra la deforestación para evaluar crédito: 54 solicitudes (dos tercios sin historial), 25 ofertas en la primera semana y aprobación en unos 3 días frente a 3–4 semanas, con préstamos como uno de L10.000. Para el comprador: los productores con datos de trazabilidad listos son los que podrán vender a Europa cuando el EUDR rija para grandes y medianos operadores el 30-dic."
     },
     {
       "id": "h42",
@@ -148,28 +161,6 @@
       "url": "https://www.vidayexito.net/negocios/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-cosecha-2026-2027/",
       "title": "El Gobierno mantiene la meta de 7 millones de quintales pese a una cosecha desigual",
       "summary": "El viceministro de la Caficultura, Francisco Ordóñez, sostiene la proyección de unos 7 M de quintales para 2026-27 pese a la sequía; desde el 1 de octubre se han exportado cerca de 138.000 quintales por unos US$28 millones. El calor adelantó el corte en unas zonas y lo atrasó en otras: el grueso de la oferta (80–85 %) llegará entre diciembre y febrero."
-    },
-    {
-      "id": "h35",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Industria",
-      "date": "2026-11-30",
-      "source": "Marcrix Noticias",
-      "url": "https://marcrixnoticias.com.mx/nestle-desmiente-acuerdo-con-honduras-tras-protestas-de-caficultores-de-chiapas-que-exigen-60-pesos-por-kilo",
-      "title": "Nestlé México niega haber pactado la compra de todo el café hondureño para sus plantas",
-      "summary": "Nestlé calificó de apócrifo un comunicado en redes que hablaba de comprar el 100 % del café de un gremio hondureño, en medio de protestas de caficultores de Chiapas que piden 60 pesos por kilo. No hay tal acuerdo: no cambia la demanda ni los precios para el café de Honduras."
-    },
-    {
-      "id": "h34",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Clima",
-      "date": "2026-11-30",
-      "source": "La Prensa",
-      "url": "https://www.laprensa.hn/portada/ingreso-tres-frentes-frios-zonas-lluvias-diciembre-AP32794589",
-      "title": "Empieza la temporada de frentes fríos: hasta tres en diciembre y centro y sur más secos",
-      "summary": "La temporada oficial de frentes fríos va del 1 de diciembre a la primera o segunda semana de marzo; el meteorólogo Alberto López estima dos o tres frentes en diciembre, con más lluvia en la costa, y la UNAH advierte que las condiciones secas podrían acentuarse en el centro y el sur. Para el pico de cosecha: días de lluvia en el norte que frenan el secado y más estrés hídrico en los cafetales bajos del centro y sur."
     }
   ]
 }
