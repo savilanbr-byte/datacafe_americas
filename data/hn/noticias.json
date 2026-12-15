@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-15T11:47:36Z",
+  "updatedAt": "2026-12-15T19:47:09Z",
   "items": [
+    {
+      "id": "h46",
+      "scope": "hn",
+      "regiones": [
+        "copan",
+        "opalaca",
+        "agalta"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-15",
+      "source": "Extra Digital · COPECO",
+      "url": "https://extradigital.hn/alerta-verde-en-islas-de-la-bahia-atlantida-y-10-municipios-de-otros-cuatro-departamentos/",
+      "title": "COPECO declara alerta verde en el norte por una vaguada y el primer frente frío de diciembre",
+      "summary": "La alerta de 48 horas, desde el mediodía del 15, cubre Islas de la Bahía, Atlántida y municipios de Cortés, Santa Bárbara, Yoro y Colón, con hasta 80–100 mm en 24 horas en el litoral; un frente frío débil entra el 16. Para el comprador: posibles pausas en el secado al sol en Santa Bárbara y Yoro, conviene verificar la humedad del pergamino."
+    },
     {
       "id": "n45",
       "scope": "mundo",
@@ -10,19 +25,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
       "title": "La robusta cae a su mínimo de tres años y las existencias certificadas de NY suben a 413.877 sacos",
       "summary": "El viernes 11 la robusta de marzo cayó 3,5 % a US$2.647/t y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb tras superar los 280 ¢ en la sesión; las existencias certificadas de Nueva York llegaron a 413.877 sacos, máximo de seis meses. Safras & Mercado estima 75,65 M de sacos para Brasil 2026-27 (61 % vendido) e Itaú BBA un superávit mundial: más inventario en bolsa resta soporte al precio base del lavado hondureño; el USDA publica su informe mundial el 16-dic."
-    },
-    {
-      "id": "h44",
-      "scope": "hn",
-      "regiones": [
-        "agalta"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "Hondudiario · COPECO",
-      "url": "https://www.hondudiario.com/2026/12/14/copeco-preve-condiciones-secas-en-la-mayor-parte-del-territorio-nacional/",
-      "title": "COPECO: semana mayormente seca y sin frente frío a la vista",
-      "summary": "COPECO prevé condiciones secas en casi todo el país, con lluvias débiles y aisladas por la tarde en Gracias a Dios, Olancho y el centro por humedad del Caribe; máximas de 28 °C en Copán y El Paraíso, 26/13 °C en Intibucá y hasta 37 °C en Choluteca, y descarta frentes fríos esta semana. Buena ventana de secado al sol en el pico del corte; en Olancho conviene seguir vigilando la humedad del pergamino."
     },
     {
       "id": "h41",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:47:36Z",
+  "updatedAt": "2026-12-15T19:47:09Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,19 +27,19 @@
     "period": ""
   },
   "impactos": [
-    "Semana mayormente seca en el centro y el occidente: buena ventana para el secado al sol en Montecillos, Opalaca, Comayagua y Copán en plena subida del corte; aprovecha para cerrar pergamino seco con humedad dentro de norma.",
-    "Las lluvias débiles se concentran en el oriente (Olancho y Gracias a Dios): en Agalta el secado al aire libre sigue irregular; pide la humedad del pergamino y rechaza lotes rehumedecidos o con olor a fermento.",
-    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y no hay frente frío a la vista: diciembre más cálido y seco de lo normal acelera la maduración en los cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los lotes de bajío.",
+    "Primer cambio de tiempo en semanas: la vaguada y el frente frío débil del miércoles 16 traen lluvias y nublados sobre todo al norte; en Copán y el norte de Opalaca (Santa Bárbara) puede interrumpirse el secado al sol dos o tres días: pide la humedad del pergamino y evita lotes rehumedecidos.",
+    "En el centro y el oriente (Montecillos, Comayagua, El Paraíso, Agalta) solo se esperan lloviznas: el secado sigue en general favorable en pleno pico de corte, aunque Agalta (Olancho, Yoro) arrastra lluvias intermitentes y es la región con más riesgo de fermento.",
+    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y diciembre ha sido más cálido y seco de lo normal: maduración acelerada en cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los lotes de bajío.",
     "La SAG reconoce más roya y reportes de grano vano en algunas zonas: en el pico de la cosecha (diciembre a febrero) conviene catar y medir rendimiento de cada lote antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-14",
-    "headline": "COPECO: lunes 14 mayormente seco, lluvias débiles por la tarde en el oriente y el centro y ningún frente frío previsto esta semana",
+    "asOf": "2026-12-15",
+    "headline": "COPECO: vaguada prefrontal trae lluvias y leve descenso de temperatura; frente frío débil entra el miércoles 16 y alerta verde de 48 horas en el norte",
     "items": [
-      "El viento del este trae humedad del Caribe: lluvias débiles y aisladas por la tarde en Gracias a Dios, Olancho (Catacamas, Patuca) y sectores del centro; llovizna en Tegucigalpa en la mañana.",
-      "Sin frente frío esta semana: solo uno ha entrado (finales de noviembre) y las temperaturas siguen menos frescas que lo habitual para diciembre; CENAOS proyecta de 7 a 8 frentes entre diciembre y marzo, sobre todo en el norte.",
-      "Temperaturas del lunes 14 (máx/mín): Copán 28/18 °C, Intibucá 26/13 °C, El Paraíso 28/18 °C, Comayagua 33/17 °C, Olancho 29/21 °C, Choluteca 37/25 °C."
+      "Martes 15 inestable: chubascos con tormentas en el noroccidente y norte (hasta 40 mm en Cortés e Islas de la Bahía, 30 mm en Atlántida y Yoro) y lluvias o lloviznas débiles en el centro y oriente; el sur seco.",
+      "Alerta verde desde el mediodía del 15 por 48 horas en Islas de la Bahía, Atlántida y municipios de Cortés, Santa Bárbara (Quimistán), Yoro (El Negrito, Morazán, Olanchito) y Colón; un frente frío débil entra la madrugada del 16 con viento del norte y menos temperatura.",
+      "Máximas del martes: Comayagua 34 °C, La Paz y Santa Bárbara 33 °C, Lempira 32 °C, Copán y Olancho 30 °C, El Paraíso 28 °C, Intibucá 26/11 °C."
     ],
     "links": [
       {
@@ -47,12 +47,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (14-dic)",
-        "url": "https://www.hondudiario.com/2026/12/14/copeco-preve-condiciones-secas-en-la-mayor-parte-del-territorio-nacional/"
+        "t": "Hondudiario (15-dic)",
+        "url": "https://www.hondudiario.com/2026/12/15/vaguada-prefrontal-generara-lluvias-y-leve-descenso-de-temperaturas-advierte-copeco/"
       },
       {
-        "t": "Azteca Honduras (14-dic, sin frentes fríos)",
-        "url": "https://aztecahonduras.com/honduras-registrara-el-ingreso-de-frentes-frios-durante-esta-semana-esto-aclaro-copeco/"
+        "t": "Extra Digital (15-dic, alerta verde)",
+        "url": "https://extradigital.hn/alerta-verde-en-islas-de-la-bahia-atlantida-y-10-municipios-de-otros-cuatro-departamentos/"
       }
     ]
   },
