@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-14T19:47:43Z",
+  "updatedAt": "2026-12-15T11:47:40Z",
   "items": [
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-14",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "El robusta cae a su mínimo en tres años y el arábica cede 0,9 %; inventarios certificados de NY en máximo de seis meses",
+      "summary": "El 11-dic el robusta de marzo bajó 3,5 % a US$2.647/t y el arábica de marzo 0,9 % a 273,10 ¢/lb; los inventarios certificados de ICE subieron a 413.877 sacos y Brasil tiene vendida el 61 % de su cosecha 2026-27 (75,65 M de sacos, Safras & Mercado) frente al 70 % promedio. Itaú BBA prevé 190 M de sacos de producción mundial (+6,1 %); el USDA publica su informe mundial el 16-dic. Más oferta certificada y robusta barata presionan precios y diferenciales de los lavados guatemaltecos."
+    },
     {
       "id": "g39",
       "scope": "gt",
@@ -38,16 +48,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
       "title": "USDA prevé una cosecha récord de 33,2 M de sacos en Vietnam y exportaciones de 30,5 M en 2026-27",
       "summary": "El USDA estima la producción de Vietnam 2026-27 en 33,2 M de sacos (+4,7 %; 32 M de robusta) tras exportar un récord de 30,1 M en 2025-26 (+19 %). Más oferta de robusta presiona el mercado y resta soporte al arábica que compite con el café lavado guatemalteco."
-    },
-    {
-      "id": "n35",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Wisevoter · Barchart",
-      "url": "https://wisevoter.com/world/2026/12/07/arabica-coffee-rises-robusta-falls",
-      "title": "El arábica de marzo sube 0,6 % por el dólar débil; el robusta cae 3,8 % ante la oferta récord de Vietnam",
-      "summary": "El 7-dic el arábica de marzo se recuperó por cobertura de cortos y el robusta de enero tocó su mínimo en 1,5 semanas; los inventarios certificados de arábica en ICE subieron a 335.712 sacos, máximo en 4,5 meses, con 269.464 sacos más en espera de clasificación. Más café certificado en NY presiona el contrato y los diferenciales para cafés lavados de Centroamérica."
     },
     {
       "id": "n34",
