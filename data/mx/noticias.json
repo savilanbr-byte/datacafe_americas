@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:11Z",
+  "updatedAt": "2026-12-15T11:47:56Z",
   "items": [
     {
       "id": "m68",
@@ -76,6 +76,20 @@
       "url": "https://vivalanoticia.mx/mexico-pierde-16-de-su-superficie-cafetalera-en-dos-decadas-productores-enfrentan-crisis-de-rentabilidad",
       "title": "México pierde 16 % de su superficie cafetalera en 20 años",
       "summary": "La superficie con café pasó de 780.000 hectáreas en 2006 a unas 658.000 proyectadas para 2026, y el USDA estima la cosecha 2026-27 en 4,135 millones de sacos de 60 kg (248.100 t de oro); 60 % de los cafetales son viejos y menos de 10 % de los productores tiene crédito, seguro o asistencia técnica. Para el comprador, la oferta exportable seguirá limitada y concentrada."
+    },
+    {
+      "id": "m70",
+      "scope": "mx",
+      "regiones": [
+        "robusta-chiapas",
+        "chiapas-soconusco"
+      ],
+      "tag": "Eventos",
+      "date": "2026-12-07",
+      "source": "Canal 13 México",
+      "url": "https://canal13mexico.com/noticias-2/regionales/chiapas/cacahoatan-se-alista-para-el-festival-internacional-del-cafe-2026/",
+      "title": "Cacahoatán celebra del 18 al 22 de diciembre su Festival Internacional del Café",
+      "summary": "El festival en el Parque Central de Cacahoatán, corazón del robusta del Soconusco, tendrá conferencias para productores del INIFAP, ECOSUR, la UNACH e investigadores de Colombia sobre variedades de mejor precio, además de stands comerciales; llega justo después del acuerdo de 53 pesos por kilo con Nestlé. Buena ocasión para contactar productores y organizaciones de la zona en plena cosecha."
     },
     {
       "id": "m65",
