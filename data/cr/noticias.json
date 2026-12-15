@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:46:53Z",
+  "updatedAt": "2026-12-15T19:46:52Z",
   "items": [
     {
       "id": "n85",
@@ -10,16 +10,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
       "title": "El robusta cae a su mínimo en tres años y el arábica cierra la semana en 273,10 centavos",
       "summary": "El viernes 11 el robusta de marzo cayó 3,5 % a US$2.647/t por la gran cosecha de Vietnam, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, mientras los inventarios certificados de NY subieron a 413.877 sacos, máximo en seis meses. Más existencias certificadas restan soporte al diferencial que exige el café lavado centroamericano."
-    },
-    {
-      "id": "n86",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-11",
-      "source": "Comunicaffe · OIC",
-      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
-      "title": "OIC: exportaciones mundiales de café verde marcan récord de 123,91 millones de sacos en 2025-26",
-      "summary": "La OIC reporta un superávit de 3 millones de sacos, con arábica a la baja (73,8 millones, −5 %) y robusta al alza (+12,3 %); Centroamérica, el Caribe y México exportaron 16,01 millones de sacos, y Costa Rica 940.000 sacos, a la baja. La menor oferta de arábica lavado sostiene el interés por el café costarricense pese a su poco volumen."
     },
     {
       "id": "n88",
@@ -35,6 +25,16 @@
       "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/",
       "title": "Empuje frío n.º 6 trae lluvias a la Zona Norte y el Caribe y ráfagas de hasta 90 km/h",
       "summary": "El IMN previó desde el viernes 11 lluvias desde la madrugada en la Zona Norte, aguaceros en montañas del Caribe y el Valle Central, y ráfagas de 70 km/h en pasos del Valle Central y de 90 km/h en la cordillera de Guanacaste; en el Pacífico no se esperaban lluvias importantes. Para el comprador: riesgo de retrasos en el secado al sol y de fruta caída en fincas expuestas al viento."
+    },
+    {
+      "id": "n90",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "title": "Inventarios certificados de arábica en ICE suben a 381.903 sacos, máximo en cinco meses y medio",
+      "summary": "Los stocks certificados de Nueva York casi duplican los mínimos de mediados de noviembre, con más del 90 % en almacenes europeos; las 'transition bags' tendrán descuento desde 2027 por el EUDR, lo que puede presionar a vender lotes certificados antes del 30 de diciembre y aflojar diferenciales de lavados centroamericanos."
     },
     {
       "id": "n89",
