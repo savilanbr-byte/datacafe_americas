@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:46:28Z",
+  "updatedAt": "2026-12-15T11:47:09Z",
   "items": [
     {
       "id": "n45",
@@ -12,19 +12,21 @@
       "summary": "El viernes 11 de diciembre la robusta de marzo cayó 96 dólares a US$2.647/t, su nivel más bajo en tres años, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, con inventarios certificados de 413.877 sacos (máximo de seis meses); Brasil ha vendido el 61 % de su cosecha de 75,65 millones de sacos e Itaú BBA prevé un superávit mundial en 2026-27. Más oferta y más café certificado dan al comprador margen para negociar diferenciales en El Salvador; el 16 de diciembre sale el informe del USDA."
     },
     {
-      "id": "s41",
+      "id": "s42",
       "scope": "sv",
       "regiones": [
         "apaneca-ilamatepec",
+        "el-balsamo-quezaltepec",
+        "tecapa-chinameca",
         "alotepec-metapan",
         "cacahuatique"
       ],
       "tag": "Clima",
-      "date": "2026-12-13",
-      "source": "La Noticia SV (MARN)",
-      "url": "https://lanoticiasv.com/medio-ambiente-preve-ingreso-de-vientos-nortes-con-rafagas-de-hasta-60-km-h-a-partir-del-martes/",
-      "title": "MARN: nuevos vientos nortes del 15 al 20 de diciembre con ráfagas de 40 a 60 km/h",
-      "summary": "El viento norte llegará el martes 15 y seguirá hasta el fin de semana del 19 y 20, con velocidades de 15 a 25 km/h y ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte, tras lluvias puntuales el 14 y 15. En plena corta del café de altura, pide reportes de fruta caída y protege el café en patio."
+      "date": "2026-12-14",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-vientos-nortes/1308569/2026/",
+      "title": "MARN: vientos nortes del 15 al 20 de diciembre, con ráfagas de 40 a 60 km/h y lluvias aisladas en las cordilleras cafetaleras",
+      "summary": "El viento norte entra el martes 15 y sigue hasta el fin de semana, con 15 a 25 km/h y ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte; el 14 y 15 habrá lluvias aisladas por la tarde en Apaneca-Ilamatepec, El Bálsamo, Berlín-Tecapa y el norte de Chalatenango y Morazán. En plena corta del café de altura, pide reportes de fruta caída y de humedad del pergamino antes de cerrar lotes."
     },
     {
       "id": "n44",

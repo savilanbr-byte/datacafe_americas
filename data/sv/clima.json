@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:46:28Z",
+  "updatedAt": "2026-12-15T11:47:09Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -28,28 +28,28 @@
   },
   "impactos": [
     "Segundo evento de nortes del 15 al 20 de diciembre, con ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte: en plena corta del café de altura en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, pide información de fruta caída y asegura el café en patios y toldos expuestos.",
-    "Lluvias puntuales el 14 y 15 de diciembre: pueden interrumpir unos días el secado en patio; pregunta por la humedad del pergamino antes de cerrar lotes y evita comprar café rehumedecido.",
+    "Lluvias aisladas por la tarde el 14 y 15 de diciembre en Apaneca-Ilamatepec, El Bálsamo-Quezaltepec y Tecapa-Chinameca: pueden interrumpir unos días el secado en patio; pregunta por la humedad del pergamino antes de cerrar lotes y evita comprar café rehumedecido.",
     "Con días cálidos y viento seco después del 15, el secado será rápido en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec: vigila el sobresecado y el pergamino agrietado.",
     "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (Niño 3.4 en +2,3 °C en noviembre, según NOAA) y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
     "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-13",
-    "headline": "MARN: nuevos vientos nortes desde el martes 15 hasta el fin de semana del 19 y 20 de diciembre, con ráfagas de 40 a 60 km/h y lluvias puntuales el 14 y 15",
+    "asOf": "2026-12-14",
+    "headline": "MARN: vientos nortes desde el martes 15 hasta el fin de semana del 19 y 20 de diciembre, con ráfagas de 40 a 60 km/h y lluvias aisladas por la tarde en las cordilleras",
     "items": [
-      "15–20 dic: viento norte sostenido de 15 a 25 km/h con ráfagas de 40 a 60 km/h, más notorio en las zonas altas del occidente, oriente y norte; puede ser mayor donde el relieve acelera el viento.",
-      "14 y 15 dic: lluvias puntuales; sin cambios importantes de temperatura, días cálidos y noches y madrugadas frescas.",
-      "11 dic (frente frío): ráfagas de 35 a 55 km/h y lluvias aisladas en el norte de San Miguel, Morazán y la costa oriental; máximas de 35 °C en San Miguel y La Unión y 27 °C en San Salvador y Santa Ana."
+      "15–20 dic: viento norte de 15 a 25 km/h con ráfagas de 40 a 60 km/h, más notorio en las zonas altas del occidente, oriente y norte; puede ser mayor donde el relieve acelera el viento.",
+      "14 y 15 dic: lluvias aisladas por la tarde en Apaneca-Ilamatepec, El Bálsamo, la sierra Berlín-Tecapa y el norte de Santa Ana, Chalatenango, Morazán y La Unión; mañanas y noches secas.",
+      "Sin cambios de temperatura: días cálidos (máximas de 38 °C en San Miguel y La Unión, 33 °C en Santa Ana y 32 °C en San Salvador) y noches y madrugadas frescas."
     ],
     "links": [
       {
-        "t": "La Noticia SV · nortes con ráfagas de hasta 60 km/h desde el martes 15 (13 dic)",
-        "url": "https://lanoticiasv.com/medio-ambiente-preve-ingreso-de-vientos-nortes-con-rafagas-de-hasta-60-km-h-a-partir-del-martes/"
+        "t": "El Diario de Hoy · MARN anuncia nuevo ingreso de vientos nortes (14 dic)",
+        "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-vientos-nortes/1308569/2026/"
       },
       {
-        "t": "El Diario de Hoy · frente frío mantiene vientos este viernes (11 dic)",
-        "url": "https://www.elsalvador.com/noticias/nacional/clima-viernes-vientos-el-salvador/1308205/2026/"
+        "t": "La Noticia SV · nortes con ráfagas de hasta 60 km/h desde el martes 15 (13 dic)",
+        "url": "https://lanoticiasv.com/medio-ambiente-preve-ingreso-de-vientos-nortes-con-rafagas-de-hasta-60-km-h-a-partir-del-martes/"
       },
       {
         "t": "MARN · pronóstico 48 h",
