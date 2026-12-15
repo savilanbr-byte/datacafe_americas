@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:59Z",
+  "updatedAt": "2026-12-15T11:48:26Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -25,19 +25,23 @@
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
     "Las lluvias no dan tregua en el norte y el centro: tras tres alertas rojas en una semana, el SENAMHI emitió el aviso N.° 510 (12 al 14 de diciembre) y el N.° 515 (15 al 17) con hasta 60 mm/día en la sierra norte, que cubren Cajamarca, Piura, Junín, Pasco y Huánuco. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos de diciembre.",
     "En la selva central y sur, el huaico del 7 de diciembre en la carretera Cusco–Quillabamba recuerda que la salida del café de La Convención es frágil. El agua alivia el déficit hídrico en plena floración y cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
-    "Con El Niño costero extraordinario hasta febrero de 2027 (ENFEN) y El Niño fuerte a muy fuerte en el Pacífico central (NOAA), el riesgo de lluvias excesivas en el norte sigue alto todo el verano: para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado este verano.",
+    "Con El Niño costero extraordinario ahora hasta marzo de 2027 (ENFEN, comunicado del 14 de diciembre, un mes más que en noviembre) y El Niño fuerte en el Pacífico central, el riesgo de lluvias excesivas en el norte cafetero (Jaén, San Ignacio, Huancabamba) se extiende a todo el verano; en cambio, el ENFEN prevé caudales bajo lo normal en la Amazonía central y sur. Para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones de enero a noviembre a la baja (205.123 t, −10 %; en noviembre solo 19.292 t, −39 %, según aduanas), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-13",
-    "headline": "SENAMHI: aviso N.° 510 de lluvias de hasta extrema intensidad del 12 al 14 de diciembre y aviso N.° 515 del 15 al 17 en 10 regiones, entre ellas Cajamarca, Piura, Junín, Pasco y Huánuco. ENFEN mantiene la alerta de El Niño costero, extraordinario hasta febrero de 2027",
+    "asOf": "2026-12-14",
+    "headline": "ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027 y terminaría entre julio y agosto. SENAMHI: aviso N.° 515 de lluvias de hasta extrema intensidad del 15 al 17 de diciembre en la sierra norte y centro (Cajamarca, Piura, Junín, Pasco y Huánuco)",
     "items": [
+      "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria y sin precedentes, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental, y caudales bajo lo normal en la Amazonía central y sur (incluido el Huallaga). Próximo comunicado: 30 de diciembre.",
       "SENAMHI (aviso N.° 515, vía RPP, 13-dic): lluvias de moderada a extrema intensidad del martes 15 al jueves 17 de diciembre en la costa y sierra norte y centro, con 10 a 60 mm/día en la sierra norte; incluye Cajamarca, Piura, Junín, Pasco y Huánuco.",
-      "SENAMHI (aviso N.° 510, vía El Popular, 11-dic): lluvias del sábado 12 al lunes 14 de diciembre en 10 regiones (Cajamarca, Piura, Junín, Pasco y Huánuco entre ellas), de 10 a 50 mm/día en la sierra el 12 y de 5 a 30 mm/día en la sierra norte el 13 y el 14, con granizo sobre los 2.800 m.",
-      "ENFEN (comunicado N.° 21-2026 del 30-nov, vía Infobae): sigue la alerta de El Niño costero, de magnitud extraordinaria hasta febrero de 2027 y fuerte hasta mayo; el próximo comunicado sale el 14 de diciembre."
+      "SENAMHI (aviso N.° 510, vía El Popular, 11-dic): lluvias del sábado 12 al lunes 14 de diciembre en 10 regiones (Cajamarca, Piura, Junín, Pasco y Huánuco entre ellas), de 10 a 50 mm/día en la sierra el 12 y de 5 a 30 mm/día en la sierra norte el 13 y el 14, con granizo sobre los 2.800 m."
     ],
     "links": [
+      {
+        "t": "ENFEN · La República (14-dic)",
+        "url": "https://larepublica.pe/sociedad/2026/12/14/el-nino-seguira-con-intensidad-extraordinaria-hasta-marzo-y-sus-efectos-se-sentiran-hasta-agosto-alerta-enfen-1158416"
+      },
       {
         "t": "SENAMHI · RPP (13-dic)",
         "url": "https://rpp.pe/peru/actualidad/senamhi-alerta-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia-1722634"
@@ -45,10 +49,6 @@
       {
         "t": "SENAMHI · El Popular (11-dic)",
         "url": "https://elpopular.pe/actualidad/2026/12/11/senamhi-emite-alerta-roja-por-lluvias-extremas-en-10-regiones-desde-el-12-de-diciembre-revisa-las-zonas-en-riesgo-345290"
-      },
-      {
-        "t": "ENFEN · Infobae (1-dic)",
-        "url": "https://www.infobae.com/peru/2026/12/01/el-enfen-mantiene-alerta-por-el-nino-costero-extraordinario-hasta-febrero-de-2027-y-preve-mas-lluvias/"
       },
       {
         "t": "ENFEN · Comunicados",

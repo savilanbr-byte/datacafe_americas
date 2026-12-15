@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-14T19:47:59Z",
+  "updatedAt": "2026-12-15T11:48:26Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.466,
+      "value": 3.477,
       "dec": 3,
       "unit": "PEN/USD",
-      "change": -0.01,
+      "change": 0.011,
       "chgDec": 3,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "source": "BCRP · El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-viernes-11-de-diciembre-a-cuanto-esta-el-dolar-tipo-de-cambio-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
+      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-lunes-14-de-diciembre-tipo-de-cambio-compra-y-venta-bcrp-sbs-cotizacion-lbposting-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El viernes 11 de diciembre cerró en S/3,466 (BCRP vía El Comercio), −0,010 frente al jueves 10 (S/3,476); en diciembre va de S/3,466 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El lunes 14 de diciembre cerró en S/3,477 (BCRP vía El Comercio; abrió en S/3,466, promedio interbancario S/3,4739), +0,011 frente al viernes 11 (S/3,466); en diciembre va de S/3,466 a S/3,478. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–nov 2026",

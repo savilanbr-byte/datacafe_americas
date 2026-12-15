@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:59Z",
+  "updatedAt": "2026-12-15T11:48:26Z",
   "items": [
     {
       "id": "n40",
@@ -21,6 +21,17 @@
       "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
       "title": "Exportación de café suma US$ 1.358 millones hasta noviembre y el precio cae a US$ 5,35 por kilo",
       "summary": "De enero a noviembre de 2026 Perú exportó 205.123 t de café (−10 %) por US$ 1.357,9 M (−21 %), a US$ 6,62 por kg; solo en noviembre salieron 19.292 t (−39 %) a US$ 5,35 por kg, el precio más bajo desde noviembre de 2024. Para diciembre se esperan unas 14.500 t (−40 %) a cerca de US$ 5 por kg, señal de que queda poco café disponible en origen."
+    },
+    {
+      "id": "p72",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Clima",
+      "date": "2026-12-14",
+      "source": "La República · ENFEN",
+      "url": "https://larepublica.pe/sociedad/2026/12/14/el-nino-seguira-con-intensidad-extraordinaria-hasta-marzo-y-sus-efectos-se-sentiran-hasta-agosto-alerta-enfen-1158416",
+      "title": "El ENFEN extiende hasta marzo de 2027 el Niño costero extraordinario; sus efectos durarían hasta agosto",
+      "summary": "En su comunicado N.° 22-2026, el ENFEN prevé que El Niño costero siga en magnitud extraordinaria hasta marzo, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027, con lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajos en la Amazonía central y sur. Para la campaña 2027 implica más riesgo de lluvias excesivas en el norte cafetero durante la floración y el inicio de la cosecha."
     },
     {
       "id": "p70",
@@ -51,14 +62,17 @@
       "summary": "Entre enero de 2025 y noviembre de 2026, Agrobanco y el Fondo AgroPerú desembolsaron más de S/ 545 millones a más de 20 mil productores de café. El crédito estatal sostiene el mantenimiento de cafetales y el acopio de las cooperativas tras una campaña 2026 con menos volumen."
     },
     {
-      "id": "n39",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
-      "title": "El arábica sube 1,9 % a 275 ¢/lb por el rebalanceo de índices; inventarios de NY en máximos de cinco meses y medio",
-      "summary": "El 9 de diciembre el arábica marzo en ICE cerró en 275,00 ¢/lb (+505 puntos) y la robusta marzo subió 2 % a US$ 2.785 por tonelada, impulsadas por compras técnicas del rebalanceo anual de índices; las existencias certificadas de NY llegaron a 381.903 sacos, más del 90 % en almacenes europeos, a días de que el EUDR entre en vigor el 30 de diciembre. Más inventario certificado limita las subidas de la bolsa, mientras la trazabilidad EUDR pesa cada vez más en los contratos de café peruano para Europa."
+      "id": "p73",
+      "scope": "pe",
+      "regiones": [
+        "huanuco"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-11",
+      "source": "Tu Diario Huánuco",
+      "url": "https://tudiariohuanuco.pe/actualidad/taza-excelencia-2026-cafe-cholon-maranon-alcides-rodriguez-precios-subasta/",
+      "title": "Geisha de Cholón (Marañón), segundo en la Taza de Excelencia, se vendió a más de US$ 100 la libra",
+      "summary": "Dos lotes de geisha lavado de la finca Palma Pampa, en Cholón (Huánuco), con 91,45 puntos, se subastaron el 8 de diciembre a US$ 101,90 y US$ 106,20 por libra, unos US$ 65.305 en total por cerca de 628 libras. Confirma a Huánuco, zona antes cocalera, como nuevo origen de microlotes de alto puntaje."
     },
     {
       "id": "n41",
@@ -107,6 +121,16 @@
       "summary": "El SENAMHI fijó alerta roja por lluvias de extrema intensidad desde el 9 hasta la 1:00 p. m. del 10 de diciembre en 12 provincias de Cajamarca, entre ellas Jaén, San Ignacio y Cutervo, y en ocho de Piura, incluida Huancabamba y el puerto de Paita. Es la tercera alerta roja en una semana para el principal núcleo exportador del país: prever demoras en el acopio y en el traslado de los últimos lotes del año hacia Paita."
     },
     {
+      "id": "n42",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-09",
+      "source": "Comunicaffe · FNC",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "Colombia exporta 12 % menos café en noviembre y la robusta marca nuevo mínimo",
+      "summary": "Colombia exportó 1,07 millones de sacos en noviembre (−12 % interanual) y 10,66 millones de enero a noviembre de 2026 (−12 %), con producción de 11,15 millones (−10 %). El 8 de diciembre la robusta marzo cayó 1,8 % a US$ 2.728 por tonelada y los inventarios certificados de arábica llegaron a 375.341 sacos: menos oferta colombiana de lavados sostiene la demanda por arábicas suaves como el peruano."
+    },
+    {
       "id": "n37",
       "scope": "mundo",
       "tag": "Producción",
@@ -135,26 +159,17 @@
       "summary": "En la subasta del 8 de diciembre, los 34 lotes de 30 fincas sumaron US$ 885.762 con un promedio de US$ 46,26/lb; el Geisha lavado de Fidel Huancas (Finca La Esperanza, Chirinos, San Ignacio; 91,71 puntos) alcanzó US$ 206/lb. La subasta de ganadores nacionales sigue hasta el 11 de diciembre."
     },
     {
-      "id": "p65",
+      "id": "p74",
       "scope": "pe",
       "regiones": [
-        "cajamarca",
-        "piura",
-        "huanuco",
-        "junin",
-        "pasco",
-        "puno",
-        "amazonas",
-        "san-martin",
-        "cusco",
-        "ayacucho"
+        "cusco"
       ],
-      "tag": "Clima",
+      "tag": "Producción",
       "date": "2026-12-08",
-      "source": "Infobae · SENAMHI · Indeci",
-      "url": "https://www.infobae.com/peru/2026/12/08/lluvias-en-peru-emiten-alerta-roja-por-posible-activacion-de-quebradas-en-ocho-regiones-hasta-el-9-de-diciembre/",
-      "title": "Alerta roja por quebradas en Jaén, San Ignacio, Huancabamba y Leoncio Prado; huaico corta la vía a Quillabamba",
-      "summary": "Indeci, con base en el SENAMHI, fijó alerta roja del 8 al 9 de diciembre en zonas cafeteras de Cajamarca, Piura y Huánuco, y naranja en Chanchamayo, Satipo, Oxapampa y Sandia, con lluvias de hasta 90 mm/día en la sierra sur; un huaico el 7 interrumpió la carretera Cusco–Quillabamba. Prever demoras en el acopio y los despachos de fin de año."
+      "source": "El Búho · Midagri",
+      "url": "https://elbuho.pe/2026/12/el-cafe-cusqueno-alcanzo-precios-record-pero-los-mas-de-25-mil-caficultores-enfrentan-dificultades-para-producir-mas/",
+      "title": "Cusco: el café pagó un récord de S/ 16,6 por kilo en 2025, pero la producción cayó 13 %",
+      "summary": "Según datos del Midagri, más de 25 mil caficultores de Cusco recibieron en 2025 un precio récord de S/ 16,6 por kilo (S/ 11,2 en 2024) y el valor de la producción subió de S/ 327 a 420 millones, aunque el volumen cayó 13 %; La Convención produjo 17.172 t y Calca 8.050 t, cerca del 8 % del café nacional. La oferta del sur sigue limitada por cafetales viejos y poco acceso a crédito y asistencia."
     },
     {
       "id": "n35",
@@ -165,32 +180,6 @@
       "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
       "title": "StoneX prevé que Brasil coseche 71,3 millones de sacos en 2027/28, con 13,7 % menos arábica",
       "summary": "La primera estimación de StoneX para 2027/28 da 71,3 millones de sacos (−7,6 % frente al récord de 2026/27): 44,7 millones de arábica (−13,7 %, por el año bajo del ciclo bienal y las podas) y un récord de 26,6 millones de robusta (+4,7 %). Menos arábica brasileño para 2027 puede dar soporte a la bolsa de NY y a la demanda de lavados suaves como el peruano."
-    },
-    {
-      "id": "p62",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-12-07",
-      "source": "Diario Ahora",
-      "url": "https://ahora.com.pe/regional/consejo-regional-halla-dinero-revertido-cemento-perdido-y-metas-atrasadas-en",
-      "title": "Proyecto cafetalero del Gobierno Regional de Huánuco va 30 puntos por debajo de su meta",
-      "summary": "El Consejo Regional halló un avance físico de 63,64 % frente al 94,38 % previsto a octubre y un avance financiero de 44,3 % (S/ 14,96 M de S/ 33,77 M); recién empezó a repartir 3.225 sacos de fertilizante entre 2.991 caficultores y los foliares aún no tienen contrato. El proyecto cierra el 7 de abril de 2027: menos abono en plena floración puede restar rendimiento a la campaña 2027 en Huánuco."
-    },
-    {
-      "id": "p53",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-01",
-      "source": "Tu Diario Huánuco · SENAMHI",
-      "url": "https://tudiariohuanuco.pe/actualidad/senamhi-pronostico-estacional-huanuco-diciembre-2026-febrero-2027-lluvias-temperaturas/",
-      "title": "SENAMHI prevé un verano con lluvias normales y calor sobre lo normal en la selva de Huánuco",
-      "summary": "El pronóstico estacional de diciembre 2026 a febrero 2027 da 48 % de probabilidad de lluvias normales en Tingo María y Aucayacu y 40 % en la selva central (Puerto Inca), con máximas normales a superiores (49 % de superiores en la selva central); en la sierra oriental la lluvia quedaría entre normal e inferior. Para la campaña 2027 de Leoncio Prado, más calor en pleno cuajado obliga a seguir de cerca la carga de los cafetales."
     }
   ]
 }
