@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-15T19:47:09Z",
+  "updatedAt": "2026-12-16T11:47:55Z",
   "items": [
+    {
+      "id": "n39",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-16",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
+      "title": "El café rebota levemente a la espera del informe mundial del USDA; inventarios certificados de NY en nuevo máximo",
+      "summary": "El 15-dic el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, tras mínimos de tres años; los inventarios certificados de ICE llegaron a 441.219 sacos y el USDA publica su informe semestral el 16-dic. El contrato de diciembre vence el 18-dic: más café certificado disponible sigue presionando los diferenciales de los lavados guatemaltecos."
+    },
     {
       "id": "n38",
       "scope": "mundo",
@@ -10,6 +20,21 @@
       "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
       "title": "El robusta cae a su mínimo en tres años y el arábica cede 0,9 %; inventarios certificados de NY en máximo de seis meses",
       "summary": "El 11-dic el robusta de marzo bajó 3,5 % a US$2.647/t y el arábica de marzo 0,9 % a 273,10 ¢/lb; los inventarios certificados de ICE subieron a 413.877 sacos y Brasil tiene vendida el 61 % de su cosecha 2026-27 (75,65 M de sacos, Safras & Mercado) frente al 70 % promedio. Itaú BBA prevé 190 M de sacos de producción mundial (+6,1 %); el USDA publica su informe mundial el 16-dic. Más oferta certificada y robusta barata presionan precios y diferenciales de los lavados guatemaltecos."
+    },
+    {
+      "id": "g40",
+      "scope": "gt",
+      "regiones": [
+        "huehuetenango",
+        "san-marcos",
+        "atitlan"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-15",
+      "source": "Infobae · MAGA",
+      "url": "https://www.infobae.com/guatemala/2026/12/15/agricultura-mantiene-alerta-a-productores-de-74-municipios-por-minimas-de-hasta-3-grados-y-su-impacto-agricola-guatemalteca/",
+      "title": "MAGA alerta a 74 municipios del occidente por mínimas de hasta 3 °C; el café entre los cultivos expuestos",
+      "summary": "El MAGA pidió esta semana a productores de Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché proteger cultivos ante mínimas de hasta 3 °C, y advirtió que el 82 % del territorio agrícola tiene humedad del suelo menor a 25 %, lo que reduce la resistencia a las heladas. Para lotes de altura de Huehuetenango, San Marcos y Atitlán, conviene preguntar por daños de frío antes de cerrar contratos."
     },
     {
       "id": "g39",
@@ -30,16 +55,6 @@
       "summary": "El INSIVUMEH prevé que un frente frío entre por el norte el lunes 14-dic, con mínimas de 1 a 3 °C en Occidente y el Altiplano Central, heladas no descartadas en las partes altas y lluvias aisladas en el norte y el Caribe. Para compras en Huehuetenango, San Marcos, Atitlán y Acatenango conviene preguntar por daños de frío en fincas altas; en Cobán, la lluvia puede frenar el secado."
     },
     {
-      "id": "n37",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
-      "title": "El arábica sube 1,9 % a 275 ¢/lb por el rebalanceo de índices; inventarios certificados en máximo de cinco meses y medio",
-      "summary": "El 9-dic el arábica de marzo liquidó en 275,00 ¢/lb (+505 puntos) y el robusta de marzo subió 2 % a US$2.785/t; los inventarios certificados de ICE llegaron a 381.903 sacos, casi el doble del mínimo de mediados de noviembre, y 345.999 están en Europa sin documentación EUDR completa. Las lluvias en Minas Gerais alivian a Brasil: más oferta disponible presiona los diferenciales de los lavados centroamericanos."
-    },
-    {
       "id": "n36",
       "scope": "mundo",
       "tag": "Producción",
@@ -48,16 +63,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
       "title": "USDA prevé una cosecha récord de 33,2 M de sacos en Vietnam y exportaciones de 30,5 M en 2026-27",
       "summary": "El USDA estima la producción de Vietnam 2026-27 en 33,2 M de sacos (+4,7 %; 32 M de robusta) tras exportar un récord de 30,1 M en 2025-26 (+19 %). Más oferta de robusta presiona el mercado y resta soporte al arábica que compite con el café lavado guatemalteco."
-    },
-    {
-      "id": "n34",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-04",
-      "source": "Vesper · Sucafina",
-      "url": "https://vespertool.com/news/brazilian-farmers-hold-back-coffee-sales-into-the-holidays/",
-      "title": "Productores de Brasil retienen ventas hasta fin de año; el arábica de marzo cierra la semana casi sin cambios",
-      "summary": "Según Sucafina (4-dic), el arábica de marzo terminó la semana 0,3 ¢/lb abajo, el real se estabilizó tras el nombramiento de un nuevo ministro de Hacienda y los productores brasileños, bien capitalizados, frenan ventas también para no pagar impuestos sobre ingresos de 2026; espera un rango estrecho de 10 ¢. Menos oferta brasileña en diciembre da algo de soporte a la bolsa mientras Guatemala vende su cosecha temprana."
     },
     {
       "id": "g37",
@@ -112,36 +117,6 @@
       "summary": "Las empresas grandes y medianas deben cumplir el reglamento antideforestación desde el 30-dic-2026 (micro y pequeñas, desde el 30-jun-2027); la aduana podrá retener embarques sin referencia de diligencia debida. Para vender café de Guatemala a Europa, asegura la geolocalización de las fincas en los lotes que embarquen desde diciembre."
     },
     {
-      "id": "g34",
-      "scope": "gt",
-      "regiones": [
-        "huehuetenango",
-        "san-marcos",
-        "atitlan",
-        "acatenango"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-28",
-      "source": "Infobae · MAGA",
-      "url": "https://www.infobae.com/guatemala/2026/11/28/los-cultivos-de-99-municipios-guatemaltecos-enfrentan-riesgo-por-temperaturas-de-hasta-cinco-grados-celsius/",
-      "title": "MAGA amplía a 99 municipios del occidente la alerta por frío, con el café entre los cultivos expuestos",
-      "summary": "Del 27 al 30 de noviembre las mínimas pueden bajar de 5 °C en Huehuetenango, Quiché, Quetzaltenango, Sololá, San Marcos, Totonicapán y Chimaltenango, con ráfagas de más de 45 km/h en Huehuetenango y Quiché. Para compras de cafés de altura, conviene preguntar por daños en flores, brotes y frutos tras el frío."
-    },
-    {
-      "id": "g31",
-      "scope": "gt",
-      "regiones": [
-        "coban",
-        "nuevo-oriente"
-      ],
-      "tag": "Clima",
-      "date": "2026-11-25",
-      "source": "Prensa Libre · INSIVUMEH",
-      "url": "https://www.prensalibre.com/guatemala/comunitario/frente-frio-influye-en-guatemala-donde-podria-llover-este-miercoles-25-de-noviembre/",
-      "title": "Llega el efecto del primer frente frío: lluvias intermitentes en el norte, el Caribe y los valles de Oriente",
-      "summary": "El INSIVUMEH prevé para el 25-nov nubosidad y lluvias intermitentes en la Franja Transversal del Norte, el Caribe, los valles de Oriente y el norte del Altiplano central, con lloviznas de tarde y noche en el occidente; el frente no afectaría directamente al país. Para quien compra en Cobán y Nuevo Oriente, que ya cosechan, implica revisar el secado en patio y la humedad del pergamino."
-    },
-    {
       "id": "g32",
       "scope": "gt",
       "regiones": [],
@@ -151,17 +126,6 @@
       "url": "https://lahora.gt/lh-economia/mherrera/2026/11/25/este-es-el-listado-de-paises-a-los-que-ee-uu-propone-aplicar-nuevos-aranceles-guatemala-no-figura/",
       "title": "Guatemala queda fuera de los nuevos aranceles que propone EE. UU. a 14 economías",
       "summary": "La USTR propuso el 25-nov aranceles de hasta 35 % a 14 economías por sobrecapacidad manufacturera (Vietnam hasta 35 %, India 25 %, China 20 %, UE y Japón 15 %); Guatemala no figura y las tasas son propuestas, con comentarios hasta el 5-ene-2027. Para el exportador guatemalteco no cambia el acceso actual al mercado de EE. UU., su principal destino."
-    },
-    {
-      "id": "g29",
-      "scope": "gt",
-      "regiones": [],
-      "tag": "Industria",
-      "date": "2026-11-24",
-      "source": "Anacafé",
-      "url": "https://www.anacafe.org/eligen-a-nuevo-presidente-y-vicepresidente-para-la-junta-directiva-de-anacafé/",
-      "title": "Anacafé elige a Gerardo Flores Castañeda como nuevo presidente",
-      "summary": "La Junta General de Anacafé (24-nov) eligió a Gerardo Flores Castañeda como presidente y a Adolfo Boppel Archila como vicepresidente para el periodo 2027-2028; el informe saliente cerró 2025-26 con 4,28 M de quintales oro exportados (+15 %) por US$1.440,6 M y una Taza de Excelencia 2026 con promedio de US$35,60 por libra. Para el comprador, cambia el interlocutor gremial en plena cosecha 2026-27."
     }
   ]
 }
