@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:47:29Z",
+  "updatedAt": "2026-12-16T11:47:14Z",
   "items": [
     {
       "id": "n40",
@@ -107,18 +107,17 @@
       "summary": "Las organizaciones de la Ruta Productiva Exportadora y Perú Exporta Industria, de 9 regiones, prevén más de US$ 522 mil en ventas al exterior y más de S/ 1,2 millones en el mercado local tras la feria del 26 al 29 de noviembre, en la que atendieron a 467 compradores. Es una vía para encontrar lotes pequeños de cooperativas nuevas."
     },
     {
-      "id": "p66",
+      "id": "p75",
       "scope": "pe",
       "regiones": [
-        "cajamarca",
-        "piura"
+        "huanuco"
       ],
-      "tag": "Clima",
-      "date": "2026-12-09",
-      "source": "AP Noticias · SENAMHI",
-      "url": "https://www.apnoticias.pe/alerta-roja-en-el-norte-senamhi-alerta-lluvias-extremas-en-tumbes-piura-lambayeque-cajamarca-y-la-libertad-1526699",
-      "title": "SENAMHI renueva la alerta roja por lluvias extremas en Jaén, San Ignacio y Huancabamba",
-      "summary": "El SENAMHI fijó alerta roja por lluvias de extrema intensidad desde el 9 hasta la 1:00 p. m. del 10 de diciembre en 12 provincias de Cajamarca, entre ellas Jaén, San Ignacio y Cutervo, y en ocho de Piura, incluida Huancabamba y el puerto de Paita. Es la tercera alerta roja en una semana para el principal núcleo exportador del país: prever demoras en el acopio y en el traslado de los últimos lotes del año hacia Paita."
+      "tag": "Insumos",
+      "date": "2026-12-10",
+      "source": "Tu Diario Huánuco",
+      "url": "https://tudiariohuanuco.pe/actualidad/destinan-3-millones-de-soles-para-la-continuidad-del-proyecto-cafe/",
+      "title": "Huánuco asigna S/ 3 millones al Proyecto Café para 2027 y reparte fertilizante a 2.991 productores",
+      "summary": "La Dirección Regional de Agricultura de Huánuco destinó S/ 3 millones para continuar el Proyecto Café en el año fiscal 2027 y compró 3.225 sacos de fertilizante (S/ 507.937) para 2.991 productores de siete provincias, entre ellas Leoncio Prado. Más abono ayuda al cuajado de la campaña 2027 en una región que viene creciendo en producción."
     },
     {
       "id": "n42",
