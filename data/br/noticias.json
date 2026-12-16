@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-15T19:47:30Z",
+  "updatedAt": "2026-12-16T11:48:35Z",
   "items": [
+    {
+      "id": "b123",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-15",
+      "source": "Dourados News (G1)",
+      "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/15/dolar-cai-e-fecha-a-r-577-com-foco-em-ata-do-copom-ibovespa-recua.html",
+      "title": "El dólar cierra casi estable en R$5,77 tras el acta del Copom",
+      "summary": "El 15-dic el dólar comercial bajó 0,03 % a R$5,7714, después de que el acta del Copom (Selic en 13,75 %) advirtiera riesgos de inflación y tasas altas por más tiempo. Con el real estable, el precio en reales sigue al movimiento de Nueva York y Londres."
+    },
+    {
+      "id": "b122",
+      "scope": "br",
+      "regiones": [
+        "conilon-es",
+        "rondonia"
+      ],
+      "tag": "Mercado",
+      "date": "2026-12-15",
+      "source": "CNN Brasil (Itaú BBA)",
+      "url": "https://www.cnnbrasil.com.br/agro/maior-oferta-pressiona-cafe-e-laranja-enquanto-dolar-sustenta-algodao/",
+      "title": "Itaú BBA: el robusta cae 19 % en 30 días y la mayor oferta limitará las subidas del arábica",
+      "summary": "El robusta bajó a US$2.636 por tonelada en Londres (11-dic) y el CEPEA del conilon perdió 16,2 % a R$815,59 por saca, mientras el arábica quedó casi estable en R$1.656,52 y los inventarios certificados de la ICE llegaron a 403.000 sacas. El banco ve floradas desuniformes y bienalidad baja en el arábica 2027-28, pero mejores perspectivas para el conilon: espere precios contenidos, con menos caída en el arábica que en el robusta."
+    },
     {
       "id": "b121",
       "scope": "br",
@@ -26,17 +51,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
       "title": "El robusta cae 3,5 % a su mínimo de tres años y los inventarios del arábica llegan a máximo de seis meses",
       "summary": "El viernes 11-dic el robusta de marzo perdió US$96 a US$2.647 por tonelada y el arábica de marzo cedió 0,9 % a 273,10 ¢/lb tras pasar de 280 ¢ en la sesión; los inventarios certificados de ICE subieron a 413.877 sacas. Itaú BBA ve la producción mundial 2026-27 en 190 M de sacas (+6,1 %) frente a un consumo de 180 M."
-    },
-    {
-      "id": "b120",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-14",
-      "source": "DGABC (Estadão Conteúdo)",
-      "url": "https://www.dgabc.com.br/Noticia/4374318/dolar-avanca-a-rs-5-77-em-dia-de-valorizacao-global-da-moeda-americana",
-      "title": "El dólar sube 0,41 % a R$5,77, su mayor cierre desde el 25 de noviembre",
-      "summary": "El 14-dic el dólar comercial cerró en R$5,7739 por la expectativa de tasas más altas en EE. UU. y la caída del mineral de hierro. Un real más débil mantiene firmes los precios del café en reales aunque bajen en dólares, lo que puede animar algo la venta del productor."
     },
     {
       "id": "b119",
