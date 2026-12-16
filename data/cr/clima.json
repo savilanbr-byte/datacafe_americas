@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:46:52Z",
+  "updatedAt": "2026-12-16T11:47:31Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,20 +22,20 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, tienen una semana seca y estable: buena ventana para el secado al sol de naturales y honey; las ráfagas de miércoles a viernes en la GAM pueden botar algo de fruta madura en fincas expuestas.",
-    "Zona Norte y Turrialba, de influencia Caribe, podrían tener lluvias ocasionales de miércoles a viernes por el empuje frío n.º 7: prevé más secado mecánico y pide humedad final de los lotes de esos días.",
-    "Pérez Zeledón y Coto Brus, en la recta final de su cosecha, siguen sin lluvias en el Pacífico Sur: recolección y secado normales.",
-    "Los Santos avanza en su cosecha con tiempo seco y caluroso; con El Niño y un diciembre 2–4 °C más caliente de lo normal, la maduración puede ser rápida y dispareja y sube el riesgo de broca: vigila la uniformidad de los lotes SHB.",
-    "El calor y la sequía de Guanacaste (hasta 37 °C) favorecen el secado en Tilarán, pero el viento fuerte de la segunda mitad de la semana puede causar caída de fruta en fincas expuestas."
+    "Valle Central y Valle Occidental, en pico de recolección, siguen con tiempo seco: buena ventana para secar al sol naturales y honey, aunque las ráfagas de 60–80 km/h del miércoles pueden botar fruta madura en fincas expuestas.",
+    "Zona Norte (Tilarán) recibe las ráfagas más fuertes, de más de 100 km/h, con calor de hasta 37 °C en Guanacaste: secado rápido pero riesgo de caída de fruta; pide al beneficio el dato de pérdidas en campo.",
+    "Turrialba, de influencia Caribe, apenas tendría lloviznas ocasionales: secado y recolección casi normales.",
+    "Los Santos, Pérez Zeledón y Coto Brus avanzan con sol; con El Niño y un diciembre récord de calor, la maduración puede ser rápida y dispareja y sube el riesgo de broca: vigila la uniformidad y la densidad de los lotes SHB.",
+    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca vendría más larga y caliente: atención a la floración de 2027 y al estrés hídrico de los cafetales del Pacífico."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-14",
-    "headline": "IMN (tendencia 14–20 dic): semana mayormente seca y estable; solo el Caribe y la Zona Norte tendrían lluvias ocasionales entre el miércoles y el viernes, con ráfagas moderadas a fuertes en el Valle Central y Guanacaste por el empuje frío n.º 7",
+    "asOf": "2026-12-15",
+    "headline": "IMN: el empuje frío n.º 7 trae ráfagas de más de 100 km/h en el norte y Guanacaste este miércoles 16, sin aumento importante de lluvias; la semana del 14 al 20 de diciembre sigue mayormente seca y con calor récord",
     "items": [
-      "Valle Central: cielo despejado a parcialmente nublado, con ráfagas moderadas a fuertes en la GAM de miércoles a viernes; temperaturas de 14 a 32 °C.",
-      "Caribe y Zona Norte: lluvias ocasionales posibles de miércoles a viernes (mañanas y noches en el Caribe); máximas de 33 °C en el Caribe y 35 °C en la Zona Norte.",
-      "Pacífico: despejado en el Central y el Sur (20–34 °C); Guanacaste muy caliente (hasta 37 °C) y ventoso en la segunda mitad de la semana."
+      "Viento: ráfagas que podrían superar los 100 km/h en el norte y la cordillera de Guanacaste; 70–80 km/h en el Valle Central y Talamanca, y 60–70 km/h en la GAM.",
+      "Lluvias: no se espera un aumento importante en Limón ni la Zona Norte; solo lloviznas nocturnas en el Valle Central y lluvias ocasionales en montañas del Caribe Sur y la Zona Norte.",
+      "Calor: el lunes 14, 37 estaciones rompieron récords de máxima (18 en el Pacífico Norte y 11 en el Valle Central), con 37,5 °C en Carrillo; diciembre podría cerrar hasta 3,5 °C sobre lo normal por El Niño."
     ],
     "links": [
       {
@@ -43,12 +43,12 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "La Nación · Fuertes vientos y más lluvias por el empuje frío n.º 6 (11 dic)",
-        "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/"
+        "t": "La Nación · Empuje frío n.º 7 y ráfagas de más de 100 km/h (15 dic)",
+        "url": "https://www.nacion.com/sucesos/empuje-frio-n-7-provocara-rafagas-que-podrian/UWY2RVYKWJGDPOASO6DEUSN2NM/story/"
       },
       {
-        "t": "Monumental · IMN prevé un diciembre más caliente por El Niño (30 nov)",
-        "url": "https://www.monumental.co.cr/2026/11/30/que-nos-espera-para-diciembre-imn-preve-incremento-en-las-temperaturas-por-el-nino/"
+        "t": "El Observador · El diciembre más cálido en 25 años (15 dic)",
+        "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia"
       }
     ]
   },

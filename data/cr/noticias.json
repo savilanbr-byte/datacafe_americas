@@ -1,40 +1,60 @@
 {
-  "updatedAt": "2026-12-15T19:46:52Z",
+  "updatedAt": "2026-12-16T11:47:31Z",
   "items": [
     {
-      "id": "n85",
+      "id": "n91",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "El robusta cae a su mínimo en tres años y el arábica cierra la semana en 273,10 centavos",
-      "summary": "El viernes 11 el robusta de marzo cayó 3,5 % a US$2.647/t por la gran cosecha de Vietnam, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, mientras los inventarios certificados de NY subieron a 413.877 sacos, máximo en seis meses. Más existencias certificadas restan soporte al diferencial que exige el café lavado centroamericano."
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
+      "title": "El arábica sube a 272,70 centavos y el robusta rebota de su mínimo en tres años; inventarios certificados de NY, en 441.219 sacos",
+      "summary": "El martes 15 el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, mientras los inventarios certificados de Nueva York marcaron un nuevo máximo de 441.219 sacos antes del vencimiento del contrato de diciembre (viernes 18) y del informe semestral del USDA. Más café certificado disponible resta soporte a los diferenciales de los lavados centroamericanos."
     },
     {
-      "id": "n88",
+      "id": "n94",
       "scope": "cr",
       "regiones": [
         "zona-norte",
         "valle-central",
-        "turrialba"
+        "valle-occidental",
+        "los-santos",
+        "perez-zeledon",
+        "coto-brus"
       ],
       "tag": "Clima",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/costa-rica-tendra-fuertes-vientos-y-mas-lluvias/5PMHQBLBX5CTVNWFOD3LGBUONI/story/",
-      "title": "Empuje frío n.º 6 trae lluvias a la Zona Norte y el Caribe y ráfagas de hasta 90 km/h",
-      "summary": "El IMN previó desde el viernes 11 lluvias desde la madrugada en la Zona Norte, aguaceros en montañas del Caribe y el Valle Central, y ráfagas de 70 km/h en pasos del Valle Central y de 90 km/h en la cordillera de Guanacaste; en el Pacífico no se esperaban lluvias importantes. Para el comprador: riesgo de retrasos en el secado al sol y de fruta caída en fincas expuestas al viento."
+      "url": "https://www.nacion.com/sucesos/empuje-frio-n-7-provocara-rafagas-que-podrian/UWY2RVYKWJGDPOASO6DEUSN2NM/story/",
+      "title": "Empuje frío n.º 7 traerá ráfagas de más de 100 km/h en el norte, pero casi sin lluvias",
+      "summary": "El IMN prevé para el miércoles 16 ráfagas que podrían superar los 100 km/h en el norte y la cordillera de Guanacaste y de 70–80 km/h en el Valle Central y Talamanca, sin aumento importante de lluvias en Limón ni la Zona Norte. Para el comprador: el secado sigue favorable, pero hay riesgo de fruta caída en fincas expuestas al viento."
     },
     {
-      "id": "n90",
+      "id": "n95",
+      "scope": "cr",
+      "regiones": [
+        "valle-central",
+        "valle-occidental",
+        "zona-norte",
+        "perez-zeledon",
+        "coto-brus"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-15",
+      "source": "El Observador · IMN",
+      "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia",
+      "title": "Costa Rica vive el diciembre más cálido en 25 años: 37 estaciones rompieron récords de calor el lunes 14",
+      "summary": "Según el IMN, 18 récords fueron en el Pacífico Norte y 11 en el Valle Central, con máxima de 37,5 °C en Carrillo, Guanacaste; se atribuye a El Niño, y para diciembre se prevén temperaturas hasta 3,5 °C sobre lo normal. El calor acelera la maduración y puede volverla dispareja, con más riesgo de broca en las zonas en pico de cosecha."
+    },
+    {
+      "id": "n92",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
-      "title": "Inventarios certificados de arábica en ICE suben a 381.903 sacos, máximo en cinco meses y medio",
-      "summary": "Los stocks certificados de Nueva York casi duplican los mínimos de mediados de noviembre, con más del 90 % en almacenes europeos; las 'transition bags' tendrán descuento desde 2027 por el EUDR, lo que puede presionar a vender lotes certificados antes del 30 de diciembre y aflojar diferenciales de lavados centroamericanos."
+      "tag": "Exportaciones",
+      "date": "2026-12-11",
+      "source": "Comunicaffe · OIC",
+      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+      "title": "La OIC reporta exportaciones mundiales récord de 123,91 millones de sacos en 2025-26; Costa Rica baja a 940.000",
+      "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
     },
     {
       "id": "n89",
@@ -45,6 +65,16 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "Colombia produce 13 % menos en noviembre y el robusta marca un nuevo mínimo histórico en Londres",
       "summary": "Colombia cosechó 1,09 millones de sacos en noviembre (−13 %) y acumula 11,15 millones en enero-noviembre (−10 %), mientras los inventarios certificados de arábica subieron a 375.341 sacos. Menos oferta de lavados colombianos sostiene la demanda por cafés suaves centroamericanos como el de Costa Rica, aunque el aumento de inventarios en ICE presiona la bolsa."
+    },
+    {
+      "id": "n93",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam y exportaciones de 30,5 millones",
+      "summary": "Para 2026-27 el USDA estima 32 millones de sacos de robusta (+4,9 %) y exportaciones de 30,5 millones, tras un récord de 30,1 millones en 2025-26. La abundancia de robusta presiona a la baja el conjunto del mercado y los precios de los mezclas."
     },
     {
       "id": "n87",
@@ -129,16 +159,6 @@
       "url": "https://www.infobae.com/costa-rica/2026/12/03/costa-rica-destina-mas-de-usd-12-millones-para-recuperar-la-produccion-agricola-afectada-por-el-huracan-rafael/",
       "title": "Gobierno reporta avance del apoyo de ₡2.064 millones a 13.093 caficultores golpeados por las lluvias de 2024",
       "summary": "Ya se entregaron unos 18.000 quintales de fertilizante y 8.500 litros de insumos contra plagas y enfermedades a cerca de 2.700 productores de Tarrazú y León Cortés, donde las pérdidas del café se estimaron en ₡23.000 millones. La recuperación de los cafetales de Los Santos llega justo cuando arranca su cosecha."
-    },
-    {
-      "id": "n75",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-01",
-      "source": "The European Post",
-      "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
-      "title": "El reglamento europeo de deforestación (EUDR) se aplica al café desde el 30 de diciembre, sin nuevo aplazamiento",
-      "summary": "Los operadores grandes y medianos de la UE deberán presentar la declaración de diligencia debida con datos de origen libres de deforestación posterior a 2020; las aduanas podrán retener envíos sin referencia y las multas llegan al 4 % de la facturación en la UE. Para vender café costarricense a Europa desde enero, los compradores pedirán la geolocalización de las fincas al beneficio o exportador."
     }
   ]
 }
