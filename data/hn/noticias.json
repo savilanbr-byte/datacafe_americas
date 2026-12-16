@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-15T19:47:09Z",
+  "updatedAt": "2026-12-16T11:47:28Z",
   "items": [
+    {
+      "id": "n47",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-16",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
+      "title": "Leve rebote del café a la espera del USDA; las existencias certificadas de NY suben a 441.219 sacos",
+      "summary": "El martes 15 el arábica de marzo subió 0,7 % a 272,70 ¢/lb y la robusta de marzo recuperó US$25 a US$2.654/t tras tocar un mínimo de tres años; las existencias certificadas de Nueva York marcaron un nuevo máximo de 441.219 sacos y las de Londres equivalen a 1,03 M de sacos. Con inventarios en alza y el informe mundial del USDA del 16-dic por delante, el precio base del lavado hondureño sigue sin soporte firme."
+    },
     {
       "id": "h46",
       "scope": "hn",
@@ -56,16 +66,6 @@
       "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
       "title": "El arábica sube 1,9 % por el rebalanceo de índices y las existencias certificadas de NY tocan máximos de cinco meses y medio",
       "summary": "El marzo de Nueva York cerró el 9-dic en 275,00 ¢/lb (+505 puntos) y la robusta de Londres en US$2.785 (+2 %); las existencias certificadas suben a 381.903 sacos, más del 90 % en almacenes europeos, a días de que el EUDR entre en vigor el 30-dic. Lluvias por encima de lo normal en Minas Gerais alivian los temores por la próxima cosecha brasileña, lo que limita el rebote."
-    },
-    {
-      "id": "n43",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "La robusta marca nuevo mínimo histórico y las existencias certificadas de arábica suben a 375.341 sacos",
-      "summary": "El 8-dic el arábica subió 0,2 % a 269,95 ¢/lb mientras la robusta de marzo cayó 1,8 % a un mínimo de US$2.728/t; las existencias certificadas de arábica en ICE subieron a 375.341 sacos (con 180.343 más en espera de certificación) y Colombia produjo 13 % menos en noviembre. En México, Nestlé pactó pagar 53 pesos por kilo a los caficultores de Chiapas. Más inventario en bolsa resta soporte al precio base del café lavado hondureño."
     },
     {
       "id": "h45",
