@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-15T19:55:00Z",
+  "updatedAt": "2026-12-16T12:05:00Z",
   "items": [
+    {
+      "id": "n16a",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Mercado",
+      "date": "2026-12-15",
+      "source": "CNN Brasil · Itaú BBA / Cepea",
+      "url": "https://www.cnnbrasil.com.br/agro/maior-oferta-pressiona-cafe-e-laranja-enquanto-dolar-sustenta-algodao/",
+      "title": "Itaú BBA ve techo para el arábica por la mayor oferta, aunque los stocks bajos frenan caídas fuertes",
+      "summary": "El robusta en Londres acumula −19 % en 30 días y el indicador Cepea del conilon cayó 16,2 % a R$ 815,59 por saca, mientras el arábica interno se mantiene en R$ 1.656,52 y los stocks certificados de ICE llegaron a 403.000 sacos el 10-dic. Para el comprador: el conilon brasileño se abarata rápido; el arábica tiene menos recorrido a la baja por la bienalidad negativa de 2027/28."
+    },
+    {
+      "id": "n16b",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Divisas",
+      "date": "2026-12-15",
+      "source": "Infobae · Dow Jones",
+      "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/",
+      "title": "El dólar sube a 5,79 reales en Brasil, su nivel más alto de diciembre",
+      "summary": "El dólar avanzó 0,3 % frente al real el 15-dic y cerró en 5,79 reales, el máximo del mes. Un real más débil anima la venta de los productores brasileños y suele presionar las cotizaciones en dólares del café de Brasil."
+    },
     {
       "id": "n15c",
       "scope": "mundo",
@@ -116,17 +138,6 @@
       "url": "https://www.esmmagazine.com/supply-chain/global-green-coffee-exports-hit-a-record-in-the-2025-26-season-says-ico-328159",
       "title": "La OIC registra un récord de 123,91 millones de sacos exportados de café verde en 2025/26",
       "summary": "Las exportaciones mundiales crecieron 1,3 %, impulsadas por el robusta (+12,3 %, a 50,12 millones de sacos), mientras los Naturales Brasileños y los Suaves Colombianos cayeron 11 % cada uno. En octubre de 2026 los envíos subieron 14 % interanual a 10,84 millones de sacos: más oferta física al arrancar el ciclo."
-    },
-    {
-      "id": "n14i",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Divisas",
-      "date": "2026-12-11",
-      "source": "El Financiero · Banxico",
-      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/11/peso-dolar-precio-hoy-11-de-diciembre-de-2026/",
-      "title": "El peso mexicano pasó de 20 por dólar y cerró la semana en 19,86",
-      "summary": "El 10 de diciembre el dólar superó los 20 pesos por primera vez desde abril de 2025 tras el alza de la Fed; el viernes 11 el peso se recuperó 0,77 % y cerró en 19,86, con una pérdida semanal de 0,26 %. Un peso más débil abarata el café mexicano en dólares y mejora el ingreso en pesos del exportador."
     },
     {
       "id": "n14j",
@@ -256,17 +267,6 @@
       "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/",
       "title": "La Unión de Cafeteros anuncia un paro nacional en 2027 por la crisis del sector",
       "summary": "La UCC pide aranceles de hasta 70 % a las importaciones de café (1,57 M sacos en 12 meses) tras una caída de 24 % del precio internacional y una revaluación del peso cercana al 20 %; las exportaciones de noviembre fueron 1,07 M sacos (−12 %). Hay riesgo de disrupciones en la oferta colombiana en 2027."
-    },
-    {
-      "id": "n14d",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Regulación",
-      "date": "2026-12-05",
-      "source": "Ecos del Combeima · Gobierno nacional / FNC",
-      "url": "https://www.ecosdelcombeima.com/index.php/economia/nota-198835-gobierno-respalda-autonomia-financiera-de-los-cafegteros-y-apoya-una-hoja-de",
-      "title": "El Gobierno ofrece en el Congreso Cafetero apoyo para renovar 80.000 hectáreas y ampliar Buencafé en 32 %",
-      "summary": "Al cierre del 95.º Congreso Cafetero se anunciaron apoyo para renovar 80.000 ha, alivio de cartera en el Banco Agrario, crédito con garantía FAG, ICR de hasta 30 % y la ampliación de Buencafé en 4.000 t; se recordó que la cosecha 2025/26 cayó 15 %, a 12,65 millones de sacos. La renovación apunta a recuperar oferta a mediano plazo, pero 2027 seguirá con disponibilidad ajustada."
     }
   ]
 }

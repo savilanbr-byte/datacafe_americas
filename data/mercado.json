@@ -27,19 +27,19 @@
     ]
   },
   "fx": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "base": "USD",
     "rates": {
-      "BRL": 5.762772,
-      "COP": 3494.215747,
-      "MXN": 19.856593,
-      "GTQ": 7.665694,
-      "HNL": 26.916717,
-      "NIO": 36.873489,
-      "CRC": 444.231143,
-      "VES": 939.5581,
-      "PEN": 3.474705,
-      "BOB": 12.053539
+      "BRL": 5.780241,
+      "COP": 3520.785716,
+      "MXN": 19.874389,
+      "GTQ": 7.665068,
+      "HNL": 26.900293,
+      "NIO": 36.843999,
+      "CRC": 443.082966,
+      "VES": 939.7554,
+      "PEN": 3.478989,
+      "BOB": 11.957624
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
@@ -147,11 +147,11 @@
       "asOf": "2026-12-15",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 270.8,
-      "change": 0.1,
+      "value": 272.7,
+      "change": 2.0,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 15-dic (Investing.com, KCH7); cierre anterior 270,70. La página de contratos marcó 272,70 para Mar-27 a las 13:34 ET.",
-      "changePct": 0.04
+      "note": "Cierre del 15-dic (Investing.com, KCH7); cierre anterior 270,70. El 16-dic opera en 266,90 (−2,1 %) a media mañana.",
+      "changePct": 0.74
     },
     "kc2": {
       "source": "Investing.com",
@@ -164,7 +164,7 @@
       "value": 263.9,
       "change": 1.7,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cotización del 15-dic, 13:34 ET (página de contratos de Investing)"
+      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)"
     },
     "kc3": {
       "source": "Investing.com",
@@ -177,7 +177,7 @@
       "value": 258.45,
       "change": 2.25,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cotización del 15-dic, 13:34 ET (página de contratos de Investing)"
+      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)"
     },
     "kc4": {
       "source": "Investing.com",
@@ -189,7 +189,7 @@
       "contract": "Sep-27",
       "value": 253.35,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cotización del 15-dic, 13:34 ET (página de contratos de Investing)",
+      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)",
       "change": 2.25
     },
     "prodMundo": {
@@ -214,7 +214,7 @@
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
       "value": 2634.0,
-      "note": "Cierre del 15-dic; cierre anterior 2.605 según Investing."
+      "note": "Cierre del 15-dic; cierre anterior 2.605. Intradía 16-dic: 2.640 (+0,23 %)."
     },
     "stocksMundo": {
       "asOf": "2026-07-02",
@@ -266,5 +266,5 @@
     "unit": "M sacos",
     "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
   },
-  "updatedAt": "2026-12-15T19:55:00Z"
+  "updatedAt": "2026-12-16T12:05:00Z"
 }
