@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-16T11:47:55Z",
+  "updatedAt": "2026-12-17T11:48:05Z",
   "items": [
+    {
+      "id": "g41",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-17",
+      "source": "Prensa Libre",
+      "url": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/exportadores-pueden-subir-ventas-de-cafe-y-cacao-a-canada-pero-piden-apoyo-al-maga/",
+      "title": "Canadá ya es el segundo destino del café guatemalteco; exportadores piden más rutas marítimas",
+      "summary": "Según Anacafé, en 2025-26 EE. UU. recibió el 52 % del café exportado, Canadá el 11 % y Japón el 10 %; el Banguat registra US$126 M en café a Canadá de enero a septiembre de 2026. Exportadores y Agexport piden más rutas marítimas, menos trámites y un acuerdo comercial: a corto plazo, cuenta con fletes limitados hacia Canadá."
+    },
+    {
+      "id": "n40",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "USDA eleva la cosecha mundial 2026-27 a un récord de 191,6 M de sacos; Brasil, 72,5 M",
+      "summary": "El informe de diciembre prevé 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %), Vietnam 33,2 M y Colombia 13,4 M; el consumo subiría a 179,3 M y los inventarios finales 13,8 % a 25,4 M. Más oferta de arábica brasileño presiona a la baja la bolsa y los diferenciales de Centroamérica."
+    },
     {
       "id": "n39",
       "scope": "mundo",
@@ -12,14 +33,20 @@
       "summary": "El 15-dic el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, tras mínimos de tres años; los inventarios certificados de ICE llegaron a 441.219 sacos y el USDA publica su informe semestral el 16-dic. El contrato de diciembre vence el 18-dic: más café certificado disponible sigue presionando los diferenciales de los lavados guatemaltecos."
     },
     {
-      "id": "n38",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "El robusta cae a su mínimo en tres años y el arábica cede 0,9 %; inventarios certificados de NY en máximo de seis meses",
-      "summary": "El 11-dic el robusta de marzo bajó 3,5 % a US$2.647/t y el arábica de marzo 0,9 % a 273,10 ¢/lb; los inventarios certificados de ICE subieron a 413.877 sacos y Brasil tiene vendida el 61 % de su cosecha 2026-27 (75,65 M de sacos, Safras & Mercado) frente al 70 % promedio. Itaú BBA prevé 190 M de sacos de producción mundial (+6,1 %); el USDA publica su informe mundial el 16-dic. Más oferta certificada y robusta barata presionan precios y diferenciales de los lavados guatemaltecos."
+      "id": "g43",
+      "scope": "gt",
+      "regiones": [
+        "huehuetenango",
+        "san-marcos",
+        "atitlan",
+        "coban"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-16",
+      "source": "La Hora · INSIVUMEH",
+      "url": "https://lahora.gt/nacionales/hgodinez/2026/12/16/temporada-de-frentes-frios-en-guatemala-puede-extenderse-hasta-abril-de-2027-segun-el-insivumeh-now/",
+      "title": "INSIVUMEH: la temporada de frentes fríos se extendería hasta abril de 2027, con 17 sistemas",
+      "summary": "Se esperan 4 frentes fríos en diciembre, 4 en enero, 3 en febrero, 3 en marzo y 1 en abril, con mínimas de 6 a 8 °C en las zonas altas y más lluvia en el norte y el Caribe. Para quien compra: más días nublados en Cobán frenan el secado y el frío en el Altiplano de Occidente puede dañar fincas altas."
     },
     {
       "id": "g40",
@@ -37,22 +64,35 @@
       "summary": "El MAGA pidió esta semana a productores de Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché proteger cultivos ante mínimas de hasta 3 °C, y advirtió que el 82 % del territorio agrícola tiene humedad del suelo menor a 25 %, lo que reduce la resistencia a las heladas. Para lotes de altura de Huehuetenango, San Marcos y Atitlán, conviene preguntar por daños de frío antes de cerrar contratos."
     },
     {
-      "id": "g39",
+      "id": "g42",
       "scope": "gt",
-      "regiones": [
-        "huehuetenango",
-        "san-marcos",
-        "atitlan",
-        "acatenango",
-        "antigua",
-        "coban"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-13",
-      "source": "La Hora · INSIVUMEH",
-      "url": "https://lahora.gt/nacionales/hgodinez/2026/12/13/frente-frio-prolongara-el-descenso-de-temperaturas-en-guatemala-hasta-el-lunes/",
-      "title": "Nuevo frente frío desde el 14 de diciembre: posibles heladas en las zonas altas de Occidente",
-      "summary": "El INSIVUMEH prevé que un frente frío entre por el norte el lunes 14-dic, con mínimas de 1 a 3 °C en Occidente y el Altiplano Central, heladas no descartadas en las partes altas y lluvias aisladas en el norte y el Caribe. Para compras en Huehuetenango, San Marcos, Atitlán y Acatenango conviene preguntar por daños de frío en fincas altas; en Cobán, la lluvia puede frenar el secado."
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-15",
+      "source": "República · Banguat",
+      "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
+      "title": "El café suma US$1.356 M de enero a octubre de 2026 y sigue como primer producto de exportación",
+      "summary": "Con datos del Banguat, el café acumuló US$1.356,1 M de enero a octubre de 2026 (+12 %), por mayor volumen pese a un precio medio menor; las exportaciones totales de bienes llegaron a US$14.100 M (+7,9 %)."
+    },
+    {
+      "id": "n38",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-14",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "title": "El robusta cae a su mínimo en tres años y el arábica cede 0,9 %; inventarios certificados de NY en máximo de seis meses",
+      "summary": "El 11-dic el robusta de marzo bajó 3,5 % a US$2.647/t y el arábica de marzo 0,9 % a 273,10 ¢/lb; los inventarios certificados de ICE subieron a 413.877 sacos y Brasil tiene vendida el 61 % de su cosecha 2026-27 (75,65 M de sacos, Safras & Mercado) frente al 70 % promedio. Itaú BBA prevé 190 M de sacos de producción mundial (+6,1 %); el USDA publica su informe mundial el 16-dic. Más oferta certificada y robusta barata presionan precios y diferenciales de los lavados guatemaltecos."
+    },
+    {
+      "id": "n41",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "Colombia exporta 12 % menos en noviembre y Vietnam sube 18 % sus envíos; el robusta marca mínimos",
+      "summary": "Colombia produjo 1,09 M de sacos en noviembre (−13 %) y exportó 1,07 M (−12 %); Vietnam exportó 1,67 M de toneladas en 11 meses (+18 %). El robusta de marzo cayó a US$2.728/t y Nestlé acordó pagar 53 pesos por kilo en Chiapas."
     },
     {
       "id": "n36",
@@ -105,27 +145,6 @@
       "url": "https://lahora.gt/nacionales/jveliz/2026/12/02/guatemala-tendra-18-menos-lluvia-durante-la-epoca-seca-de-2027-advierte-perspectiva-climatica-now",
       "title": "Perspectiva climática: la época seca de diciembre a marzo traería 18 % menos lluvia y 1,3 °C más de calor",
       "summary": "El Foro del Clima de América Central prevé 172 mm frente a 211 mm normales en dic-2026 a mar-2027, con déficit de 30 % en el Caribe y 21 % en la Franja Transversal del Norte, enero y febrero 30–35 % bajo lo normal y el Occidente 1,7 °C más cálido; se esperan 14 frentes fríos con posibles heladas en el Altiplano. Para el café implica secado favorable pero más estrés hídrico en floración y llenado del grano de 2027-28."
-    },
-    {
-      "id": "n31",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-01",
-      "source": "The European Post",
-      "url": "https://theeuropeanpost.eu/european-affairs/eudr-compliance-countdown-gives-cocoa-and-coffee-importers-29-days/",
-      "title": "EUDR: desde el 30 de diciembre los importadores de café de la UE deben presentar diligencia debida",
-      "summary": "Las empresas grandes y medianas deben cumplir el reglamento antideforestación desde el 30-dic-2026 (micro y pequeñas, desde el 30-jun-2027); la aduana podrá retener embarques sin referencia de diligencia debida. Para vender café de Guatemala a Europa, asegura la geolocalización de las fincas en los lotes que embarquen desde diciembre."
-    },
-    {
-      "id": "g32",
-      "scope": "gt",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-11-25",
-      "source": "La Hora · USTR",
-      "url": "https://lahora.gt/lh-economia/mherrera/2026/11/25/este-es-el-listado-de-paises-a-los-que-ee-uu-propone-aplicar-nuevos-aranceles-guatemala-no-figura/",
-      "title": "Guatemala queda fuera de los nuevos aranceles que propone EE. UU. a 14 economías",
-      "summary": "La USTR propuso el 25-nov aranceles de hasta 35 % a 14 economías por sobrecapacidad manufacturera (Vietnam hasta 35 %, India 25 %, China 20 %, UE y Japón 15 %); Guatemala no figura y las tasas son propuestas, con comentarios hasta el 5-ene-2027. Para el exportador guatemalteco no cambia el acceso actual al mercado de EE. UU., su principal destino."
     }
   ]
 }
