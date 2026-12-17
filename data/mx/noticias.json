@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-16T11:47:26Z",
+  "updatedAt": "2026-12-17T11:47:51Z",
   "items": [
+    {
+      "id": "n45",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026-27",
+      "summary": "El informe semestral del 16-dic eleva la producción mundial 6,1 % (Brasil 72,5 M sacos, con el arábica +29,5 %; Vietnam 33,2 M) y las existencias finales 13,8 % a 25,4 M sacos; para México espera +1,3 %. Un mercado mejor abastecido apunta a precios más bajos en Nueva York durante 2027."
+    },
+    {
+      "id": "m72",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-12-16",
+      "source": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/12/16/rescatan-el-valor-del-cafe-chiapaneco-pagan-110-pesos-por-kilo-pergamino-en-zonas-de-dificil-acceso/",
+      "title": "Un proyecto paga 110 pesos por kilo de pergamino arábica en comunidades remotas de Chiapas",
+      "summary": "En Chanjalé y Salchijí (≈1.500 m) se han acopiado unas 10 toneladas de pergamino pagado a 110 MXN/kg directo al productor, con camas de secado elevadas y trazabilidad, bajo la marca San Kaffé; buscan exportar en 2027. Muestra la prima que obtienen los lotes de altura bien secados frente a la cereza convencional."
+    },
+    {
+      "id": "n44",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-16",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
+      "title": "El arábica sube a 272,70 ¢/lb y los inventarios certificados en ICE marcan nuevo máximo",
+      "summary": "El 15-dic el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y el robusta en 2.654 US$/t (+≈1 %) tras tocar mínimos de tres años; las existencias certificadas de arábica en Nueva York subieron a 441.219 sacos, un nuevo máximo. Más inventario presiona los diferenciales de los suaves como el mexicano."
+    },
     {
       "id": "m68",
       "scope": "mx",
@@ -32,16 +63,6 @@
       "url": "https://diariodelsoconusco.com/hay-incertidumbre-en-cafes-de-especialidad-en-el-sector-social/",
       "title": "Organizaciones del Soconusco dicen que el acuerdo con Nestlé deja fuera al café orgánico y al arábica",
       "summary": "CASFA y la Red Maya de Organizaciones Orgánicas señalan que el pago de 53 pesos por kilo beneficia a unos 6.000 productores de robusta de 125.000 unidades de producción (≈5 %), que Nestlé solo compra café con certificación 4C y que su premio al orgánico es de 135 dólares sobre el precio internacional; piden separar los padrones de robusta y arábica. Para el comprador, la oferta de arábica orgánico del Soconusco queda sin precio de referencia oficial."
-    },
-    {
-      "id": "n43",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "El robusta cae a su mínimo de tres años y los inventarios de arábica en ICE suben a 413.877 sacos",
-      "summary": "El viernes 11-dic el robusta de marzo bajó 3,5 % a 2.647 USD/t y el arábica de marzo 0,9 % a 273,10 ¢/lb, tras superar los 280 ¢ en la sesión; los inventarios certificados de arábica en Nueva York tocaron 413.877 sacos (máximo de seis meses). Brasil lleva vendido el 61 % de su cosecha 2026-27 (67 % hace un año) e Itaú BBA prevé 190 M sacos de producción mundial (+6,1 %), un excedente que presiona a la baja el precio de referencia del café mexicano."
     },
     {
       "id": "m69",
@@ -167,33 +188,6 @@
       "url": "https://losangelespress.org/mexico-de-conciencia/2026/dec/03/caficultores-denuncian-que-nestle-baja-precios-y-amenaza-con-importar-16961.html",
       "title": "La CNC dice que la cereza se paga a 15–16 pesos en Veracruz, por debajo del costo de 22–24",
       "summary": "José Luis Tejeda, de la Unión Nacional de Productores de Café de la CNC, dijo en Xalapa que la cereza se paga a 15–16 pesos por kilo cuando producirla y cortarla cuesta 22–24, acusó a Nestlé de bajar precios y amenazar con importar, y pidió instalar la Comisión de Referencia de Precios que prevé la Ley de Cafeticultura. La presión gremial puede endurecer la negociación en campo en Veracruz."
-    },
-    {
-      "id": "m56",
-      "scope": "mx",
-      "regiones": [
-        "robusta-chiapas",
-        "chiapas-soconusco"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/02/nestle-sube-53-pesos-kilo-cafe-caficultores-chiapas",
-      "title": "Nestlé sube a 53 pesos por kilo su pago a los cafeticultores de Chiapas",
-      "summary": "Tras las protestas en Tapachula, Nestlé acordó pagar 53 pesos por kilo en la cosecha 2026-27 (antes 43; los productores pedían 55, con costos de unos 45) y cambiar la metodología para no fijar el precio solo con las bolsas de Nueva York y Londres; una mesa con los gobiernos federal y estatal arranca en enero. Sube el piso del robusta en Chiapas y debería liberar el café retenido."
-    },
-    {
-      "id": "m55",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "Meganoticias · CNOC",
-      "url": "https://www.meganoticias.mx/xalapa/noticia/advierten-riesgo-de-ca%C3%ADda-en-precios-del-caf%C3%A9-veracruzano/794369",
-      "title": "La CNOC advierte que los compradores podrían bajar el precio del café en Veracruz en plena cosecha",
-      "summary": "Fernando Celis (CNOC) dijo el 2-dic que la cereza se paga a 14–16 pesos por kilo en Veracruz (12 hace unas semanas) y advirtió movilizaciones si los compradores la bajan en plena cosecha; las organizaciones piden que al menos 70 % del café consumido sea mexicano, con cupos a las importaciones (el robusta de Vietnam a México subió 1.000 % y el de Brasil 108 % en octubre). Espera presión de los productores sobre los precios de compra en campo."
     }
   ]
 }

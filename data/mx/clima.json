@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:47:26Z",
+  "updatedAt": "2026-12-17T11:47:51Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,29 +22,29 @@
     ]
   },
   "impactos": [
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), el Pacífico sigue seco y caluroso (35–40 °C en las costas de Guerrero, Oaxaca y Chiapas): en el Soconusco, la Sierra de Chiapas y Atoyac la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra; espera lotes irregulares y poca oferta.",
-    "En Veracruz centro y el robusta de Tezonapa–Tuxtepec, tras la semana lluviosa del frente 11 cayeron otros 75–150 mm el lunes 14 y martes 15 en el sur de Veracruz, con norte de 80–100 km/h, en pleno corte: riesgo de caída de fruta madura, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
-    "Las heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y San Luis Potosí y de 0 a 5 °C en las de Veracruz y Oaxaca (14 al 17-dic) pueden dañar fruta y hojas en la Sierra Norte, la Huasteca y la Mazateca y recortar jornadas de corte; revisa daños antes de cerrar contratos.",
-    "En el norte de Chiapas (Altos, Norte y Selva) y el este de Oaxaca caen 50–150 mm el lunes y martes, lo que complica el secado al sol en el arranque del corte; el Soconusco, la Frailesca y Guerrero siguen secos.",
-    "En precios, la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café el 10-dic (16 en Chocamán) con ~30 % menos cosecha en el centro de Veracruz, y Nestlé paga 53 MXN/kg por la bola de robusta; con el FIX en 19,87 pesos por dólar (15-dic) el peso débil amortigua la baja del KC, pero las lluvias del frente 12 pueden encarecer el café bien secado."
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), el Pacífico sigue seco y cálido: en el Soconusco, la Sierra de Chiapas y Atoyac la sequía dejó maduración despareja y AMECAFÉ prevé hasta 40 % menos café en la Costa-Sierra; espera lotes irregulares y poca oferta.",
+    "Tras el frente 12 (75–150 mm el 14 y 15-dic en el sur de Veracruz), el frente 13 trae otros 50–75 mm el jueves 17 a Veracruz, el este de Oaxaca y el noroeste de Chiapas, en pleno corte en Veracruz centro y en el robusta de Tezonapa–Tuxtepec: riesgo de fruta caída, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
+    "Las heladas siguen en las sierras (−5 a 0 °C en Puebla y San Luis Potosí; 0 a 5 °C en Hidalgo, Veracruz y Oaxaca): pueden dañar fruta y hojas en la Sierra Norte, la Huasteca y la Mazateca y recortar jornadas de corte; revisa daños antes de cerrar contratos.",
+    "En los Altos, Norte y Selva de Chiapas las lluvias repetidas complican el secado al sol al arranque del corte; los lotes con camas elevadas y buena trazabilidad ya se pagan hasta 110 MXN/kg de pergamino en comunidades de altura.",
+    "En precios, la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café el 10-dic con ~30 % menos cosecha en el centro de Veracruz, y Nestlé paga 53 MXN/kg por la bola de robusta; con el FIX en 19,97 pesos por dólar (16-dic) el peso débil amortigua un KC presionado por inventarios récord en ICE y la previsión del USDA de cosecha mundial récord."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-14",
-    "headline": "El frente frío 12 y una masa de aire polar entran al Golfo desde la madrugada del lunes 14: heladas en las sierras del centro y oriente, evento de norte en Veracruz y el Istmo y lluvias intensas el lunes y martes en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas; la lluvia baja el miércoles 16.",
+    "asOf": "2026-12-17",
+    "headline": "El frente frío 13 recorre el noreste y el litoral del Golfo el jueves 17: lluvias fuertes a muy fuertes en Veracruz, Oaxaca y Chiapas, evento de norte intenso en el Istmo y heladas en las sierras del centro y oriente; el viernes 18 sigue lloviendo en el sureste.",
     "items": [
-      "Lunes 14: 75–150 mm en el sur de Veracruz; 50–75 mm en el norte, este y sureste de Puebla, el este de Oaxaca y el norte de Chiapas; 5–25 mm en Hidalgo. Norte con rachas de 80–100 km/h en Veracruz.",
-      "Martes 15: 75–150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas y 25–50 mm en el sureste de Puebla; rachas de 90–110 km/h en el Istmo y de 60–80 km/h en el centro y sur de Veracruz. Miércoles 16: baja a 25–50 mm.",
-      "Heladas cada madrugada del 14 al 17: −5 a 0 °C en las sierras de San Luis Potosí, Hidalgo y Puebla (y Veracruz el jueves 17) y 0 a 5 °C en las de Veracruz y Oaxaca; la costa de Guerrero, Oaxaca y Chiapas sigue seca con máximas de 35–40 °C."
+      "Jueves 17: 50–75 mm en Veracruz (costa y sur), el este de Oaxaca y el noroeste de Chiapas; chubascos con lluvias fuertes en Puebla e intervalos de chubascos en San Luis Potosí e Hidalgo.",
+      "Norte intenso en el Istmo y el golfo de Tehuantepec (rachas de 80–100 km/h) y fuerte en el litoral del Golfo.",
+      "Mínimas de −5 a 0 °C en San Luis Potosí y Puebla y de 0 a 5 °C con posibles heladas en las sierras de Hidalgo, Veracruz y Oaxaca; las costas del Pacífico (Guerrero, Oaxaca, Chiapas) siguen cálidas."
     ],
     "links": [
       {
-        "t": "Proceso · pronóstico del SMN del 14 al 16-dic (frente frío 12)",
-        "url": "https://www.proceso.com.mx/nacional/2026/12/14/frente-frio-12-y-masa-de-aire-polar-azotaran-en-el-arranque-de-las-posadas-385416.html"
+        "t": "Video Televisión · pronóstico del SMN para el frente frío 13 (17–18 dic)",
+        "url": "https://www.videatelevision.com.mx/noticia/saquen-la-cobija-frente-fr%C3%ADo-13-traer%C3%A1-heladas-de-hasta-10-grados-y-lluvias-fuertes-desde-este-ju"
       },
       {
-        "t": "Infobae · frente frío 12 y heladas (13-dic)",
-        "url": "https://infobae.com/mexico/2026/12/13/frente-frio-12-congelara-el-amanecer-del-lunes-los-13-estados-con-heladas-de-0-a-5-c-y-rachas-de-viento-hoy-13-de-diciembre"
+        "t": "Infobae · clima del jueves 17 de diciembre",
+        "url": "https://www.infobae.com/mexico/2026/12/17/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-jueves-17-de-diciembre-frente-frio-13-traera-lluvias-fuertes-y-evento-de-norte/"
       },
       {
         "t": "SMN · pronóstico extendido a 96 horas",
