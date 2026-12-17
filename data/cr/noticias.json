@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-16T11:47:31Z",
+  "updatedAt": "2026-12-17T11:47:54Z",
   "items": [
+    {
+      "id": "n96",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Investing.com · USDA",
+      "url": "https://in.investing.com/news/commodities-news/coffee-prices-ease-as-global-production-reaches-record-levels-5762084",
+      "title": "El USDA eleva a un récord de 191,6 millones de sacos la producción mundial de café 2026-27",
+      "summary": "El informe semestral del USDA sube la cosecha mundial un 6 % (+10,9 millones de sacos), con Brasil en un récord de 72,5 millones y Vietnam en 33,2 millones, y prevé exportaciones récord de 133 millones de sacos. Más oferta brasileña presiona el arábica y da margen al comprador para negociar diferenciales de Costa Rica."
+    },
     {
       "id": "n91",
       "scope": "mundo",
@@ -10,6 +20,17 @@
       "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
       "title": "El arábica sube a 272,70 centavos y el robusta rebota de su mínimo en tres años; inventarios certificados de NY, en 441.219 sacos",
       "summary": "El martes 15 el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, mientras los inventarios certificados de Nueva York marcaron un nuevo máximo de 441.219 sacos antes del vencimiento del contrato de diciembre (viernes 18) y del informe semestral del USDA. Más café certificado disponible resta soporte a los diferenciales de los lavados centroamericanos."
+    },
+    {
+      "id": "n97",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Insumos",
+      "date": "2026-12-16",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
+      "title": "Gobierno acelerará el registro de agroquímicos ya aprobados en EE. UU. y la OCDE; el café entre los beneficiados",
+      "summary": "Tras el cierre de 11 fincas bananeras, el Gobierno anunció cuatro medidas, entre ellas actualizar el decreto de homologación de agroquímicos, que según el anuncio también beneficiará a los cafetaleros; descartó intervenir el tipo de cambio. Podría ampliar a mediano plazo las opciones contra roya y broca, pero no alivia el colón fuerte."
     },
     {
       "id": "n94",
@@ -57,16 +78,6 @@
       "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
     },
     {
-      "id": "n89",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-09",
-      "source": "Comunicaffe · FNC",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "Colombia produce 13 % menos en noviembre y el robusta marca un nuevo mínimo histórico en Londres",
-      "summary": "Colombia cosechó 1,09 millones de sacos en noviembre (−13 %) y acumula 11,15 millones en enero-noviembre (−10 %), mientras los inventarios certificados de arábica subieron a 375.341 sacos. Menos oferta de lavados colombianos sostiene la demanda por cafés suaves centroamericanos como el de Costa Rica, aunque el aumento de inventarios en ICE presiona la bolsa."
-    },
-    {
       "id": "n93",
       "scope": "mundo",
       "tag": "Producción",
@@ -85,6 +96,20 @@
       "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
       "title": "StoneX prevé una cosecha brasileña 2027-28 de 71,3 millones de sacos, con el arábica 13,7 % menor",
       "summary": "La primera estimación de StoneX ve 44,7 millones de sacos de arábica por el año bajo del ciclo bienal, podas y floraciones disparejas, y un récord de 26,6 millones de robusta. Un arábica brasileño más corto en 2027 apoyaría los precios de NY en la segunda mitad de la cosecha costarricense."
+    },
+    {
+      "id": "n98",
+      "scope": "cr",
+      "regiones": [
+        "los-santos",
+        "valle-occidental"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-07",
+      "source": "Diario Extra",
+      "url": "https://www.diarioextra.com/noticia/cadexco-reconoce-a-los-ganadores-del-premio-al-esfuerzo-exportador-2026/",
+      "title": "Dos exportadores de café, de Tarrazú y San Ramón, ganan el Premio al Esfuerzo Exportador 2026",
+      "summary": "CADEXCO premió a Luvima de Tarrazú (Café Don Mayo), microbeneficio que exporta directo a más de 20 países y ganó dos veces la Taza de la Excelencia, y a Café de Altura de San Ramón, que vende a 15 países y agrupa a más de 1.800 familias. Son referentes de cafés de especialidad con trazabilidad en Los Santos y el Valle Occidental."
     },
     {
       "id": "n73",
@@ -109,56 +134,6 @@
       "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota",
       "title": "Los Santos abre oficialmente su cosecha 2026-27 del 4 al 6 de diciembre en Santa María de Dota",
       "summary": "CoopeDota, que agrupa a más de 1.200 familias, organiza la apertura con catas de microlotes de exportación y recorridos por cafetales en la zona de la Denominación de Origen Café Tarrazú (Tarrazú, Dota y León Cortés). Marca el inicio de la recolección en la principal región de SHB; el grueso de la oferta de Los Santos llegará en enero."
-    },
-    {
-      "id": "n80",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Precios",
-      "date": "2026-12-02",
-      "source": "ICAFE · Informe LV Congreso",
-      "url": "https://www.icafe.cr/wp-content/uploads/informacion_mercado/informes_actividad/actual/Informe%20Actividad%20Cafetalera.pdf",
-      "title": "ICAFE estima la liquidación final 2025-26 en ₡120.084 por fanega, casi igual a la anterior pese al colón fuerte",
-      "summary": "El informe del ICAFE al LV Congreso Cafetalero ubica el precio rieles de exportación 2025-26 en US$340,40 por 46 kg (+11,8 %), pero el tipo de cambio de la liquidación bajó 7,6 % a ₡466,29, así que el pago promedio quedó en ₡120.084 por fanega (−0,13 %), sujeto a aprobación. Las ventas de exportación cayeron 13,3 % a 1,28 millones de sacos de 46 kg y generaron US$444,9 millones FOB."
-    },
-    {
-      "id": "n82",
-      "scope": "cr",
-      "regiones": [
-        "los-santos",
-        "turrialba",
-        "valle-occidental"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-02",
-      "source": "ICAFE · Informe LV Congreso",
-      "url": "https://www.icafe.cr/wp-content/uploads/informacion_mercado/informes_actividad/actual/Informe%20Actividad%20Cafetalera.pdf",
-      "title": "ICAFE rebaja su estimación de la cosecha 2026-27 a 1,74 millones de fanegas (+9,3 %)",
-      "summary": "La segunda estimación del ICAFE (noviembre) prevé 1.740.132 fanegas, frente al +16,7 % de la primera; el informe advierte que las lluvias irregulares de El Niño en las zonas del Pacífico pueden afectar el peso del grano y la conversión a café oro; la cosecha 2025-26 cerró en 1.591.850 fanegas, con Los Santos −26,8 % y Turrialba −36,5 %, y Valle Occidental +15,5 %. Habrá más café que el año pasado, pero menos de lo esperado: los diferenciales de Costa Rica tienen poco margen para bajar."
-    },
-    {
-      "id": "n68",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Industria",
-      "date": "2026-12-02",
-      "source": "Infobae · FAO",
-      "url": "https://www.infobae.com/el-salvador/2026/12/02/centroamerica-esta-entre-cadenas-concentradas-y-riesgos-logisticos-para-los-alimentos-segun-la-fao/",
-      "title": "La FAO destaca el modelo del ICAFE en su informe mundial sobre cadenas agroalimentarias",
-      "summary": "El informe de la FAO publicado el 2 de diciembre usa la cadena del café de Costa Rica como ejemplo: los beneficios concentran las compras y el ICAFE registra contratos, audita costos y rendimientos y supervisa las liquidaciones. Para el comprador, confirma la trazabilidad de precios al productor, aunque advierte poder de compra concentrado en los beneficios."
-    },
-    {
-      "id": "n70",
-      "scope": "cr",
-      "regiones": [
-        "los-santos"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-12-02",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/costa-rica/2026/12/03/costa-rica-destina-mas-de-usd-12-millones-para-recuperar-la-produccion-agricola-afectada-por-el-huracan-rafael/",
-      "title": "Gobierno reporta avance del apoyo de ₡2.064 millones a 13.093 caficultores golpeados por las lluvias de 2024",
-      "summary": "Ya se entregaron unos 18.000 quintales de fertilizante y 8.500 litros de insumos contra plagas y enfermedades a cerca de 2.700 productores de Tarrazú y León Cortés, donde las pérdidas del café se estimaron en ₡23.000 millones. La recuperación de los cafetales de Los Santos llega justo cuando arranca su cosecha."
     }
   ]
 }
