@@ -1,45 +1,45 @@
 {
   "curve": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 272.7
+        "value": 272.5
       },
       {
         "contract": "May-27",
-        "value": 263.9
+        "value": 263.85
       },
       {
         "contract": "Jul-27",
-        "value": 258.45
+        "value": 258.6
       },
       {
         "contract": "Sep-27",
-        "value": 253.35
+        "value": 254.0
       },
       {
         "contract": "Dic-27",
-        "value": 247.95
+        "value": 249.0
       }
     ]
   },
   "fx": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "base": "USD",
     "rates": {
-      "BRL": 5.780241,
-      "COP": 3520.785716,
-      "MXN": 19.874389,
-      "GTQ": 7.665068,
-      "HNL": 26.900293,
-      "NIO": 36.843999,
-      "CRC": 443.082966,
-      "VES": 939.7554,
-      "PEN": 3.478989,
-      "BOB": 11.957624
+      "BRL": 5.765826,
+      "COP": 3510.140399,
+      "MXN": 19.957727,
+      "GTQ": 7.656033,
+      "HNL": 26.866539,
+      "NIO": 36.797102,
+      "CRC": 441.777796,
+      "VES": 939.9151,
+      "PEN": 3.476242,
+      "BOB": 11.888094
     },
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD"
@@ -68,25 +68,25 @@
       "value": 4.43
     },
     "expoMundo": {
-      "asOf": "2026-07-02",
+      "asOf": "2026-12-16",
       "dec": 1,
       "label": "Exportaciones mundiales 26/27",
-      "note": "Café verde; pronóstico",
+      "note": "Café verde; pronóstico de diciembre, récord (+9,4 M sacos). En julio: 131,4 M",
       "source": "USDA FAS",
       "unit": "M sacos",
-      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf",
-      "value": 131.41
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+      "value": 132.98
     },
     "icestocks": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-15",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Cierre del viernes 11-dic: máximo de seis meses; cambio frente al dato del 8-dic (375.341).",
+      "note": "Martes 15-dic: +14.347 sacos en el día, máximo desde el 27 de mayo; cambio frente al dato del 11-dic (413.877). Pendientes de calificación: 86.861 sacos.",
       "source": "Comunicaffe · ICE",
       "unit": "sacos",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "value": 413877,
-      "change": 38536,
+      "url": "https://www.admis.com/brazilian-sugar-output-surges/",
+      "value": 441219,
+      "change": 27342,
       "chgDec": 0
     },
     "icoBN": {
@@ -110,14 +110,14 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-14",
-      "changePct": -0.9,
+      "asOf": "2026-12-15",
+      "changePct": 0.44,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 237
+      "value": 239
     },
     "icoOM": {
       "asOf": "2026-11-30",
@@ -144,101 +144,100 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 272.7,
-      "change": 2.0,
+      "value": 272.5,
+      "change": -0.2,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 15-dic (Investing.com, KCH7); cierre anterior 270,70. El 16-dic opera en 266,90 (−2,1 %) a media mañana.",
-      "changePct": 0.74
+      "note": "Cierre del 16-dic (Investing.com, KCH7); cierre anterior 272,70. El 17-dic opera en 277,02 (+1,7 %) en la mañana.",
+      "changePct": -0.07
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 263.9,
-      "change": 1.7,
+      "value": 263.85,
+      "change": -0.05,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)"
+      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 258.45,
-      "change": 2.25,
+      "value": 258.6,
+      "change": 0.15,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)"
+      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 253.35,
+      "value": 254.0,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 15-dic (Investing.com, confirmado con la variación del 16-dic en la página de contratos)",
-      "change": 2.25
+      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)",
+      "change": 0.65
     },
     "prodMundo": {
-      "asOf": "2026-07-02",
-      "changePct": 6.08,
+      "asOf": "2026-12-16",
+      "changePct": 6.06,
       "dec": 1,
       "label": "Producción mundial 26/27",
-      "note": "Pronóstico; +10,8 M sacos frente a 25/26 (178,8 M)",
+      "note": "Pronóstico de diciembre, récord; +10,9 M sacos frente a 25/26 (180,6 M, revisado). En julio: 189,7 M",
       "source": "USDA FAS",
       "unit": "M sacos",
-      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf",
-      "value": 189.67
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+      "value": 191.58
     },
     "robusta": {
-      "asOf": "2026-12-15",
-      "change": 29.0,
-      "changePct": 1.11,
+      "asOf": "2026-12-16",
+      "change": 58.0,
+      "changePct": 2.2,
       "contract": "Ene-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2634.0,
-      "note": "Cierre del 15-dic; cierre anterior 2.605. Intradía 16-dic: 2.640 (+0,23 %)."
+      "value": 2692.0,
+      "note": "Cierre del 16-dic; cierre anterior 2.634. Intradía 17-dic: 2.687 (−0,19 %)."
     },
     "stocksMundo": {
-      "asOf": "2026-07-02",
+      "asOf": "2026-12-16",
       "dec": 1,
       "label": "Inventarios finales 26/27",
-      "note": "Pronóstico de existencias al cierre del año",
+      "note": "Pronóstico de diciembre de existencias al cierre del año (julio: 26,3 M)",
       "source": "USDA FAS",
       "unit": "M sacos",
-      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf",
-      "value": 26.28
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+      "value": 25.4
     }
   },
   "oferta": {
-    "asOf": "2026-07-02",
-    "nota": "Centroamérica y México suman 17,7 M sacos. Vietnam se muestra solo como referencia.",
-    "ref": {
-      "pais": "Vietnam (referencia)",
-      "value": 32.5
-    },
+    "asOf": "2026-12-16",
+    "source": "USDA FAS",
+    "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+    "title": "Producción 26/27 por país (pronóstico)",
+    "unit": "M sacos",
     "rows": [
       {
-        "note": "Arábica 47,5 · robusta 24,4",
         "pais": "Brasil",
-        "value": 71.9
+        "value": 72.5,
+        "note": "Arábica 49,2 · robusta 23,3"
       },
       {
         "pais": "Colombia",
@@ -259,12 +258,33 @@
       {
         "pais": "Guatemala",
         "value": 3.26
+      },
+      {
+        "pais": "Nicaragua",
+        "value": 2.44
+      },
+      {
+        "pais": "Costa Rica",
+        "value": 1.2
+      },
+      {
+        "pais": "El Salvador",
+        "value": 0.542
+      },
+      {
+        "pais": "Venezuela",
+        "value": 0.5
+      },
+      {
+        "pais": "Ecuador",
+        "value": 0.35
       }
     ],
-    "source": "USDA FAS",
-    "title": "Producción 26/27 por país (pronóstico)",
-    "unit": "M sacos",
-    "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf"
+    "ref": {
+      "pais": "Vietnam (referencia)",
+      "value": 33.2
+    },
+    "nota": "Informe de diciembre: producción mundial récord de 191,6 M sacos por Brasil y Vietnam; Centroamérica y México suman 17,7 M, con caídas en Guatemala y Nicaragua. Vietnam se muestra solo como referencia."
   },
-  "updatedAt": "2026-12-16T12:05:00Z"
+  "updatedAt": "2026-12-17T11:57:54Z"
 }
