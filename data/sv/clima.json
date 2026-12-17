@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:47:41Z",
+  "updatedAt": "2026-12-17T11:58:00Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,33 +27,29 @@
     "period": ""
   },
   "impactos": [
-    "Nortes con ráfagas de hasta 55–65 km/h hasta el 19 y 20 de diciembre, más fuertes en las zonas altas del occidente y norte: en plena corta del café de altura en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, pide información de fruta caída y asegura el café en patios y toldos expuestos.",
-    "El miércoles 16 llega seco y cálido (37 °C en San Miguel y La Unión): buen secado en patio en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec, pero vigila el sobresecado y el pergamino agrietado.",
-    "Las lluvias puntuales del 15 y las posibles del 18 y 19 en la cadena volcánica pueden frenar unos días el secado: pregunta por la humedad del pergamino antes de cerrar lotes y evita comprar café rehumedecido.",
-    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (Niño 3.4 en +2,3 °C en noviembre, según NOAA) y el año más seco en 56 años, se respalda una cosecha 2026-27 menor (750–800 mil quintales según la Asociación Cafetalera): conviene asegurar volumen con tiempo.",
+    "Nortes con ráfagas de 40 a 60 km/h el 17 y de hasta 50 km/h el 18, más fuertes en las zonas altas: en plena corta del café de altura en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, pide información de fruta caída y asegura el café en patios y toldos expuestos.",
+    "Dos días secos y muy cálidos (38 °C en San Miguel, 34 °C en Santa Ana) y con poca humedad: buen secado en patio en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec, pero vigila el sobresecado y el pergamino agrietado.",
+    "Sin lluvias previstas para el 17 y 18 se reduce el riesgo de café rehumedecido; aun así, pregunta por la humedad del pergamino antes de cerrar lotes.",
+    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027 (Niño 3.4 en +2,3 °C en noviembre, según NOAA), el USDA deja la cosecha 2026-27 en 542 mil sacos y la Asociación Cafetalera en 750–800 mil quintales: conviene asegurar volumen con tiempo.",
     "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-15",
-    "headline": "MARN: siguen los vientos nortes el miércoles 16, con ráfagas de hasta 55 km/h en las zonas altas y sin lluvias; el evento continúa hasta el fin de semana del 19 y 20 de diciembre",
+    "asOf": "2026-12-17",
+    "headline": "MARN: nortes de 15 a 25 km/h con ráfagas de 40 a 60 km/h el jueves 17, sin lluvias y con ambiente muy cálido de día y fresco de madrugada; el viernes 18 aflojan a ráfagas de 35 a 50 km/h",
     "items": [
-      "16 dic: viento norte de 10 a 30 km/h con ráfagas de hasta 55 km/h, más sensibles en las zonas altas; por la noche se intensifica el viento del noreste. No se prevén lluvias.",
-      "16 dic: máximas de 37 °C en San Miguel y La Unión, 36 °C en Acajutla y La Libertad, 30 °C en Santa Ana y San Salvador.",
-      "15 dic: hubo lluvias puntuales en Apaneca-Ilamatepec, El Bálsamo, la sierra Berlín-Tecapa y el norte de Chalatenango, Cabañas y Morazán; los nortes siguen hasta el 19 y 20 de diciembre, con posibles lluvias puntuales el 18 y 19."
+      "17 dic: viento norte de 15 a 25 km/h con ráfagas de 40 a 60 km/h; cielo despejado y algo de nubosidad por la tarde cerca de montañas y volcanes del centro y oriente. No se esperan lluvias.",
+      "17 dic: máximas de 38 °C en San Miguel, Nueva Concepción y La Unión, 35 °C en Acajutla y La Libertad, 34 °C en Santa Ana y 33 °C en San Salvador; muy poca humedad.",
+      "18 dic: nortes de 10 a 20 km/h con ráfagas de 35 a 50 km/h, sin lluvias; Santa Ana baja a 32/19 °C. El evento de nortes anunciado por el MARN se extiende hasta el fin de semana del 19 y 20."
     ],
     "links": [
       {
-        "t": "MARN · pronóstico 48 h",
-        "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
+        "t": "MARN · pronóstico 48 h (17–18 dic)",
+        "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/24+horas"
       },
       {
-        "t": "La Prensa Gráfica · nortes con ráfagas de 65 km/h o más hasta el jueves (15 dic)",
-        "url": "https://www.laprensagrafica.com/elsalvador/desde-hoy-hasta-el-jueves-vientos-nortes-con-rafagas-de-65-kmh-o-mas-en-el-salvador-20261215-0055.html"
-      },
-      {
-        "t": "Diario El Salvador · ráfagas de hasta 65 km/h este martes (15 dic)",
-        "url": "https://diarioelsalvador.com/depais/preven-rafagas-de-viento-de-hasta-65-km-h-para-este-martes-en-el-salvador/887377"
+        "t": "El Diario de Hoy · vientos acelerados con ráfagas de hasta 55 km/h (16 dic)",
+        "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-viento-nortes/1309099/2026/"
       },
       {
         "t": "El Diario de Hoy · MARN anuncia nuevo ingreso de vientos nortes (14 dic)",

@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-16T11:47:41Z",
+  "updatedAt": "2026-12-17T11:58:00Z",
   "items": [
+    {
+      "id": "n48",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe (USDA)",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "USDA: producción mundial récord de 191,6 millones de sacos en 2026-27, con Brasil en 72,5 millones",
+      "summary": "El USDA eleva la producción mundial 2026-27 a 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones; las existencias finales subirían 13,8 % a 25,4 millones. Es un dato bajista para la bolsa que puede abaratar los contratos, aunque el café salvadoreño de altura seguirá escaso."
+    },
     {
       "id": "n47",
       "scope": "mundo",
@@ -10,6 +20,17 @@
       "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
       "title": "El arábica sube a 272,70 ¢/lb y la robusta rebota desde su mínimo de tres años antes del informe del USDA",
       "summary": "El 15 de diciembre el arábica de marzo subió 0,7 % a 272,70 ¢/lb y la robusta casi 1 % a US$2.654 por tonelada; los inventarios certificados de Nueva York marcaron un nuevo máximo de 441.219 sacos. El mercado espera el informe semestral del USDA y el vencimiento del contrato de diciembre el viernes 18."
+    },
+    {
+      "id": "s45",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-16",
+      "source": "USDA FAS",
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
+      "title": "El USDA mantiene en 542 mil sacos la cosecha 2026-27 de El Salvador",
+      "summary": "El informe semestral del USDA de diciembre deja la producción salvadoreña 2026-27 en 542 mil sacos de 60 kg (unos 717 mil quintales), igual que en julio y 6,6 % menos que los 580 mil de 2025-26; para Centroamérica y México prevé 17,7 millones de sacos. Respalda una oferta menor este ciclo, en línea con la estimación de 750–800 mil quintales de la Asociación Cafetalera."
     },
     {
       "id": "s44",
@@ -79,16 +100,6 @@
       "url": "https://www.comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november/",
       "title": "Cecafé: Brasil exportó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en el año",
       "summary": "En noviembre salieron 3,68 millones de sacos de arábica (+20,1 %) y 434.630 de robusta (+67,6 %); de enero a noviembre Brasil exportó 39 millones de sacos (+5,6 %), con Estados Unidos como primer destino (5,4 millones). Un flujo brasileño más fuerte hacia EE. UU. compite con los lavados centroamericanos y presiona los diferenciales del café salvadoreño."
-    },
-    {
-      "id": "n43",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Barchart · Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
-      "title": "El arábica sube 1,9 % y la robusta rebota 2,5 % desde su mínimo de 3 años por compras de fondos indexados",
-      "summary": "El 9 de diciembre el arábica de marzo ganó 5,10 ¢/lb (+1,89 %) y la robusta de enero 68 dólares (+2,50 %), ante la expectativa de Sucafina de que los fondos pasivos compren de 8.000 a 11.000 contratos por el rebalanceo de índices; los inventarios certificados de arábica están en 375.341 sacos, máximo de 5,25 meses, y Vietnam espera una cosecha récord de 33,2 millones de sacos. El rebote es técnico: con inventarios en alza, el comprador conserva margen para negociar diferenciales en El Salvador."
     },
     {
       "id": "s39",
