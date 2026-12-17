@@ -1,15 +1,25 @@
 {
-  "updatedAt": "2026-12-16T11:47:14Z",
+  "updatedAt": "2026-12-17T11:48:18Z",
   "items": [
     {
-      "id": "n40",
+      "id": "n43",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026/27",
+      "summary": "En su informe semestral del 16 de diciembre, el USDA estima para 2026/27 una producción mundial de 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones, y existencias finales de 25,4 millones (+13,8 %); para Perú prevé un alza de solo 0,3 %. Más oferta mundial presiona a la baja los diferenciales y los precios de 2027."
+    },
+    {
+      "id": "n44",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "La robusta cae a su menor nivel en tres años y el arábica baja a 273,10 ¢/lb; inventarios de NY en máximo de seis meses",
-      "summary": "El viernes 11 de diciembre la robusta marzo en ICE Londres cayó 3,5 % a US$ 2.647 por tonelada y el arábica marzo en NY bajó 0,9 % a 273,10 ¢/lb, mientras las existencias certificadas de arábica subieron a 413.877 sacos. Itaú BBA prevé 190 millones de sacos de producción mundial en 2026/27 frente a 180 millones de consumo: el mercado se alivia y la bolsa tiende a la baja para las fijaciones de café peruano."
+      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
+      "title": "El arábica sube a 272,70 ¢/lb y los inventarios certificados de Nueva York marcan un nuevo récord",
+      "summary": "El martes 15 de diciembre el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y la robusta en US$ 2.654 por tonelada, tras tocar el lunes su menor nivel en tres años; las existencias certificadas de arábica en ICE subieron a 441.219 sacos, un nuevo máximo. Con inventarios al alza, la bolsa da poco soporte a los precios de compra del café peruano."
     },
     {
       "id": "p71",
@@ -169,16 +179,6 @@
       "url": "https://elbuho.pe/2026/12/el-cafe-cusqueno-alcanzo-precios-record-pero-los-mas-de-25-mil-caficultores-enfrentan-dificultades-para-producir-mas/",
       "title": "Cusco: el café pagó un récord de S/ 16,6 por kilo en 2025, pero la producción cayó 13 %",
       "summary": "Según datos del Midagri, más de 25 mil caficultores de Cusco recibieron en 2025 un precio récord de S/ 16,6 por kilo (S/ 11,2 en 2024) y el valor de la producción subió de S/ 327 a 420 millones, aunque el volumen cayó 13 %; La Convención produjo 17.172 t y Calca 8.050 t, cerca del 8 % del café nacional. La oferta del sur sigue limitada por cafetales viejos y poco acceso a crédito y asistencia."
-    },
-    {
-      "id": "n35",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-07",
-      "source": "Comunicaffe · StoneX",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
-      "title": "StoneX prevé que Brasil coseche 71,3 millones de sacos en 2027/28, con 13,7 % menos arábica",
-      "summary": "La primera estimación de StoneX para 2027/28 da 71,3 millones de sacos (−7,6 % frente al récord de 2026/27): 44,7 millones de arábica (−13,7 %, por el año bajo del ciclo bienal y las podas) y un récord de 26,6 millones de robusta (+4,7 %). Menos arábica brasileño para 2027 puede dar soporte a la bolsa de NY y a la demanda de lavados suaves como el peruano."
     }
   ]
 }
