@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:47:28Z",
+  "updatedAt": "2026-12-17T11:47:55Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,19 +27,19 @@
     "period": ""
   },
   "impactos": [
-    "Primer cambio de tiempo en semanas: la vaguada y el frente frío débil del miércoles 16 traen lluvias y nublados sobre todo al norte; en Copán y el norte de Opalaca (Santa Bárbara) puede interrumpirse el secado al sol dos o tres días: pide la humedad del pergamino y evita lotes rehumedecidos.",
+    "El frente frío débil del 16 dejó nublados y lluvias sobre todo en el norte y el noroccidente; en Copán y el norte de Opalaca (Santa Bárbara) el secado al sol pudo frenarse uno o dos días, pero el tiempo mejora desde el jueves 17: pide la humedad del pergamino y evita lotes rehumedecidos.",
     "En el centro y el oriente (Montecillos, Comayagua, El Paraíso, Agalta) solo se esperan lloviznas: el secado sigue en general favorable en pleno pico de corte, aunque Agalta (Olancho, Yoro) arrastra lluvias intermitentes y es la región con más riesgo de fermento.",
     "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y diciembre ha sido más cálido y seco de lo normal: maduración acelerada en cafetales bajos, con más riesgo de grano sobremaduro o caído, grano vano y broca; revisa los defectos de los lotes de bajío.",
-    "La SAG reconoce más roya y reportes de grano vano en algunas zonas: en el pico de la cosecha (diciembre a febrero) conviene catar y medir rendimiento de cada lote antes de fijar precio."
+    "La SAG reconoce más roya y grano vano en algunas zonas, y el IHCAFE advierte falta de recolectores justo cuando entra el pico de corte (fin de diciembre a febrero): conviene catar y medir rendimiento de cada lote antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-15",
-    "headline": "COPECO: vaguada prefrontal trae lluvias y leve descenso de temperatura; frente frío débil entra el miércoles 16 y alerta verde de 48 horas en el norte",
+    "asOf": "2026-12-16",
+    "headline": "COPECO: frente frío débil entró el miércoles 16 con nubosidad, viento del norte y menos temperatura; las lluvias ceden desde el jueves 17",
     "items": [
-      "Martes 15 inestable: chubascos con tormentas en el noroccidente y norte (hasta 40 mm en Cortés e Islas de la Bahía, 30 mm en Atlántida y Yoro) y lluvias o lloviznas débiles en el centro y oriente; el sur seco.",
-      "Alerta verde desde el mediodía del 15 por 48 horas en Islas de la Bahía, Atlántida y municipios de Cortés, Santa Bárbara (Quimistán), Yoro (El Negrito, Morazán, Olanchito) y Colón; un frente frío débil entra la madrugada del 16 con viento del norte y menos temperatura.",
-      "Máximas del martes: Comayagua 34 °C, La Paz y Santa Bárbara 33 °C, Lempira 32 °C, Copán y Olancho 30 °C, El Paraíso 28 °C, Intibucá 26/11 °C."
+      "Lluvias y chubascos de débiles a moderados, más fuertes en el noroccidente y el norte (Cortés hasta 40 mm); en occidente, centro y oriente, lluvias débiles.",
+      "Sigue la alerta verde de 48 horas declarada el martes 15 en el norte (Islas de la Bahía, Atlántida y municipios de Cortés, Santa Bárbara, Yoro y Colón).",
+      "Según el pronóstico del martes, el tiempo mejora el jueves 17 con menos lluvias; oleaje de 2 a 4 pies en el Caribe."
     ],
     "links": [
       {
@@ -47,12 +47,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (15-dic)",
-        "url": "https://www.hondudiario.com/2026/12/15/vaguada-prefrontal-generara-lluvias-y-leve-descenso-de-temperaturas-advierte-copeco/"
+        "t": "La Prensa (16-dic)",
+        "url": "https://www.laprensa.hn/honduras/vientos-frescos-chubascos-frente-frio-copeco-CM32944868"
       },
       {
-        "t": "Extra Digital (15-dic, alerta verde)",
-        "url": "https://extradigital.hn/alerta-verde-en-islas-de-la-bahia-atlantida-y-10-municipios-de-otros-cuatro-departamentos/"
+        "t": "La Tribuna (15-dic, alerta verde)",
+        "url": "https://www.latribuna.hn/2026/12/15/copeco-declara-alerta-verde-por-48-horas-ante-lluvias-y-llegada-de-frente-frio/"
       }
     ]
   },

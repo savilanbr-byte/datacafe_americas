@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-16T11:47:28Z",
+  "updatedAt": "2026-12-17T11:47:55Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8902,
+      "value": 26.8867,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": 0.0011,
+      "change": -0.0035,
       "chgDec": 4,
-      "asOf": "2026-12-15",
-      "source": "BCH · El Heraldo",
-      "url": "https://www.elheraldo.hn/economia/cual-es-el-precio-del-dolar-en-honduras-para-este-martes-15-diciembre-NL32931095",
+      "asOf": "2026-12-16",
+      "source": "BCH · La Prensa",
+      "url": "https://www.laprensa.hn/economia/dolar-baja-levemente-precio-compra-venta-honduras-miercoles16-diciembre-2026-banco-central-IM32945269",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,8902 y venta L27,0247 para el martes 15, sin cambio frente al lunes 14; +L0,0011 frente al viernes 11 (L26,8891). Variación interanual del lempira: 2,65 % al 23-oct (La Tribuna)."
+      "note": "Compra L26,8867 y venta L27,0211 el miércoles 16, −L0,0035 frente al martes 15 (L26,8902). El BCH reporta un deslizamiento acumulado de 1,97 % en 2026 al 10-dic y prevé cerrar el año por debajo del 2 % (Tunota)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
@@ -34,7 +34,7 @@
       "asOf": "2026-09-30",
       "source": "IHCAFE · El Heraldo",
       "url": "https://www.elheraldo.hn/economia/ventas-cafe-honduras-sumaron-2-285-millones-dolares-ano-cosecha-2025-2026-FD32206425",
-      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27 al 27-nov (IHCAFE, El Heraldo 3-dic): 136.441 qq, −16 % interanual, por US$38,6 M a US$283,09/qq."
+      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27 al 27-nov (IHCAFE, El Heraldo 3-dic): 136.441 qq, −16 % interanual, por US$38,6 M a US$283,09/qq. El 16-dic el IHCAFE habló de más de 397.000 qq exportados a más de 64 países (Hondudiario)."
     },
     "expoValor": {
       "label": "Divisas cosecha 2025-26",

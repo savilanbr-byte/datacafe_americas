@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-16T11:47:28Z",
+  "updatedAt": "2026-12-17T11:47:55Z",
   "items": [
+    {
+      "id": "n48",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe · USDA",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "El USDA prevé una cosecha mundial récord de 191,6 M de sacos en 2026-27 y más inventarios",
+      "summary": "El informe semestral del USDA eleva la producción mundial a 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica +29,5 %) y existencias finales de 25,4 M (+13,8 %); para Honduras anticipa un alza de 4 %. Un mercado mejor abastecido resta soporte a la bolsa y a los diferenciales del café centroamericano."
+    },
+    {
+      "id": "h47",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-16",
+      "source": "Hondudiario · IHCAFE",
+      "url": "https://www.hondudiario.com/2026/12/16/ihcafe-preve-mayor-actividad-cafetalera-entre-enero-y-febrero-por-temporada-de-cosecha/",
+      "title": "IHCAFE: el pico de corte llega entre fin de diciembre y febrero y faltan recolectores",
+      "summary": "El IHCAFE calcula que la cadena necesita más de un millón de personas en la cosecha, que a los cortadores se les paga entre L120 y L125 por lata y que ya se exportaron más de 397.000 quintales a más de 64 países. La escasez de mano de obra en el pico puede dejar fruta sobremadura o caída: conviene vigilar la calidad de los lotes de enero."
+    },
     {
       "id": "n47",
       "scope": "mundo",
@@ -56,16 +77,6 @@
       "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
       "title": "OIC: exportación mundial récord de 123,9 M de sacos en 2025-26, con Honduras a la cabeza de los otros suaves",
       "summary": "Las exportaciones mundiales de café verde subieron 1,3 % a 123,91 M de sacos en 2025-26: la robusta creció 12,3 % (50,1 M) y el arábica cayó 5 % (73,8 M). Honduras lideró los otros suaves con 5,59 M de sacos (22,3 % del grupo), por delante de Perú y Guatemala: el lavado hondureño gana peso como sustituto del colombiano, cuya exportación cayó 11 %."
-    },
-    {
-      "id": "n44",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
-      "title": "El arábica sube 1,9 % por el rebalanceo de índices y las existencias certificadas de NY tocan máximos de cinco meses y medio",
-      "summary": "El marzo de Nueva York cerró el 9-dic en 275,00 ¢/lb (+505 puntos) y la robusta de Londres en US$2.785 (+2 %); las existencias certificadas suben a 381.903 sacos, más del 90 % en almacenes europeos, a días de que el EUDR entre en vigor el 30-dic. Lluvias por encima de lo normal en Minas Gerais alivian los temores por la próxima cosecha brasileña, lo que limita el rebote."
     },
     {
       "id": "h45",
@@ -152,17 +163,6 @@
       "url": "https://www.elinformativo.hn/archivos/136406",
       "title": "La SAG entrega seis secadoras solares a cooperativas cafetaleras",
       "summary": "La SAG invierte L3 millones en seis secadoras solares (más de 150 quintales cada una) para más de 528 caficultores organizados de El Paraíso, Francisco Morazán, Choluteca, Lempira y Ocotepeque, además del fertilizante entregado a más de 83.700 productores. Más capacidad de secado en cooperativas ayuda a mantener la humedad del pergamino dentro de norma en pleno corte."
-    },
-    {
-      "id": "h37",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-02",
-      "source": "Vida y Éxito · La Tribuna",
-      "url": "https://www.vidayexito.net/negocios/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-cosecha-2026-2027/",
-      "title": "El Gobierno mantiene la meta de 7 millones de quintales pese a una cosecha desigual",
-      "summary": "El viceministro de la Caficultura, Francisco Ordóñez, sostiene la proyección de unos 7 M de quintales para 2026-27 pese a la sequía; desde el 1 de octubre se han exportado cerca de 138.000 quintales por unos US$28 millones. El calor adelantó el corte en unas zonas y lo atrasó en otras: el grueso de la oferta (80–85 %) llegará entre diciembre y febrero."
     }
   ]
 }
