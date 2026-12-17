@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-16T11:48:35Z",
+  "updatedAt": "2026-12-17T11:48:01Z",
   "items": [
     {
-      "id": "b123",
+      "id": "b124",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-15",
-      "source": "Dourados News (G1)",
-      "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/15/dolar-cai-e-fecha-a-r-577-com-foco-em-ata-do-copom-ibovespa-recua.html",
-      "title": "El dólar cierra casi estable en R$5,77 tras el acta del Copom",
-      "summary": "El 15-dic el dólar comercial bajó 0,03 % a R$5,7714, después de que el acta del Copom (Selic en 13,75 %) advirtiera riesgos de inflación y tasas altas por más tiempo. Con el real estable, el precio en reales sigue al movimiento de Nueva York y Londres."
+      "date": "2026-12-16",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+      "title": "El dólar cierra estable en R$5,78 pese a la búsqueda de refugio en el exterior",
+      "summary": "El 16-dic el dólar comercial subió 0,07 % a R$5,7773, mientras los inversionistas buscaban activos de refugio por dudas sobre el gasto en inteligencia artificial financiado con deuda y la expectativa de alzas de tasas en 2027. Con el real casi quieto, el precio del café en reales sigue moviéndose con Nueva York y Londres."
     },
     {
       "id": "b122",

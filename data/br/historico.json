@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:48:35Z",
+  "updatedAt": "2026-12-17T11:48:01Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -661,6 +661,10 @@
         [
           "2026-12-15",
           5.7714
+        ],
+        [
+          "2026-12-16",
+          5.7773
         ]
       ],
       "note": "Hasta el 15-oct: tipo de referencia del BCE (Frankfurter). Desde el 16-oct: cierre del dólar comercial.",
@@ -859,6 +863,10 @@
         [
           "2026-12-15",
           1672.57
+        ],
+        [
+          "2026-12-16",
+          1652.74
         ]
       ],
       "note": "Indicador diario; la serie arranca el 13-oct-2026 y suma un dato por actualización.",
@@ -1053,6 +1061,10 @@
         [
           "2026-12-15",
           811.99
+        ],
+        [
+          "2026-12-16",
+          807.19
         ]
       ],
       "note": "Indicador diario; la serie arranca el 9-oct-2026.",
