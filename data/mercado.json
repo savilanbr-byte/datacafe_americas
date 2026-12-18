@@ -1,48 +1,48 @@
 {
   "curve": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 272.5
+        "value": 279.1
       },
       {
         "contract": "May-27",
-        "value": 263.85
+        "value": 270.2
       },
       {
         "contract": "Jul-27",
-        "value": 258.6
+        "value": 264.1
       },
       {
         "contract": "Sep-27",
-        "value": 254.0
+        "value": 259.0
       },
       {
         "contract": "Dic-27",
-        "value": 249.0
+        "value": 253.55
       }
     ]
   },
   "fx": {
-    "asOf": "2026-12-17",
     "base": "USD",
-    "rates": {
-      "BRL": 5.765826,
-      "COP": 3510.140399,
-      "MXN": 19.957727,
-      "GTQ": 7.656033,
-      "HNL": 26.866539,
-      "NIO": 36.797102,
-      "CRC": 441.777796,
-      "VES": 939.9151,
-      "PEN": 3.476242,
-      "BOB": 11.888094
-    },
+    "asOf": "2026-12-18",
     "source": "ExchangeRate-API",
-    "url": "https://open.er-api.com/v6/latest/USD"
+    "url": "https://open.er-api.com/v6/latest/USD",
+    "rates": {
+      "BRL": 5.727361,
+      "COP": 3457.213285,
+      "MXN": 19.909339,
+      "GTQ": 7.639899,
+      "HNL": 26.82289,
+      "NIO": 36.731555,
+      "CRC": 441.521515,
+      "VES": 940.7704,
+      "PEN": 3.470079,
+      "BOB": 11.802493
+    }
   },
   "items": {
     "cot": {
@@ -78,15 +78,15 @@
       "value": 132.98
     },
     "icestocks": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Martes 15-dic: +14.347 sacos en el día, máximo desde el 27 de mayo; cambio frente al dato del 11-dic (413.877). Pendientes de calificación: 86.861 sacos.",
-      "source": "Comunicaffe · ICE",
+      "note": "Miércoles 16-dic: máximo en casi siete meses; café de origen Brasil 367.788 sacos (~81 %). Cambio frente al dato del 15-dic (441.219).",
+      "source": "SAFRAS & Mercado · ICE",
       "unit": "sacos",
-      "url": "https://www.admis.com/brazilian-sugar-output-surges/",
-      "value": 441219,
-      "change": 27342,
+      "url": "https://safras.com.br/cafe-arabica-atinge-maximas-em-um-mes-e-meio-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas",
+      "value": 452281,
+      "change": 11062,
       "chgDec": 0
     },
     "icoBN": {
@@ -110,14 +110,14 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-15",
-      "changePct": 0.44,
+      "asOf": "2026-12-16",
+      "changePct": 0.43,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 239
+      "value": 240
     },
     "icoOM": {
       "asOf": "2026-11-30",
@@ -144,53 +144,53 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 272.5,
-      "change": -0.2,
+      "value": 279.1,
+      "change": 6.6,
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "note": "Cierre del 16-dic (Investing.com, KCH7); cierre anterior 272,70. El 17-dic opera en 277,02 (+1,7 %) en la mañana.",
-      "changePct": -0.07
+      "note": "Cierre del 17-dic (Investing.com, KCH7): máximo de seis semanas; cierre anterior 272,50. El 18-dic opera en 286,45 (+2,6 %) en la mañana.",
+      "changePct": 2.42
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 263.85,
-      "change": -0.05,
+      "value": 270.2,
+      "change": 6.35,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)"
+      "note": "Cierre del 17-dic (Investing.com; derivado de la variación del 18-dic en la página de contratos)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 258.6,
-      "change": 0.15,
+      "value": 264.1,
+      "change": 5.5,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)"
+      "note": "Cierre del 17-dic (Investing.com; derivado de la variación del 18-dic en la página de contratos)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 254.0,
+      "value": 259.0,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 16-dic (Investing.com; derivado de la variación del 17-dic en la página de contratos)",
-      "change": 0.65
+      "note": "Cierre del 17-dic (Investing.com; derivado de la variación del 18-dic en la página de contratos)",
+      "change": 5.0
     },
     "prodMundo": {
       "asOf": "2026-12-16",
@@ -204,17 +204,17 @@
       "value": 191.58
     },
     "robusta": {
-      "asOf": "2026-12-16",
-      "change": 58.0,
-      "changePct": 2.2,
+      "asOf": "2026-12-17",
+      "change": 17.0,
+      "changePct": 0.63,
       "contract": "Ene-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2692.0,
-      "note": "Cierre del 16-dic; cierre anterior 2.634. Intradía 17-dic: 2.687 (−0,19 %)."
+      "value": 2709.0,
+      "note": "Cierre del 17-dic; cierre anterior 2.692. Intradía 18-dic: 2.730 (+0,78 %)."
     },
     "stocksMundo": {
       "asOf": "2026-12-16",
@@ -286,5 +286,5 @@
     },
     "nota": "Informe de diciembre: producción mundial récord de 191,6 M sacos por Brasil y Vietnam; Centroamérica y México suman 17,7 M, con caídas en Guatemala y Nicaragua. Vietnam se muestra solo como referencia."
   },
-  "updatedAt": "2026-12-17T11:57:54Z"
+  "updatedAt": "2026-12-18T11:49:56Z"
 }

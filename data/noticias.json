@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:57:54Z",
+  "updatedAt": "2026-12-18T11:49:56Z",
   "items": [
+    {
+      "id": "n18a",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "SAFRAS & Mercado",
+      "url": "https://safras.com.br/cafe-arabica-atinge-maximas-em-um-mes-e-meio-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas",
+      "title": "El arábica sube 2,4 % a 279,10 ¢/lb, su nivel más alto en seis semanas",
+      "summary": "El marzo 2027 cerró el 17 de diciembre en 279,10 ¢/lb (+6,60) tras tocar 283,80, impulsado por un dólar débil y cierre de ventas en corto; los stocks certificados en ICE subieron a 452.281 sacos, 81 % de origen Brasil. El rebote encarece los diferenciales fijados en estos días: conviene escalonar las fijaciones."
+    },
+    {
+      "id": "n18b",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Divisas",
+      "date": "2026-12-17",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-deja-la-tasa-en-625-en-medio-de-riesgos-al-alza-para-la-inflacion-al-cierre-de-2026/",
+      "title": "Banxico mantiene su tasa en 6,25 % y el peso se sitúa en 19,93 por dólar",
+      "summary": "El banco central dejó la tasa sin cambios en votación 4 a 1 y elevó su pronóstico de inflación para el cuarto trimestre a 4 %; el peso cotizó en 19,93 por dólar tras el anuncio. Un peso estable alrededor de 20 mantiene sin grandes cambios el costo en dólares del café mexicano."
+    },
     {
       "id": "n17d",
       "scope": "mundo",
@@ -10,6 +31,17 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA eleva a un récord de 191,6 millones de sacos la producción mundial de café 2026/27",
       "summary": "El informe semestral de diciembre proyecta producción mundial de 191,6 millones de sacos (+6,1 %), consumo de 179,342 millones (+4,8 %) y stocks finales de 25,401 millones (+13,8 %); Brasil llegaría a 72,5 millones (arábica 49,2 millones), Vietnam a 33,2 millones y Colombia a 13,4 millones. El superávit y la recomposición de inventarios presionan los precios para el comprador en 2027."
+    },
+    {
+      "id": "n17f",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
+      "date": "2026-12-17",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp/",
+      "title": "El precio interno del café en Colombia sube a $2.155.000 por carga",
+      "summary": "La FNC fijó el 17 de diciembre el precio de referencia en $2.155.000 por carga de 125 kg de pergamino seco, $40.000 más que el día anterior, con el arábica en 279,10 ¢/lb y el dólar en $3.458,75. El rebote de Nueva York se compensa en parte con un peso más fuerte."
     },
     {
       "id": "n17a",
@@ -23,16 +55,6 @@
       "summary": "La comercializadora estima la próxima cosecha brasileña en 66,95 millones de sacos de 60 kg (‑11,2 %), con el arábica en 39,15 millones (‑20 %) y el canéfora en 27,8 millones (+7 %). Es la proyección más bajista del mercado para el arábica y anticipa menos oferta brasileña desde mediados de 2027, lo que respalda los diferenciales de cafés suaves."
     },
     {
-      "id": "n17c",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "Los stocks certificados de arábica en ICE marcan un nuevo máximo de 441.219 sacos",
-      "summary": "El arábica marzo cerró el 15 de diciembre en 272,70 centavos/lb (+0,7 %) y el robusta marzo en US$ 2.654/t, tras sus mínimos de tres años; los stocks certificados de Nueva York subieron a 441.219 sacos y los de Londres suman 1.030.500 sacos. Los especuladores no comerciales recortaron 24,83 % su posición neta corta en arábica, y el contrato de diciembre vence el 18-dic; más café certificado disponible resta soporte a los precios."
-    },
-    {
       "id": "n17e",
       "scope": "am",
       "pais": "Colombia",
@@ -42,17 +64,6 @@
       "url": "https://www.infobae.com/colombia/2026/12/16/dolar-hoy-en-colombia-cotizacion-de-cierre-del-16-de-diciembre/",
       "title": "El dólar cae a $3.476 en Colombia y acumula tres días de baja",
       "summary": "El dólar cerró el 16 de diciembre con un promedio de $3.476,29, $28,89 por debajo de la TRM de $3.505,18, con caída de 2,39 % en la semana y 6,5 % en un año; el Banco de la República decide su tasa (12,25 %) el 18-dic. Un peso más fuerte reduce el precio interno en pesos y puede hacer más firmes las ofertas de café colombiano en dólares."
-    },
-    {
-      "id": "n17f",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
-      "date": "2026-12-16",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp/",
-      "title": "El precio interno del café en Colombia cae a $2.115.000 por carga",
-      "summary": "La FNC fijó el 16 de diciembre el precio de referencia del pergamino seco en $2.115.000 por carga de 125 kg, $25.000 menos que el día anterior, con el arábica en Nueva York a 272,50 ¢/lb y el dólar en $3.462,44. El peso fuerte sigue abaratando el café colombiano en pesos y pone presión sobre la venta de los productores."
     },
     {
       "id": "n17g",
@@ -260,17 +271,6 @@
       "url": "https://www.infobae.com/nicaragua/2026/12/08/nicaragua-pagara-el-precio-por-el-regimen-de-ortega-estados-unidos-le-aplicara-aranceles-altos-a-partir-del-1-de-enero-de-2027/",
       "title": "EE. UU. subirá desde enero los aranceles a Nicaragua; el café estuvo exento en 2026",
       "summary": "Desde el 1 de enero de 2027 Washington sumará un 10 % al 12,5 % vigente (hasta 22,5 %, y 27,5 % en 2028) para bienes nicaragüenses que no cumplan las reglas de origen del DR-CAFTA; el café, junto con carne, oro y azúcar, quedó excluido del 12,5 % entre julio y diciembre de 2026, aunque la nota no detalla su trato en 2027. Los importadores estadounidenses de café nicaragüense deben confirmar la clasificación arancelaria antes de cerrar contratos para 2027."
-    },
-    {
-      "id": "n15i",
-      "scope": "am",
-      "pais": "Bolivia",
-      "tag": "Cafés especiales",
-      "date": "2026-12-07",
-      "source": "La Patria (Bolivia)",
-      "url": "https://lapatria.bo/dinero-negocios/emprendimiento/gabinete-paz-suma-once-bajas-ministeriales-ano/",
-      "title": "Un geisha lavado de Caranavi se vende a US$ 75 por libra en la subasta del Café Presidencial",
-      "summary": "El lote ganador del XII Torneo Taza de Calidad “Café Presidencial” 2026, de un productor de Caranavi, alcanzó un récord de US$ 75/lb en la subasta electrónica internacional. Confirma la prima de los microlotes bolivianos, aunque no mueve el precio del café comercial."
     }
   ]
 }
