@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:48:18Z",
+  "updatedAt": "2026-12-18T11:48:13Z",
   "series": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP",
@@ -189,6 +189,10 @@
         [
           "2026-12-16",
           3.476
+        ],
+        [
+          "2026-12-17",
+          3.47
         ]
       ],
       "note": "Venta interbancaria del BCRP. La serie arranca el 12-oct-2026 y suma un dato por actualización.",
@@ -448,6 +452,10 @@
         [
           "2026-12-15",
           270.8
+        ],
+        [
+          "2026-12-16",
+          272.5
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -707,6 +715,10 @@
         [
           "2026-12-15",
           2634.0
+        ],
+        [
+          "2026-12-16",
+          2692.0
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",

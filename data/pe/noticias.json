@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:48:18Z",
+  "updatedAt": "2026-12-18T11:48:13Z",
   "items": [
     {
       "id": "n43",
@@ -12,6 +12,34 @@
       "summary": "En su informe semestral del 16 de diciembre, el USDA estima para 2026/27 una producción mundial de 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones, y existencias finales de 25,4 millones (+13,8 %); para Perú prevé un alza de solo 0,3 %. Más oferta mundial presiona a la baja los diferenciales y los precios de 2027."
     },
     {
+      "id": "p76",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
+        "piura",
+        "amazonas",
+        "junin",
+        "pasco",
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-17",
+      "source": "Exitosa · SENAMHI",
+      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-alerta-lluvias-intensas-conoce-zonas-seran-afectadas-domingo-20-diciembre-n190527",
+      "title": "SENAMHI anuncia lluvias de hasta extrema intensidad del 18 al 20 de diciembre en la sierra norte y centro",
+      "summary": "El aviso N.° 522 prevé de 10 a 60 mm/día en la sierra norte y de 5 a 35 mm/día en la sierra centro entre el viernes 18 y el domingo 20, con granizo sobre los 2.800 m, tras los avisos N.° 510 y 515 de la semana anterior. Es la tercera ola seguida sobre zonas cafeteras del norte y la selva central: prever demoras en el acopio y los últimos despachos del año y vigilar la roya."
+    },
+    {
+      "id": "n45",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "Portal do Agronegócio",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde",
+      "title": "El arábica sube 1,5 % pese a que StoneX eleva a 13,9 millones de sacos el superávit mundial de 2026",
+      "summary": "El 17 de diciembre por la mañana el arábica de marzo subía a 276,55 ¢/lb (+1,49 %) y la robusta de marzo a US$ 2.697 por tonelada; StoneX elevó su superávit mundial de 2026 de unos 10 a 13,9 millones de sacos y estima la cosecha brasileña 2027/28 en 71,3 millones, con el arábica −13,7 %. Los productores brasileños solo han vendido el 62 % de su cosecha 2026/27 (73 % de promedio), oferta que puede salir si la bolsa sube."
+    },
+    {
       "id": "n44",
       "scope": "mundo",
       "tag": "Mercado",
@@ -20,6 +48,17 @@
       "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
       "title": "El arábica sube a 272,70 ¢/lb y los inventarios certificados de Nueva York marcan un nuevo récord",
       "summary": "El martes 15 de diciembre el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y la robusta en US$ 2.654 por tonelada, tras tocar el lunes su menor nivel en tres años; las existencias certificadas de arábica en ICE subieron a 441.219 sacos, un nuevo máximo. Con inventarios al alza, la bolsa da poco soporte a los precios de compra del café peruano."
+    },
+    {
+      "id": "p77",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-16",
+      "source": "FreshFruit · aduanas",
+      "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/",
+      "title": "Al 15 de diciembre, el café suma US$ 1.416 millones exportados y cae al cuarto lugar de la agroexportación",
+      "summary": "Entre el 1 de enero y el 15 de diciembre de 2026 Perú exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en el mismo periodo de 2025; los envíos a EE. UU. cayeron US$ 176 M y la palta ya lo supera. FreshFruit prevé que el precio siga bajando en 2027 por la gran cosecha de Brasil."
     },
     {
       "id": "p71",
@@ -42,23 +81,6 @@
       "url": "https://larepublica.pe/sociedad/2026/12/14/el-nino-seguira-con-intensidad-extraordinaria-hasta-marzo-y-sus-efectos-se-sentiran-hasta-agosto-alerta-enfen-1158416",
       "title": "El ENFEN extiende hasta marzo de 2027 el Niño costero extraordinario; sus efectos durarían hasta agosto",
       "summary": "En su comunicado N.° 22-2026, el ENFEN prevé que El Niño costero siga en magnitud extraordinaria hasta marzo, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027, con lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajos en la Amazonía central y sur. Para la campaña 2027 implica más riesgo de lluvias excesivas en el norte cafetero durante la floración y el inicio de la cosecha."
-    },
-    {
-      "id": "p70",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "junin",
-        "pasco",
-        "huanuco"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-13",
-      "source": "RPP · SENAMHI",
-      "url": "https://rpp.pe/peru/actualidad/senamhi-alerta-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia-1722634",
-      "title": "SENAMHI prevé otra ola de lluvias de hasta extrema intensidad del 15 al 17 de diciembre en la sierra norte y centro",
-      "summary": "El aviso N.° 515 anuncia de 10 a 60 mm/día en la sierra norte y de 5 a 15 mm/día en la sierra centro, en 10 regiones que incluyen Cajamarca, Piura, Junín, Pasco y Huánuco, después del aviso N.° 510 del 12 al 14. Prever demoras en acopio y despachos de fin de año y vigilar la roya en plena floración."
     },
     {
       "id": "p67",
@@ -128,26 +150,6 @@
       "url": "https://tudiariohuanuco.pe/actualidad/destinan-3-millones-de-soles-para-la-continuidad-del-proyecto-cafe/",
       "title": "Huánuco asigna S/ 3 millones al Proyecto Café para 2027 y reparte fertilizante a 2.991 productores",
       "summary": "La Dirección Regional de Agricultura de Huánuco destinó S/ 3 millones para continuar el Proyecto Café en el año fiscal 2027 y compró 3.225 sacos de fertilizante (S/ 507.937) para 2.991 productores de siete provincias, entre ellas Leoncio Prado. Más abono ayuda al cuajado de la campaña 2027 en una región que viene creciendo en producción."
-    },
-    {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-09",
-      "source": "Comunicaffe · FNC",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "Colombia exporta 12 % menos café en noviembre y la robusta marca nuevo mínimo",
-      "summary": "Colombia exportó 1,07 millones de sacos en noviembre (−12 % interanual) y 10,66 millones de enero a noviembre de 2026 (−12 %), con producción de 11,15 millones (−10 %). El 8 de diciembre la robusta marzo cayó 1,8 % a US$ 2.728 por tonelada y los inventarios certificados de arábica llegaron a 375.341 sacos: menos oferta colombiana de lavados sostiene la demanda por arábicas suaves como el peruano."
-    },
-    {
-      "id": "n37",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-08",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
-      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
-      "summary": "El agregado del USDA en Hanói estima 33,2 millones de sacos (+4,7 %), con 32 millones de robusta (+4,9 %) y 1,2 millones de arábica, y exportaciones de 30,5 millones de sacos tras el récord de 30,1 millones en 2025/26 (+19 %). Más robusta vietnamita sigue presionando la bolsa de Londres y, por arrastre, la de NY sobre la que se fija el café peruano."
     },
     {
       "id": "p64",
