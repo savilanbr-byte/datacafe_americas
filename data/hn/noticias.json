@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:47:55Z",
+  "updatedAt": "2026-12-18T11:47:37Z",
   "items": [
     {
       "id": "n48",
@@ -137,32 +137,6 @@
       "url": "https://www.hondudiario.com/2026/12/07/copeco-descarta-frente-frio-esta-semana-y-preve-avance-gradual-de-la-temporada-seca-en-el-pais/",
       "title": "COPECO descarta frente frío esta semana y la temporada seca avanza hacia el interior",
       "summary": "Solo un frente frío ha entrado al país (finales de noviembre); para esta semana COPECO prevé condiciones estables y mayormente secas, con lluvias moderadas solo en Gracias a Dios, Colón y sectores de Olancho (Catacamas, Patuca) y temperaturas aún menos frescas que otros años. Buena ventana de secado al sol en el centro y occidente en plena subida del corte; en Olancho conviene vigilar la humedad del pergamino."
-    },
-    {
-      "id": "h38",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-03",
-      "source": "El Heraldo · IHCAFE",
-      "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619",
-      "title": "La cosecha 2026-27 arranca con 16 % menos exportación y precios 22 % más bajos",
-      "summary": "Del 1 de octubre al 27 de noviembre Honduras exportó 136.441 quintales (−16 %) por US$38,6 millones, a un precio promedio de US$283,09 por quintal frente a US$361,46 un año antes; las ventas pactadas caen 44,9 % (330.022 qq). Apenas se ha cumplido el 1,9 % de la meta de 7 millones: hay oferta disponible para cerrar contratos, con un mercado mucho más barato que el del ciclo pasado."
-    },
-    {
-      "id": "h39",
-      "scope": "hn",
-      "regiones": [
-        "el-paraiso",
-        "opalaca",
-        "copan"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-12-03",
-      "source": "El Informativo · SAG",
-      "url": "https://www.elinformativo.hn/archivos/136406",
-      "title": "La SAG entrega seis secadoras solares a cooperativas cafetaleras",
-      "summary": "La SAG invierte L3 millones en seis secadoras solares (más de 150 quintales cada una) para más de 528 caficultores organizados de El Paraíso, Francisco Morazán, Choluteca, Lempira y Ocotepeque, además del fertilizante entregado a más de 83.700 productores. Más capacidad de secado en cooperativas ayuda a mantener la humedad del pergamino dentro de norma en pleno corte."
     }
   ]
 }

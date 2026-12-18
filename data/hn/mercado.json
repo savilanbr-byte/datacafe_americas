@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T11:47:55Z",
+  "updatedAt": "2026-12-18T11:47:37Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8867,
+      "value": 26.8809,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": -0.0035,
+      "change": -0.0058,
       "chgDec": 4,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "BCH · La Prensa",
-      "url": "https://www.laprensa.hn/economia/dolar-baja-levemente-precio-compra-venta-honduras-miercoles16-diciembre-2026-banco-central-IM32945269",
+      "url": "https://www.laprensa.hn/economia/precio-dolar-registra-nueva-baja-jueves-17-diciembre-honduras-CN32957063",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,8867 y venta L27,0211 el miércoles 16, −L0,0035 frente al martes 15 (L26,8902). El BCH reporta un deslizamiento acumulado de 1,97 % en 2026 al 10-dic y prevé cerrar el año por debajo del 2 % (Tunota)."
+      "note": "Compra L26,8809 y venta L27,0153 el jueves 17, −L0,0058 frente al miércoles 16 (L26,8867). El BCH reporta un deslizamiento acumulado de 1,97 % en 2026 al 10-dic y prevé cerrar el año por debajo del 2 % (Tunota)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
