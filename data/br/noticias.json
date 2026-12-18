@@ -1,16 +1,41 @@
 {
-  "updatedAt": "2026-12-17T11:48:01Z",
+  "updatedAt": "2026-12-18T11:48:14Z",
   "items": [
     {
-      "id": "b124",
+      "id": "b125",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
-      "title": "El dólar cierra estable en R$5,78 pese a la búsqueda de refugio en el exterior",
-      "summary": "El 16-dic el dólar comercial subió 0,07 % a R$5,7773, mientras los inversionistas buscaban activos de refugio por dudas sobre el gasto en inteligencia artificial financiado con deuda y la expectativa de alzas de tasas en 2027. Con el real casi quieto, el precio del café en reales sigue moviéndose con Nueva York y Londres."
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
+      "title": "El dólar cae 1,74 % y cierra en R$5,677 por el apetito global por riesgo",
+      "summary": "El dólar comercial bajó de R$5,777 a R$5,677 el 17-dic, arrastrado por la compra de monedas emergentes en el exterior. Un real más fuerte encarece en dólares el café brasileño y puede frenar las ventas del productor."
+    },
+    {
+      "id": "b127",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Itatiaia (Faemg Senar) · Muzambinho.com",
+      "url": "https://muzambinho.com.br/2026/12/17/cafe-lidera-agro-mineiro-com-r-651-bi-mas-chuvas-e-bienalidade-colocam-safra-2027-em-alerta/",
+      "title": "Faemg: Minas cosechó 35,6 M de sacas en 2026, pero la bienalidad y la lluvia ponen en alerta la safra 2027",
+      "summary": "El balance de Faemg Senar sitúa la cosecha mineira de 2026 en 35,6 M de sacas (+38,2 %, 52,6 % del total nacional) y su valor en R$65.100 M, con precios hasta noviembre 23,3 % (arábica) y 32,9 % (conilon) más bajos. Advierte una floración (florada) desigual, más plagas y año de baja bienal: espere menos arábica de Minas en 2027."
+    },
+    {
+      "id": "n62",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "Squawk News",
+      "url": "https://squawknews.com/news/1091592-arabica-coffee-gains-on-worries-over-next-season-s-crop-sugar-also-up",
+      "title": "El arábica sube 2,4 % a su máximo de seis semanas por dudas sobre la próxima cosecha",
+      "summary": "El arábica de ICE cerró el 17-dic con alza de 6,6 centavos a US$2,791 por libra, por la atención en la safra brasileña 2027 y la escasez de café nuevo llegando a los almacenes certificados de la bolsa."
     },
     {
       "id": "b122",
@@ -87,6 +112,19 @@
       "summary": "La estación de Epamig en Três Pontas midió 311 mm en noviembre (177 mm en 2025) y Lavras quedó 193 % sobre su promedio; según Procafé, la flor no se desarrolló bien y puede momificarse. Un productor de Três Pontas calcula una caída de 30 % a 50 %, señal de menos arábica del Sul de Minas en 2027."
     },
     {
+      "id": "b126",
+      "scope": "br",
+      "regiones": [
+        "conilon-es"
+      ],
+      "tag": "Mercado",
+      "date": "2026-12-12",
+      "source": "Revista Attalea Agronegócios (Archer Consulting)",
+      "url": "https://revistadeagronegocios.com.br/cafe-mercado-continua-pesado/",
+      "title": "Archer Consulting: el conilon perdió el piso de R$800 y el mercado sigue bajista",
+      "summary": "En la semana del 7 al 11-dic el arábica tipo 6 criba 17/18 rondó R$1.700 por saca (finos a R$1.800–1.850), el conilon cayó por debajo de R$800 en varias regiones y las ventas anticipadas de las safras 2027-28 y 2028-29 se hicieron por debajo de R$1.600. Proyecta exportaciones de 4,4–4,7 M de sacas en diciembre y recuerda que la EUDR rige desde el 30-dic para cargas que lleguen a la UE."
+    },
+    {
       "id": "b112",
       "scope": "br",
       "regiones": [],
@@ -145,21 +183,6 @@
       "summary": "El robusta de marzo caía 2,3 % a US$2.722 por tonelada el 10-dic, cerca del mínimo de tres años de US$2.675 del martes, mientras el arábica de marzo cedía 0,2 % a 274,4 ¢/lb. Un operador estima que Vietnam ya recogió alrededor de 50 % de su cosecha en buenas condiciones; para el conilon brasileño implica más presión sobre precios."
     },
     {
-      "id": "b117",
-      "scope": "br",
-      "regiones": [
-        "matas-de-minas",
-        "cerrado-mineiro",
-        "sul-de-minas"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-10",
-      "source": "Agência Minas (Emater-MG)",
-      "url": "https://www.agenciaminas.mg.gov.br/noticia/agricultor-de-espera-feliz-bate-recorde-e-conquista-o-titulo-de-melhor-cafe-de-minas-gerais-em-2026",
-      "title": "Un natural de Espera Feliz (Matas de Minas) gana el concurso de calidad de Emater-MG con nota récord de 93,54",
-      "summary": "El 23.º Concurso de Calidad de los Cafés de Minas Gerais recibió un récord de 1.982 muestras; las Matas de Minas ganaron ambas categorías (natural 93,54 y descascado/despulpado 92,75), por delante del Cerrado, el Sul de Minas y la Chapada de Minas (87–90,7 puntos). Pese a la lluvia que afectó la calidad media de la safra 2026, hay lotes de altísima puntuación disponibles en la Zona da Mata."
-    },
-    {
       "id": "b109",
       "scope": "br",
       "regiones": [],
@@ -210,26 +233,6 @@
       "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
       "title": "Colombia produce y exporta 12–13 % menos en noviembre; Vietnam ya exportó 27,8 M de sacas en el año",
       "summary": "La producción colombiana de noviembre fue de 1,09 M de sacas (−13 %) y las exportaciones de 1,07 M (−12 %); en enero–noviembre, 11,15 M producidas (−10 %). Vietnam exportó 27,83 M de sacas en once meses (+18 %), y en Chiapas Nestlé acordó pagar 53 pesos por kilo."
-    },
-    {
-      "id": "n60",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-08",
-      "source": "Comunicaffe (USDA)",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
-      "title": "USDA prevé una cosecha récord de 33,2 M de sacas en Vietnam y exportaciones de 30,5 M",
-      "summary": "El agregado del USDA estima la producción vietnamita 2026-27 en 33,2 M de sacas (+4,7 %), con 32 M de robusta, y exportaciones de 30,5 M tras un récord de 30,1 M en 2025-26. Más competencia para el conilon brasileño en los mercados de robusta."
-    },
-    {
-      "id": "n53",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-07",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com.br/agro/brasil-pode-ter-safra-recorde-de-cafe-mas-estoques-baixos-mantem-mercado-volatil/",
-      "title": "La cosecha récord de Brasil no bastaría para rehacer los inventarios de la bolsa",
-      "summary": "Sucafina dice que buena parte del café extra de 2026-27 es natural que no cumple las especificaciones de ICE y que los inventarios no volverían a los 2–4 M de sacas habituales; la aprobación en la clasificación osciló entre 28 % y 80 %, y mucho café certificado no tiene la documentación del EUDR, que rige desde el 30-dic. Hedgepoint prevé volatilidad muy alta."
     }
   ]
 }
