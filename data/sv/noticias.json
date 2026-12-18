@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:58:00Z",
+  "updatedAt": "2026-12-18T11:47:08Z",
   "items": [
     {
       "id": "n48",
@@ -31,6 +31,17 @@
       "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
       "title": "El USDA mantiene en 542 mil sacos la cosecha 2026-27 de El Salvador",
       "summary": "El informe semestral del USDA de diciembre deja la producción salvadoreña 2026-27 en 542 mil sacos de 60 kg (unos 717 mil quintales), igual que en julio y 6,6 % menos que los 580 mil de 2025-26; para Centroamérica y México prevé 17,7 millones de sacos. Respalda una oferta menor este ciclo, en línea con la estimación de 750–800 mil quintales de la Asociación Cafetalera."
+    },
+    {
+      "id": "s46",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Eventos",
+      "date": "2026-12-16",
+      "source": "Diario El Salvador",
+      "url": "https://diarioelsalvador.com/dedinero/el-cafe-salvadoreno-busca-conquistar-corea-del-sur-con-barismo-y-fotografia/887693",
+      "title": "Más de 20 baristas compiten con café salvadoreño en Incheon, Corea del Sur",
+      "summary": "La Embajada en Corea del Sur y la Coffee Critics Association organizaron una competencia de barismo y latte art con granos salvadoreños y una muestra fotográfica sobre las fincas del país; no se anunciaron compras ni volúmenes. Suma promoción en un mercado asiático que paga bien por cafés de especialidad."
     },
     {
       "id": "s44",
@@ -124,31 +135,6 @@
       "url": "https://diarioelsalvador.com/depais/la-seguridad-devuelve-la-tranquilidad-a-las-cortas-en-fincas-cafetaleras/884438",
       "title": "La corta avanza en las faldas del Ilamatepec con más de 50 cortadores por finca",
       "summary": "En la finca San Ángelo (cantón Calzontes Abajo, Santa Ana) más de medio centenar de cortadores, en su mayoría jóvenes, recogen café y algunos llegan a unas 10 arrobas diarias; la Asociación Cafetalera atribuye a la seguridad que la mano de obra vuelva a las fincas. Más cortadores disponibles ayuda a cumplir los tiempos de entrega del café de Apaneca-Ilamatepec en plena cosecha."
-    },
-    {
-      "id": "s34",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-03",
-      "source": "Diario El Salvador (BCR)",
-      "url": "https://diarioelsalvador.com/dedinero/el-salvador-reporta-la-mayor-exportacion-de-cafe-en-13-anos/883492",
-      "title": "BCR: el café exportado de enero a octubre suma US$185,6 millones (+15,4 %), el mayor desde 2014",
-      "summary": "Se vendieron más de 560.100 quintales a un promedio de US$328,3; Estados Unidos compró US$108,1 millones, seguido de Bélgica (US$13,1 M), Reino Unido (US$8,1 M) y Arabia Saudita (US$7,6 M). Son cifras de año calendario del BCR: confirman que el café salvadoreño sostiene precios altos aun con la bolsa a la baja."
-    },
-    {
-      "id": "s35",
-      "scope": "sv",
-      "regiones": [
-        "alotepec-metapan",
-        "apaneca-ilamatepec"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-03",
-      "source": "El Diario de Hoy (MARN)",
-      "url": "https://www.elsalvador.com/noticias/nacional/record-temperatura-maxima-diciembre/1307018/2026/",
-      "title": "Chalatenango rompe un récord de calor de 1987 con 38,2 °C en diciembre",
-      "summary": "Nueva Concepción marcó 38,2 °C el 2 de diciembre (el récord anterior era 38,0 °C de 1987); el MARN prevé para diciembre máximas promedio de 30,4 °C, 11,7 mm de lluvia (normal: 8,8 mm) y 1 o 2 nortes. El calor acelera el secado en patio, pero hay que vigilar el sobresecado y las lluvias puntuales de la tarde en Alotepec-Metapán y Apaneca-Ilamatepec."
     }
   ]
 }
