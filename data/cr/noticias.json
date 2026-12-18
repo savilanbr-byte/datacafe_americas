@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-17T11:47:54Z",
+  "updatedAt": "2026-12-18T11:58:00Z",
   "items": [
+    {
+      "id": "n99",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "Portal do Agronegócio",
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde",
+      "title": "El arábica rebota 1,5 % a 276,55 centavos pese a la cosecha mundial récord; Brasil vende lento",
+      "summary": "El marzo en Nueva York subía 1,49 % a 276,55 ¢/lb el 17-dic y el robusta de marzo a US$2.697/t; StoneX elevó el superávit mundial a 13,9 millones de sacos y los productores brasileños solo han vendido el 62 % de su cosecha 2026-27 (73 % el promedio). El vencimiento del contrato de diciembre el 18-dic puede dar volatilidad al fijar precios de café costarricense."
+    },
     {
       "id": "n96",
       "scope": "mundo",
@@ -121,19 +131,6 @@
       "url": "https://ticotimes.net/2026/12/06/costa-rica-central-bank-record-dollar-purchases-2026",
       "title": "El BCCR suma compras récord de US$1.795,6 millones en 2026 y aun así el dólar sigue en mínimos",
       "summary": "El Monex cerró en ₡442,47 el 3 de diciembre, tercer mínimo histórico seguido, con una caída cercana al 11 % en el año pese a compras récord del Banco Central (US$405,9 millones solo en noviembre). La referencia de compra bajó a ₡438,12 el 7 de diciembre: cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
-    },
-    {
-      "id": "n72",
-      "scope": "cr",
-      "regiones": [
-        "los-santos"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-03",
-      "source": "Delfino",
-      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota",
-      "title": "Los Santos abre oficialmente su cosecha 2026-27 del 4 al 6 de diciembre en Santa María de Dota",
-      "summary": "CoopeDota, que agrupa a más de 1.200 familias, organiza la apertura con catas de microlotes de exportación y recorridos por cafetales en la zona de la Denominación de Origen Café Tarrazú (Tarrazú, Dota y León Cortés). Marca el inicio de la recolección en la principal región de SHB; el grueso de la oferta de Los Santos llegará en enero."
     }
   ]
 }
