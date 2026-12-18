@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T11:48:05Z",
+  "updatedAt": "2026-12-18T11:47:23Z",
   "items": [
+    {
+      "id": "g44",
+      "scope": "gt",
+      "regiones": [
+        "antigua"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-18",
+      "source": "La Hora · Frontiers in Plant Science",
+      "url": "https://lahora.gt/lh-economia/esmith/2026/12/18/cambio-climatico-amenaza-el-precio-y-la-calidad-del-cafe-guatemalteco-estudio-proyecta-perdidas-de-hasta-15-6/",
+      "title": "Estudio en 17 fincas de Antigua: con 4 °C más, el café perdería calidad y hasta 15,6 % de su precio",
+      "summary": "Con datos de 2015–2021, la taza media bajó de 85,1 a 84,2 puntos y el precio indicativo de US$2,50 a US$2,16 por libra (−13,6 %); con 4 °C de calentamiento caería a 83,6 puntos y US$2,10/lb, y en seis de los siete años quedaría por debajo de 80 puntos. Las fincas más bajas pierden unos 0,8 puntos por cada 500 m: conviene priorizar lotes de altura y catar cada lote antes de pagar primas."
+    },
     {
       "id": "g41",
       "scope": "gt",
@@ -21,6 +34,19 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "USDA eleva la cosecha mundial 2026-27 a un récord de 191,6 M de sacos; Brasil, 72,5 M",
       "summary": "El informe de diciembre prevé 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %), Vietnam 33,2 M y Colombia 13,4 M; el consumo subiría a 179,3 M y los inventarios finales 13,8 % a 25,4 M. Más oferta de arábica brasileño presiona a la baja la bolsa y los diferenciales de Centroamérica."
+    },
+    {
+      "id": "g45",
+      "scope": "gt",
+      "regiones": [
+        "antigua"
+      ],
+      "tag": "Eventos",
+      "date": "2026-12-17",
+      "source": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/2026/12/17/sustainable-harvest-bringing-lets-talk-coffee-to-guatemala-in-2027/",
+      "title": "Sustainable Harvest llevará Let's Talk Coffee a Antigua Guatemala en octubre de 2027",
+      "summary": "El encuentro de productores, tostadores y financiadores, organizado por la comercializadora de café verde (hoy de Sucafina), será del 14 al 16 de octubre de 2027, con un taller para productores el 13; es la segunda edición en Guatemala tras la de 2007. Sede y programa aún no se anuncian."
     },
     {
       "id": "n39",
@@ -117,19 +143,6 @@
       "url": "https://insivumeh.gob.gt/insivumeh-presenta-resultados-del-foro-hidrologico-de-america-central-para-el-periodo-de-diciembre-de-2026-a-marzo-2027/",
       "title": "Foro Hidrológico: ríos de Oriente y la Bocacosta tendrán caudales muy bajos hasta marzo de 2027",
       "summary": "El INSIVUMEH prevé el río Ostúa (Jutiapa) en categoría \"muy bajo\" de diciembre a marzo (0,6 a 0,4 m³/s, como en 2009-2010) y el Coyolate en 4,7 m³/s en diciembre, también \"muy bajo\". Menos agua complica el beneficio húmedo en plena cosecha."
-    },
-    {
-      "id": "g35",
-      "scope": "gt",
-      "regiones": [
-        "antigua"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-02",
-      "source": "Nature World News · Frontiers in Plant Science",
-      "url": "https://www.natureworldnews.com/articles/74204/20261202/climate-change-could-cut-coffee-quality-value-study-guatemalan-farms-finds.htm",
-      "title": "Estudio en 17 fincas de Antigua: el clima más cálido y seco ya baja la puntuación en taza",
-      "summary": "Un estudio liderado por el Smithsonian (Frontiers in Plant Science, 2-dic) halló que la puntuación media de taza de 17 fincas de Antigua bajó de 85,1 a 84,2 entre 2015 y 2021, lo que estima equivale a cerca de 13,6 % menos en el precio alcanzable. Para compradores de especialidad, conviene catar cada lote de la región en lugar de asumir el perfil histórico."
     },
     {
       "id": "g36",
