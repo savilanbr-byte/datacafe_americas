@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:47:49Z",
+  "updatedAt": "2026-12-18T11:58:00Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio oficial del BCN",
@@ -26,14 +26,14 @@
       "note": "Año calendario: enero a septiembre de 2026. changePct frente al promedio de todo 2025 (US$272,50). Más de US$300 en enero y febrero, US$220,70 en julio y US$169,10 en septiembre, según el BCN: el precio viene bajando. El promedio del año cafetero 2024-25 fue US$274,60."
     },
     "expoValor": {
-      "label": "Exportaciones de 2026 a septiembre",
-      "value": 691,
+      "label": "Exportaciones de 2026 a octubre",
+      "value": 696,
       "dec": 0,
       "unit": "M USD",
-      "asOf": "2026-10-24",
-      "source": "BCN · Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/10/24/nicaragua-proyecta-superar-record-de-exportacion-de-cafe-en-2026/",
-      "note": "2025 completo: récord de US$918,4 M con 3,37 M de quintales."
+      "asOf": "2026-12-15",
+      "source": "La Prensa (cifras oficiales)",
+      "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+      "note": "Año calendario: enero a octubre de 2026 (régimen general). La nota no da el volumen en quintales oro ni la comparación con enero–octubre de 2025. A septiembre eran US$691 M (BCN): octubre sumó solo unos US$5 M por el retraso de la cosecha 2026-27. 2025 completo: récord de US$918,4 M con 3,37 M de quintales."
     },
     "est": {
       "label": "Proyección cosecha 2026-27 (BCN)",
