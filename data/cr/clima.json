@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:58:00Z",
+  "updatedAt": "2026-12-21T11:48:40Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,33 +22,33 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, siguen secos: buena ventana para secar naturales y honey al sol, pero los alisios de 60–80 km/h hasta el viernes 18 pueden botar fruta madura en fincas expuestas.",
-    "Zona Norte (Tilarán) y Guanacaste reciben las ráfagas más fuertes (más de 100 km/h) con máximas de hasta 37 °C: secado rápido pero riesgo de caída de fruta; pide al beneficio el dato de pérdidas en campo.",
-    "Turrialba, de influencia Caribe, solo tendría lluvias ocasionales y lloviznas vespertinas: recolección y secado casi normales.",
-    "Los Santos, Pérez Zeledón y Coto Brus avanzan con sol y calor récord: la maduración puede ser rápida y dispareja y sube el riesgo de broca; vigila la uniformidad y la densidad de los lotes SHB.",
-    "Con El Niño hasta el primer trimestre de 2027, la estación seca vendría más larga y caliente: atención a la floración de 2027 y al estrés hídrico de los cafetales del Pacífico."
+    "Valle Central y Valle Occidental, en pico de recolección, siguen secos y con máximas de 30–32 °C: excelente ventana para secar naturales y honey al sol; con menos viento desde el 20-dic baja el riesgo de fruta caída.",
+    "Los Santos, en plena cosecha tras la apertura de diciembre, y Pérez Zeledón madurarán rápido con el calor y la falta de lluvia: espera maduración dispareja y más sobremaduros; vigila uniformidad, densidad y broca en los lotes SHB.",
+    "Coto Brus está cerrando la cosecha con tiempo seco (Golfito hasta 33,4 °C): buenas condiciones para terminar el secado de los últimos lotes; confirma volúmenes disponibles antes de que se agoten.",
+    "Zona Norte y Turrialba siguen con pocas lluvias; la vuelta de un patrón más lluvioso al Caribe desde el 28-dic podría afectar el secado de los lotes tardíos de Turrialba.",
+    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca vendría más larga y caliente: atención a la floración de 2027 y al estrés hídrico de los cafetales del Pacífico, que definirán la cosecha 2027-28."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-17",
-    "headline": "IMN (17 dic, «Día ventoso en Costa Rica»): el empuje frío n.º 7 se aleja del Caribe pero los alisios siguen fuertes; la semana del 14 al 20 de diciembre sigue seca y muy caliente en el Pacífico y el Valle Central",
+    "asOf": "2026-12-20",
+    "headline": "IMN: semana del 21 al 27 de diciembre más seca de lo normal y muy caliente; los alisios bajan desde el domingo 20",
     "items": [
-      "Viento: alisios acelerados de miércoles 16 a viernes 18; ráfagas de más de 100 km/h en el norte y montañas de Guanacaste, 70–80 km/h en el Valle Central y Talamanca y 60–70 km/h en la GAM.",
-      "Lluvias: solo lluvias ocasionales en el Caribe y la Zona Norte y lloviznas en zonas altas por las tardes; el Pacífico y el Valle Central siguen secos. El fin de semana el viento baja y el ambiente será caliente y húmedo.",
-      "Temperaturas de la tendencia semanal: máximas de 32 °C en el Valle Central, 34 °C en el Pacífico Sur, 35 °C en la Zona Norte y 37 °C en el Pacífico Norte; el lunes 14 rompieron récord de calor 37 estaciones."
+      "Lluvias: el IMN prevé condiciones muy secas en el Pacífico Norte y Sur y lluvias por debajo de lo normal entre el 21 y el 27; solo chubascos aislados por la tarde en el Caribe Norte. Del 28-dic al 3-ene volvería un patrón más lluvioso en el Caribe, con aguaceros ocasionales en el Pacífico Sur y montañas del Valle Central.",
+      "Temperaturas: el lunes 21, máximas de 37,1 °C en Nicoya, 33,4 °C en Golfito y Upala y 30 °C en Alajuela; la tendencia del 17 al 23 de diciembre da extremos de 32 °C en el Valle Central, 34 °C en el Pacífico Sur y 35 °C en la Zona Norte.",
+      "Viento: tras los alisios acelerados de jueves a sábado (ráfagas de 70–95 km/h en el Pacífico Norte), los vientos pasan a moderados desde el domingo 20 y se debilitan por la tarde y la noche."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal (14–20 dic)",
+        "t": "IMN · tendencia semanal (17–23 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "IMN · avisos meteorológicos (aviso #168, 16 dic)",
-        "url": "https://www.imn.ac.cr/avisos-meteorologicos"
+        "t": "La Nación · Costa Rica iniciará la semana con hasta 37,1 °C (20 dic)",
+        "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/"
       },
       {
-        "t": "CRHoy · Empuje frío traerá ráfagas de hasta 100 km/h (16 dic)",
-        "url": "https://crhoy.com/nacionales/empuje-frio-traera-rafagas-de-hasta-100-km-h-este-miercoles/"
+        "t": "CRHoy · Así estará el clima durante las próximas semanas (15 dic)",
+        "url": "https://crhoy.com/nacionales/asi-estara-el-clima-durante-las-proximas-semanas/"
       },
       {
         "t": "El Observador · El diciembre más cálido en 25 años (15 dic)",

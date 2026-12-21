@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-18T11:58:00Z",
+  "updatedAt": "2026-12-21T11:48:40Z",
   "items": [
+    {
+      "id": "n100",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Clima",
+      "date": "2026-12-20",
+      "source": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/",
+      "title": "El IMN prevé calor de hasta 37,1 °C y ninguna lluvia importante para el lunes 21",
+      "summary": "Máximas de 37,1 °C en Nicoya, 33,4 °C en Golfito y Upala y 30 °C en Alajuela, con baja humedad y alisios que se debilitan por la tarde; el IMN no prevé lluvias de importancia. Para el comprador: secado al sol muy favorable en todas las regiones, pero la maduración acelerada exige vigilar sobremaduros y broca."
+    },
     {
       "id": "n99",
       "scope": "mundo",
@@ -22,14 +33,14 @@
       "summary": "El informe semestral del USDA sube la cosecha mundial un 6 % (+10,9 millones de sacos), con Brasil en un récord de 72,5 millones y Vietnam en 33,2 millones, y prevé exportaciones récord de 133 millones de sacos. Más oferta brasileña presiona el arábica y da margen al comprador para negociar diferenciales de Costa Rica."
     },
     {
-      "id": "n91",
+      "id": "n101",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El arábica sube a 272,70 centavos y el robusta rebota de su mínimo en tres años; inventarios certificados de NY, en 441.219 sacos",
-      "summary": "El martes 15 el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, mientras los inventarios certificados de Nueva York marcaron un nuevo máximo de 441.219 sacos antes del vencimiento del contrato de diciembre (viernes 18) y del informe semestral del USDA. Más café certificado disponible resta soporte a los diferenciales de los lavados centroamericanos."
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "ADM Investor Services · Sucafina",
+      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
+      "title": "Sucafina recorta a 39,15 millones de sacos el arábica brasileño 2027-28 (−20 %); inventarios ICE en máximo desde mayo",
+      "summary": "Sucafina prevé una cosecha brasileña 2027-28 de 66,95 millones de sacos (−11,2 %), con el arábica 20 % menor y el robusta 7 % mayor (27,8 millones); los inventarios certificados de arábica subieron a 452.281 sacos, máximo desde el 20 de mayo. El pronóstico impulsó el marzo de NY a máximos de seis semanas: un arábica brasileño más corto en 2027 sostiene los precios de referencia del café costarricense."
     },
     {
       "id": "n97",
@@ -78,6 +89,19 @@
       "summary": "Según el IMN, 18 récords fueron en el Pacífico Norte y 11 en el Valle Central, con máxima de 37,5 °C en Carrillo, Guanacaste; se atribuye a El Niño, y para diciembre se prevén temperaturas hasta 3,5 °C sobre lo normal. El calor acelera la maduración y puede volverla dispareja, con más riesgo de broca en las zonas en pico de cosecha."
     },
     {
+      "id": "n102",
+      "scope": "cr",
+      "regiones": [
+        "los-santos"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-14",
+      "source": "Puntarenas se Oye · MAG",
+      "url": "https://www.puntarenasseoye.com/nacionales/apoyo-directo-al-cafetal-productores-podran-acceder-a-ayudas-de-hasta-2-000/",
+      "title": "MAG entrega incentivos no reembolsables de hasta US$2.000 a caficultores en León Cortés",
+      "summary": "Un piloto de NAMA Café con US$200.000 (MAG, SBD y GIZ) da equipo e insumos según el tamaño de la finca: US$1.000 hasta 2 ha, US$1.500 hasta 5 ha y US$2.000 en fincas mayores; el SBD ofrece crédito al 4 % hasta 8 años para renovar cafetales. Ayuda marginal a la productividad de Los Santos en un año de márgenes estrechos por el colón fuerte."
+    },
+    {
       "id": "n92",
       "scope": "mundo",
       "tag": "Exportaciones",
@@ -88,14 +112,26 @@
       "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
     },
     {
-      "id": "n93",
-      "scope": "mundo",
-      "tag": "Producción",
+      "id": "n104",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-11",
+      "source": "La Nación",
+      "url": "https://www.nacion.com/economia/tipo-de-cambio-en-monex-cierra-por-debajo-de-443/ZKIJYPA27RCC3FFQLTWXTC74EQ/story/",
+      "title": "El dólar en Monex cierra por debajo de ₡443 por segundo viernes seguido",
+      "summary": "El promedio del Monex cerró en ₡442,95 el 11-dic, cerca del mínimo histórico de ₡442,47 del 3 de diciembre; la referencia de compra del BCCR seguía en torno a ₡440 al 21-dic. Cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
+    },
+    {
+      "id": "n103",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Regulación",
       "date": "2026-12-08",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
-      "title": "El USDA prevé una cosecha récord de 33,2 millones de sacos en Vietnam y exportaciones de 30,5 millones",
-      "summary": "Para 2026-27 el USDA estima 32 millones de sacos de robusta (+4,9 %) y exportaciones de 30,5 millones, tras un récord de 30,1 millones en 2025-26. La abundancia de robusta presiona a la baja el conjunto del mercado y los precios de los mezclas."
+      "source": "VUCE · Procomer",
+      "url": "https://www.vuce.cr/reglamento-deforestacion-europeo/",
+      "title": "El reglamento europeo contra la deforestación (EUDR) se aplica al café desde el 30 de diciembre",
+      "summary": "Las empresas grandes y medianas que pongan café en el mercado europeo deberán presentar una declaración de diligencia debida con la geolocalización de cada parcela desde el 30-dic-2026 (las micro y pequeñas, desde el 30-jun-2027); Costa Rica es de riesgo bajo, pero igual se exigen los datos. Para el comprador: pide desde ya la geolocalización y la prueba de legalidad de los lotes con destino a la UE."
     },
     {
       "id": "n87",
@@ -120,17 +156,6 @@
       "url": "https://www.diarioextra.com/noticia/cadexco-reconoce-a-los-ganadores-del-premio-al-esfuerzo-exportador-2026/",
       "title": "Dos exportadores de café, de Tarrazú y San Ramón, ganan el Premio al Esfuerzo Exportador 2026",
       "summary": "CADEXCO premió a Luvima de Tarrazú (Café Don Mayo), microbeneficio que exporta directo a más de 20 países y ganó dos veces la Taza de la Excelencia, y a Café de Altura de San Ramón, que vende a 15 países y agrupa a más de 1.800 familias. Son referentes de cafés de especialidad con trazabilidad en Los Santos y el Valle Occidental."
-    },
-    {
-      "id": "n73",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-06",
-      "source": "The Tico Times",
-      "url": "https://ticotimes.net/2026/12/06/costa-rica-central-bank-record-dollar-purchases-2026",
-      "title": "El BCCR suma compras récord de US$1.795,6 millones en 2026 y aun así el dólar sigue en mínimos",
-      "summary": "El Monex cerró en ₡442,47 el 3 de diciembre, tercer mínimo histórico seguido, con una caída cercana al 11 % en el año pese a compras récord del Banco Central (US$405,9 millones solo en noviembre). La referencia de compra bajó a ₡438,12 el 7 de diciembre: cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
     }
   ]
 }

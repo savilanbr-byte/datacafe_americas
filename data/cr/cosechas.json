@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:46:42Z",
+  "updatedAt": "2026-12-21T11:48:40Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -138,6 +138,42 @@
     }
   },
   "reportes": [
+    {
+      "id": "r18",
+      "fecha": "2026-12-20",
+      "region": "coto-brus",
+      "tipo": "noticia",
+      "texto": "IMN: para el 21-dic, Pacífico Sur mayormente despejado, Golfito entre 22,3 y 33,4 °C y sin lluvias de importancia; tiempo seco para cerrar la cosecha.",
+      "fuente": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/"
+    },
+    {
+      "id": "r19",
+      "fecha": "2026-12-15",
+      "region": "zona-norte",
+      "tipo": "noticia",
+      "texto": "IMN: el empuje frío n.º 7 trae ráfagas de más de 100 km/h en el norte y la cordillera de Guanacaste el 16-dic, sin aumento importante de lluvias en la Zona Norte.",
+      "fuente": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/empuje-frio-n-7-provocara-rafagas-que-podrian/UWY2RVYKWJGDPOASO6DEUSN2NM/story/"
+    },
+    {
+      "id": "r20",
+      "fecha": "2026-12-15",
+      "region": "valle-central",
+      "tipo": "noticia",
+      "texto": "IMN: 11 estaciones del Valle Central rompieron récord de calor el 14-dic; por El Niño, diciembre vendría hasta 3,5 °C sobre lo normal, lo que acelera la maduración.",
+      "fuente": "El Observador · IMN",
+      "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia"
+    },
+    {
+      "id": "r21",
+      "fecha": "2026-12-14",
+      "region": "los-santos",
+      "tipo": "noticia",
+      "texto": "El MAG entregó en El Abejonal de León Cortés incentivos no reembolsables de US$1.000 a US$2.000 por finca (piloto NAMA Café de US$200.000).",
+      "fuente": "Puntarenas se Oye · MAG",
+      "url": "https://www.puntarenasseoye.com/nacionales/apoyo-directo-al-cafetal-productores-podran-acceder-a-ayudas-de-hasta-2-000/"
+    },
     {
       "id": "r16",
       "fecha": "2026-12-11",
