@@ -1,181 +1,199 @@
 {
- "updatedAt": "2026-12-14T11:48:24Z",
- "temporada": "2026-27",
- "fuente": "Mercanta",
- "url": "https://coffeehunter.com/our-origins/honduras/",
- "regiones": [
-  {
-   "id": "copan",
-   "dep": "Copán",
-   "sub": "Copán, Ocotepeque y parte de Santa Bárbara",
-   "zona": "Occidente",
-   "pI": 11,
-   "pF": 3,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "Entre 1.000 y 1.500 m. El ciclo cafetero arranca el 1 de octubre."
+  "updatedAt": "2026-12-21T11:49:26Z",
+  "temporada": "2026-27",
+  "fuente": "Mercanta",
+  "url": "https://coffeehunter.com/our-origins/honduras/",
+  "regiones": [
+    {
+      "id": "copan",
+      "dep": "Copán",
+      "sub": "Copán, Ocotepeque y parte de Santa Bárbara",
+      "zona": "Occidente",
+      "pI": 11,
+      "pF": 3,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "Entre 1.000 y 1.500 m. El ciclo cafetero arranca el 1 de octubre."
+    },
+    {
+      "id": "opalaca",
+      "dep": "Opalaca",
+      "sub": "Santa Bárbara, Intibucá y Lempira",
+      "zona": "Occidente",
+      "pI": 11,
+      "pF": 2,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "Entre 1.100 y 1.500 m."
+    },
+    {
+      "id": "montecillos",
+      "dep": "Montecillos",
+      "sub": "La Paz y sur de Intibucá (Marcala)",
+      "zona": "Centro",
+      "pI": 12,
+      "pF": 4,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "Región alta (1.200–1.600 m): la cosecha se alarga hasta abril."
+    },
+    {
+      "id": "comayagua",
+      "dep": "Comayagua",
+      "sub": "Comayagua y Francisco Morazán",
+      "zona": "Centro",
+      "pI": 12,
+      "pF": 3,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "Entre 1.000 y 1.500 m."
+    },
+    {
+      "id": "el-paraiso",
+      "dep": "El Paraíso",
+      "sub": "El Paraíso y parte de Francisco Morazán",
+      "zona": "Oriente",
+      "pI": 12,
+      "pF": 3,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "La de mayor producción. Las fincas bajas empiezan desde octubre-noviembre."
+    },
+    {
+      "id": "agalta",
+      "dep": "Agalta",
+      "sub": "Olancho, Yoro y Colón",
+      "zona": "Oriente",
+      "pI": 12,
+      "pF": 3,
+      "mI": null,
+      "mF": null,
+      "conf": "media",
+      "nota": "Entre 1.300 y 1.950 m."
+    }
+  ],
+  "estado": {
+    "copan": {
+      "ajusteSemanas": 0,
+      "volumen": null,
+      "resumen": "El corte empezó a tiempo (1 de octubre) en las zonas bajas y medias de Copán y Santa Bárbara; las fincas altas entran a fines de año y aún hay poco volumen.",
+      "fecha": "2026-11-20",
+      "fuente": "Eleva Finca",
+      "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
+    },
+    "comayagua": {
+      "ajusteSemanas": 0,
+      "volumen": null,
+      "resumen": "El corte empezó a tiempo (1 de octubre) en las zonas bajas y medias de Comayagua; las fincas altas entran a fines de año y aún hay poco volumen.",
+      "fecha": "2026-11-20",
+      "fuente": "Eleva Finca",
+      "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
+    }
   },
-  {
-   "id": "opalaca",
-   "dep": "Opalaca",
-   "sub": "Santa Bárbara, Intibucá y Lempira",
-   "zona": "Occidente",
-   "pI": 11,
-   "pF": 2,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "Entre 1.100 y 1.500 m."
-  },
-  {
-   "id": "montecillos",
-   "dep": "Montecillos",
-   "sub": "La Paz y sur de Intibucá (Marcala)",
-   "zona": "Centro",
-   "pI": 12,
-   "pF": 4,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "Región alta (1.200–1.600 m): la cosecha se alarga hasta abril."
-  },
-  {
-   "id": "comayagua",
-   "dep": "Comayagua",
-   "sub": "Comayagua y Francisco Morazán",
-   "zona": "Centro",
-   "pI": 12,
-   "pF": 3,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "Entre 1.000 y 1.500 m."
-  },
-  {
-   "id": "el-paraiso",
-   "dep": "El Paraíso",
-   "sub": "El Paraíso y parte de Francisco Morazán",
-   "zona": "Oriente",
-   "pI": 12,
-   "pF": 3,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "La de mayor producción. Las fincas bajas empiezan desde octubre-noviembre."
-  },
-  {
-   "id": "agalta",
-   "dep": "Agalta",
-   "sub": "Olancho, Yoro y Colón",
-   "zona": "Oriente",
-   "pI": 12,
-   "pF": 3,
-   "mI": null,
-   "mF": null,
-   "conf": "media",
-   "nota": "Entre 1.300 y 1.950 m."
-  }
- ],
- "estado": {
-  "copan": {
-   "ajusteSemanas": 0,
-   "volumen": null,
-   "resumen": "El corte empezó a tiempo (1 de octubre) en las zonas bajas y medias de Copán y Santa Bárbara; las fincas altas entran a fines de año y aún hay poco volumen.",
-   "fecha": "2026-11-20",
-   "fuente": "Eleva Finca",
-   "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
-  },
-  "comayagua": {
-   "ajusteSemanas": 0,
-   "volumen": null,
-   "resumen": "El corte empezó a tiempo (1 de octubre) en las zonas bajas y medias de Comayagua; las fincas altas entran a fines de año y aún hay poco volumen.",
-   "fecha": "2026-11-20",
-   "fuente": "Eleva Finca",
-   "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
-  }
- },
- "reportes": [
-  {
-   "id": "h9",
-   "fecha": "2026-12-13",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "La SAG (ministro Moisés Molina) prevé exportar algo menos que en 2025-26 por El Niño y más roya, con reportes de grano vano en algunas zonas, sin cifras de daño.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
-  },
-  {
-   "id": "h8",
-   "fecha": "2026-12-03",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "IHCAFE: del 1 de octubre al 27 de noviembre se exportaron 136.441 quintales (−16 % interanual) a US$283,09 por quintal; apenas 1,9 % de la meta de 7 M.",
-   "fuente": "El Heraldo · IHCAFE",
-   "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619"
-  },
-  {
-   "id": "h7",
-   "fecha": "2026-12-02",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "El viceministro de la Caficultura dice que el calor adelantó el corte en unas zonas y lo atrasó en otras; diciembre a febrero concentrará 80–85 % de la cosecha.",
-   "fuente": "Vida y Éxito · La Tribuna",
-   "url": "https://www.vidayexito.net/negocios/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-cosecha-2026-2027/"
-  },
-  {
-   "id": "h5",
-   "fecha": "2026-11-20",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "El corte 2026-27 arrancó el 1 de octubre en zonas bajas y medias de Copán, Santa Bárbara y Comayagua; las partes altas entran a fines de 2026 y el pico se espera del 20-dic al 20-feb, con volúmenes iniciales aún limitados y una exportación prevista de unos 7 M de quintales.",
-   "fuente": "Eleva Finca",
-   "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
-  },
-  {
-   "id": "h6",
-   "fecha": "2026-11-13",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "Honduras y Guatemala preparan un acuerdo para ordenar la contratación de los miles de recolectores guatemaltecos que llegan a las fincas fronterizas de octubre a abril.",
-   "fuente": "TNH",
-   "url": "https://tnh.gob.hn/television/honduras-y-guatemala-impulsan-acuerdo-para-garantizar-derechos-de-trabajadores-durante-la-cosecha-de-cafe"
-  },
-  {
-   "id": "h1",
-   "fecha": "2026-10-13",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "El IHCAFE proyecta exportar unos 7 M de quintales en 2026-27, frente a 7,3 M en 2025-26; el precio promedio del ciclo pasado fue US$312,58.",
-   "fuente": "La Prensa",
-   "url": "https://www.laprensa.hn/economia/cafetaleros-hondurenos-preven-menos-exportacion-precio-cafe-AD32316688"
-  },
-  {
-   "id": "h2",
-   "fecha": "2026-09-30",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "IHCAFE: falta mano de obra para la recolección; sin la sequía, la cosecha 2026-27 pasaría de 8 M de quintales.",
-   "fuente": "Hondudiario",
-   "url": "https://www.hondudiario.com/2026/09/30/honduras-espera-superar-los-7-3-millones-en-cosecha-de-cafe-2025-2026/"
-  },
-  {
-   "id": "h3",
-   "fecha": "2026-09-10",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "Adecafeh: la sequía golpeó sobre todo los cafetales de zonas bajas; los de partes altas, con sombra, están mejor protegidos.",
-   "fuente": "ICN Digital",
-   "url": "https://icndigital.com/exportadores-de-cafe-preven-superar-7-5-millones-de-sacos-en-2026-27/"
-  },
-  {
-   "id": "h4",
-   "fecha": "2026-05-19",
-   "region": "Honduras",
-   "tipo": "noticia",
-   "texto": "USDA: la incidencia promedio de roya subió de 7,57 % a 8,44 % hasta marzo de 2026.",
-   "fuente": "Centroamérica360",
-   "url": "https://www.centroamerica360.com/economia/la-produccion-de-cafe-en-honduras-creceria-9-en-2026-proyecta-eeuu/"
-  }
- ]
+  "reportes": [
+    {
+      "id": "h10",
+      "fecha": "2026-12-17",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "Adecafeh: al 11-dic se exportaron unos 238.000 sacos de 60 kg (casi igual que un año antes) por US$88,4 M, con ventas acumuladas de 544.000 sacos (−19 %) y un estimado preliminar de 5,1 M de sacos para el ciclo (−8 %).",
+      "fuente": "Revista Flow",
+      "url": "https://revistaflow.com/honduras-exporta-238-mil-sacos-de-cafe-pero-las-ventas-de-la-cosecha-caen-19/"
+    },
+    {
+      "id": "h11",
+      "fecha": "2026-12-16",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "IHCAFE: el pico de corte va de la segunda quincena de diciembre a febrero, hacen falta más de un millón de personas en la cosecha, se paga L120–125 por lata y ya se exportaron más de 397.000 quintales.",
+      "fuente": "Hondudiario",
+      "url": "https://www.hondudiario.com/2026/12/16/ihcafe-preve-mayor-actividad-cafetalera-entre-enero-y-febrero-por-temporada-de-cosecha/"
+    },
+    {
+      "id": "h9",
+      "fecha": "2026-12-13",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "La SAG (ministro Moisés Molina) prevé exportar algo menos que en 2025-26 por El Niño y más roya, con reportes de grano vano en algunas zonas, sin cifras de daño.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
+    },
+    {
+      "id": "h8",
+      "fecha": "2026-12-03",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "IHCAFE: del 1 de octubre al 27 de noviembre se exportaron 136.441 quintales (−16 % interanual) a US$283,09 por quintal; apenas 1,9 % de la meta de 7 M.",
+      "fuente": "El Heraldo · IHCAFE",
+      "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619"
+    },
+    {
+      "id": "h7",
+      "fecha": "2026-12-02",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "El viceministro de la Caficultura dice que el calor adelantó el corte en unas zonas y lo atrasó en otras; diciembre a febrero concentrará 80–85 % de la cosecha.",
+      "fuente": "Vida y Éxito · La Tribuna",
+      "url": "https://www.vidayexito.net/negocios/honduras-proyecta-exportar-siete-millones-de-quintales-de-cafe-en-cosecha-2026-2027/"
+    },
+    {
+      "id": "h5",
+      "fecha": "2026-11-20",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "El corte 2026-27 arrancó el 1 de octubre en zonas bajas y medias de Copán, Santa Bárbara y Comayagua; las partes altas entran a fines de 2026 y el pico se espera del 20-dic al 20-feb, con volúmenes iniciales aún limitados y una exportación prevista de unos 7 M de quintales.",
+      "fuente": "Eleva Finca",
+      "url": "https://www.elevafinca.com/post/honduras-2026-27-coffee-availability"
+    },
+    {
+      "id": "h6",
+      "fecha": "2026-11-13",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "Honduras y Guatemala preparan un acuerdo para ordenar la contratación de los miles de recolectores guatemaltecos que llegan a las fincas fronterizas de octubre a abril.",
+      "fuente": "TNH",
+      "url": "https://tnh.gob.hn/television/honduras-y-guatemala-impulsan-acuerdo-para-garantizar-derechos-de-trabajadores-durante-la-cosecha-de-cafe"
+    },
+    {
+      "id": "h1",
+      "fecha": "2026-10-13",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "El IHCAFE proyecta exportar unos 7 M de quintales en 2026-27, frente a 7,3 M en 2025-26; el precio promedio del ciclo pasado fue US$312,58.",
+      "fuente": "La Prensa",
+      "url": "https://www.laprensa.hn/economia/cafetaleros-hondurenos-preven-menos-exportacion-precio-cafe-AD32316688"
+    },
+    {
+      "id": "h2",
+      "fecha": "2026-09-30",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "IHCAFE: falta mano de obra para la recolección; sin la sequía, la cosecha 2026-27 pasaría de 8 M de quintales.",
+      "fuente": "Hondudiario",
+      "url": "https://www.hondudiario.com/2026/09/30/honduras-espera-superar-los-7-3-millones-en-cosecha-de-cafe-2025-2026/"
+    },
+    {
+      "id": "h3",
+      "fecha": "2026-09-10",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "Adecafeh: la sequía golpeó sobre todo los cafetales de zonas bajas; los de partes altas, con sombra, están mejor protegidos.",
+      "fuente": "ICN Digital",
+      "url": "https://icndigital.com/exportadores-de-cafe-preven-superar-7-5-millones-de-sacos-en-2026-27/"
+    },
+    {
+      "id": "h4",
+      "fecha": "2026-05-19",
+      "region": "Honduras",
+      "tipo": "noticia",
+      "texto": "USDA: la incidencia promedio de roya subió de 7,57 % a 8,44 % hasta marzo de 2026.",
+      "fuente": "Centroamérica360",
+      "url": "https://www.centroamerica360.com/economia/la-produccion-de-cafe-en-honduras-creceria-9-en-2026-proyecta-eeuu/"
+    }
+  ]
 }

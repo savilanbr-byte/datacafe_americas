@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18T11:47:37Z",
+  "updatedAt": "2026-12-21T11:49:26Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8809,
+      "value": 26.8759,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": -0.0058,
+      "change": -0.005,
       "chgDec": 4,
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "BCH · La Prensa",
-      "url": "https://www.laprensa.hn/economia/precio-dolar-registra-nueva-baja-jueves-17-diciembre-honduras-CN32957063",
+      "url": "https://www.laprensa.hn/economia/precio-compra-venta-dolar-viernes-18-diciembre-2026-honduras-DO32965688",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,8809 y venta L27,0153 el jueves 17, −L0,0058 frente al miércoles 16 (L26,8867). El BCH reporta un deslizamiento acumulado de 1,97 % en 2026 al 10-dic y prevé cerrar el año por debajo del 2 % (Tunota)."
+      "note": "Compra L26,8759 y venta L27,0103 el viernes 18, −L0,0050 frente al jueves 17 (L26,8809). El BCH reportaba al 10-dic un deslizamiento acumulado de 1,97 % en 2026 y prevé cerrar el año por debajo del 2 % (Tunota)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
@@ -34,7 +34,7 @@
       "asOf": "2026-09-30",
       "source": "IHCAFE · El Heraldo",
       "url": "https://www.elheraldo.hn/economia/ventas-cafe-honduras-sumaron-2-285-millones-dolares-ano-cosecha-2025-2026-FD32206425",
-      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27 al 27-nov (IHCAFE, El Heraldo 3-dic): 136.441 qq, −16 % interanual, por US$38,6 M a US$283,09/qq. El 16-dic el IHCAFE habló de más de 397.000 qq exportados a más de 64 países (Hondudiario)."
+      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27 al 27-nov (IHCAFE, El Heraldo 3-dic): 136.441 qq, −16 % interanual, por US$38,6 M a US$283,09/qq. El 16-dic el IHCAFE habló de más de 397.000 qq exportados a más de 64 países (Hondudiario). Adecafeh al 11-dic: 238.000 sacos de 60 kg por US$88,4 M, casi igual que un año antes (Revista Flow)."
     },
     "expoValor": {
       "label": "Divisas cosecha 2025-26",
@@ -55,7 +55,7 @@
       "asOf": "2026-10-13",
       "source": "IHCAFE · La Prensa",
       "url": "https://www.laprensa.hn/economia/cafetaleros-hondurenos-preven-menos-exportacion-precio-cafe-AD32316688",
-      "note": "Sin la sequía serían más de 8 M, según el IHCAFE. Los exportadores (Adecafeh) esperan más de 7,5 M de sacos."
+      "note": "Sin la sequía serían más de 8 M, según el IHCAFE. Los exportadores (Adecafeh) estiman de forma preliminar unos 5,1 M de sacos de 60 kg (−8 %) y una producción cercana a 5,5 M (Revista Flow, 17-dic)."
     },
     "prod": {
       "label": "Producción 2026-27 (USDA)",

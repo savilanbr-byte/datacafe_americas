@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-18T11:47:37Z",
+  "updatedAt": "2026-12-21T11:49:26Z",
   "items": [
+    {
+      "id": "h49",
+      "scope": "hn",
+      "regiones": [
+        "agalta"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-20",
+      "source": "Hondudiario · COPECO",
+      "url": "https://www.hondudiario.com/2026/12/20/vientos-del-noreste-y-este-favoreceran-lluvias-aisladas-en-el-norte-del-pais/",
+      "title": "COPECO prevé un fin de semana mayormente seco, con lluvias aisladas solo en el norte",
+      "summary": "Para el domingo 20 COPECO anticipó condiciones mayormente secas, con lluvias débiles a moderadas aisladas por la tarde en el norte, noroccidente y nororiente; en el occidente máximas de 28 °C y mínimas de 13 °C, y en el oriente 31 °C y 18 °C. Buena ventana de secado al sol en el centro y occidente; en Yoro y el norte de Olancho sigue el riesgo de secado lento."
+    },
     {
       "id": "n48",
       "scope": "mundo",
@@ -10,6 +23,27 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 M de sacos en 2026-27 y más inventarios",
       "summary": "El informe semestral del USDA eleva la producción mundial a 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica +29,5 %) y existencias finales de 25,4 M (+13,8 %); para Honduras anticipa un alza de 4 %. Un mercado mejor abastecido resta soporte a la bolsa y a los diferenciales del café centroamericano."
+    },
+    {
+      "id": "h48",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-17",
+      "source": "Revista Flow · Adecafeh",
+      "url": "https://revistaflow.com/honduras-exporta-238-mil-sacos-de-cafe-pero-las-ventas-de-la-cosecha-caen-19/",
+      "title": "Adecafeh: 238.000 sacos exportados al 11-dic, pero las ventas de la cosecha caen 19 %",
+      "summary": "Al 11 de diciembre se embarcaron unos 238.000 sacos de 60 kg por US$88,4 M, casi igual que un año antes, pero las ventas acumuladas suman 544.000 sacos (−19 %); en noviembre salieron 64.000 sacos (−14 %). Los exportadores estiman de forma preliminar 5,1 M de sacos para el ciclo (−8 %): los productores venden más despacio a la espera de mejores precios, lo que da margen para negociar contratos de enero y febrero."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/coffee/news/610715",
+      "title": "El arábica supera los 280 ¢/lb, máximo de un mes, y Sucafina prevé 20 % menos arábica en Brasil 2027-28",
+      "summary": "El 17-dic el arábica pasó de 2,80 US$/lb, nivel no visto desde inicios de noviembre, por lluvias fuertes que dañaron la floración en Minas Gerais y el riesgo de un El Niño prolongado; Sucafina estima la cosecha brasileña 2027-28 en 66,95 M de sacos (−11,2 %), con el arábica en 39,15 M (−20 %). El rebote mejora el precio base para las ventas de diciembre-enero del lavado hondureño."
     },
     {
       "id": "h47",
@@ -33,6 +67,16 @@
       "summary": "El martes 15 el arábica de marzo subió 0,7 % a 272,70 ¢/lb y la robusta de marzo recuperó US$25 a US$2.654/t tras tocar un mínimo de tres años; las existencias certificadas de Nueva York marcaron un nuevo máximo de 441.219 sacos y las de Londres equivalen a 1,03 M de sacos. Con inventarios en alza y el informe mundial del USDA del 16-dic por delante, el precio base del lavado hondureño sigue sin soporte firme."
     },
     {
+      "id": "n50",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-16",
+      "source": "Forbes Brasil · Reuters · StoneX",
+      "url": "https://forbes.com.br/forbes-agro/2026/12/estoques-globais-de-cafe-devem-atingir-maior-nivel-ao-final-de-2027-aponta-stonex/",
+      "title": "StoneX: los inventarios mundiales de café llegarían a 58 M de sacos a fines de 2027, máximo desde 2020",
+      "summary": "StoneX calcula un superávit de 13,9 M de sacos en 2026 (producción de 187,7 M, +10,3 %; Brasil 77,2 M y Vietnam 32 M) y otro menor en 2027, con la producción mundial bajando 2,7 % a 182,6 M y Brasil 2027-28 en 71,3 M (−7,6 %). Más existencias limitan las subidas de la bolsa a mediano plazo, aunque la menor cosecha de arábica brasileña sostiene a los lavados."
+    },
+    {
       "id": "h46",
       "scope": "hn",
       "regiones": [
@@ -46,16 +90,6 @@
       "url": "https://extradigital.hn/alerta-verde-en-islas-de-la-bahia-atlantida-y-10-municipios-de-otros-cuatro-departamentos/",
       "title": "COPECO declara alerta verde en el norte por una vaguada y el primer frente frío de diciembre",
       "summary": "La alerta de 48 horas, desde el mediodía del 15, cubre Islas de la Bahía, Atlántida y municipios de Cortés, Santa Bárbara, Yoro y Colón, con hasta 80–100 mm en 24 horas en el litoral; un frente frío débil entra el 16. Para el comprador: posibles pausas en el secado al sol en Santa Bárbara y Yoro, conviene verificar la humedad del pergamino."
-    },
-    {
-      "id": "n45",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "La robusta cae a su mínimo de tres años y las existencias certificadas de NY suben a 413.877 sacos",
-      "summary": "El viernes 11 la robusta de marzo cayó 3,5 % a US$2.647/t y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb tras superar los 280 ¢ en la sesión; las existencias certificadas de Nueva York llegaron a 413.877 sacos, máximo de seis meses. Safras & Mercado estima 75,65 M de sacos para Brasil 2026-27 (61 % vendido) e Itaú BBA un superávit mundial: más inventario en bolsa resta soporte al precio base del lavado hondureño; el USDA publica su informe mundial el 16-dic."
     },
     {
       "id": "h41",
@@ -103,26 +137,6 @@
       "url": "https://www.elheraldo.hn/hondurenosenelmundo/viene-honduras-cafe-santa-barbara-cumple-10-anos-praga-republica-checa-subasta-navidena-PP32866458",
       "title": "Café de Finca Jerusalén (Santa Bárbara) cumple diez años en Praga y se subasta en Navidad",
       "summary": "El tostador checo Cafe Ebel subasta en línea del 7 al 13 de diciembre un lote de 50 kg de Parainema natural y Gesha honey de Finca Jerusalén (1.350–1.600 m), a 590 coronas (L1.531,90) la bolsa de 250 g. Muestra la demanda de microlotes de variedades y procesos especiales de Santa Bárbara con relación directa productor-tostador."
-    },
-    {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-08",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
-      "title": "El USDA eleva a 33,2 M de sacos la cosecha récord de Vietnam y prevé exportar 30,5 M",
-      "summary": "El USDA calcula 33,2 millones de sacos para Vietnam en 2026-27 (+4,7 %), de ellos 32 M de robusta, y exportaciones récord de 30,5 M de sacos tras 30,1 M en 2025-26 (+19 %). Más robusta en el mercado presiona los precios de los cafés de menor calidad y los blends, y resta poder de negociación a los diferenciales de los lavados hondureños de bajío."
-    },
-    {
-      "id": "n40",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-07",
-      "source": "Comunicaffe · StoneX",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
-      "title": "StoneX prevé que Brasil coseche 71,3 M de sacos en 2027-28, con menos arábica y robusta récord",
-      "summary": "En su primer estimado, StoneX calcula 71,3 millones de sacos para Brasil en 2027-28 (−7,6 % frente al récord de 2026-27): 44,7 M de arábica (−13,7 %, por año de baja bienal y podas) y 26,6 M de robusta (+4,7 %, máximo histórico). Un Brasil con menos arábica dentro de un año da soporte a los precios de los lavados como el hondureño para contratos a plazo."
     },
     {
       "id": "h40",
