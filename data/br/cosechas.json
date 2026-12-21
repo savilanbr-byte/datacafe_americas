@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:48:15Z",
+  "updatedAt": "2026-12-21T11:50:37Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -141,10 +141,10 @@
     "sul-de-minas": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "El exceso de lluvia tumba flores: RR Consultoria Rural ve hasta 60 % de las áreas con pérdida de la mitad del potencial y productores hablan de −30 a −40 % en 2027 (Cooxupé ya preveía −10 %); siguieron más de 140 mm del 5 al 7-dic.",
-      "fecha": "2026-12-04",
-      "fuente": "Bloomberg Línea · Climatempo",
-      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
+      "resumen": "Tras el noviembre más lluvioso en tres años (311 mm en Três Pontas), Procafé ve flores que no cuajan y frutos momificados y productores prevén −30 a −50 % de productividad; el INMET anticipa un verano aún más lluvioso en Minas.",
+      "fecha": "2026-12-15",
+      "fuente": "G1 · 4Poder (Epamig · Procafé)",
+      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
     },
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
@@ -165,10 +165,10 @@
     "rondonia": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "Tras casi un mes seco y ataques tempranos de broca, vuelven las lluvias: hasta 100 mm previstos del 30-nov al 4-dic, aunque el INMET ve diciembre algo seco en el centro-norte del estado.",
-      "fecha": "2026-11-28",
-      "fuente": "Canal Rural · INMET",
-      "url": "https://www.florestanoticias.com/2026/11/28/dezembro-comeca-com-chuvas-de-ate-100-mm-e-calorao-em-parte-do-pais/"
+      "resumen": "El INMET prevé lluvia bajo el promedio en toda la región Norte y calor de enero a marzo de 2027, riesgo para el llenado del grano de los robustas tras un cuajado irregular por el veranillo de octubre.",
+      "fecha": "2026-12-18",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
     },
     "conilon-es": {
       "ajusteSemanas": 0,
@@ -193,9 +193,62 @@
       "fecha": "2026-12-04",
       "fuente": "Bloomberg Línea",
       "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
+    },
+    "bahia-atlantico": {
+      "ajusteSemanas": 0,
+      "volumen": null,
+      "resumen": "El INMET prevé hasta 200 mm de lluvia sobre el promedio en el sur de Bahia entre enero y marzo de 2027, favorable para el llenado del conilon.",
+      "fecha": "2026-12-18",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
     }
   },
   "reportes": [
+    {
+      "id": "b31",
+      "fecha": "2026-12-18",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "INMET: de enero a marzo de 2027, lluvia sobre el promedio en todo el Sudeste (más de 200 mm extra en Minas) y temperaturas hasta 2 °C más altas, en pleno llenado del grano.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
+    },
+    {
+      "id": "b32",
+      "fecha": "2026-12-18",
+      "region": "rondonia",
+      "tipo": "noticia",
+      "texto": "INMET prevé lluvia bajo el promedio en toda la región Norte, incluida Rondônia, y temperaturas sobre lo normal de enero a marzo de 2027.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
+    },
+    {
+      "id": "b33",
+      "fecha": "2026-12-18",
+      "region": "bahia-atlantico",
+      "tipo": "noticia",
+      "texto": "INMET: el sur de Bahia tendría hasta 200 mm de lluvia sobre el promedio entre enero y marzo de 2027, con temperaturas más altas de lo normal.",
+      "fuente": "INMET",
+      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
+    },
+    {
+      "id": "b34",
+      "fecha": "2026-12-17",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "Faemg Senar: Minas cosechó 35,6 M de sacas en 2026 y la florada del arábica para 2027 fue muy desuniforme, con varias floradas y calidad en riesgo.",
+      "fuente": "Itatiaia (Faemg Senar) · Muzambinho.com",
+      "url": "https://muzambinho.com.br/2026/12/17/cafe-lidera-agro-mineiro-com-r-651-bi-mas-chuvas-e-bienalidade-colocam-safra-2027-em-alerta/"
+    },
+    {
+      "id": "b35",
+      "fecha": "2026-12-15",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "Noviembre dejó 311 mm en Três Pontas (el más lluvioso en tres años); Procafé ve flores que no cuajan y frutos momificados, y un productor prevé −30 a −50 % de productividad en 2027.",
+      "fuente": "G1 · 4Poder (Epamig · Procafé)",
+      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
+    },
     {
       "id": "b24",
       "fecha": "2026-12-11",
@@ -420,51 +473,6 @@
       "texto": "La floración del conilon en el Espírito Santo fue satisfactoria, aunque el agua sigue siendo clave para la cosecha 2027.",
       "fuente": "Comunicaffe · CEPEA",
       "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
-    },
-    {
-      "id": "b7",
-      "fecha": "2026-11-06",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "Hedgepoint: las lluvias sobre el promedio de septiembre y octubre apoyaron la floración 2027/28; el arábica bajaría por el ciclo bienal y el conilon podría crecer, con El Niño como riesgo en el primer trimestre de 2027.",
-      "fuente": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/430975-cafe-fecha-sexta-feira-em-alta-mas-arabica-perde-2-51-na-semana-robusta-acumula-valorizacao-de-2-06.html"
-    },
-    {
-      "id": "b4",
-      "fecha": "2026-10-30",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "El INMET prevé para noviembre lluvias reducidas en Minas y Espírito Santo y hasta +2 °C en el Sudeste, mes clave del cuajado de la safra 2027.",
-      "fuente": "Correio Braziliense · INMET",
-      "url": "https://www.correiobraziliense.com.br/brasil/2026/10/7530723-novembro-tera-calor-e-chuvas-intensas-no-brasil-veja-previsao.html"
-    },
-    {
-      "id": "b1",
-      "fecha": "2026-10-22",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "CEPEA: las floradas de la cosecha 2027-28 salieron como se esperaba y el cuajado inicial es bueno, pero el calor intenso y El Niño mantienen el riesgo de aborto de frutos.",
-      "fuente": "Itatiaia",
-      "url": "https://www.itatiaia.com.br/agro/florada-do-cafe-comeca-bem-mas-calor-e-el-nino-acendem-alerta-para-a-safra-aponta-cepea/"
-    },
-    {
-      "id": "b3",
-      "fecha": "2026-10-19",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "Hedgepoint ve un buen arranque de la safra 2027/28 con florada fuerte y lluvias abundantes en octubre, pero avisa de olas de calor en el 4.º trimestre y que el conilon de ES y Bahia es más vulnerable al El Niño.",
-      "fuente": "Globo Rural · Extra de Rondônia",
-      "url": "https://extraderondonia.com.br/2026/10/19/safra-de-cafe-2027-28-tem-bom-desenvolvimento-mas-el-nino-ainda-gera-riscos/"
-    },
-    {
-      "id": "b2",
-      "fecha": "2026-09-24",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "Conab: cosecha 2026 récord de 67,6 M de sacas (arábica 48,2 M, +34,8 %; conilon 19,4 M, −6,6 %).",
-      "fuente": "Conab",
-      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf"
     }
   ]
 }

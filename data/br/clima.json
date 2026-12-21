@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:48:14Z",
+  "updatedAt": "2026-12-21T11:50:37Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,37 +22,36 @@
     ]
   },
   "impactos": [
-    "Minas y São Paulo siguen en el cuajado (pegamento) de la safra 2027-28 tras el noviembre más lluvioso en tres años (311 mm en Três Pontas): Procafé prevé una cosecha por debajo del promedio en el Sul de Minas y StoneX calcula el arábica 2027 en 44,7 M de sacas (−13,7 %). El INMET devuelve 80–100 mm al centro-sur de Minas y São Paulo hasta el 21-dic: espere más enfermedades, maduración desigual y calidad dispar en 2027.",
-    "En el Espírito Santo, el conilon cuajó bien y StoneX proyecta un récord de 26,6 M de sacas en 2027, pero el norte capixaba sigue casi sin lluvia esta semana y El Niño puede traer calor y sequía hasta inicios de 2027; el riego será clave.",
-    "Bahia es la zona más expuesta: tras el aviso rojo de calor del 9 al 14-dic en el oeste (Cerrado da Bahia, irrigado), el INMET no prevé lluvia relevante en el centro-este del estado hasta el 21-dic, y el litoral sur solo tendría chubascos de hasta 10 mm. Rondônia recibe 60–80 mm en el norte del estado.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA, 10-dic), el llenado del grano (enero a abril) es el próximo riesgo. Hoy sobra café: el productor vendió solo 62 % de la safra 2026-27 (Safras), el conilon perdió el piso de R$800 en varias plazas (Archer) y el CEPEA lo marcó en R$812,38 el 17-dic (~US$143 por saca con el dólar a R$5,68), mientras el arábica subió a R$1.667,87 (~US$294) con NY en máximo de seis semanas."
+    "Minas y São Paulo pasan del cuajado (pegamento) al llenado del grano (granação) de la safra 2027 con un verano que el INMET ve más lluvioso (más de 200 mm extra en Minas de enero a marzo) y hasta 2 °C más cálido. Tras un noviembre récord de lluvia, Procafé ya ve flores perdidas y frutos momificados en el Sul de Minas: espere una cosecha arábica menor (StoneX: 44,7 M de sacas, −13,7 %), maduración desigual y más defectos.",
+    "En el Espírito Santo el conilon cuajó bien y StoneX proyecta un récord nacional de 26,6 M de sacas en 2027; el riesgo es el calor de El Niño en el norte capixaba, donde el riego será decisivo. El sur de Bahia (Bahia Atlântico) tendría hasta 200 mm sobre el promedio, favorable para el conilon local.",
+    "Rondônia es la zona a vigilar: el INMET prevé lluvia bajo el promedio en toda la región Norte y temperaturas altas de enero a marzo, justo en el llenado del grano de los robustas amazónicos.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el mercado ya paga el riesgo en el arábica: el CEPEA subió a R$1.690,16 el 18-dic (~US$299 por saca con el dólar a R$5,66), mientras el conilon sigue barato en R$824,26 (~US$146). Hay oferta disponible (el productor vendió 62 % de la safra 2026-27): conviene cubrir arábica de calidad para el primer semestre y no apurar compras de conilon."
   ],
   "avisos": {
-    "source": "INMET · Procafé · CEPEA",
-    "asOf": "2026-12-14",
-    "headline": "La lluvia vuelve al centro-sur de Minas y São Paulo hasta el 21-dic, mientras el norte del ES y Bahia siguen secos",
+    "source": "INMET · Epamig · Procafé",
+    "asOf": "2026-12-21",
+    "headline": "Empieza un verano con más lluvia y calor en Minas y el Sudeste; el Norte (Rondônia) iría bajo el promedio",
     "items": [
-      "INMET (14-dic): entre el 14 y el 21-dic, 80–100 mm en el centro-sur de Minas, São Paulo y Río; 40–70 mm en el extremo sur del ES; menos de 20 mm en el centro-sur capixaba y volúmenes casi nulos en el norte del ES y el centro-este de Bahia; 60–80 mm en el norte de Rondônia.",
-      "INMET (9-dic): aviso rojo de ola de calor del 9 al 14-dic en el centro y oeste de Bahia (Luís Eduardo Magalhães, São Desidério, Correntina), con hasta 5 °C sobre lo normal.",
-      "Epamig y Procafé (14-dic): noviembre dejó 311 mm en Três Pontas (Sul de Minas) y Lavras quedó 193 % sobre su promedio; Procafé ve una safra 2027 por debajo del promedio por flores que no se desarrollaron.",
-      "CEPEA (9-dic): la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, pero la nubosidad reduce la luz; El Niño puede traer veranillos y calor de enero a marzo."
+      "INMET (18-dic), pronóstico enero–marzo 2027: lluvia sobre el promedio en todo el Sudeste, con más de 200 mm extra en Minas Gerais; hasta 200 mm extra en el sur de Bahia y en Paraná; lluvia bajo el promedio en toda la región Norte; temperaturas hasta 2 °C sobre lo normal en el Sudeste. El Niño llegaría a su máximo en el verano.",
+      "INMET (20 y 21-dic): la semana de Navidad arranca con calor, chubascos y tormentas en Minas y el Sudeste tras los daños del fin de semana; la lluvia disminuye el 23 y 24-dic. Para enero se esperan temporales y para febrero posibles veranillos (veranico).",
+      "Epamig y Procafé (15-dic): noviembre dejó 311 mm en Três Pontas, el más lluvioso en tres años; Procafé advierte flores que no cuajan y frutos momificados, y productores del Sul de Minas prevén −30 a −50 % de productividad en 2027."
     ],
     "links": [
       {
-        "t": "Revista Cultivar · INMET 14 a 21-dic",
-        "url": "https://revistacultivar.com.br/noticias/inmet-previsao-do-tempo-entre-os-dias-14-a-21-de-dezembro-de-2026"
+        "t": "INMET · pronóstico del verano 2027 (18-dic)",
+        "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
       },
       {
-        "t": "INMET · ola de calor en el Nordeste (9-dic)",
-        "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias"
+        "t": "Estado de Minas · el verano en Minas (20-dic)",
+        "url": "https://www.em.com.br/gerais/2026/12/7557562-verao-chega-a-minas-com-previsao-de-mais-calor-e-chuva-veja-o-que-esperar.html"
       },
       {
-        "t": "O Corvo-Veloz · lluvia de noviembre en el Sul de Minas",
-        "url": "https://www.ocorvoveloz.com.br/2026/12/cafe-novembro-foi-o-mais-chuvoso-em.html"
+        "t": "O Tempo · calor y temporales en el Sudeste (21-dic)",
+        "url": "https://otempo.com.br/brasil/2026/12/21/apos-estragos-no-fim-de-semana-sudeste-tera-calor-e-novos-temporais"
       },
       {
-        "t": "Portal do Agronegócio · CEPEA y clima (9-dic)",
-        "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28"
+        "t": "4Poder (G1) · exceso de lluvia en el Sul de Minas (15-dic)",
+        "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
       }
     ]
   },
