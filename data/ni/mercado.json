@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:58:00Z",
+  "updatedAt": "2026-12-21T11:49:18Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio oficial del BCN",
@@ -14,16 +14,16 @@
       "note": "Deslizamiento de 0 % en 2026: el mismo valor todo el año."
     },
     "expo": {
-      "label": "Precio promedio de exportación 2026 (ene–sep)",
-      "value": 285.6,
+      "label": "Precio promedio de exportación 2026 (ene–oct)",
+      "value": 283.5,
       "dec": 2,
       "unit": "USD/quintal",
-      "changePct": 4.8,
+      "changePct": 4.0,
       "chgDec": 1,
-      "asOf": "2026-11-24",
-      "source": "BCN · Agrolatam (La Prensa)",
-      "url": "https://www.agrolatam.com/agricultura-latam/la-sequia-retrasa-la-cosecha-de-cafe-en-nicaragua-y-preocupa-a-miles-de-productores/",
-      "note": "Año calendario: enero a septiembre de 2026. changePct frente al promedio de todo 2025 (US$272,50). Más de US$300 en enero y febrero, US$220,70 en julio y US$169,10 en septiembre, según el BCN: el precio viene bajando. El promedio del año cafetero 2024-25 fue US$274,60."
+      "asOf": "2026-12-15",
+      "source": "BCN · La Prensa",
+      "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
+      "note": "Año calendario: enero a octubre de 2026. changePct frente al promedio de todo 2025 (US$272,50): unos US$11 más por quintal. De enero a septiembre era US$285,60; el precio viene bajando (US$220,70 en julio y US$169,10 en septiembre, según el BCN). El promedio del año cafetero 2024-25 fue US$274,60."
     },
     "expoValor": {
       "label": "Exportaciones de 2026 a octubre",
@@ -33,7 +33,7 @@
       "asOf": "2026-12-15",
       "source": "La Prensa (cifras oficiales)",
       "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
-      "note": "Año calendario: enero a octubre de 2026 (régimen general). La nota no da el volumen en quintales oro ni la comparación con enero–octubre de 2025. A septiembre eran US$691 M (BCN): octubre sumó solo unos US$5 M por el retraso de la cosecha 2026-27. 2025 completo: récord de US$918,4 M con 3,37 M de quintales."
+      "note": "Año calendario: enero a octubre de 2026 (régimen general). Con el precio promedio de US$283,50 por quintal, equivale a unos 2,45 M de quintales oro (cálculo: US$696 M ÷ US$283,50); la nota no da la comparación con enero–octubre de 2025. A septiembre eran US$691 M (BCN): octubre sumó solo unos US$5 M por el retraso de la cosecha 2026-27. 2025 completo: récord de US$918,4 M con 3,37 M de quintales."
     },
     "est": {
       "label": "Proyección cosecha 2026-27 (BCN)",
