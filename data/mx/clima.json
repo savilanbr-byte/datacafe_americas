@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:48:23Z",
+  "updatedAt": "2026-12-21T11:48:52Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,28 +23,28 @@
   },
   "impactos": [
     "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), el Pacífico sigue seco y cálido (35–40 °C en las costas de Guerrero, Oaxaca y Chiapas): en el Soconusco, la Sierra de Chiapas y Atoyac la maduración es despareja; espera lotes irregulares y poca oferta.",
-    "Tras los frentes 12 y 13, el frente 14 trae otra tanda de lluvias fuertes a muy fuertes al oriente el 18 y 19-dic, en pleno corte en Veracruz centro y en el robusta de Tezonapa–Tuxtepec: riesgo de fruta caída, pergamino húmedo y fermentos; prioriza lotes ya secos y pide humedad garantizada.",
-    "Las heladas se repiten en las sierras (−5 a 0 °C en Puebla; 0 a 5 °C en San Luis Potosí, Hidalgo, Veracruz y Oaxaca): pueden dañar fruta y hojas en la Sierra Norte, la Huasteca y la Mazateca y recortar jornadas de corte; revisa daños antes de cerrar contratos.",
+    "Tras los frentes 12, 13 y 14, llega una segunda tormenta invernal desde el 21–22-dic con más frío en el centro y el oriente; en pleno corte en Veracruz centro y en el robusta de Tezonapa–Tuxtepec, las lluvias intermitentes siguen complicando el secado: prioriza lotes ya secos y pide humedad garantizada.",
+    "Las heladas se repiten en las sierras (−5 a 0 °C en Puebla el 20-dic; 0 a 5 °C en Hidalgo, Veracruz y Oaxaca): pueden dañar fruta y hojas en la Sierra Norte, la Huasteca y la Mazateca y recortar jornadas de corte; revisa daños antes de cerrar contratos.",
     "En los Altos, Norte y Selva de Chiapas las lluvias repetidas complican el secado al sol al arranque del corte; los lotes con camas elevadas y buena trazabilidad ya se pagan hasta 110 MXN/kg de pergamino en comunidades de altura.",
-    "En precios, la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café el 10-dic con ~30 % menos cosecha en el centro de Veracruz, y Nestlé paga 53 MXN/kg por la bola de robusta; con el FIX en 19,93 pesos por dólar (17-dic) y el arábica de vuelta a 279 ¢/lb, el precio en pesos al productor se sostiene pese a la previsión del USDA de cosecha mundial récord."
+    "En precios, la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café el 10-dic con ~30 % menos cosecha en el centro de Veracruz, y Nestlé paga 53 MXN/kg por la bola de robusta; con el FIX por encima de 20 pesos por dólar (20,09 el 18-dic) y el arábica en su máximo de seis semanas, el precio en pesos al productor se sostiene pese a la previsión del USDA de cosecha mundial récord."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-17",
-    "headline": "Tras el frente frío 13, el SMN prevé que el frente frío 14 recorra rápido el noreste y el oriente del país el viernes 18 y el sábado 19, con lluvias fuertes a muy fuertes y heladas en las sierras del centro y el oriente.",
+    "asOf": "2026-12-21",
+    "headline": "Tras el frente frío 14, el SMN prevé que un nuevo frente frío origine la segunda tormenta invernal desde el 21-dic, con un descenso marcado de temperatura desde la madrugada del 22-dic en el norte, noreste y centro, y heladas en las sierras del centro y el oriente.",
     "items": [
-      "Viernes 18 y sábado 19: lluvias fuertes a muy fuertes en el oriente (litoral del Golfo y su vertiente), con riesgo de encharcamientos e inundaciones; persisten lluvias en el sureste tras el frente 13.",
-      "Mínimas de −5 a 0 °C en las zonas serranas de Puebla y de 0 a 5 °C con posibles heladas en las partes altas de San Luis Potosí, Hidalgo, Veracruz y Oaxaca.",
+      "Domingo 20: mínimas de −5 a 0 °C con heladas en las zonas serranas de Puebla y de 0 a 5 °C en las de Hidalgo y Oaxaca; chubascos en Veracruz.",
+      "Lunes 21: intervalos de chubascos en Veracruz, Oaxaca y Chiapas, y rachas de 50 a 70 km/h en el Istmo y el golfo de Tehuantepec.",
       "Las costas del Pacífico (Guerrero, Oaxaca y Chiapas) siguen cálidas y secas, con máximas de 35 a 40 °C."
     ],
     "links": [
       {
-        "t": "El Informador · frente frío 14: cuándo llega y qué estados tendrán heladas (17-dic)",
-        "url": "https://www.informador.mx/mexico/frente-frio-14-cuando-llega-y-que-estados-tendran-heladas-20261217-0034.html"
+        "t": "Callejero · lluvias, heladas y bajas temperaturas en Puebla y estados vecinos (20-dic)",
+        "url": "https://callejero.mx/preven-lluvias-heladas-y-bajas-temperaturas-en-puebla-y-estados-vecinos/"
       },
       {
-        "t": "Infobae · clima del jueves 17 de diciembre (frente frío 13)",
-        "url": "https://www.infobae.com/mexico/2026/12/17/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-jueves-17-de-diciembre-frente-frio-13-traera-lluvias-fuertes-y-evento-de-norte/"
+        "t": "UnoTV · entra el invierno y nueva tormenta invernal (21-dic)",
+        "url": "https://www.unotv.com/clima/lluvias-mexico-lunes-21-diciembre/"
       },
       {
         "t": "SMN · pronóstico extendido a 96 horas",
