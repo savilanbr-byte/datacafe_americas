@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:43Z",
+  "updatedAt": "2026-12-21T11:48:58Z",
   "temporada": "2026-27",
   "fuente": "1Zpresso (Anacafé)",
   "url": "https://1zpresso.coffee/guatemalan-coffee-guide/",
@@ -129,6 +129,60 @@
   },
   "reportes": [
     {
+      "id": "g9",
+      "fecha": "2026-12-18",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "MAGA renovó la alerta por mínimas bajo 5 °C el 19 y 20 de diciembre en zonas altas del occidente (café expuesto); 85,5 % del territorio agrícola con humedad del suelo bajo 25 %.",
+      "fuente": "La Hora · MAGA",
+      "url": "https://lahora.gt/nacionales/hbeteta/2026/12/18/maga-alerta-a-agricultores-por-bajas-temperaturas-previstas-para-este-fin-de-semana-now/"
+    },
+    {
+      "id": "g8",
+      "fecha": "2026-12-15",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "MAGA alertó a 74 municipios de Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché por mínimas de hasta 3 °C, con el café entre los cultivos expuestos y el 82 % del territorio agrícola con humedad del suelo bajo 25 %.",
+      "fuente": "Infobae · MAGA",
+      "url": "https://www.infobae.com/guatemala/2026/12/15/agricultura-mantiene-alerta-a-productores-de-74-municipios-por-minimas-de-hasta-3-grados-y-su-impacto-agricola-guatemalteca/"
+    },
+    {
+      "id": "g7",
+      "fecha": "2026-11-28",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "MAGA alertó por mínimas de menos de 5 °C y ráfagas de más de 45 km/h del 27 al 30-nov en 99 municipios de Huehuetenango, San Marcos, Quetzaltenango, Sololá, Chimaltenango, Quiché y Totonicapán, con el café entre los cultivos expuestos.",
+      "fuente": "Infobae · MAGA",
+      "url": "https://www.infobae.com/guatemala/2026/11/28/los-cultivos-de-99-municipios-guatemaltecos-enfrentan-riesgo-por-temperaturas-de-hasta-cinco-grados-celsius/"
+    },
+    {
+      "id": "g5",
+      "fecha": "2026-11-06",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "Sucafina proyecta que la cosecha de Centroamérica y México caiga 9,3 % en 2026-27, con Guatemala bajando menos que Honduras y México.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/honduras/2026/11/06/la-cosecha-de-cafe-de-centroamerica-y-mexico-caeria-93-hasta-menos-de-18-millones-de-sacos/"
+    },
+    {
+      "id": "g4",
+      "fecha": "2026-11-03",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "Anacafé recortó de 4,2 a 3,8 M de quintales la exportación esperada de 2026-27 por El Niño.",
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/el-cafe-guatemalteco-rompe-record-de-ingresos-que-impulso-las-exportaciones-y-que-viene-para-2027/"
+    },
+    {
+      "id": "g6",
+      "fecha": "2026-11-03",
+      "region": "Guatemala",
+      "tipo": "noticia",
+      "texto": "INSIVUMEH: déficit de lluvia de 29 % en el Pacífico y el Altiplano Central y de 17 % en Occidente; los mayores faltantes en Chiquimula, Santa Rosa, Jutiapa y Sololá.",
+      "fuente": "IberoNews",
+      "url": "https://iberonewsla.com/exportaciones-cafe-guatemala-record-proyeccion-2027/"
+    },
+    {
       "id": "g1",
       "fecha": "2026-09-16",
       "region": "Guatemala",
@@ -154,42 +208,6 @@
       "texto": "El barrenador Xylosandrus compactus se detectó en septiembre de 2025 en San Marcos, Quetzaltenango, Retalhuleu y Zacapa.",
       "fuente": "Daily Coffee News",
       "url": "https://dailycoffeenews.com/2026/05/12/guatemala-coffee-report-production-up-as-arabica-plantings-mature/"
-    },
-    {
-      "id": "g4",
-      "fecha": "2026-11-03",
-      "region": "Guatemala",
-      "tipo": "noticia",
-      "texto": "Anacafé recortó de 4,2 a 3,8 M de quintales la exportación esperada de 2026-27 por El Niño.",
-      "fuente": "Prensa Libre",
-      "url": "https://www.prensalibre.com/economia/el-cafe-guatemalteco-rompe-record-de-ingresos-que-impulso-las-exportaciones-y-que-viene-para-2027/"
-    },
-    {
-      "id": "g5",
-      "fecha": "2026-11-06",
-      "region": "Guatemala",
-      "tipo": "noticia",
-      "texto": "Sucafina proyecta que la cosecha de Centroamérica y México caiga 9,3 % en 2026-27, con Guatemala bajando menos que Honduras y México.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/honduras/2026/11/06/la-cosecha-de-cafe-de-centroamerica-y-mexico-caeria-93-hasta-menos-de-18-millones-de-sacos/"
-    },
-    {
-      "id": "g6",
-      "fecha": "2026-11-03",
-      "region": "Guatemala",
-      "tipo": "noticia",
-      "texto": "INSIVUMEH: déficit de lluvia de 29 % en el Pacífico y el Altiplano Central y de 17 % en Occidente; los mayores faltantes en Chiquimula, Santa Rosa, Jutiapa y Sololá.",
-      "fuente": "IberoNews",
-      "url": "https://iberonewsla.com/exportaciones-cafe-guatemala-record-proyeccion-2027/"
-    },
-    {
-      "id": "g7",
-      "fecha": "2026-11-28",
-      "region": "Guatemala",
-      "tipo": "noticia",
-      "texto": "MAGA alertó por mínimas de menos de 5 °C y ráfagas de más de 45 km/h del 27 al 30-nov en 99 municipios de Huehuetenango, San Marcos, Quetzaltenango, Sololá, Chimaltenango, Quiché y Totonicapán, con el café entre los cultivos expuestos.",
-      "fuente": "Infobae · MAGA",
-      "url": "https://www.infobae.com/guatemala/2026/11/28/los-cultivos-de-99-municipios-guatemaltecos-enfrentan-riesgo-por-temperaturas-de-hasta-cinco-grados-celsius/"
     }
   ]
 }
