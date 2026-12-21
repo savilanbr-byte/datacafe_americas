@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:54:47Z",
+  "updatedAt": "2026-12-21T11:57:35Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -175,10 +175,10 @@
     "brasil-arabica": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Cosecha 2026 terminada (Conab 48,21 M sacos de arábica). El arábica 2027/28 está en cuajado: StoneX lo calcula en 44,7 M sacos (−13,7 %) por floraciones dañadas por exceso de lluvia; Cepea vigila el llenado de enero a marzo. Solo ~4 % de 2027 está vendido.",
-      "fecha": "2026-12-11",
-      "fuente": "Safras & Mercado · Cepea",
-      "url": "https://safras.com.br/91260-2"
+      "resumen": "El arábica 2027 está en cuajado y formación de frutos. El exceso de lluvia de noviembre en el Sul de Minas (311 mm) y las floraciones fuera de época apuntan a menos volumen y peor calidad; StoneX lo calcula en 44,7 M sacos (−13,7 %).",
+      "fecha": "2026-12-15",
+      "fuente": "4poder / g1 Sul de Minas · Epamig",
+      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
     },
     "brasil-conilon": {
       "ajusteSemanas": 0,
@@ -191,10 +191,10 @@
     "honduras": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "Corte en pleno pico (diciembre–febrero concentra 80–85 % de la producción). La SAG prevé una cosecha ligeramente menor que los ~7,7 millones de quintales del ciclo anterior por El Niño y más roya.",
-      "fecha": "2026-12-13",
-      "fuente": "Infobae · SAG",
-      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
+      "resumen": "Corte en calendario: el IHCAFE ubica el pico en la segunda quincena de diciembre, enero y febrero, con falta de corteros (120–125 lempiras por lata). ADECAFEH: 238 mil sacos exportados al 11-dic (+0,2 %), ventas 19 % abajo y pronóstico de 5,1 M sacos exportados.",
+      "fecha": "2026-12-16",
+      "fuente": "Diario Roatán · IHCAFE / ADECAFEH",
+      "url": "https://diarioroatan.com/falta-de-mano-de-obra-amenaza-la-cosecha-de-cafe-en-honduras-y-productores-necesitan-mas-de-un-millon-de-corteros/"
     },
     "el-salvador": {
       "ajusteSemanas": 0,
@@ -207,10 +207,10 @@
     "guatemala": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Anacafé teme que la falta de lluvias recorte entre 5% y 15% la cosecha 2026-27.",
-      "fecha": "2026-09-16",
-      "fuente": "Prensa Libre",
-      "url": "https://www.prensalibre.com/economia/exportaciones-de-cafe-crecen-pero-preocupa-deficit-de-lluvia-que-se-reflejaria-en-cosecha-2026-2027/"
+      "resumen": "El USDA proyecta −10,2 % para 2026-27 y Anacafé temía recortes de 5–15 % por la falta de lluvias; a mediados de diciembre hay alerta de frío (3–5 °C) con suelos secos en el altiplano.",
+      "fecha": "2026-12-18",
+      "fuente": "UPI · USDA / Infobae · MAGA",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
     },
     "mexico": {
       "ajusteSemanas": 0,
@@ -247,10 +247,10 @@
     "venezuela": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El ministro de Agricultura estima +15 % en la cosecha 2026-27; su comercialización ya suma 1.770 t exportadas (último envío de 57 t a Turquía).",
-      "fecha": "2026-11-21",
-      "fuente": "Diario El Oriental",
-      "url": "https://diarioeloriental.com/venezuela-alcanza-1-770-toneladas-de-cafe-exportadas-desde-lara/"
+      "resumen": "El pico de cosecha fue del 29-nov al 12-dic; calor y falta de agua bajan rendimientos en Lara y Portuguesa frente a la estimación de Fedeagro de 1,8 M quintales para 2026-27.",
+      "fecha": "2026-12-14",
+      "fuente": "La Prensa de Lara",
+      "url": "https://laprensadelara.com/nacionales/alza-de-temperaturas-cacao-y-cafe/"
     },
     "peru": {
       "ajusteSemanas": 0,
@@ -262,6 +262,78 @@
     }
   },
   "reportes": [
+    {
+      "id": "a46",
+      "fecha": "2026-12-18",
+      "region": "guatemala",
+      "tipo": "noticia",
+      "texto": "El USDA (diciembre) proyecta que la producción de Guatemala 2026-27 caiga 10,2 %.",
+      "fuente": "UPI · USDA",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
+    },
+    {
+      "id": "a47",
+      "fecha": "2026-12-18",
+      "region": "el-salvador",
+      "tipo": "noticia",
+      "texto": "El USDA (diciembre) proyecta que la producción de El Salvador 2026-27 caiga 6,6 %.",
+      "fuente": "UPI · USDA",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
+    },
+    {
+      "id": "a48",
+      "fecha": "2026-12-18",
+      "region": "nicaragua",
+      "tipo": "noticia",
+      "texto": "El USDA (diciembre) proyecta que la producción de Nicaragua 2026-27 caiga 4,7 %.",
+      "fuente": "UPI · USDA",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
+    },
+    {
+      "id": "a49",
+      "fecha": "2026-12-18",
+      "region": "costa-rica",
+      "tipo": "noticia",
+      "texto": "El USDA (diciembre) proyecta que la producción de Costa Rica 2026-27 suba 3,4 %, mientras Procomer reporta exportaciones de café oro 8 % abajo de enero a noviembre.",
+      "fuente": "UPI · USDA / La Nación · Procomer",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
+    },
+    {
+      "id": "a44",
+      "fecha": "2026-12-16",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "El IHCAFE ubica el pico de corte en la segunda quincena de diciembre, enero y febrero; se necesitan más de un millón de corteros y se pagan 120–125 lempiras por lata.",
+      "fuente": "Diario Roatán · IHCAFE",
+      "url": "https://diarioroatan.com/falta-de-mano-de-obra-amenaza-la-cosecha-de-cafe-en-honduras-y-productores-necesitan-mas-de-un-millon-de-corteros/"
+    },
+    {
+      "id": "a42",
+      "fecha": "2026-12-15",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "En el Sul de Minas cayeron 311 mm en noviembre (casi el doble que en 2025) y hubo floraciones fuera de época; se teme mal cuajado y frutos momificados, con productores que esperan caídas de 30 % a 50 % en la cosecha 2027.",
+      "fuente": "4poder / g1 Sul de Minas · Epamig, Procafé",
+      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
+    },
+    {
+      "id": "a45",
+      "fecha": "2026-12-15",
+      "region": "guatemala",
+      "tipo": "noticia",
+      "texto": "Alerta del MAGA por mínimas de 3–5 °C en 74 municipios del altiplano occidental, con el café expuesto; el 82 % del suelo agrícola tiene humedad por debajo de 25 %.",
+      "fuente": "Infobae · MAGA",
+      "url": "https://www.infobae.com/guatemala/2026/12/15/agricultura-mantiene-alerta-a-productores-de-74-municipios-por-minimas-de-hasta-3-grados-y-su-impacto-agricola-guatemalteca/"
+    },
+    {
+      "id": "a51",
+      "fecha": "2026-12-14",
+      "region": "venezuela",
+      "tipo": "noticia",
+      "texto": "El pico de cosecha fue del 29 de noviembre al 12 de diciembre; el calor y la falta de agua bajan rendimientos en Portuguesa y Lara frente a la estimación de Fedeagro de 1,8 millones de quintales para 2026-2027.",
+      "fuente": "La Prensa de Lara",
+      "url": "https://laprensadelara.com/nacionales/alza-de-temperaturas-cacao-y-cafe/"
+    },
     {
       "id": "a35",
       "fecha": "2026-12-13",
@@ -290,6 +362,15 @@
       "url": "https://safras.com.br/91260-2"
     },
     {
+      "id": "a43",
+      "fecha": "2026-12-11",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "ADECAFEH: 238 mil sacos de 60 kg exportados al 11-dic (+0,2 %) y ventas de 544 mil sacos (−19 %); pronostica exportaciones de 5,1 millones de sacos.",
+      "fuente": "ADECAFEH",
+      "url": "https://exportadoresdecafe.com/cifras"
+    },
+    {
       "id": "a38",
       "fecha": "2026-12-10",
       "region": "mexico",
@@ -315,6 +396,15 @@
       "texto": "Cepea: las lluvias de inicios de diciembre favorecen el cuajado del arábica 2027/28, pero la nubosidad limita la luz y preocupa una segunda quincena más seca para el llenado.",
       "fuente": "Agrolink · Cepea",
       "url": "https://www.agrolink.com.br/noticias/cafe-cepea--setor-segue-atento-ao-clima-e-ao-enchimento-de-graos_522101.html"
+    },
+    {
+      "id": "a50",
+      "fecha": "2026-12-07",
+      "region": "mexico",
+      "tipo": "noticia",
+      "texto": "El USDA estima 4.135.000 sacos de 60 kg para México en 2026-27, cosechados en 658 mil ha (16 % menos que en 2006).",
+      "fuente": "El Imparcial · USDA",
+      "url": "https://www.elimparcial.com/dinero/2026/12/07/la-cosecha-de-cafe-en-mexico-se-ha-reducido-de-780-mil-a-658-mil-hectareas-en-20-anos-y-deja-estancada-la-produccion-en-unos-413-millones-de-sacos-mientras-roya-sequias-falta-de-credito-y-migracion-golpean-los-cultivos-y-aceleran-el-cambio-hacia-robusta/"
     },
     {
       "id": "a32",
@@ -441,96 +531,6 @@
       "texto": "AMECAFÉ: el corte ya arrancó en la Costa-Sierra de Chiapas, pero el volumen llegaría solo al 60 % del año pasado por la sequía y la falta de cortadores; el estado produce unos 1,5 millones de quintales.",
       "fuente": "Cuarto Poder · AMECAFÉ",
       "url": "https://www.cuartopoder.mx/chiapas/caera-cosecha-de-cafe-a-un-40-/598493"
-    },
-    {
-      "id": "a16",
-      "fecha": "2026-11-15",
-      "region": "colombia",
-      "tipo": "noticia",
-      "texto": "El Comité de Cafeteros de Caldas proyecta el pico de recolección entre el 7 y el 13 de diciembre (antes llegaba a fines de septiembre e inicios de octubre), con déficit de recolectores y un pago medio de $1.348/kg de cereza.",
-      "fuente": "BC Noticias · Comité de Cafeteros de Caldas",
-      "url": "https://www.bcnoticias.com.co/cosecha-cafetera-en-caldas-tendra-su-pico-en-diciembre-y-buscan-recolectores-en-cauca-y-narino/"
-    },
-    {
-      "id": "a17",
-      "fecha": "2026-11-13",
-      "region": "mexico",
-      "tipo": "noticia",
-      "texto": "En las Altas Montañas de Veracruz la cereza de la cosecha 2026-27 se pagaba entre 14,20 y 16,10 pesos/kg al 12 de noviembre, con promedio de 15,40 pesos/kg en Huatusco-Ixhuatlán.",
-      "fuente": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/cafe-cereza-alcanza-los-16-10-pesos-por-kilo-en-las-altas-montanas/"
-    },
-    {
-      "id": "a22",
-      "fecha": "2026-11-13",
-      "region": "brasil-arabica",
-      "tipo": "noticia",
-      "texto": "La primera gran floración en Sul de Minas y Alta Mogiana llegó en septiembre, cerca de un mes antes de lo habitual, por lo que la recolección de arábica 2027 podría empezar hacia mayo; el Inmet prevé calor sobre la media.",
-      "fuente": "Portal do Agronegócio · Inmet",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-2027-florada-antecipada-exige-atencao-a-nutricao-e-ao-pegamento-dos-frutos"
-    },
-    {
-      "id": "a18",
-      "fecha": "2026-11-11",
-      "region": "brasil-arabica",
-      "tipo": "noticia",
-      "texto": "Cooxupé estima de forma preliminar que la cosecha 2027 en su área quedará un 10 % por debajo de su potencial por floraciones múltiples e irregulares asociadas a El Niño.",
-      "fuente": "Notícias Agrícolas · Cooxupé",
-      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431215-cafe-cooxupe-avalia-quebra-de-potencial-de-safra-de-10-para-2027-durante-a-sic.html"
-    },
-    {
-      "id": "a12",
-      "fecha": "2026-11-06",
-      "region": "colombia",
-      "tipo": "noticia",
-      "texto": "La producción de octubre fue 1,114 M de sacos (−8 %) y el acumulado de 12 meses 12,56 M (−15 %).",
-      "fuente": "Agronegocios",
-      "url": "https://www.agronegocios.co/agricultura/produccion-cafetera-con-corte-a-octubre-de-2026-4519174"
-    },
-    {
-      "id": "a14",
-      "fecha": "2026-11-06",
-      "region": "honduras",
-      "tipo": "noticia",
-      "texto": "Sucafina prevé que Centroamérica y México caigan 9,3 % en 2026-27 (<18 M sacos), con Honduras y México entre las mayores bajas.",
-      "fuente": "Infobae · Sucafina/Reuters",
-      "url": "https://www.infobae.com/honduras/2026/11/06/la-cosecha-de-cafe-de-centroamerica-y-mexico-caeria-93-hasta-menos-de-18-millones-de-sacos/"
-    },
-    {
-      "id": "a19",
-      "fecha": "2026-11-06",
-      "region": "brasil-arabica",
-      "tipo": "noticia",
-      "texto": "Cepea reporta floración y cuajado buenos para 2027/28 en Mogiana, noroeste de Paraná y Sur de Minas; en el Cerrado se confirmará hacia diciembre.",
-      "fuente": "Comunicaffè · Cepea",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
-    },
-    {
-      "id": "a20",
-      "fecha": "2026-11-06",
-      "region": "brasil-conilon",
-      "tipo": "noticia",
-      "texto": "Cepea ve potencial para una buena cosecha 2027 de conilon en Espírito Santo tras la caída de 14,3 % de 2026 (12,1 M sacas, Conab); Rondônia sufrió casi un mes seco y broca temprana.",
-      "fuente": "Comunicaffè · Cepea",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
-    },
-    {
-      "id": "a15",
-      "fecha": "2026-11-05",
-      "region": "mexico",
-      "tipo": "noticia",
-      "texto": "Sistema Producto Café admite que la producción bajará por lluvias tardías y maduración irregular en Soconusco y la Costa.",
-      "fuente": "Portavoz Chiapas",
-      "url": "https://portavozchiapas.com.mx/2026/11/05/sequia-extrema-amenaza-la-cosecha-de-cafe-2026-2027/"
-    },
-    {
-      "id": "a13",
-      "fecha": "2026-11-03",
-      "region": "costa-rica",
-      "tipo": "noticia",
-      "texto": "Productores esperan una cosecha 10–15 % menor a la estimada por El Niño; la fertilización se atrasó unos 30 días.",
-      "fuente": "Tico Times",
-      "url": "https://ticotimes.net/2026/11/03/costa-rica-el-nino-coffee-harvest-farm-losses"
     }
   ]
 }
