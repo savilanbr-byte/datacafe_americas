@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-18T11:47:08Z",
+  "updatedAt": "2026-12-21T11:48:13Z",
   "items": [
+    {
+      "id": "s47",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-12-18",
+      "source": "El Diario de Hoy",
+      "url": "https://www.elsalvador.com/dinero-y-negocios/voces-de-emprendimiento/cafe-pacamara-comercializacion-internacional/1309620/2026/",
+      "title": "La cadena Bakery Brera de Singapur ya vende pacamara salvadoreño en taza y en grano",
+      "summary": "Tras la catación de la Embajada, la cafetería y panadería Bakery Brera incorporó pacamara de El Salvador, suplido por Jeremy Choong (Jaxinn Coffee y Paksong Coffee), con tres días de degustaciones para unos 300 consumidores; no se dieron volúmenes ni precios. Confirma una venta concreta de microlotes salvadoreños en Asia."
+    },
+    {
+      "id": "s48",
+      "scope": "sv",
+      "regiones": [
+        "apaneca-ilamatepec",
+        "el-balsamo-quezaltepec",
+        "tecapa-chinameca",
+        "chichontepec",
+        "cacahuatique"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-18",
+      "source": "Diario El Salvador (MARN)",
+      "url": "https://diarioelsalvador.com/depais/vientos-nortes-con-rafagas-de-hasta-50-km-h-para-este-viernes-en-el-salvador-2/888602",
+      "title": "MARN: nortes con ráfagas de hasta 50 km/h, sin lluvias y máximas de 37 a 38 °C",
+      "summary": "El 18 de diciembre el viento norte y noreste sopló a 15–25 km/h con ráfagas de hasta 50 km/h en zonas altas, sin lluvias y con máximas de 37 a 38 °C en San Miguel, La Unión y La Libertad, por el aire muy seco. Favorece el secado en patio, pero en plena corta de altura conviene preguntar por fruta caída y sobresecado."
+    },
+    {
+      "id": "n50",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "Daily Coffee News (OIC)",
+      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "title": "Récord de 123,9 millones de sacos exportados en 2025-26, impulsado por la robusta; crecen los Otros Suaves",
+      "summary": "Según la OIC, las exportaciones mundiales de café verde subieron 1,3 % a 123,91 millones de sacos, con la robusta por encima de 50 millones (+12,3 %) y el arábica en 73,8 millones (−5 %); el grupo Otros Suaves, donde está El Salvador, creció 9,3 % a 25,03 millones. Hubo el primer superávit mundial en cinco años (183,6 millones producidos frente a 180,6 consumidos)."
+    },
     {
       "id": "n48",
       "scope": "mundo",
@@ -12,14 +50,14 @@
       "summary": "El USDA eleva la producción mundial 2026-27 a 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones; las existencias finales subirían 13,8 % a 25,4 millones. Es un dato bajista para la bolsa que puede abaratar los contratos, aunque el café salvadoreño de altura seguirá escaso."
     },
     {
-      "id": "n47",
+      "id": "n49",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El arábica sube a 272,70 ¢/lb y la robusta rebota desde su mínimo de tres años antes del informe del USDA",
-      "summary": "El 15 de diciembre el arábica de marzo subió 0,7 % a 272,70 ¢/lb y la robusta casi 1 % a US$2.654 por tonelada; los inventarios certificados de Nueva York marcaron un nuevo máximo de 441.219 sacos. El mercado espera el informe semestral del USDA y el vencimiento del contrato de diciembre el viernes 18."
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "ADM Investor Services",
+      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
+      "title": "Sucafina prevé que el arábica de Brasil caiga 20 % en 2027-28 y el café de marzo repunta",
+      "summary": "Sucafina estima la cosecha brasileña 2027-28 en 66,95 millones de sacos (−11,2 %), con el arábica en 39,15 millones (−20 %) y la robusta en 27,8 millones (+7 %); el café de marzo abrió con brecha al alza, aunque los inventarios certificados de ICE subieron a 452.281 sacos, máximo desde el 20 de mayo. Un arábica brasileño más escaso para 2027 sostiene la demanda de lavados centroamericanos como el salvadoreño."
     },
     {
       "id": "s45",
@@ -65,23 +103,6 @@
       "summary": "El viernes 11 de diciembre la robusta de marzo cayó 96 dólares a US$2.647/t, su nivel más bajo en tres años, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, con inventarios certificados de 413.877 sacos (máximo de seis meses); Brasil ha vendido el 61 % de su cosecha de 75,65 millones de sacos e Itaú BBA prevé un superávit mundial en 2026-27. Más oferta y más café certificado dan al comprador margen para negociar diferenciales en El Salvador; el 16 de diciembre sale el informe del USDA."
     },
     {
-      "id": "s42",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "el-balsamo-quezaltepec",
-        "tecapa-chinameca",
-        "alotepec-metapan",
-        "cacahuatique"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "El Diario de Hoy (MARN)",
-      "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-vientos-nortes/1308569/2026/",
-      "title": "MARN: vientos nortes del 15 al 20 de diciembre, con ráfagas de 40 a 60 km/h y lluvias aisladas en las cordilleras cafetaleras",
-      "summary": "El viento norte entra el martes 15 y sigue hasta el fin de semana, con 15 a 25 km/h y ráfagas de 40 a 60 km/h en las zonas altas del occidente, oriente y norte; el 14 y 15 habrá lluvias aisladas por la tarde en Apaneca-Ilamatepec, El Bálsamo, Berlín-Tecapa y el norte de Chalatenango y Morazán. En plena corta del café de altura, pide reportes de fruta caída y de humedad del pergamino antes de cerrar lotes."
-    },
-    {
       "id": "s43",
       "scope": "sv",
       "regiones": [],
@@ -93,16 +114,6 @@
       "summary": "El Decreto Legislativo 723, aprobado el 2 de diciembre, se publicó en el Diario Oficial el 7 de diciembre y entró en vigor ese día; es la tercera prórroga de la protección creada en 2022 para deudores del Fondo de Emergencia para el Café (FEC) y del FICAFE, sin cambiar las condiciones de los créditos. Da a los productores endeudados un año más de estabilidad, lo que reduce el riesgo de perder fincas proveedoras en plena cosecha."
     },
     {
-      "id": "n44",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
-      "source": "The Fly · TipRanks",
-      "url": "https://tipranks.com/news/the-fly-commod/brisk-picking-in-vietnam-weighs-on-robusta-coffee-prices",
-      "title": "La cosecha rápida en Vietnam vuelve a presionar la robusta, cerca de su mínimo de tres años",
-      "summary": "El 10 de diciembre la robusta de marzo caía 2,3 % a US$2.722/t, cerca del mínimo de tres años de US$2.675 del martes, y el arábica de marzo bajaba 0,2 % a 274,4 ¢/lb; un comerciante estima que Vietnam ya recogió cerca del 50 % de su cosecha. Una robusta barata limita el soporte al arábica y favorece al comprador al negociar café salvadoreño."
-    },
-    {
       "id": "n46",
       "scope": "mundo",
       "tag": "Exportaciones",
@@ -111,17 +122,6 @@
       "url": "https://www.comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november/",
       "title": "Cecafé: Brasil exportó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en el año",
       "summary": "En noviembre salieron 3,68 millones de sacos de arábica (+20,1 %) y 434.630 de robusta (+67,6 %); de enero a noviembre Brasil exportó 39 millones de sacos (+5,6 %), con Estados Unidos como primer destino (5,4 millones). Un flujo brasileño más fuerte hacia EE. UU. compite con los lavados centroamericanos y presiona los diferenciales del café salvadoreño."
-    },
-    {
-      "id": "s39",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Cafés especiales",
-      "date": "2026-12-09",
-      "source": "El Diario de Hoy",
-      "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-singapur/1307842/2026/",
-      "title": "La Embajada en Singapur promueve bourbon y pacamara salvadoreños ante tostadores y distribuidores",
-      "summary": "En una catación organizada por la embajada se presentaron cafés bourbon y pacamara a Bero Coffee Singapore (que ya importa café salvadoreño), a las marcas Jaxinn y Paksong Coffee y a la panadería Bakery Brera, que mostró interés en comprarlos; la nota no da volúmenes ni precios. Señala más demanda asiática para los microlotes de especialidad del país."
     },
     {
       "id": "s36",
