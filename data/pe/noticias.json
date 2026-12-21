@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-18T11:48:13Z",
+  "updatedAt": "2026-12-21T11:49:10Z",
   "items": [
+    {
+      "id": "p78",
+      "scope": "pe",
+      "regiones": [
+        "huanuco",
+        "junin",
+        "pasco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-20",
+      "source": "Tu Diario Huánuco · SENAMHI",
+      "url": "https://tudiariohuanuco.pe/actualidad/lluvias-huanuco-senamhi-coen-indeci-21-al-23-diciembre-2026/",
+      "title": "SENAMHI prevé lluvias en la selva hasta el 21 y en la sierra centro del 21 al 23 de diciembre",
+      "summary": "El aviso N.° 529 anuncia lluvias de ligera a fuerte intensidad en la selva del 19 al 21 de diciembre, con ráfagas de unos 55 km/h en Leoncio Prado y Puerto Inca, y de moderada a fuerte intensidad en la sierra centro del 21 al 23, con riesgo de huaicos y cortes de vías rurales. Es la cuarta ola de lluvias seguida en diciembre: prever demoras en el acopio y los últimos despachos del año."
+    },
+    {
+      "id": "n46",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "Daily Coffee News · OIC",
+      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "title": "La OIC registra exportaciones récord de café verde en 2025/26, impulsadas por la robusta",
+      "summary": "Según la OIC, en el año cafetero 2025/26 se exportaron 123,91 millones de sacos de café verde (+1,3 %): la robusta subió 12,3 % a 50,12 millones y el arábica cayó cerca de 5 % a 73,8 millones, mientras los Otros Suaves, grupo que incluye a Perú, crecieron 9,3 % a 25,03 millones. La OIC estima el primer superávit mundial en cinco años (183,6 millones producidos frente a 180,6 consumidos), lo que presiona los precios y diferenciales de 2027."
+    },
     {
       "id": "n43",
       "scope": "mundo",
@@ -38,16 +63,6 @@
       "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde",
       "title": "El arábica sube 1,5 % pese a que StoneX eleva a 13,9 millones de sacos el superávit mundial de 2026",
       "summary": "El 17 de diciembre por la mañana el arábica de marzo subía a 276,55 ¢/lb (+1,49 %) y la robusta de marzo a US$ 2.697 por tonelada; StoneX elevó su superávit mundial de 2026 de unos 10 a 13,9 millones de sacos y estima la cosecha brasileña 2027/28 en 71,3 millones, con el arábica −13,7 %. Los productores brasileños solo han vendido el 62 % de su cosecha 2026/27 (73 % de promedio), oferta que puede salir si la bolsa sube."
-    },
-    {
-      "id": "n44",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El arábica sube a 272,70 ¢/lb y los inventarios certificados de Nueva York marcan un nuevo récord",
-      "summary": "El martes 15 de diciembre el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y la robusta en US$ 2.654 por tonelada, tras tocar el lunes su menor nivel en tres años; las existencias certificadas de arábica en ICE subieron a 441.219 sacos, un nuevo máximo. Con inventarios al alza, la bolsa da poco soporte a los precios de compra del café peruano."
     },
     {
       "id": "p77",
@@ -126,17 +141,6 @@
       "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611",
       "title": "JNC espera 4,08 millones de sacos en 2026 y pide al Midagri renovar 100 mil hectáreas al 2031",
       "summary": "La Junta Nacional del Café estima la producción de 2026 en 4,08 millones de sacos de 60 kg (unas 245 mil t, 2,28 % de la oferta mundial), frente a 4,75 millones en 2025, y propone renovar 20 mil ha al año desde 2027 porque el 75 % de las 380 mil ha tiene 15 a 20 años y rinde unos 700 kg/ha. Para el comprador: menos oferta peruana en 2026 y recuperación gradual solo si se renueva."
-    },
-    {
-      "id": "p69",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Eventos",
-      "date": "2026-12-10",
-      "source": "Agraria",
-      "url": "https://agraria.pe/noticias/expocafe-peru-2026-genera-expectativa-de-negocios-por-mas-de-43616",
-      "title": "Expocafé 2026: 16 organizaciones de pequeños productores esperan negocios por US$ 881 mil",
-      "summary": "Las organizaciones de la Ruta Productiva Exportadora y Perú Exporta Industria, de 9 regiones, prevén más de US$ 522 mil en ventas al exterior y más de S/ 1,2 millones en el mercado local tras la feria del 26 al 29 de noviembre, en la que atendieron a 467 compradores. Es una vía para encontrar lotes pequeños de cooperativas nuevas."
     },
     {
       "id": "p75",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:48:13Z",
+  "updatedAt": "2026-12-21T11:49:10Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,21 +23,25 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias no dan tregua en el norte y el centro: tras los avisos N.° 510 (12 al 14 de diciembre) y N.° 515 (15 al 17), el SENAMHI emitió el N.° 522 para el 18 al 20 de diciembre, con hasta 60 mm/día en la sierra norte. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos de diciembre.",
+    "Las lluvias siguen en el norte y el centro: tras los avisos N.° 510, 515 y 522 (12 al 20 de diciembre, hasta 60 mm/día en la sierra norte), el SENAMHI emitió el N.° 529, con lluvias en la selva hasta el 21 y en la sierra centro del 21 al 23 de diciembre. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos del año.",
     "En la selva central y sur, el huaico del 7 de diciembre en la carretera Cusco–Quillabamba recuerda que la salida del café de La Convención es frágil. El agua alivia el déficit hídrico en plena floración y cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
     "Con El Niño costero extraordinario ahora hasta marzo de 2027 (ENFEN, comunicado del 14 de diciembre, un mes más que en noviembre) y El Niño fuerte en el Pacífico central, el riesgo de lluvias excesivas en el norte cafetero (Jaén, San Ignacio, Huancabamba) se extiende a todo el verano; en cambio, el ENFEN prevé caudales bajo lo normal en la Amazonía central y sur. Para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones a la baja (US$ 1.416 M al 15 de diciembre, −23 %, con 13 % menos volumen, según aduanas vía FreshFruit), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-17",
-    "headline": "SENAMHI: aviso N.° 522 de lluvias de moderada a extrema intensidad del 18 al 20 de diciembre en la sierra norte, centro y sur (hasta 60 mm/día en la sierra norte). ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027 y terminaría entre julio y agosto",
+    "asOf": "2026-12-20",
+    "headline": "SENAMHI: aviso N.° 529 de lluvias de ligera a fuerte intensidad en la selva del 19 al 21 de diciembre y de moderada a fuerte en la sierra centro del 21 al 23, tras el aviso N.° 522 (18 al 20, hasta 60 mm/día en la sierra norte). ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
     "items": [
-      "SENAMHI (aviso N.° 522, vía Exitosa, 17-dic): lluvias de moderada a extrema intensidad del viernes 18 al domingo 20 de diciembre en la costa norte y centro y en la sierra; en la sierra norte de 10 a 40 mm/día el 18 y hasta 60 mm/día el 19 y el 20, en la sierra centro de 5 a 35 mm/día, con granizo sobre los 2.800 m.",
-      "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria y sin precedentes, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental, y caudales bajo lo normal en la Amazonía central y sur (incluido el Huallaga). Próximo comunicado: 30 de diciembre.",
-      "SENAMHI (avisos N.° 510 y 515, 12 al 17 de diciembre): dos olas previas de lluvias de hasta extrema intensidad en la sierra norte y centro, con hasta 60 mm/día, sobre Cajamarca, Piura, Junín, Pasco y Huánuco."
+      "SENAMHI (aviso N.° 529, vía Tu Diario Huánuco, 20-dic): lluvias de ligera a fuerte intensidad en la selva del sábado 19 al lunes 21 de diciembre, con ráfagas cercanas a 55 km/h en Leoncio Prado y Puerto Inca, y de moderada a fuerte intensidad en la sierra centro del lunes 21 al miércoles 23, con granizo sobre los 2.800 m.",
+      "SENAMHI (aviso N.° 522, vía Exitosa, 17-dic): lluvias de moderada a extrema intensidad del 18 al 20 de diciembre en la sierra; en la sierra norte hasta 60 mm/día el 19 y el 20, en la sierra centro de 5 a 35 mm/día.",
+      "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajo lo normal en la Amazonía central y sur. Próximo comunicado: 30 de diciembre."
     ],
     "links": [
+      {
+        "t": "SENAMHI · Tu Diario Huánuco (20-dic)",
+        "url": "https://tudiariohuanuco.pe/actualidad/lluvias-huanuco-senamhi-coen-indeci-21-al-23-diciembre-2026/"
+      },
       {
         "t": "SENAMHI · Exitosa (17-dic)",
         "url": "https://www.exitosanoticias.pe/actualidad/senamhi-alerta-lluvias-intensas-conoce-zonas-seran-afectadas-domingo-20-diciembre-n190527"
@@ -49,10 +53,6 @@
       {
         "t": "SENAMHI · RPP (13-dic)",
         "url": "https://rpp.pe/peru/actualidad/senamhi-alerta-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia-1722634"
-      },
-      {
-        "t": "SENAMHI · El Popular (11-dic)",
-        "url": "https://elpopular.pe/actualidad/2026/12/11/senamhi-emite-alerta-roja-por-lluvias-extremas-en-10-regiones-desde-el-12-de-diciembre-revisa-las-zonas-en-riesgo-345290"
       },
       {
         "t": "ENFEN · Comunicados",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:59Z",
+  "updatedAt": "2026-12-21T11:49:10Z",
   "temporada": "2026",
   "fuente": "Gestión · Agraria",
   "url": "https://gestion.pe/economia/cafe-se-tomaria-frio-exportaciones-peruanas-se-alejarian-de-un-record-en-2026-noticia/",
@@ -209,6 +209,15 @@
   },
   "reportes": [
     {
+      "id": "p19",
+      "fecha": "2026-12-16",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "Aduanas (vía FreshFruit): del 1 de enero al 15 de diciembre de 2026 se exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en 2025.",
+      "fuente": "FreshFruit",
+      "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/"
+    },
+    {
       "id": "p18",
       "fecha": "2026-12-14",
       "region": "Perú",
@@ -243,6 +252,15 @@
       "texto": "La JNC estima la cosecha 2026 en 4,08 millones de sacos de 60 kg (unas 245 mil t), frente a 4,75 millones en 2025, y propone renovar 100 mil ha al 2031 porque el 75 % de los cafetales tiene 15 a 20 años.",
       "fuente": "Agraria · JNC",
       "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611"
+    },
+    {
+      "id": "p20",
+      "fecha": "2026-12-08",
+      "region": "cusco",
+      "tipo": "noticia",
+      "texto": "Según el Midagri (vía El Búho), Cusco pagó un récord de S/ 16,6 por kilo de café en 2025, pero el volumen cayó 13 %; La Convención produjo 17.172 t.",
+      "fuente": "El Búho",
+      "url": "https://elbuho.pe/2026/12/el-cafe-cusqueno-alcanzo-precios-record-pero-los-mas-de-25-mil-caficultores-enfrentan-dificultades-para-producir-mas/"
     },
     {
       "id": "p12",
