@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-21T11:48:52Z",
+  "updatedAt": "2026-12-22T11:48:46Z",
   "items": [
+    {
+      "id": "m75",
+      "scope": "mx",
+      "regiones": [
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "chiapas-altos",
+        "robusta-golfo"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-21",
+      "source": "SMN · CONAGUA",
+      "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
+      "title": "El frente frío 14 traería lluvias muy fuertes y norte a las zonas cafeteras del Golfo en Nochebuena",
+      "summary": "El SMN prevé para el jueves 24 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y de 50 a 75 mm en el este de Puebla, con norte de 70–90 km/h en Veracruz y heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo, Veracruz y Oaxaca. Quedan dos días casi secos (22 y 23) para adelantar corte y secado; después, riesgo de fruta caída y retrasos en la entrega."
+    },
+    {
+      "id": "n47",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-21",
+      "source": "Fresh Cup",
+      "url": "https://freshcup.com/coffee-news-club-december-21st/",
+      "title": "La norma europea contra la deforestación (EUDR) empieza a aplicarse el 30 de diciembre a las grandes empresas",
+      "summary": "Los importadores pequeños tienen hasta el 30 de junio de 2027. Un estudio de Solidaridad en Colombia halló que 79 % de los exportadores ya recibió pedidos formales de trazabilidad, pero solo 14 % de los grupos de productores terminó su plan. Para el café mexicano que va a Bélgica y Alemania, conviene tener ya la geolocalización de las parcelas."
+    },
     {
       "id": "n45",
       "scope": "mundo",
@@ -22,21 +50,15 @@
       "summary": "El contrato líder del arábica en ICE subió 6,6 centavos el 17-dic, por la atención a la próxima cosecha y la escasa llegada de café a los almacenes de la bolsa. Un KC más alto con el peso cerca de 19,9 por dólar mejora el precio en pesos que pueden ofrecer los compradores en México."
     },
     {
-      "id": "m74",
+      "id": "m76",
       "scope": "mx",
-      "regiones": [
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
+      "regiones": [],
+      "tag": "Divisas",
       "date": "2026-12-17",
-      "source": "El Informador · SMN",
-      "url": "https://www.informador.mx/mexico/frente-frio-14-cuando-llega-y-que-estados-tendran-heladas-20261217-0034.html",
-      "title": "El frente frío 14 trae lluvias fuertes y heladas al oriente el 18 y 19 de diciembre",
-      "summary": "El SMN prevé que el frente 14 recorra el noreste y el oriente con lluvias fuertes a muy fuertes, mínimas de −5 a 0 °C en la sierra de Puebla y de 0 a 5 °C con heladas en las partes altas de Hidalgo, San Luis Potosí, Veracruz y Oaxaca. Es el tercer frente en una semana en pleno corte: más riesgo de fruta caída y problemas de secado."
+      "source": "La Crónica",
+      "url": "https://www.cronica.com.mx/nacional/2026/12/17/banxico-mantiene-la-tasa-de-interes-en-625-en-su-ultima-decision-del-ano/",
+      "title": "Banxico deja la tasa en 6,25 % y el peso se mantiene cerca de 20 por dólar",
+      "summary": "La Junta votó 4 a 1 por la pausa y subió su previsión de inflación a 4 % para el cuarto trimestre de 2026 y a 3,8 % para el primero de 2027; el dólar rondó 19,93 pesos tras el anuncio. Un peso en torno a 20 por dólar sostiene el precio en pesos de la cereza y el pergamino ligados a Nueva York."
     },
     {
       "id": "m72",
@@ -69,24 +91,6 @@
       "url": "https://revistaflow.com/mexico-cafe-robusta-produccion-usda-diciembre-2026/",
       "title": "El USDA calcula 4,135 millones de sacos para México en 2026-27, con más robusta",
       "summary": "El informe de diciembre del USDA prevé 3,575 millones de sacos de arábica (−5.000) y 560.000 de robusta (+60.000), apenas 55.000 sacos más que en 2025-26. La cifra choca con las organizaciones que esperan hasta 30 % menos café en Veracruz y la Costa-Sierra de Chiapas, así que conviene contrastar volúmenes por región antes de comprometer embarques."
-    },
-    {
-      "id": "m68",
-      "scope": "mx",
-      "regiones": [
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "chiapas-altos",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "Proceso · SMN",
-      "url": "https://www.proceso.com.mx/nacional/2026/12/14/frente-frio-12-y-masa-de-aire-polar-azotaran-en-el-arranque-de-las-posadas-385416.html",
-      "title": "El frente frío 12 trae heladas, norte y lluvias fuertes a las zonas cafeteras del Golfo",
-      "summary": "El SMN prevé para el lunes 14 y martes 15 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y San Luis Potosí y norte con rachas de 80–100 km/h en Veracruz y de hasta 110 km/h en el Istmo. Es otra semana difícil para el corte y el secado en Veracruz y la Sierra Norte, mientras la costa del Pacífico sigue seca con 35–40 °C."
     },
     {
       "id": "m71",
@@ -138,31 +142,6 @@
       "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304",
       "title": "Chiapas cosecha unas 292.000 toneladas de café y sus productores esperan el padrón único de Agricultura",
       "summary": "Según el INEGI, Chiapas siembra 289.142 ha de café, cosecha 271.925 ha y produce 292.130 t; tras el acuerdo con Nestlé (600 millones de pesos extra para 165.000 productores de cinco estados), Agricultura armará un padrón de productores y busca reducir intermediarios. Productores del Soconusco (Unión Juárez) se quejan del alza en el costo de la mano de obra."
-    },
-    {
-      "id": "m64",
-      "scope": "mx",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-07",
-      "source": "Viva la Noticia · USDA",
-      "url": "https://vivalanoticia.mx/mexico-pierde-16-de-su-superficie-cafetalera-en-dos-decadas-productores-enfrentan-crisis-de-rentabilidad",
-      "title": "México pierde 16 % de su superficie cafetalera en 20 años",
-      "summary": "La superficie con café pasó de 780.000 hectáreas en 2006 a unas 658.000 proyectadas para 2026, y el USDA estima la cosecha 2026-27 en 4,135 millones de sacos de 60 kg (248.100 t de oro); 60 % de los cafetales son viejos y menos de 10 % de los productores tiene crédito, seguro o asistencia técnica. Para el comprador, la oferta exportable seguirá limitada y concentrada."
-    },
-    {
-      "id": "m70",
-      "scope": "mx",
-      "regiones": [
-        "robusta-chiapas",
-        "chiapas-soconusco"
-      ],
-      "tag": "Eventos",
-      "date": "2026-12-07",
-      "source": "Canal 13 México",
-      "url": "https://canal13mexico.com/noticias-2/regionales/chiapas/cacahoatan-se-alista-para-el-festival-internacional-del-cafe-2026/",
-      "title": "Cacahoatán celebra del 18 al 22 de diciembre su Festival Internacional del Café",
-      "summary": "El festival en el Parque Central de Cacahoatán, corazón del robusta del Soconusco, tendrá conferencias para productores del INIFAP, ECOSUR, la UNACH e investigadores de Colombia sobre variedades de mejor precio, además de stands comerciales; llega justo después del acuerdo de 53 pesos por kilo con Nestlé. Buena ocasión para contactar productores y organizaciones de la zona en plena cosecha."
     }
   ]
 }
