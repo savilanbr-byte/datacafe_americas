@@ -1,26 +1,52 @@
 {
-  "updatedAt": "2026-12-21T11:48:40Z",
+  "updatedAt": "2026-12-22T11:47:33Z",
   "items": [
     {
-      "id": "n100",
+      "id": "n105",
       "scope": "cr",
-      "regiones": [],
+      "regiones": [
+        "zona-norte",
+        "valle-central",
+        "valle-occidental"
+      ],
       "tag": "Clima",
-      "date": "2026-12-20",
-      "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/",
-      "title": "El IMN prevé calor de hasta 37,1 °C y ninguna lluvia importante para el lunes 21",
-      "summary": "Máximas de 37,1 °C en Nicoya, 33,4 °C en Golfito y Upala y 30 °C en Alajuela, con baja humedad y alisios que se debilitan por la tarde; el IMN no prevé lluvias de importancia. Para el comprador: secado al sol muy favorable en todas las regiones, pero la maduración acelerada exige vigilar sobremaduros y broca."
+      "date": "2026-12-21",
+      "source": "Monumental · IMN",
+      "url": "https://www.monumental.co.cr/2026/12/21/empuje-frio-no-9-ingresara-al-pais-en-navidad-y-provocara-rafagas-de-mas-de-100-km-h/",
+      "title": "El empuje frío n.º 9 llega en Navidad con ráfagas de hasta 110 km/h en Guanacaste",
+      "summary": "El IMN prevé tiempo estable, seco y caluroso hasta el jueves 24 y, desde el viernes 25, ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y de más de 60 km/h en el Valle Central. Para el comprador: quedan pocos días de secado en calma; después sube el riesgo de fruta caída en fincas expuestas."
     },
     {
-      "id": "n99",
+      "id": "n106",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-21",
+      "source": "El Observador",
+      "url": "https://observador.cr/dolar-se-encamina-a-cerrar-2026-en-su-nivel-mas-bajo-en-20-anos/",
+      "title": "El dólar cerraría 2026 en su nivel más bajo en 20 años, con una caída de 10,7 %",
+      "summary": "El Monex promedió ₡443,82 el 18-dic frente a ₡497,07 al inicio del año, pese a compras récord del Banco Central por US$405,9 millones en noviembre; un analista prevé un promedio de ₡440 a ₡470 en 2027. El colón fuerte recorta lo que recibe el productor por fanega y presiona los diferenciales que pide el café costarricense."
+    },
+    {
+      "id": "n108",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "source": "Portal do Agronegócio",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde",
-      "title": "El arábica rebota 1,5 % a 276,55 centavos pese a la cosecha mundial récord; Brasil vende lento",
-      "summary": "El marzo en Nueva York subía 1,49 % a 276,55 ¢/lb el 17-dic y el robusta de marzo a US$2.697/t; StoneX elevó el superávit mundial a 13,9 millones de sacos y los productores brasileños solo han vendido el 62 % de su cosecha 2026-27 (73 % el promedio). El vencimiento del contrato de diciembre el 18-dic puede dar volatilidad al fijar precios de café costarricense."
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-recua-em-nova-york-apos-maxima-de-seis-semanas-enquanto-robusta-sobe-em-londres",
+      "title": "El arábica cede en la mañana del lunes tras su máximo de seis semanas; el robusta sigue subiendo",
+      "summary": "El marzo de Nueva York bajaba a 284,15 ¢/lb el 21-dic tras subir 2,58 % el viernes, y el robusta de marzo iba a US$2.788/t; los inventarios certificados de arábica llegaron a 453.946 sacos, máximo de casi siete meses. Los fondos podrían comprar entre 8.000 y 11.000 contratos por el ajuste de índices: conviene cuidar el momento de fijar precio."
+    },
+    {
+      "id": "n107",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "La Nación · Procomer",
+      "url": "https://www.nacion.com/economia/exportaciones-de-bienes-de-costa-rica-moderan/S7WMUSONXRGVJFPKI4AURLRQ2A/story/",
+      "title": "Las exportaciones de café oro caen 8 % entre enero y noviembre",
+      "summary": "El café oro bajó 8 % mientras el sector agrícola creció 4 % en valor, a US$3.487 millones; el café estuvo entre los productos que menos vendieron a Norteamérica que un año antes. Refleja la cosecha corta 2025-26: la oferta exportable debería recuperarse con la nueva cosecha, que el ICAFE estima 9,3 % mayor."
     },
     {
       "id": "n96",
@@ -52,24 +78,6 @@
       "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
       "title": "Gobierno acelerará el registro de agroquímicos ya aprobados en EE. UU. y la OCDE; el café entre los beneficiados",
       "summary": "Tras el cierre de 11 fincas bananeras, el Gobierno anunció cuatro medidas, entre ellas actualizar el decreto de homologación de agroquímicos, que según el anuncio también beneficiará a los cafetaleros; descartó intervenir el tipo de cambio. Podría ampliar a mediano plazo las opciones contra roya y broca, pero no alivia el colón fuerte."
-    },
-    {
-      "id": "n94",
-      "scope": "cr",
-      "regiones": [
-        "zona-norte",
-        "valle-central",
-        "valle-occidental",
-        "los-santos",
-        "perez-zeledon",
-        "coto-brus"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-15",
-      "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/empuje-frio-n-7-provocara-rafagas-que-podrian/UWY2RVYKWJGDPOASO6DEUSN2NM/story/",
-      "title": "Empuje frío n.º 7 traerá ráfagas de más de 100 km/h en el norte, pero casi sin lluvias",
-      "summary": "El IMN prevé para el miércoles 16 ráfagas que podrían superar los 100 km/h en el norte y la cordillera de Guanacaste y de 70–80 km/h en el Valle Central y Talamanca, sin aumento importante de lluvias en Limón ni la Zona Norte. Para el comprador: el secado sigue favorable, pero hay riesgo de fruta caída en fincas expuestas al viento."
     },
     {
       "id": "n95",
@@ -112,17 +120,6 @@
       "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
     },
     {
-      "id": "n104",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-11",
-      "source": "La Nación",
-      "url": "https://www.nacion.com/economia/tipo-de-cambio-en-monex-cierra-por-debajo-de-443/ZKIJYPA27RCC3FFQLTWXTC74EQ/story/",
-      "title": "El dólar en Monex cierra por debajo de ₡443 por segundo viernes seguido",
-      "summary": "El promedio del Monex cerró en ₡442,95 el 11-dic, cerca del mínimo histórico de ₡442,47 del 3 de diciembre; la referencia de compra del BCCR seguía en torno a ₡440 al 21-dic. Cada dólar de precio rinde menos colones al productor y presiona la liquidación 2026-27."
-    },
-    {
       "id": "n103",
       "scope": "cr",
       "regiones": [],
@@ -132,30 +129,6 @@
       "url": "https://www.vuce.cr/reglamento-deforestacion-europeo/",
       "title": "El reglamento europeo contra la deforestación (EUDR) se aplica al café desde el 30 de diciembre",
       "summary": "Las empresas grandes y medianas que pongan café en el mercado europeo deberán presentar una declaración de diligencia debida con la geolocalización de cada parcela desde el 30-dic-2026 (las micro y pequeñas, desde el 30-jun-2027); Costa Rica es de riesgo bajo, pero igual se exigen los datos. Para el comprador: pide desde ya la geolocalización y la prueba de legalidad de los lotes con destino a la UE."
-    },
-    {
-      "id": "n87",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-07",
-      "source": "Comunicaffe · StoneX",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
-      "title": "StoneX prevé una cosecha brasileña 2027-28 de 71,3 millones de sacos, con el arábica 13,7 % menor",
-      "summary": "La primera estimación de StoneX ve 44,7 millones de sacos de arábica por el año bajo del ciclo bienal, podas y floraciones disparejas, y un récord de 26,6 millones de robusta. Un arábica brasileño más corto en 2027 apoyaría los precios de NY en la segunda mitad de la cosecha costarricense."
-    },
-    {
-      "id": "n98",
-      "scope": "cr",
-      "regiones": [
-        "los-santos",
-        "valle-occidental"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-07",
-      "source": "Diario Extra",
-      "url": "https://www.diarioextra.com/noticia/cadexco-reconoce-a-los-ganadores-del-premio-al-esfuerzo-exportador-2026/",
-      "title": "Dos exportadores de café, de Tarrazú y San Ramón, ganan el Premio al Esfuerzo Exportador 2026",
-      "summary": "CADEXCO premió a Luvima de Tarrazú (Café Don Mayo), microbeneficio que exporta directo a más de 20 países y ganó dos veces la Taza de la Excelencia, y a Café de Altura de San Ramón, que vende a 15 países y agrupa a más de 1.800 familias. Son referentes de cafés de especialidad con trazabilidad en Los Santos y el Valle Occidental."
     }
   ]
 }

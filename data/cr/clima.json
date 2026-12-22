@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:48:40Z",
+  "updatedAt": "2026-12-22T11:47:33Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,37 +22,33 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en pico de recolección, siguen secos y con máximas de 30–32 °C: excelente ventana para secar naturales y honey al sol; con menos viento desde el 20-dic baja el riesgo de fruta caída.",
-    "Los Santos, en plena cosecha tras la apertura de diciembre, y Pérez Zeledón madurarán rápido con el calor y la falta de lluvia: espera maduración dispareja y más sobremaduros; vigila uniformidad, densidad y broca en los lotes SHB.",
-    "Coto Brus está cerrando la cosecha con tiempo seco (Golfito hasta 33,4 °C): buenas condiciones para terminar el secado de los últimos lotes; confirma volúmenes disponibles antes de que se agoten.",
-    "Zona Norte y Turrialba siguen con pocas lluvias; la vuelta de un patrón más lluvioso al Caribe desde el 28-dic podría afectar el secado de los lotes tardíos de Turrialba.",
-    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca vendría más larga y caliente: atención a la floración de 2027 y al estrés hídrico de los cafetales del Pacífico, que definirán la cosecha 2027-28."
+    "Valle Central y Valle Occidental, en plena recolección, tienen hasta el jueves 24 una ventana seca, caliente y con poco viento para secar naturales y honey; desde el viernes 25, ráfagas de más de 60 km/h y lloviznas nocturnas en las montañas obligan a cubrir patios y camas y suben el riesgo de fruta caída.",
+    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas al empuje frío n.º 9: con ráfagas cercanas a 110 km/h en la cordillera y lluvias dispersas el fin de semana, conviene recoger la fruta madura antes de Navidad.",
+    "Los Santos, en cosecha, y Pérez Zeledón, en su tramo final, siguen con calor: puede haber maduración dispareja y más sobremaduros; vigila uniformidad, densidad y broca en los lotes SHB.",
+    "Coto Brus cierra la cosecha sin lluvias destacadas en la tendencia del IMN para el Pacífico; en Turrialba, las lluvias dispersas del Caribe el sábado y el domingo pueden frenar el secado de los lotes tardíos.",
+    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración de 2027 y al estrés hídrico en el Pacífico, que influirán en la cosecha 2027-28."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-20",
-    "headline": "IMN: semana del 21 al 27 de diciembre más seca de lo normal y muy caliente; los alisios bajan desde el domingo 20",
+    "asOf": "2026-12-21",
+    "headline": "IMN: seco y caluroso hasta el jueves 24; el empuje frío n.º 9 trae viento fuerte desde Navidad",
     "items": [
-      "Lluvias: el IMN prevé condiciones muy secas en el Pacífico Norte y Sur y lluvias por debajo de lo normal entre el 21 y el 27; solo chubascos aislados por la tarde en el Caribe Norte. Del 28-dic al 3-ene volvería un patrón más lluvioso en el Caribe, con aguaceros ocasionales en el Pacífico Sur y montañas del Valle Central.",
-      "Temperaturas: el lunes 21, máximas de 37,1 °C en Nicoya, 33,4 °C en Golfito y Upala y 30 °C en Alajuela; la tendencia del 17 al 23 de diciembre da extremos de 32 °C en el Valle Central, 34 °C en el Pacífico Sur y 35 °C en la Zona Norte.",
-      "Viento: tras los alisios acelerados de jueves a sábado (ráfagas de 70–95 km/h en el Pacífico Norte), los vientos pasan a moderados desde el domingo 20 y se debilitan por la tarde y la noche."
+      "Viento: débil hasta el jueves; desde el viernes 25 se intensifica, con ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y superiores a 60 km/h en el Valle Central, sobre todo el fin de semana.",
+      "Lluvias (21–27 dic): dispersas en el Caribe y la Zona Norte, sobre todo en las mañanas del sábado y el domingo, y posibles lloviznas nocturnas en las montañas del Valle Central desde el viernes.",
+      "Temperaturas máximas de la semana: hasta 32 °C en el Valle Central, 34 °C en el Pacífico Sur, 33 °C en la Zona Norte y 36 °C en el Pacífico Norte, con un leve descenso en el centro del país el fin de semana."
     ],
     "links": [
       {
-        "t": "IMN · tendencia semanal (17–23 dic)",
+        "t": "IMN · tendencia semanal (21–27 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "La Nación · Costa Rica iniciará la semana con hasta 37,1 °C (20 dic)",
-        "url": "https://www.nacion.com/sucesos/costa-rica-iniciara-la-semana-con-temperaturas-de/IAJOVYNCGRGK5CBRDTRQDXAQLU/story/"
+        "t": "Monumental · Empuje frío n.º 9 ingresará en Navidad (21 dic)",
+        "url": "https://www.monumental.co.cr/2026/12/21/empuje-frio-no-9-ingresara-al-pais-en-navidad-y-provocara-rafagas-de-mas-de-100-km-h/"
       },
       {
-        "t": "CRHoy · Así estará el clima durante las próximas semanas (15 dic)",
-        "url": "https://crhoy.com/nacionales/asi-estara-el-clima-durante-las-proximas-semanas/"
-      },
-      {
-        "t": "El Observador · El diciembre más cálido en 25 años (15 dic)",
-        "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia"
+        "t": "Diario Extra · Condiciones para el martes 22",
+        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-conozca-las-condiciones-para-este-martes-10/"
       }
     ]
   },
