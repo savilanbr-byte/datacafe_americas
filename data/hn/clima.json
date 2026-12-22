@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:49:26Z",
+  "updatedAt": "2026-12-22T11:48:12Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,19 +27,19 @@
     "period": ""
   },
   "impactos": [
-    "El fin de semana fue mayormente seco en el occidente y el centro (máximas de 28–30 °C): buena ventana de secado al sol para Copán, Opalaca, Montecillos y Comayagua justo cuando entra el pico de corte; pide humedad del pergamino de 10–12 % antes de cerrar lotes.",
-    "El norte y el nororiente siguen con lluvias aisladas por la tarde: en Agalta (Yoro, norte de Olancho) y el norte de Santa Bárbara el secado es más lento y hay más riesgo de fermento.",
-    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y diciembre corre más cálido y seco de lo normal: maduración rápida en cafetales bajos, con más grano sobremaduro o caído, grano vano y broca; revisa defectos en los lotes de bajío.",
-    "La falta de recolectores en el pico de corte (fin de diciembre a febrero, L120–125 por lata según el IHCAFE) y más roya en algunas zonas pueden bajar la calidad de los lotes de enero: cata y mide rendimiento antes de fijar precio."
+    "Hasta el 24 el tiempo sigue estable y mayormente seco: aprovecha para terminar de secar al sol en Copán, Opalaca, Montecillos y Comayagua, en pleno arranque del pico de corte.",
+    "El frente frío del 24–25 traería lluvia primero al noroccidente (Copán, Santa Bárbara) y el norte, y al centro la tarde del 25: riesgo de pergamino rehumedecido, fermento y fruta caída; pide humedad de 10–12 % en los lotes que se entreguen después de Navidad.",
+    "La lluvia y los feriados frenan el corte justo cuando faltan recolectores (el pico va de fin de diciembre a febrero): puede haber más grano sobremaduro y entregas más lentas a inicios de enero.",
+    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre): en cafetales bajos hay más riesgo de grano vano y broca, y la SAG reporta más roya; cata y mide rendimiento antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-20",
-    "headline": "COPECO: fin de semana mayormente seco, con lluvias aisladas por la tarde solo en el norte, noroccidente y nororiente",
+    "asOf": "2026-12-21",
+    "headline": "COPECO: tiempo estable y mayormente seco hasta Nochebuena; frente frío entre el 24 y el 25 de diciembre",
     "items": [
-      "Vientos del noreste y este dejan lluvias débiles dispersas y moderadas aisladas por la tarde en el norte, noroccidente y nororiente; el resto del país, mayormente seco.",
-      "Temperaturas: occidente 13–28 °C, centro 19–30 °C, oriente 18–31 °C, Tegucigalpa 18–27 °C y el sur hasta 36 °C.",
-      "Oleaje de 2 a 4 pies en el Caribe y de 1 a 3 pies en el golfo de Fonseca."
+      "Martes 22: mayormente seco, con lluvias débiles y muy aisladas (0–2 mm) solo en el oriente, en Gracias a Dios.",
+      "Temperaturas del martes: Intibucá 14–24 °C, Copán, Lempira y Ocotepeque 18–28 °C, La Paz 20–29 °C, Comayagua 20–30 °C, El Paraíso 18–26 °C, Olancho 20–30 °C.",
+      "Jueves 24: vaguada con lluvias débiles en el noroccidente, el norte y montañas del centro; el frente frío entra hacia la medianoche y llega al centro la tarde del 25, con alta probabilidad de lluvia."
     ],
     "links": [
       {
@@ -47,12 +47,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (20-dic, pronóstico del domingo)",
-        "url": "https://www.hondudiario.com/2026/12/20/vientos-del-noreste-y-este-favoreceran-lluvias-aisladas-en-el-norte-del-pais/"
+        "t": "Hondudiario (21-dic, frente frío)",
+        "url": "https://www.hondudiario.com/2026/12/21/copeco-pronostica-ingreso-de-frente-frio-entre-el-24-y-25-de-diciembre/"
       },
       {
-        "t": "Hondudiario (18-dic, condiciones secas)",
-        "url": "https://www.hondudiario.com/2026/12/18/copeco-pronostica-condiciones-secas-para-la-mayor-parte-del-territorio-nacional/"
+        "t": "Radio HRN (21-dic, pronóstico del martes)",
+        "url": "https://www.radiohrn.hn/clima-honduras-martes-22-diciembre-madrugada-fria-asi-estara-2026-12-21"
       }
     ]
   },
