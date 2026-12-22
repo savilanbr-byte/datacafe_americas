@@ -1,16 +1,42 @@
 {
-  "updatedAt": "2026-12-21T11:49:18Z",
+  "updatedAt": "2026-12-22T11:48:08Z",
   "items": [
     {
-      "id": "ni43",
+      "id": "ni46",
+      "scope": "ni",
+      "regiones": [
+        "jinotega",
+        "matagalpa",
+        "caribe-sur"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-21",
+      "source": "Canal 4 (INETER)",
+      "url": "https://www.canal4.com.ni/ineter-preve-altas-temperaturas-durante-las-festividades-navidenas/",
+      "title": "INETER: Navidad seca y calurosa, con mínimas de 17–20 °C en Jinotega",
+      "summary": "Para la semana de Navidad el INETER prevé altas presiones y tiempo estable: máximas de 25–28 °C en Matagalpa y Jinotega y de 34–37 °C en Managua y Occidente, rachas de hasta 50 km/h y lluvias débiles solo en el Caribe. Favorece el secado al sol del pergamino en el norte; en el Caribe Sur (robusta) conviene vigilar la humedad del grano."
+    },
+    {
+      "id": "ni47",
       "scope": "ni",
       "regiones": [],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "Redvolución (INETER)",
-      "url": "https://redvolucionmedia.com/altas-presiones-y-frente-frio-marcaran-las-condiciones-climaticas-de-esta-semana-informa-ineter/",
-      "title": "INETER: frente frío trae noches más frescas, hasta 17 °C en Jinotega, en una semana seca",
-      "summary": "Para la semana del 14 de diciembre el INETER prevé altas presiones y un frente frío desde el miércoles, con máximas de 28–33 °C en el Norte y el Centro, mínimas de hasta 17 °C en Jinotega, lluvias escasas en el Pacífico y rachas de hasta 50 km/h en el Caribe. El tiempo seco favorece el secado del pergamino en plena cosecha, pero no corrige el déficit de lluvia que retrasó la maduración en el norte."
+      "tag": "Producción",
+      "date": "2026-12-16",
+      "source": "USDA",
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
+      "title": "El USDA mantiene en 2,44 M de sacos la cosecha 2026-27 de Nicaragua, 4,7 % menos que la anterior",
+      "summary": "Su informe semestral de diciembre deja sin cambios la previsión para Nicaragua: 2,30 M de sacos de 60 kg de arábica y 2,44 M en total, frente a 2,56 M en 2025-26. El BCN habla de unos 3 M de quintales oro (cerca de 2,3 M de sacos): ambas fuentes apuntan a menos café disponible que en el ciclo pasado."
+    },
+    {
+      "id": "ni48",
+      "scope": "ni",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-16",
+      "source": "Prensa Latina (BCN)",
+      "url": "https://www.prensa-latina.cu/2026/12/16/nicaragua-proyecta-pib-de-hasta-45-por-ciento-al-cierre-de-2026/",
+      "title": "El BCN espera que la salida de la nueva cosecha de café impulse las exportaciones de diciembre",
+      "summary": "Las exportaciones totales de Nicaragua sumaron US$8.815,1 M de enero a noviembre de 2026 y el presidente del BCN prevé cerrar el año por encima de US$9.000 M con los embarques de café, azúcar y maní de diciembre. La nota no da la cifra del café a noviembre; el último dato publicado es de US$696 M a octubre."
     },
     {
       "id": "ni42",
@@ -63,6 +89,16 @@
       "summary": "Productores de Las Segovias, Matagalpa y Jinotega reportan fincas aún con grano verde y esperan el corte pleno a inicios de diciembre; por ahora hay menos demanda de cortadores (C$100–120 por lata más comida) y temor a la antracnosis. Según el BCN, el precio promedio de exportación de enero a septiembre de 2026 fue US$285,60 por quintal, pero cayó a US$220,70 en julio y US$169,10 en septiembre; los acopiadores pagan C$4.500–5.000 por quintal pergamino."
     },
     {
+      "id": "n55",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-21",
+      "source": "ADM Investor Services",
+      "url": "https://admisi.com/cocoa-climbs-on-supply-fears",
+      "title": "El arábica toca máximos desde fines de octubre, pero los inventarios certificados suben a 467.411 sacos",
+      "summary": "El contrato de marzo llegó el viernes 18-dic a su nivel más alto desde fines de octubre por la menor cosecha de arábica que Sucafina espera en Brasil en 2027-28, y el robusta rebota cinco días seguidos porque los productores de Vietnam retienen ventas. Los inventarios de arábica en NY subieron 53.534 sacos en la semana, a su mayor nivel desde el 14-may: el rebote mejora el precio para fijar contratos de Nicaragua, pero tiene ese freno."
+    },
+    {
       "id": "n53",
       "scope": "mundo",
       "tag": "Producción",
@@ -70,7 +106,7 @@
       "source": "Comunicaffe (USDA)",
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "USDA eleva a 191,6 M de sacos la cosecha mundial 2026-27, con récords en Brasil y Vietnam",
-      "summary": "En su informe semestral del 16-dic, el USDA prevé para 2026-27 una producción mundial récord de 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %) y Vietnam en 33,2 M, exportaciones de 160,8 M (+6,5 %) e inventarios finales de 25,4 M (+13,8 %). Más oferta y más inventarios presionan a NY en plena cosecha nicaragüense, aunque el informe no da cifra nueva para Nicaragua."
+      "summary": "En su informe semestral del 16-dic, el USDA prevé para 2026-27 una producción mundial récord de 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %) y Vietnam en 33,2 M, exportaciones de 160,8 M (+6,5 %) e inventarios finales de 25,4 M (+13,8 %). Más oferta y más inventarios presionan a NY en plena cosecha nicaragüense, y para Nicaragua el informe mantiene 2,44 M de sacos."
     },
     {
       "id": "n54",
@@ -81,16 +117,6 @@
       "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
       "title": "Sucafina prevé que el arábica de Brasil caiga cerca de 20 % en 2027-28",
       "summary": "Sucafina estima la cosecha brasileña 2027-28 en 66,95 M de sacos (−11,2 %), con 39,15 M de arábica (alrededor de −20 %) y 27,8 M de robusta (+7 %), un recorte mayor que el de StoneX (44,7 M de arábica, 7-dic); el arábica de marzo subió con fuerza en NY tras la noticia. Menos arábica brasileño en 2027 da soporte a la demanda de lavados centroamericanos como el de Nicaragua."
-    },
-    {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El café rebota levemente; los inventarios certificados de arábica en NY llegan a 441.219 sacos",
-      "summary": "El 15-dic el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y el robusta de marzo en US$2.654/t (casi +1 %, desde mínimos de tres años), a la espera del informe semestral del USDA del 16-dic; los inventarios certificados de arábica en NY marcaron un nuevo máximo de 441.219 sacos y el contrato de diciembre vence el 18-dic. Inventarios crecientes en NY restan soporte al precio al fijar contratos de café nicaragüense en plena cosecha."
     },
     {
       "id": "n51",

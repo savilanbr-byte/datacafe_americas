@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:49:18Z",
+  "updatedAt": "2026-12-22T11:48:08Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,11 +27,11 @@
     "period": ""
   },
   "impactos": [
-    "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov): el corte pleno se esperaba para la primera mitad de diciembre, así que la nueva cosecha llega a los beneficios y a los embarques más tarde de lo usual; las exportaciones de octubre apenas sumaron unos US$5 M.",
-    "El INETER prevé para la semana del 14 de diciembre tiempo seco en el Pacífico y el centro-norte, con máximas de 28–33 °C y noches frescas (hasta 17 °C en Jinotega) por un frente frío: buen secado al sol del pergamino, pero sin lluvia que alivie el déficit; si la maduración llega de golpe faltarán cortadores (C$100–120 por lata más comida) y sube el riesgo de fruta sobremadura o caída.",
-    "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría desde inicios de 2027), los productores temen la antracnosis por el estrés hídrico, sobre todo en Nueva Segovia: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
+    "El INETER prevé una semana de Navidad estable, con 25–28 °C de máxima en Matagalpa y Jinotega y casi sin lluvia: buen secado al sol del pergamino justo cuando el norte está en cosecha, aunque puede haber lloviznas aisladas en la montaña.",
+    "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y el corte pleno se esperaba para diciembre: los embarques de la nueva cosecha llegarían más tarde de lo usual. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
+    "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría en la primavera de 2027), los productores temen la antracnosis por el estrés hídrico: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
-    "En el Caribe Sur (robusta) el INETER preveía lluvias débiles a moderadas, rachas de hasta 50 km/h y oleaje de hasta 2,3 m: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa. El robusta de Londres cerró en US$2.709/t el 17-dic (contrato de enero), rebotando desde mínimos de tres años, pero la cosecha récord de Vietnam lo sigue presionando, así que el margen del robusta de Nueva Guinea sigue estrecho."
+    "En el Caribe Sur (robusta) se esperan lluvias débiles, rachas de hasta 50 km/h y más oleaje hacia el fin de semana: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa."
   ],
   "regions": [
     {
@@ -117,25 +117,25 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-12-14",
-    "headline": "INETER: semana del 14 de diciembre con altas presiones y un frente frío que se acerca por el norte; tardes calurosas y noches más frescas desde el miércoles.",
+    "asOf": "2026-12-21",
+    "headline": "INETER: Navidad con altas presiones, días calurosos, noches frescas y casi sin lluvia; ningún fenómeno importante el 24 y 25 de diciembre.",
     "items": [
-      "Mínimas de hasta 17 °C en Jinotega y de 20–24 °C en el Pacífico; máximas de 28–33 °C en el Norte y el Centro, de hasta 36 °C en Occidente y de 30–32 °C en el Caribe.",
-      "Lluvias escasas en el Pacífico (solo chubascos débiles y aislados); lluvias débiles a moderadas en las costas del Caribe Norte y Sur.",
-      "Viento de 10–30 km/h con rachas de hasta 50 km/h, sobre todo en el Caribe y el sur, y oleaje de 1,5–2,3 m en el sur de ambos litorales."
+      "Máximas de 25–28 °C en Matagalpa y Jinotega, 34–37 °C en Managua y Occidente y 30–34 °C en el resto; mínimas de 17–20 °C en Jinotega.",
+      "Lluvias débiles solo en el Caribe Norte y Sur; el boletín del 22-dic agrega lloviznas aisladas en las zonas de montaña del norte y el centro.",
+      "Viento de 10–30 km/h con rachas de hasta 50 km/h, y oleaje de hasta 2–2,5 m en el sur de ambos litorales hacia el fin de semana."
     ],
     "links": [
       {
-        "t": "Redvolución · INETER",
-        "url": "https://redvolucionmedia.com/altas-presiones-y-frente-frio-marcaran-las-condiciones-climaticas-de-esta-semana-informa-ineter/"
-      },
-      {
         "t": "Canal 4 · INETER",
-        "url": "https://www.canal4.com.ni/hasta-17-grados-frente-frio-se-acerca-a-nicaragua-y-provocara-noches-mas-frescas/"
+        "url": "https://www.canal4.com.ni/ineter-preve-altas-temperaturas-durante-las-festividades-navidenas/"
       },
       {
-        "t": "INETER",
-        "url": "https://www.ineter.gob.ni/"
+        "t": "Despacho 505 · INETER",
+        "url": "https://despacho505.com/nacionales/72796-clima-nicaragua-navidad-calor-37-noches-frescas-sin-lluvias-pacifico/"
+      },
+      {
+        "t": "INETER · Pronóstico nacional",
+        "url": "https://servmet.ineter.gob.ni/Notas/pdfget_pn.php"
       }
     ]
   }

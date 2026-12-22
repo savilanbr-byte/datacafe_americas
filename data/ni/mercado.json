@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:49:18Z",
+  "updatedAt": "2026-12-22T11:48:08Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio oficial del BCN",
@@ -50,10 +50,10 @@
       "dec": 2,
       "unit": "M sacos de 60 kg",
       "changePct": -4.7,
-      "asOf": "2026-06-15",
-      "source": "USDA · Daily Coffee News",
-      "url": "https://dailycoffeenews.com/2026/06/15/nicaragua-coffee-report-weather-and-costs-hurting-production/",
-      "note": "Por El Niño, fertilizantes 25 % más caros y falta de mano de obra. El arábica es 94 %; el robusta está en el Caribe Sur."
+      "asOf": "2026-12-16",
+      "source": "USDA · Coffee: World Markets and Trade (dic-2026)",
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
+      "note": "El informe semestral del USDA de diciembre mantiene la cifra de mayo: 2,30 M de sacos de arábica (94 %) y 0,14 M de robusta (Caribe Sur), frente a 2,56 M en 2025-26. En su informe de mayo lo atribuía a El Niño, fertilizantes 25 % más caros y falta de mano de obra."
     }
   },
   "calcRef": {
