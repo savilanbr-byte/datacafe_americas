@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T11:48:13Z",
+  "updatedAt": "2026-12-22T11:47:40Z",
   "items": [
+    {
+      "id": "n51",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-22",
+      "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
+      "title": "El arábica se sostiene en 286,35 ¢/lb y la robusta de marzo sube a US$2.812 por tonelada",
+      "summary": "El lunes 21 el arábica de marzo cerró casi sin cambio (+0,05 ¢) y la robusta de marzo ganó 33 dólares, con lluvias en Minas Gerais al 93 % del promedio; los inventarios certificados de arábica están en 467.411 sacos, máximo de siete meses. La bolsa ya está unos 13 ¢ por encima del cierre del 11 de diciembre (273,10 ¢), lo que encarece fijar precio para el café salvadoreño."
+    },
+    {
+      "id": "s49",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Clima",
+      "date": "2026-12-21",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/nino-pronostico-temperaturas-lluvias/1309816/2026/",
+      "title": "El Niño llegaría a su pico entre diciembre y enero y pesaría en El Salvador hasta abril de 2027",
+      "summary": "El MARN prevé temperaturas medias de 1 a 1,5 °C sobre lo normal entre diciembre y marzo (2 a 3 °C en estaciones del oriente), de una a tres olas de calor en marzo y abril, y el inicio formal de las lluvias entre el 25 y el 31 de mayo. Para el comprador: buen secado en lo que queda de cosecha, pero riesgo para las floraciones y el cuajado de la 2027-28."
+    },
     {
       "id": "s47",
       "scope": "sv",
@@ -93,14 +114,14 @@
       "summary": "La cadena argentina Café Martínez incorporó café de El Salvador a su oferta en el marco de un convenio con el ISC, y la Embajada organizó una cata técnica para medios especializados. No se dieron volúmenes; es un canal nuevo de demanda para cafés diferenciados en Sudamérica."
     },
     {
-      "id": "n45",
+      "id": "n52",
       "scope": "mundo",
-      "tag": "Mercado",
+      "tag": "Regulación",
       "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "La robusta cae 3,5 % a un mínimo de tres años y el arábica cierra la semana en 273,10 ¢/lb",
-      "summary": "El viernes 11 de diciembre la robusta de marzo cayó 96 dólares a US$2.647/t, su nivel más bajo en tres años, y el arábica de marzo bajó 0,9 % a 273,10 ¢/lb, con inventarios certificados de 413.877 sacos (máximo de seis meses); Brasil ha vendido el 61 % de su cosecha de 75,65 millones de sacos e Itaú BBA prevé un superávit mundial en 2026-27. Más oferta y más café certificado dan al comprador margen para negociar diferenciales en El Salvador; el 16 de diciembre sale el informe del USDA."
+      "source": "Global Banking & Finance Review (Reuters)",
+      "url": "https://www.globalbankingandfinance.com/explainer-what-europes-anti-deforestation-law-affect-coffee/",
+      "title": "La norma europea contra la deforestación se aplica al café desde el 30 de diciembre",
+      "summary": "La UE, que compra cerca del 40 % del café importado en el mundo, exigirá una declaración de diligencia debida con la geolocalización de cada parcela; las empresas pequeñas tienen hasta el 30 de junio de 2027. Para llevar café salvadoreño a Europa, pide desde ya las coordenadas de las fincas y la prueba de producción legal."
     },
     {
       "id": "s43",
@@ -122,19 +143,6 @@
       "url": "https://www.comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november/",
       "title": "Cecafé: Brasil exportó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en el año",
       "summary": "En noviembre salieron 3,68 millones de sacos de arábica (+20,1 %) y 434.630 de robusta (+67,6 %); de enero a noviembre Brasil exportó 39 millones de sacos (+5,6 %), con Estados Unidos como primer destino (5,4 millones). Un flujo brasileño más fuerte hacia EE. UU. compite con los lavados centroamericanos y presiona los diferenciales del café salvadoreño."
-    },
-    {
-      "id": "s36",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-07",
-      "source": "Diario El Salvador",
-      "url": "https://diarioelsalvador.com/depais/la-seguridad-devuelve-la-tranquilidad-a-las-cortas-en-fincas-cafetaleras/884438",
-      "title": "La corta avanza en las faldas del Ilamatepec con más de 50 cortadores por finca",
-      "summary": "En la finca San Ángelo (cantón Calzontes Abajo, Santa Ana) más de medio centenar de cortadores, en su mayoría jóvenes, recogen café y algunos llegan a unas 10 arrobas diarias; la Asociación Cafetalera atribuye a la seguridad que la mano de obra vuelva a las fincas. Más cortadores disponibles ayuda a cumplir los tiempos de entrega del café de Apaneca-Ilamatepec en plena cosecha."
     }
   ]
 }

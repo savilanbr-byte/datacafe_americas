@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:48:13Z",
+  "updatedAt": "2026-12-22T11:47:40Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,29 +27,29 @@
     "period": ""
   },
   "impactos": [
-    "Los nortes se calman (10–20 km/h) tras una semana de ráfagas de hasta 60 km/h: en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique, en plena corta del café de altura, pide reportes de fruta caída de la semana pasada antes de cerrar volúmenes.",
-    "Ambiente seco y muy caluroso (39 °C en San Miguel, 34 °C en Santa Ana): buen secado en patio en Tecapa-Chinameca, Chichontepec y El Bálsamo-Quezaltepec, pero vigila el sobresecado y el pergamino agrietado.",
-    "El martes 22 vuelven lluvias puntuales por la tarde en Apaneca-Ilamatepec y el norte de Chalatenango: cubre el café en patio desde el mediodía y confirma la humedad del pergamino antes de despachar.",
-    "Con El Niño fuerte a muy fuerte hasta ene–mar 2027, el USDA deja la cosecha 2026-27 en 542 mil sacos y la Asociación Cafetalera en 750–800 mil quintales: conviene asegurar volumen de altura con tiempo.",
-    "El calor puede adelantar la maduración y dar grano más pequeño y menos denso: pide análisis de criba y densidad en las primeras muestras de la nueva cosecha."
+    "Sin lluvias previstas el 22 y 23 de diciembre: el MARN ya no espera los aguaceros puntuales que anunciaba para el martes, así que hay buena ventana para cortar y secar en patio en Apaneca-Ilamatepec, Alotepec-Metapán y Cacahuatique.",
+    "Viento más suave (10–20 km/h, ráfagas de hasta 30 km/h): baja el riesgo de fruta caída en las zonas altas, pero pregunta por las pérdidas de los nortes de la semana pasada antes de cerrar volúmenes.",
+    "Calor de 34–35 °C en Santa Ana y 37–38 °C en San Miguel: en Tecapa-Chinameca, Chichontepec y Apaneca-Ilamatepec vigila el sobresecado y pide la humedad del pergamino antes de despachar.",
+    "El MARN prevé de 1 a 1,5 °C sobre lo normal hasta marzo y hasta 3 °C en estaciones del oriente: la maduración puede acelerarse y juntar la corta, con más demanda de cortadores y grano más pequeño; pide análisis de criba.",
+    "Las lluvias no se establecerían hasta fines de mayo de 2027: hay riesgo para las floraciones y el cuajado de la cosecha 2027-28, después de una 2026-27 que ya se estima menor."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-21",
-    "headline": "MARN: lunes 21 y martes 22 de diciembre con viento norte más suave (10–20 km/h), ambiente seco y muy caluroso; el martes, lluvias puntuales por la tarde en Apaneca-Ilamatepec y el norte de Chalatenango",
+    "asOf": "2026-12-22",
+    "headline": "MARN: martes 22 y miércoles 23 de diciembre sin lluvias, muy cálidos y con viento del noreste de 10 a 20 km/h",
     "items": [
-      "21 dic: cielo despejado por la mañana y poca nubosidad por la tarde en la cordillera occidental y el norte de Santa Ana, Chalatenango y Morazán; viento de 10 a 20 km/h y sin lluvias por la poca humedad del aire.",
-      "22 dic: nubosidad parcial por la tarde, sobre todo en Apaneca-Ilamatepec y el norte de Chalatenango, con lluvias puntuales; viento de 10 a 20 km/h.",
-      "Máximas/mínimas 21 y 22 dic: San Miguel 39/21 °C, La Unión 39/23 y 38/23 °C, Nueva Concepción 36/21 °C, Santa Ana 34/20 y 33/20 °C, San Salvador 33/20 °C."
+      "22 dic: cielo mayormente despejado; por la tarde, nubosidad parcial en Apaneca-Ilamatepec, El Bálsamo y la zona montañosa del norte de Santa Ana, Chalatenango, Cabañas y Morazán. Viento de 10 a 20 km/h con ráfagas de hasta 30 km/h.",
+      "23 dic: sigue seco; nubosidad parcial por la tarde en Apaneca-Ilamatepec, El Bálsamo y la sierra Tecapa-Chinameca, con viento del noreste y este de 10 a 20 km/h.",
+      "Máximas/mínimas 22 y 23 dic: San Miguel 38/25 y 37/25 °C, Nueva Concepción 37/23 y 36/24 °C, Santa Ana 34/21 y 35/21 °C, San Salvador 32/23 y 31/21 °C."
     ],
     "links": [
       {
-        "t": "MARN · pronóstico 48 h (21–22 dic)",
+        "t": "MARN · pronóstico 48 h (22–23 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
-        "t": "Diario El Salvador · nortes con ráfagas de hasta 50 km/h (18 dic)",
-        "url": "https://diarioelsalvador.com/depais/vientos-nortes-con-rafagas-de-hasta-50-km-h-para-este-viernes-en-el-salvador-2/888602"
+        "t": "El Diario de Hoy · El Niño y las lluvias de 2027 (21 dic)",
+        "url": "https://www.elsalvador.com/noticias/nacional/nino-pronostico-temperaturas-lluvias/1309816/2026/"
       }
     ]
   },
