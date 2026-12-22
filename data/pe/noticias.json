@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-21T11:49:10Z",
+  "updatedAt": "2026-12-22T11:48:37Z",
   "items": [
+    {
+      "id": "p79",
+      "scope": "pe",
+      "regiones": [
+        "piura",
+        "cajamarca",
+        "amazonas",
+        "san-martin",
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-21",
+      "source": "Exitosa · SENAMHI",
+      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-pronostica-lluvias-fuertes-piura-tumbes-precipitaciones-moderadas-sierra-selva-norte-n190807",
+      "title": "SENAMHI alerta por lluvias de hasta 75 mm/día en la selva norte y 50 mm/día en la sierra norte",
+      "summary": "El aviso de corto plazo N.° 355-2026, válido por 24 horas, prevé de 30 a 75 mm/día en la selva norte (Amazonas, San Martín y norte de Huánuco, entre otras), de 20 a 50 mm/día en la sierra norte (Piura y Cajamarca) y de 20 a 40 mm/día en la selva centro y sur. Conviene confirmar el estado de las vías antes de mover café hacia Paita y proteger de la humedad los lotes en bodega."
+    },
+    {
+      "id": "n47",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-21",
+      "source": "Portal do Agronegócio",
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-recua-em-nova-york-apos-maxima-de-seis-semanas-enquanto-robusta-sobe-em-londres",
+      "title": "El arábica toca un máximo de seis semanas y corrige el lunes; los inventarios certificados siguen subiendo",
+      "summary": "El arábica de marzo subió 2,58 % el viernes 18, a su mayor nivel en seis semanas, y el lunes 21 por la mañana cedía a 284,15 ¢/lb, mientras la robusta de marzo avanzaba a US$ 2.788 por tonelada. Los inventarios certificados de arábica llegaron a 453.946 sacos, el máximo en casi siete meses, y la liquidez es baja por Navidad: ojo con los saltos de precio al fijar."
+    },
     {
       "id": "p78",
       "scope": "pe",
@@ -14,7 +41,7 @@
       "source": "Tu Diario Huánuco · SENAMHI",
       "url": "https://tudiariohuanuco.pe/actualidad/lluvias-huanuco-senamhi-coen-indeci-21-al-23-diciembre-2026/",
       "title": "SENAMHI prevé lluvias en la selva hasta el 21 y en la sierra centro del 21 al 23 de diciembre",
-      "summary": "El aviso N.° 529 anuncia lluvias de ligera a fuerte intensidad en la selva del 19 al 21 de diciembre, con ráfagas de unos 55 km/h en Leoncio Prado y Puerto Inca, y de moderada a fuerte intensidad en la sierra centro del 21 al 23, con riesgo de huaicos y cortes de vías rurales. Es la cuarta ola de lluvias seguida en diciembre: prever demoras en el acopio y los últimos despachos del año."
+      "summary": "El SENAMHI y el COEN-INDECI anuncian lluvias de ligera a fuerte intensidad en la selva del 19 al 21 de diciembre, con ráfagas de unos 55 km/h en Leoncio Prado y Puerto Inca, y de moderada a fuerte intensidad en la sierra centro del 21 al 23, con riesgo de huaicos y cortes de vías rurales. Las lluvias se repiten desde inicios de mes: prever demoras en el acopio y los últimos despachos del año."
     },
     {
       "id": "n46",
@@ -35,34 +62,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026/27",
       "summary": "En su informe semestral del 16 de diciembre, el USDA estima para 2026/27 una producción mundial de 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones, y existencias finales de 25,4 millones (+13,8 %); para Perú prevé un alza de solo 0,3 %. Más oferta mundial presiona a la baja los diferenciales y los precios de 2027."
-    },
-    {
-      "id": "p76",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "amazonas",
-        "junin",
-        "pasco",
-        "huanuco"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-17",
-      "source": "Exitosa · SENAMHI",
-      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-alerta-lluvias-intensas-conoce-zonas-seran-afectadas-domingo-20-diciembre-n190527",
-      "title": "SENAMHI anuncia lluvias de hasta extrema intensidad del 18 al 20 de diciembre en la sierra norte y centro",
-      "summary": "El aviso N.° 522 prevé de 10 a 60 mm/día en la sierra norte y de 5 a 35 mm/día en la sierra centro entre el viernes 18 y el domingo 20, con granizo sobre los 2.800 m, tras los avisos N.° 510 y 515 de la semana anterior. Es la tercera ola seguida sobre zonas cafeteras del norte y la selva central: prever demoras en el acopio y los últimos despachos del año y vigilar la roya."
-    },
-    {
-      "id": "n45",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-17",
-      "source": "Portal do Agronegócio",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-mais-de-1-em-nova-york-e-robusta-avanca-em-londres-apesar-da-previsao-de-safra-mundial-recorde",
-      "title": "El arábica sube 1,5 % pese a que StoneX eleva a 13,9 millones de sacos el superávit mundial de 2026",
-      "summary": "El 17 de diciembre por la mañana el arábica de marzo subía a 276,55 ¢/lb (+1,49 %) y la robusta de marzo a US$ 2.697 por tonelada; StoneX elevó su superávit mundial de 2026 de unos 10 a 13,9 millones de sacos y estima la cosecha brasileña 2027/28 en 71,3 millones, con el arábica −13,7 %. Los productores brasileños solo han vendido el 62 % de su cosecha 2026/27 (73 % de promedio), oferta que puede salir si la bolsa sube."
     },
     {
       "id": "p77",
@@ -98,6 +97,17 @@
       "summary": "En su comunicado N.° 22-2026, el ENFEN prevé que El Niño costero siga en magnitud extraordinaria hasta marzo, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027, con lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajos en la Amazonía central y sur. Para la campaña 2027 implica más riesgo de lluvias excesivas en el norte cafetero durante la floración y el inicio de la cosecha."
     },
     {
+      "id": "p80",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-14",
+      "source": "Inforegión",
+      "url": "https://inforegion.pe/de-exigencia-sostenible-europea-a-una-oportunidad-comercial-peru-traza-su-hoja-de-ruta-hacia-el-2027-frente-al-eudr/",
+      "title": "A días de que empiece a aplicarse el EUDR, Perú supera las 213 mil parcelas geolocalizadas",
+      "summary": "El Midagri informó de más de 213.000 parcelas agrícolas geolocalizadas gratis en 13 regiones y anunció una segunda fase; el Mincetur prepara un protocolo para atender notificaciones ligadas al reglamento europeo contra la deforestación, cuyo plazo formal empieza el 30 de diciembre. Para embarques a la UE conviene pedir ya las coordenadas y la documentación de cada lote."
+    },
+    {
       "id": "p67",
       "scope": "pe",
       "regiones": [],
@@ -107,19 +117,6 @@
       "url": "https://agraria.pe/noticias/agrobanco-y-agroperu-otorgaron-creditos-a-cafetaleros-por-ma-43628",
       "title": "Agrobanco y el Fondo AgroPerú prestaron más de S/ 545 millones a cafetaleros",
       "summary": "Entre enero de 2025 y noviembre de 2026, Agrobanco y el Fondo AgroPerú desembolsaron más de S/ 545 millones a más de 20 mil productores de café. El crédito estatal sostiene el mantenimiento de cafetales y el acopio de las cooperativas tras una campaña 2026 con menos volumen."
-    },
-    {
-      "id": "p73",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-11",
-      "source": "Tu Diario Huánuco",
-      "url": "https://tudiariohuanuco.pe/actualidad/taza-excelencia-2026-cafe-cholon-maranon-alcides-rodriguez-precios-subasta/",
-      "title": "Geisha de Cholón (Marañón), segundo en la Taza de Excelencia, se vendió a más de US$ 100 la libra",
-      "summary": "Dos lotes de geisha lavado de la finca Palma Pampa, en Cholón (Huánuco), con 91,45 puntos, se subastaron el 8 de diciembre a US$ 101,90 y US$ 106,20 por libra, unos US$ 65.305 en total por cerca de 628 libras. Confirma a Huánuco, zona antes cocalera, como nuevo origen de microlotes de alto puntaje."
     },
     {
       "id": "n41",
