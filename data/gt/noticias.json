@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-21T11:48:58Z",
+  "updatedAt": "2026-12-22T11:47:45Z",
   "items": [
+    {
+      "id": "n43",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-22",
+      "source": "Doanh nghiệp Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
+      "title": "El arábica se sostiene en 286,35 ¢/lb y el robusta sube 1,2 %; el café certificado en NY llega a un máximo de siete meses",
+      "summary": "El 21-dic el arábica de marzo cerró casi sin cambio (+0,05 ¢) y el robusta de marzo subió a US$2.812/t por recompras de los fondos y lluvias en Minas Gerais al 93 % de lo normal. Los inventarios certificados de arábica sumaban 467.411 sacos el 18-dic, 383.118 de ellos de Brasil. La base de NY para fijar café guatemalteco se recuperó frente a los 272,70 ¢/lb del 15-dic."
+    },
+    {
+      "id": "g48",
+      "scope": "gt",
+      "regiones": [
+        "coban",
+        "huehuetenango",
+        "san-marcos",
+        "atitlan",
+        "nuevo-oriente"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-21",
+      "source": "Radio Sonora · INSIVUMEH",
+      "url": "https://www.sonora.com.gt/asi-estara-el-clima-en-guatemala-del-21-al-25-de-diciembre-de-2026-segun-el-insivumeh/",
+      "title": "INSIVUMEH: días cálidos hasta el miércoles y frente frío con lluvias desde el 24 de diciembre",
+      "summary": "Del 21 al 23-dic habrá calor de día (hasta 38 °C en Oriente y 36 °C en el Pacífico) y mínimas de 2 a 4 °C en los altiplanos; desde el jueves 24 llegan nubes y lluvias del norte al centro, con posibles tormentas en Alta Verapaz, y el viernes 25 viento de 40–50 km/h en la Meseta Central. Conviene adelantar el secado en patio antes del jueves, sobre todo en Cobán."
+    },
     {
       "id": "g44",
       "scope": "gt",
@@ -15,21 +42,6 @@
       "summary": "Con datos de 2015–2021, la taza media bajó de 85,1 a 84,2 puntos y el precio indicativo de US$2,50 a US$2,16 por libra (−13,6 %); con 4 °C de calentamiento caería a 83,6 puntos y US$2,10/lb, y en seis de los siete años quedaría por debajo de 80 puntos. Las fincas más bajas pierden unos 0,8 puntos por cada 500 m: conviene priorizar lotes de altura y catar cada lote antes de pagar primas."
     },
     {
-      "id": "g46",
-      "scope": "gt",
-      "regiones": [
-        "huehuetenango",
-        "san-marcos",
-        "atitlan"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-18",
-      "source": "La Hora · MAGA",
-      "url": "https://lahora.gt/nacionales/hbeteta/2026/12/18/maga-alerta-a-agricultores-por-bajas-temperaturas-previstas-para-este-fin-de-semana-now/",
-      "title": "MAGA renueva la alerta por frío: menos de 5 °C el 19 y 20 de diciembre en zonas altas del occidente",
-      "summary": "El MAGA pidió no hacer siembras, trasplantes ni podas severas ante mínimas bajo 5 °C en al menos siete departamentos, con monitoreo en las zonas altas de Huehuetenango, Quetzaltenango, San Marcos y Sololá, y el café entre los cultivos expuestos; el 85,5 % del territorio agrícola tiene humedad del suelo menor a 25 %. Para lotes de altura del occidente, pregunta por daños de frío antes de cerrar contratos."
-    },
-    {
       "id": "g47",
       "scope": "gt",
       "regiones": [
@@ -41,6 +53,26 @@
       "url": "https://coffeegeography.com/2026/12/18/ofi-cuts-coffee-emissions-intensity-by-34-in-guatemala/",
       "title": "ofi reduce 34 % la intensidad de emisiones del café en un proyecto con 220 productores de Ayarza",
       "summary": "Según el informe Coffee LENS 2025 de ofi, el proyecto en Ayarza (Santa Rosa), con 220 productores y 639 ha, bajó 34 % la intensidad de gases de efecto invernadero entre 2024 y 2025 al tratar la pulpa y las aguas mieles con compostaje, lagunas solares y biodigestores. Es un argumento de huella de carbono para compradores que piden datos de emisiones por lote."
+    },
+    {
+      "id": "n44",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-18",
+      "source": "ICE · StockTitan",
+      "url": "https://www.stocktitan.net/news/ICE/ice-s-commodity-traceability-platform-accepted-by-the-national-7doct5zdtwey.html",
+      "title": "Países Bajos acepta la plataforma de trazabilidad de ICE como apoyo para cumplir el EUDR en café",
+      "summary": "La autoridad neerlandesa (NVWA) la reconoció como sistema privado de control: quienes la usen pueden tener inspecciones menos frecuentes y más breves al ingresar café y cacao. La norma rige desde el 30-dic-2026 para empresas grandes y medianas; quien venda café guatemalteco por puertos neerlandeses debería preguntar al importador qué formato de datos de parcela pide."
+    },
+    {
+      "id": "n45",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "Daily Coffee News · OIC",
+      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "title": "Exportación mundial de café verde récord en 2025-26: 123,91 M de sacos, por el robusta",
+      "summary": "Subió 1,3 %: el robusta creció 12,3 % a 50,12 M de sacos y el arábica bajó cerca de 5 % a 73,8 M. Los «otros suaves», grupo que lideran Honduras, Perú y Guatemala, aumentaron 9,3 % a 25,03 M: hay más competencia entre lavados similares al guatemalteco."
     },
     {
       "id": "g41",
@@ -77,16 +109,6 @@
       "summary": "El encuentro de productores, tostadores y financiadores, organizado por la comercializadora de café verde (hoy de Sucafina), será del 14 al 16 de octubre de 2027, con un taller para productores el 13; es la segunda edición en Guatemala tras la de 2007. Sede y programa aún no se anuncian."
     },
     {
-      "id": "n39",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El café rebota levemente a la espera del informe mundial del USDA; inventarios certificados de NY en nuevo máximo",
-      "summary": "El 15-dic el arábica de marzo subió 0,7 % a 272,70 ¢/lb y el robusta de marzo casi 1 % a US$2.654/t, tras mínimos de tres años; los inventarios certificados de ICE llegaron a 441.219 sacos y el USDA publica su informe semestral el 16-dic. El contrato de diciembre vence el 18-dic: más café certificado disponible sigue presionando los diferenciales de los lavados guatemaltecos."
-    },
-    {
       "id": "g43",
       "scope": "gt",
       "regiones": [
@@ -114,16 +136,6 @@
       "summary": "Con datos del Banguat, el café acumuló US$1.356,1 M de enero a octubre de 2026 (+12 %), por mayor volumen pese a un precio medio menor; las exportaciones totales de bienes llegaron a US$14.100 M (+7,9 %)."
     },
     {
-      "id": "n38",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "El robusta cae a su mínimo en tres años y el arábica cede 0,9 %; inventarios certificados de NY en máximo de seis meses",
-      "summary": "El 11-dic el robusta de marzo bajó 3,5 % a US$2.647/t y el arábica de marzo 0,9 % a 273,10 ¢/lb; los inventarios certificados de ICE subieron a 413.877 sacos y Brasil tiene vendida el 61 % de su cosecha 2026-27 (75,65 M de sacos, Safras & Mercado) frente al 70 % promedio. Itaú BBA prevé 190 M de sacos de producción mundial (+6,1 %); el USDA publica su informe mundial el 16-dic. Más oferta certificada y robusta barata presionan precios y diferenciales de los lavados guatemaltecos."
-    },
-    {
       "id": "n42",
       "scope": "mundo",
       "tag": "Regulación",
@@ -134,14 +146,15 @@
       "summary": "Desde el 30-dic-2026 los importadores grandes y medianos de la UE (que compra cerca del 40 % del café importado en el mundo) deben rastrear cada lote hasta la parcela y demostrar que no hubo deforestación después de 2020; tostadores y comerciantes han hecho inventarios antes de la fecha. Para vender café guatemalteco a Europa, ten lista la geolocalización de las fincas de cada lote."
     },
     {
-      "id": "n41",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "Colombia exporta 12 % menos en noviembre y Vietnam sube 18 % sus envíos; el robusta marca mínimos",
-      "summary": "Colombia produjo 1,09 M de sacos en noviembre (−13 %) y exportó 1,07 M (−12 %); Vietnam exportó 1,67 M de toneladas en 11 meses (+18 %). El robusta de marzo cayó a US$2.728/t y Nestlé acordó pagar 53 pesos por kilo en Chiapas."
+      "id": "g49",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Logística",
+      "date": "2026-12-11",
+      "source": "Ojoconmipisto",
+      "url": "https://www.ojoconmipisto.com/puertos-carreteras-logistica/",
+      "title": "Puerto Quetzal reduce la fila de barcos, pero las carreteras siguen frenando la carga",
+      "summary": "Los barcos en espera de atraque en Puerto Quetzal bajaron de 51 en enero a unos seis, según su gerente; la nueva Autoridad Portuaria Nacional (Decreto 20-2026) aún debe nombrar autoridades y el anillo regional C-50 avanza solo por tramos. Para embarcar café, el cuello de botella pasa del muelle al traslado por carretera: deja margen entre el beneficio y el puerto."
     }
   ]
 }
