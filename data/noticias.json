@@ -1,15 +1,70 @@
 {
-  "updatedAt": "2026-12-22T11:50:30Z",
+  "updatedAt": "2026-12-23T11:50:16Z",
   "items": [
     {
-      "id": "n22a",
+      "id": "n23a",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Doanh nghiệp Kinh tế Xanh · ICE",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
-      "title": "El robusta supera US$ 2.800 y los inventarios de arábica suben a un máximo de siete meses",
-      "summary": "El lunes 21 el robusta de marzo cerró en US$ 2.812/t (+1,19 %) y el arábica de marzo en 286,35 ¢/lb (+0,05); los stocks certificados de arábica llegaron a 467.411 sacos el 18-dic, 383.118 de Brasil. Los fondos tienen su mayor posición corta neta en robusta en más de seis años (36.189 contratos): si la recompran, el alza puede seguir."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
+      "title": "El arábica cae 2 % a 280,40 ¢/lb mientras el robusta suma seis alzas seguidas",
+      "summary": "El martes 22 el arábica de marzo perdió 5,95 ¢ y cerró en 280,40 ¢/lb; el robusta de marzo subió 28 dólares, a US$ 2.840/t, con fondos recomprando cortos y agricultores vietnamitas que venden poco. Las bolsas cierran antes el 24 y no abren el 25: con poco volumen, los precios pueden moverse con brusquedad."
+    },
+    {
+      "id": "n23b",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Precios",
+      "date": "2026-12-23",
+      "source": "GuaíraNews · Cepea/Esalq",
+      "url": "https://www.guairanews.com/2026/12/23/cafe-arabica-acucar-paulista-milho-cotacoes-22-dezembro-2026/",
+      "title": "En Brasil el arábica sube 2,6 % en diciembre y el robusta baja 5,8 %",
+      "summary": "El indicador Cepea del 22 de diciembre marcó R$ 1.699,04 por saca de 60 kg de arábica (−0,31 % en el día) y R$ 825,45 de robusta (+0,05 %). La brecha se ensancha: el robusta brasileño gana atractivo para mezclas frente al arábica."
+    },
+    {
+      "id": "n23c",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Precios",
+      "date": "2026-12-22",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
+      "title": "El precio interno del café en Colombia baja a $2.170.000 por carga",
+      "summary": "La FNC fijó el 22 de diciembre la carga de 125 kg de pergamino seco en $2.170.000, $25.000 menos que el lunes, con el contrato C en 280,40 ¢/lb. La caída de Nueva York pesó más que el rebote del dólar."
+    },
+    {
+      "id": "n23d",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Divisas",
+      "date": "2026-12-22",
+      "source": "Wilkinson · mercado spot",
+      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-reboto-con-fuerza-en-colombia-y-promedio-3-473-tras-subir-67-frente-a-la-trm-2026.html",
+      "title": "El dólar rebota en Colombia y promedia $3.473, unos $67 sobre la TRM",
+      "summary": "El martes 22 el dólar borró la caída del lunes y quedó cerca de 2 % por encima de la TRM de $3.405,82, con el mercado a la espera de datos de inflación y PIB de EE. UU. Un peso más débil abarata en dólares el café colombiano y alivia al exportador."
+    },
+    {
+      "id": "n23e",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Divisas",
+      "date": "2026-12-22",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
+      "title": "El dólar cierra estable en R$ 5,65 en Brasil, con poco volumen antes de Navidad",
+      "summary": "La divisa terminó el martes 22 en R$ 5,6546 (−0,01 %); el mercado ve 82,7 % de probabilidad de que la Reserva Federal suba la tasa en enero. Una subida fortalecería el dólar y podría animar al productor brasileño a vender más."
+    },
+    {
+      "id": "n23f",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Divisas",
+      "date": "2026-12-22",
+      "source": "El Financiero · Banxico",
+      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/22/peso-dolar-precio-hoy-22-de-diciembre-de-2026/",
+      "title": "El peso mexicano cede un centavo y el dólar queda en 19,94",
+      "summary": "El tipo de cambio cerró el martes 22 en 19,94 pesos por dólar según Banxico, casi igual que el lunes, con cautela por Medio Oriente y por los datos de inflación de EE. UU. El costo en dólares del café mexicano se mantiene estable por ahora."
     },
     {
       "id": "n22b",
@@ -23,15 +78,15 @@
       "summary": "La cooperativa Cocatrel, de Três Pontas, calcula pérdidas de 5 % a 7 % del volumen en la cosecha 2026/27 y advierte floraciones repartidas en varios meses, con más phoma, roya y broca. Para el comprador, la próxima cosecha del sur de Minas apunta a maduración desigual y menor calidad de taza."
     },
     {
-      "id": "n21h",
+      "id": "n23g",
       "scope": "am",
-      "pais": "Colombia",
-      "tag": "Precios",
+      "pais": "Honduras",
+      "tag": "Regulación",
       "date": "2026-12-21",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "El precio interno del café en Colombia sube a $2.195.000 por carga",
-      "summary": "La FNC fijó el 21 de diciembre la carga de 125 kg de pergamino seco en $2.195.000 (+$10.000 frente al viernes), con el contrato C en 286,35 ¢/lb. El pergamino colombiano sigue encareciéndose en pesos aunque Nueva York cerró casi sin cambios."
+      "source": "Infobae · Adecafeh",
+      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-asegura-que-el-100-del-cafe-destinado-a-europa-cumplira-con-las-exigencias-ambientales-de-la-ue/",
+      "title": "Los exportadores de Honduras aseguran que todo su café a Europa cumplirá el EUDR",
+      "summary": "Adecafeh garantiza el 100 % del café que reciben sus casas exportadoras, aunque antes había indicado que solo cerca de la mitad de las 44.200 fincas vinculadas estaba georreferenciada. La norma rige desde el 30 de diciembre para empresas medianas y grandes: pide la geolocalización lote por lote."
     },
     {
       "id": "n22c",
@@ -56,37 +111,15 @@
       "summary": "El tramo fuerte va de la segunda quincena de diciembre a febrero y se pagan 120–125 lempiras por lata; el IHCAFE señala que pocos jóvenes se suman y que lluvias y frentes fríos tumban grano. Puede haber retrasos de entrega y lotes con grano caído: revisa defectos."
     },
     {
-      "id": "n22e",
+      "id": "n23h",
       "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-12-21",
-      "source": "Infobae · Set-FX",
-      "url": "https://www.infobae.com/colombia/2026/12/21/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-21-de-diciembre/",
-      "title": "El dólar promedia $3.406 en Colombia, por debajo de la TRM",
-      "summary": "El dólar cerró el lunes 21 en un promedio de $3.406,11, frente a una TRM de $3.445,69, y pierde 1,71 % en la última semana. El peso fuerte encarece en dólares el café colombiano y aprieta al exportador."
-    },
-    {
-      "id": "n22f",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Divisas",
-      "date": "2026-12-21",
-      "source": "Publimetro · Banxico",
-      "url": "https://www.publimetro.com.mx/noticias/2026/12/22/dolar-baja-20-pesos-peso-mexicano-lidera-ganancias/",
-      "title": "El peso mexicano se recupera y el dólar vuelve a bajar de 20",
-      "summary": "El tipo de cambio cerró el lunes 21 en 19,93 pesos por dólar según Banxico, con el peso 0,99 % más fuerte, el mayor avance de la jornada entre divisas. Se borra buena parte del abaratamiento en dólares que el café mexicano ganó la semana pasada."
-    },
-    {
-      "id": "n21b",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Divisas",
+      "pais": "Panamá",
+      "tag": "Logística",
       "date": "2026-12-19",
-      "source": "Boca · Banco Central do Brasil (PTAX)",
-      "url": "https://boca.com.br/economia/dolar/cotacao-dolar-fechamento-18-dezembro-2026",
-      "title": "El real se aprecia y el dólar cierra la semana en R$ 5,66",
-      "summary": "El dólar comercial cerró el viernes 18 en R$ 5,6592 (−0,31 %), con PTAX de venta de R$ 5,6807, tras la aprobación del presupuesto 2027. Un real más fuerte encarece en dólares el café brasileño y puede frenar las ventas de los productores."
+      "source": "Infobae · Autoridad del Canal de Panamá",
+      "url": "https://www.infobae.com/panama/2026/12/20/las-lluvias-de-diciembre-no-han-sido-suficientes-para-recuperar-las-reservas-de-agua-del-canal-de-panama/",
+      "title": "El Canal de Panamá recorta el calado desde el 27 de diciembre por la sequía",
+      "summary": "El calado máximo de los neopanamax baja de 50 a 49 pies y podría llegar a 44 al final de la temporada seca; los tránsitos diarios pasarían de 34 a 32 a comienzos de 2027. Si tu café cruza el Canal, por ejemplo desde Perú o Ecuador hacia el Atlántico, prevé posibles demoras y recargos."
     },
     {
       "id": "n21e",
@@ -152,17 +185,6 @@
       "summary": "La comercializadora estima la próxima cosecha brasileña en 66,95 millones de sacos de 60 kg (‑11,2 %), con el arábica en 39,15 millones (‑20 %) y el canéfora en 27,8 millones (+7 %). Es la proyección más bajista del mercado para el arábica y anticipa menos oferta brasileña desde mediados de 2027, lo que respalda los diferenciales de cafés suaves."
     },
     {
-      "id": "n17i",
-      "scope": "am",
-      "pais": "Costa Rica",
-      "tag": "Divisas",
-      "date": "2026-12-16",
-      "source": "CRHoy · ICAFE",
-      "url": "https://crhoy.com/economia/icafe-pide-medidas-para-frenar-impacto-del-tipo-de-cambio-en-empresas/",
-      "title": "El ICAFE pide al Gobierno y al Banco Central frenar el impacto del colón fuerte",
-      "summary": "Tras el anuncio de Del Monte de cerrar 11 fincas y despedir a 3.000 trabajadores, el director del ICAFE, Gustavo Jiménez, reclamó acciones urgentes porque el sector cafetalero lleva tres años cobrando en dólares y pagando costos en colones apreciados. El riesgo de abandono de fincas amenaza la oferta futura de Costa Rica y presiona a los productores a buscar mejores precios en dólares."
-    },
-    {
       "id": "n21i",
       "scope": "am",
       "pais": "Perú",
@@ -207,17 +229,6 @@
       "summary": "Con datos del Banguat, las ventas externas de café entre enero y octubre de 2026 llegaron a USD 1.356,1 millones, un 12 % más que un año antes, empujadas por mayor volumen a pesar de un precio medio más bajo. El origen sigue embarcando con fuerza, aunque Anacafé ya espera menos volumen exportable en la cosecha 2026-27."
     },
     {
-      "id": "n21a",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Clima",
-      "date": "2026-12-15",
-      "source": "4poder (reportaje de g1 Sul de Minas) · Epamig / Fundação Procafé",
-      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html",
-      "title": "Noviembre fue el mes más lluvioso en tres años en el Sul de Minas y pone en duda la cosecha 2027",
-      "summary": "La estación de Epamig en Três Pontas midió 311 mm en noviembre (177 mm en 2025) y hubo floraciones fuera de época; Procafé advierte flores que no cuajan y frutos momificados, y algunos productores temen perder 30–50 %. Riesgo de menos volumen y peor calidad en el arábica 2027 del sur de Minas."
-    },
-    {
       "id": "n21g",
       "scope": "am",
       "pais": "Guatemala",
@@ -227,27 +238,6 @@
       "url": "https://www.infobae.com/guatemala/2026/12/15/agricultura-mantiene-alerta-a-productores-de-74-municipios-por-minimas-de-hasta-3-grados-y-su-impacto-agricola-guatemalteca/",
       "title": "El MAGA alerta a 74 municipios del altiplano por mínimas de hasta 3 °C, con el café entre los cultivos expuestos",
       "summary": "La alerta cubre Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché, con mínimas de 3 a 5 °C, y el 82 % del territorio agrícola tiene humedad del suelo por debajo de 25 %. Vigila daños por frío en orígenes de altura como Huehuetenango, cuya cosecha principal llega de enero a abril."
-    },
-    {
-      "id": "n15a",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Precios",
-      "date": "2026-12-14",
-      "source": "Tribuna Online · Cooabriel",
-      "url": "https://tribunaonline.com.br/economia/tribunaagro/cafe-conilon-queda-preco-es/",
-      "title": "El conilon de Espírito Santo pierde 14 % en menos de un mes",
-      "summary": "Según Cooabriel, la saca de 60 kg de conilon tipo 7 pasó de R$ 930 a R$ 800 desde el 5 de noviembre, mientras la federación agrícola capixaba advierte que los costos de insumos y cosecha no bajaron. Para el comprador, el robusta brasileño se abarata, aunque con márgenes del productor cada vez más apretados que pueden frenar ventas."
-    },
-    {
-      "id": "n15f",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "Global Banking & Finance Review · Reuters",
-      "url": "https://www.globalbankingandfinance.com/explainer-what-europes-anti-deforestation-law-affect-coffee/",
-      "title": "El reglamento europeo contra la deforestación se aplica desde el 30 de diciembre y adelantó embarques a Europa",
-      "summary": "La UE compra cerca del 40 % del café mundial y en Europa está alrededor del 90 % del stock certificado de ICE, porque tostadores y traders se apresuraron a embarcar y almacenar antes de la fecha. Para exportar a la UE desde 2027 hará falta geolocalización por parcela: exígela en los contratos con destino europeo."
     },
     {
       "id": "n15g",
