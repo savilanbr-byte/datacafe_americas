@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:12Z",
+  "updatedAt": "2026-12-23T11:47:51Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,19 +27,19 @@
     "period": ""
   },
   "impactos": [
-    "Hasta el 24 el tiempo sigue estable y mayormente seco: aprovecha para terminar de secar al sol en Copán, Opalaca, Montecillos y Comayagua, en pleno arranque del pico de corte.",
-    "El frente frío del 24–25 traería lluvia primero al noroccidente (Copán, Santa Bárbara) y el norte, y al centro la tarde del 25: riesgo de pergamino rehumedecido, fermento y fruta caída; pide humedad de 10–12 % en los lotes que se entreguen después de Navidad.",
-    "La lluvia y los feriados frenan el corte justo cuando faltan recolectores (el pico va de fin de diciembre a febrero): puede haber más grano sobremaduro y entregas más lentas a inicios de enero.",
+    "El miércoles 23 es el último día claramente seco en casi todo el país: termina de secar al sol y guarda el pergamino bajo techo antes de Nochebuena, en pleno arranque del pico de corte.",
+    "El frente frío entraría por el noroccidente (Copán, Santa Bárbara) hacia la medianoche del 24 y llegaría al centro (Comayagua, La Paz) la tarde del 25: riesgo de pergamino rehumedecido, fermento y fruta caída; pide humedad de 10–12 % en los lotes que se entreguen después de Navidad.",
+    "Del 25 al 27 habría más nubes, frío y ráfagas que podrían pasar de 40 km/h: secado más lento y corte interrumpido justo cuando faltan recolectores, con más grano sobremaduro y entregas más lentas a inicios de enero.",
     "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre): en cafetales bajos hay más riesgo de grano vano y broca, y la SAG reporta más roya; cata y mide rendimiento antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-21",
-    "headline": "COPECO: tiempo estable y mayormente seco hasta Nochebuena; frente frío entre el 24 y el 25 de diciembre",
+    "asOf": "2026-12-22",
+    "headline": "COPECO: miércoles 23 seco y caluroso; frente frío desde la medianoche del 24 y durante Navidad",
     "items": [
-      "Martes 22: mayormente seco, con lluvias débiles y muy aisladas (0–2 mm) solo en el oriente, en Gracias a Dios.",
-      "Temperaturas del martes: Intibucá 14–24 °C, Copán, Lempira y Ocotepeque 18–28 °C, La Paz 20–29 °C, Comayagua 20–30 °C, El Paraíso 18–26 °C, Olancho 20–30 °C.",
-      "Jueves 24: vaguada con lluvias débiles en el noroccidente, el norte y montañas del centro; el frente frío entra hacia la medianoche y llega al centro la tarde del 25, con alta probabilidad de lluvia."
+      "Miércoles 23: cielo despejado o poco nublado; lluvias débiles y muy aisladas solo en el oriente por la tarde. Mínima de 14 °C en La Esperanza (Intibucá) y máximas de 38 °C en Choluteca y Valle.",
+      "Jueves 24: mayormente soleado de día; hacia la noche, una vaguada prefrontal con lluvias y chubascos débiles en el occidente, el norte y las montañas del centro.",
+      "Viernes 25: el frente frío, que COPECO describe como débil, avanza del noroccidente al centro por la tarde y noche; hasta el 27 habría más nubes, descenso de temperatura y posibles ráfagas de más de 40 km/h."
     ],
     "links": [
       {
@@ -47,12 +47,16 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (21-dic, frente frío)",
-        "url": "https://www.hondudiario.com/2026/12/21/copeco-pronostica-ingreso-de-frente-frio-entre-el-24-y-25-de-diciembre/"
+        "t": "Radio HRN (22-dic, pronóstico del miércoles)",
+        "url": "https://www.radiohrn.hn/clima-honduras-miercoles-23-diciembre-calor-azotara-antes-frente-frio-navidad-2026-12-22"
       },
       {
-        "t": "Radio HRN (21-dic, pronóstico del martes)",
-        "url": "https://www.radiohrn.hn/clima-honduras-martes-22-diciembre-madrugada-fria-asi-estara-2026-12-21"
+        "t": "Tunota (22-dic, Nochebuena y Navidad)",
+        "url": "https://www.tunota.com/honduras-hoy/como-estara-clima-24-de-diciembre-2026-hara-frio-jueves-2026-2026-12-22"
+      },
+      {
+        "t": "La Prensa (frente frío débil)",
+        "url": "https://www.laprensa.hn/portada/san-pedro-sula-lluvias-navidad-frente-frio-clima-temperaturas-FA32989509"
       }
     ]
   },
