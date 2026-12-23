@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:08Z",
+  "updatedAt": "2026-12-23T11:47:34Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,11 +27,11 @@
     "period": ""
   },
   "impactos": [
-    "El INETER prevé una semana de Navidad estable, con 25–28 °C de máxima en Matagalpa y Jinotega y casi sin lluvia: buen secado al sol del pergamino justo cuando el norte está en cosecha, aunque puede haber lloviznas aisladas en la montaña.",
+    "El INETER prevé una Navidad estable: el 23-dic, 24–26 °C de máxima en Jinotega y 30–32 °C en el resto del norte, con lloviznas solo aisladas en la montaña. Es buen tiempo para secar el pergamino al sol en plena cosecha, pero conviene taparlo de noche en las zonas altas.",
     "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y el corte pleno se esperaba para diciembre: los embarques de la nueva cosecha llegarían más tarde de lo usual. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
     "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría en la primavera de 2027), los productores temen la antracnosis por el estrés hídrico: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
-    "En el Caribe Sur (robusta) se esperan lluvias débiles, rachas de hasta 50 km/h y más oleaje hacia el fin de semana: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa."
+    "En el Caribe Sur (robusta) hay lluvias ligeras, viento con máximos de 30–40 km/h y más oleaje: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa."
   ],
   "regions": [
     {
@@ -117,25 +117,25 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-12-21",
-    "headline": "INETER: Navidad con altas presiones, días calurosos, noches frescas y casi sin lluvia; ningún fenómeno importante el 24 y 25 de diciembre.",
+    "asOf": "2026-12-23",
+    "headline": "INETER: altas presiones y ambiente muy caluroso el 23 de diciembre, con lloviznas aisladas en la montaña del norte y sin fenómenos importantes en Navidad.",
     "items": [
-      "Máximas de 25–28 °C en Matagalpa y Jinotega, 34–37 °C en Managua y Occidente y 30–34 °C en el resto; mínimas de 17–20 °C en Jinotega.",
-      "Lluvias débiles solo en el Caribe Norte y Sur; el boletín del 22-dic agrega lloviznas aisladas en las zonas de montaña del norte y el centro.",
-      "Viento de 10–30 km/h con rachas de hasta 50 km/h, y oleaje de hasta 2–2,5 m en el sur de ambos litorales hacia el fin de semana."
+      "Miércoles 23: máximas de 24–26 °C en Jinotega, 30–32 °C en el resto de la Región Norte y 29–31 °C en la Meseta de los Pueblos; mínimas de la madrugada de 17–19 °C en Jinotega, Nueva Segovia, Estelí y Madriz, y de 19–21 °C en Matagalpa.",
+      "Lloviznas aisladas en zonas de montaña del norte y el centro, y lluvias ligeras sobre todo en el Caribe Sur y la franja costera.",
+      "Viento de 10–20 km/h con máximos de 30–45 km/h en el centro y sur del Pacífico y el Caribe; oleaje máximo de hasta 2,7 m en el Caribe y 2,2 m en el Pacífico."
     ],
     "links": [
+      {
+        "t": "INETER · Pronóstico nacional",
+        "url": "https://servmet.ineter.gob.ni/Notas/pdfget_pn.php"
+      },
       {
         "t": "Canal 4 · INETER",
         "url": "https://www.canal4.com.ni/ineter-preve-altas-temperaturas-durante-las-festividades-navidenas/"
       },
       {
-        "t": "Despacho 505 · INETER",
-        "url": "https://despacho505.com/nacionales/72796-clima-nicaragua-navidad-calor-37-noches-frescas-sin-lluvias-pacifico/"
-      },
-      {
-        "t": "INETER · Pronóstico nacional",
-        "url": "https://servmet.ineter.gob.ni/Notas/pdfget_pn.php"
+        "t": "Nicaragua Investiga · INETER",
+        "url": "https://nicaraguainvestiga.com/nacion/176389-clima-en-nicaragua-para-navidad-2026-calor-de-hasta-37-c-y-noches-frescas-para-el-24-y-25-de-diciembre/"
       }
     ]
   }
