@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:37Z",
+  "updatedAt": "2026-12-23T11:48:54Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,28 +23,28 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias siguen en casi toda la zona cafetera: el aviso de corto plazo N.° 355-2026 del SENAMHI (21 de diciembre, 24 horas) prevé de 30 a 75 mm/día en la selva norte, de 20 a 50 en la sierra norte y de 20 a 40 en la selva centro y sur, y en la sierra centro seguirían hasta el 23. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos del año.",
-    "En la selva central y sur, el huaico del 7 de diciembre en la carretera Cusco–Quillabamba recuerda que la salida del café de La Convención es frágil. El agua alivia el déficit hídrico en plena floración y cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
+    "Las lluvias siguen en Navidad: el SENAMHI prevé del 24 al 26 de diciembre de 8 a 40 mm diarios en la sierra norte, de 5 a 35 en la sierra centro y de 10 a 25 en la sierra sur, y hasta 90 mm en un día en la costa norte. Más humedad eleva el riesgo de roya y de cortes de vías hacia Paita y el Callao: conviene prever demoras en los últimos despachos del año.",
+    "En el sur, el huaico del 21 de diciembre cortó por completo la Interoceánica Sur en San Gabán (Carabaya, Puno), sin fecha de reapertura, y el del 7 de diciembre ya había afectado la carretera Cusco–Quillabamba: la salida del café de la selva sur es frágil. El agua ayuda a la floración y el cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
     "Con El Niño costero extraordinario ahora hasta marzo de 2027 (ENFEN, comunicado del 14 de diciembre, un mes más que en noviembre) y El Niño fuerte en el Pacífico central, el riesgo de lluvias excesivas en el norte cafetero (Jaén, San Ignacio, Huancabamba) se extiende a todo el verano; en cambio, el ENFEN prevé caudales bajo lo normal en la Amazonía central y sur. Para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones a la baja (US$ 1.416 M al 15 de diciembre, −23 %, con 13 % menos volumen, según aduanas vía FreshFruit), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-21",
-    "headline": "SENAMHI: aviso de corto plazo N.° 355-2026 (21-dic, 24 horas) con lluvias de 30 a 75 mm/día en la selva norte y de 20 a 50 mm/día en la sierra norte; en la sierra centro, lluvias de moderada a fuerte intensidad hasta el 23 de diciembre. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
+    "asOf": "2026-12-22",
+    "headline": "SENAMHI: lluvias de moderada a extrema intensidad del 24 al 26 de diciembre en la costa norte y la sierra, con 8 a 40 mm diarios en la sierra norte y 5 a 35 mm en la sierra centro. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
     "items": [
-      "SENAMHI (aviso de corto plazo N.° 355-2026, vía Exitosa, 21-dic): en 24 horas, de 30 a 75 mm/día en la selva norte (Amazonas, San Martín, norte de Huánuco), de 20 a 50 mm/día en la sierra norte (Piura, Cajamarca), de 20 a 40 mm/día en la selva centro y sur y de 10 a 30 mm/día en la sierra centro.",
-      "SENAMHI y COEN-INDECI (vía Tu Diario Huánuco, 20-dic): lluvias de moderada a fuerte intensidad en la sierra centro del lunes 21 al miércoles 23 de diciembre, con granizo sobre los 2.800 m; en la selva, lluvias del 19 al 21 con ráfagas cercanas a 55 km/h en Leoncio Prado y Puerto Inca.",
+      "SENAMHI (aviso del 22-dic, vía Noticias Arequipa): del jueves 24 al sábado 26, de 8 a 40 mm diarios en la sierra norte los dos primeros días, de 5 a 35 mm en la sierra centro y de 10 a 25 mm en la sierra sur (hasta 30 mm el último día), con granizo sobre los 2.800 m y ráfagas cercanas a 45 km/h; en la costa norte, hasta 90 mm el jueves.",
+      "SENAMHI (avisos N.° 529 y 533, vía Infobae, 22-dic): la alerta en Piura rige del 21 al 23 y se amplía del 24 al 26 de diciembre en nivel extremo para sus ocho provincias, entre ellas Huancabamba, Ayabaca, Morropón y Paita, el puerto de salida del café del norte.",
       "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajo lo normal en la Amazonía central y sur. Próximo comunicado: 30 de diciembre."
     ],
     "links": [
       {
-        "t": "SENAMHI · Exitosa (21-dic)",
-        "url": "https://www.exitosanoticias.pe/actualidad/senamhi-pronostica-lluvias-fuertes-piura-tumbes-precipitaciones-moderadas-sierra-selva-norte-n190807"
+        "t": "SENAMHI · Noticias Arequipa (22-dic)",
+        "url": "https://noticiasarequipa.pe/senamhi-alerta-por-lluvias-intensas-durante-navidad-y-hasta-el-26-de-diciembre/"
       },
       {
-        "t": "SENAMHI · Tu Diario Huánuco (20-dic)",
-        "url": "https://tudiariohuanuco.pe/actualidad/lluvias-huanuco-senamhi-coen-indeci-21-al-23-diciembre-2026/"
+        "t": "SENAMHI · Infobae (22-dic)",
+        "url": "https://www.infobae.com/peru/2026/12/23/lluvias-y-tormentas-electricas-inundan-talara-y-sullana-precipitaciones-extremas-vuelven-a-poner-en-alerta-a-piura/"
       },
       {
         "t": "ENFEN · La República (14-dic)",
