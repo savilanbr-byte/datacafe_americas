@@ -1,15 +1,42 @@
 {
-  "updatedAt": "2026-12-22T11:47:40Z",
+  "updatedAt": "2026-12-23T11:46:54Z",
   "items": [
     {
-      "id": "n51",
+      "id": "n53",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
-      "title": "El arábica se sostiene en 286,35 ¢/lb y la robusta de marzo sube a US$2.812 por tonelada",
-      "summary": "El lunes 21 el arábica de marzo cerró casi sin cambio (+0,05 ¢) y la robusta de marzo ganó 33 dólares, con lluvias en Minas Gerais al 93 % del promedio; los inventarios certificados de arábica están en 467.411 sacos, máximo de siete meses. La bolsa ya está unos 13 ¢ por encima del cierre del 11 de diciembre (273,10 ¢), lo que encarece fijar precio para el café salvadoreño."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
+      "title": "El arábica cae 2,1 % a 280,40 ¢/lb y la robusta de marzo sube a US$2.840 por tonelada",
+      "summary": "El martes 22 el arábica de marzo perdió 5,95 ¢ y la robusta de marzo ganó 28 dólares, apoyada en recompras de fondos y en la menor venta de los productores vietnamitas; los inventarios certificados de arábica bajaron 660 sacos, a 466.751. La baja de Nueva York da un respiro para fijar precio de café salvadoreño tras el alza de la semana pasada."
+    },
+    {
+      "id": "s50",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-22",
+      "source": "Infobae (Coexport)",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/",
+      "title": "Los exportadores calculan una caída cercana al 13 % en el café por El Niño",
+      "summary": "Silvia Cuéllar, presidenta de Coexport, proyecta un 13 % menos de café y un 20 % menos de azúcar para 2027, y confía en que los precios internacionales compensen parte del golpe; la nota no precisa contra qué base se mide. Se suma a las estimaciones de una cosecha 2026-27 menor: conviene asegurar volumen temprano."
+    },
+    {
+      "id": "s51",
+      "scope": "sv",
+      "regiones": [
+        "apaneca-ilamatepec",
+        "alotepec-metapan",
+        "cacahuatique",
+        "tecapa-chinameca"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-22",
+      "source": "MARN",
+      "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
+      "title": "MARN: vientos nortes desde la noche del 24, con ráfagas de 50 a 80 km/h el día de Navidad",
+      "summary": "El informe especial del MARN prevé ráfagas de 30 a 50 km/h la noche del jueves 24 y de 50 a 80 km/h el viernes 25, más fuertes en las zonas altas del occidente, oriente y norte. En plena corta de altura puede tumbar fruta madura y frenar la recolección: consulta con las fincas después del fin de semana."
     },
     {
       "id": "s49",
@@ -32,23 +59,6 @@
       "url": "https://www.elsalvador.com/dinero-y-negocios/voces-de-emprendimiento/cafe-pacamara-comercializacion-internacional/1309620/2026/",
       "title": "La cadena Bakery Brera de Singapur ya vende pacamara salvadoreño en taza y en grano",
       "summary": "Tras la catación de la Embajada, la cafetería y panadería Bakery Brera incorporó pacamara de El Salvador, suplido por Jeremy Choong (Jaxinn Coffee y Paksong Coffee), con tres días de degustaciones para unos 300 consumidores; no se dieron volúmenes ni precios. Confirma una venta concreta de microlotes salvadoreños en Asia."
-    },
-    {
-      "id": "s48",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "el-balsamo-quezaltepec",
-        "tecapa-chinameca",
-        "chichontepec",
-        "cacahuatique"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-18",
-      "source": "Diario El Salvador (MARN)",
-      "url": "https://diarioelsalvador.com/depais/vientos-nortes-con-rafagas-de-hasta-50-km-h-para-este-viernes-en-el-salvador-2/888602",
-      "title": "MARN: nortes con ráfagas de hasta 50 km/h, sin lluvias y máximas de 37 a 38 °C",
-      "summary": "El 18 de diciembre el viento norte y noreste sopló a 15–25 km/h con ráfagas de hasta 50 km/h en zonas altas, sin lluvias y con máximas de 37 a 38 °C en San Miguel, La Unión y La Libertad, por el aire muy seco. Favorece el secado en patio, pero en plena corta de altura conviene preguntar por fruta caída y sobresecado."
     },
     {
       "id": "n50",
@@ -133,16 +143,6 @@
       "url": "https://www.infobae.com/el-salvador/2026/12/14/el-salvador-oficializa-la-prorroga-hasta-2028-que-suspende-los-embargos-por-deudas-cafetaleras/",
       "title": "Ya rige la prórroga hasta el 1 de enero de 2028 de la suspensión de embargos por deudas cafetaleras",
       "summary": "El Decreto Legislativo 723, aprobado el 2 de diciembre, se publicó en el Diario Oficial el 7 de diciembre y entró en vigor ese día; es la tercera prórroga de la protección creada en 2022 para deudores del Fondo de Emergencia para el Café (FEC) y del FICAFE, sin cambiar las condiciones de los créditos. Da a los productores endeudados un año más de estabilidad, lo que reduce el riesgo de perder fincas proveedoras en plena cosecha."
-    },
-    {
-      "id": "n46",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-10",
-      "source": "Comunicaffe (Cecafé)",
-      "url": "https://www.comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november/",
-      "title": "Cecafé: Brasil exportó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en el año",
-      "summary": "En noviembre salieron 3,68 millones de sacos de arábica (+20,1 %) y 434.630 de robusta (+67,6 %); de enero a noviembre Brasil exportó 39 millones de sacos (+5,6 %), con Estados Unidos como primer destino (5,4 millones). Un flujo brasileño más fuerte hacia EE. UU. compite con los lavados centroamericanos y presiona los diferenciales del café salvadoreño."
     }
   ]
 }
