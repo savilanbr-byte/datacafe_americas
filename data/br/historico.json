@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:41Z",
+  "updatedAt": "2026-12-23T11:48:48Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -677,6 +677,10 @@
         [
           "2026-12-21",
           5.656
+        ],
+        [
+          "2026-12-22",
+          5.655
         ]
       ],
       "note": "Hasta el 15-oct: tipo de referencia del BCE (Frankfurter). Desde el 16-oct: cierre del dólar comercial.",
@@ -891,6 +895,10 @@
         [
           "2026-12-21",
           1704.4
+        ],
+        [
+          "2026-12-22",
+          1699.04
         ]
       ],
       "note": "Indicador diario; la serie arranca el 13-oct-2026 y suma un dato por actualización.",
@@ -898,6 +906,10 @@
         {
           "t": "Notícias Agrícolas",
           "url": "https://www.noticiasagricolas.com.br/cotacoes/cafe/indicador-cepea-esalq-cafe-arabica"
+        },
+        {
+          "t": "Cotação do Café",
+          "url": "https://www.cotacaodocafe.com/historico/"
         }
       ]
     },
@@ -1101,6 +1113,10 @@
         [
           "2026-12-21",
           825.06
+        ],
+        [
+          "2026-12-22",
+          825.45
         ]
       ],
       "note": "Indicador diario; la serie arranca el 9-oct-2026.",
@@ -1108,6 +1124,10 @@
         {
           "t": "Notícias Agrícolas",
           "url": "https://www.noticiasagricolas.com.br/cotacoes/cafe/indicador-cepea-esalq-cafe-conillon"
+        },
+        {
+          "t": "Cotação do Café",
+          "url": "https://www.cotacaodocafe.com/historico/"
         }
       ]
     },
@@ -1372,6 +1392,10 @@
         [
           "2026-12-18",
           286.3
+        ],
+        [
+          "2026-12-21",
+          286.35
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -1639,6 +1663,10 @@
         [
           "2026-12-18",
           2779.0
+        ],
+        [
+          "2026-12-21",
+          2812
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",

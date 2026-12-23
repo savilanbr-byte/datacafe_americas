@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-22T11:48:41Z",
+  "updatedAt": "2026-12-23T11:48:48Z",
   "items": [
+    {
+      "id": "n67",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Portal Rondon (Notícias Agrícolas)",
+      "url": "https://portalrondon.com.br/2026/12/pr-339ebbac-9bbe-422f-b520-0155256adc4a/",
+      "title": "El arábica cae 2,1 % en NY desde su máximo de siete semanas por el aumento de inventarios",
+      "summary": "El marzo cerró el 22-dic en 280,40 centavos por libra (−5,95). Los inventarios certificados de la ICE llegaron a 467.411 sacas, máximo de siete meses, con 383.118 de origen brasileño, el mayor nivel en año y medio. Brasil había vendido 62 % de la safra 2026-27 al 9-dic, frente a 69 % un año antes: queda café por ofrecer."
+    },
+    {
+      "id": "n68",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Công Thương",
+      "url": "https://congthuong.vn/gia-ca-phe-hom-nay-23-12-2026-tang-nhe-300-500-dong-kg-486261.html",
+      "title": "El robusta sube por sexta sesión en Londres mientras el agricultor vietnamita frena sus ventas",
+      "summary": "El marzo ganó 1 % el 22-dic, a US$2.840 por tonelada, y el enero 0,75 %, a US$2.823. En el altiplano central de Vietnam el café se paga a 73.300–74.000 dongs por kilo (+300 a +500). Vicofa prevé una cosecha 5 % mayor, de 2,1 M de toneladas, lo que limita el alza del conilon."
+    },
     {
       "id": "b134",
       "scope": "br",
@@ -13,25 +33,48 @@
       "summary": "El arábica de marzo subió 4,8 % en la semana, a US$2,863 por libra el 18-dic, mientras los embarques de diciembre sumaban 1,55 M de sacas al día 17, frente a 2,49 M en el mismo lapso de noviembre. La lluvia sobre el promedio dificulta los cuidados del cafetal: prevea menos ofertas de arábica fino hasta enero."
     },
     {
-      "id": "n66",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Doanh nghiệp Kinh tế Xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
-      "title": "El robusta vuelve a superar US$2.800 en Londres por recompras de fondos y retención en Vietnam",
-      "summary": "El 21-dic el contrato de marzo subió 1,2 % a US$2.812 por tonelada y el de enero 1,8 % a US$2.802. En el altiplano central de Vietnam el café promedió 72.525 dongs por kilo (+300) y el agricultor guarda grano a la espera de mejores precios; la cosecha mundial récord que prevé el USDA limita el alza."
-    },
-    {
-      "id": "b131",
+      "id": "b136",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-21",
-      "source": "BPMoney",
-      "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-141-fecha-167-mil-pontos-impulso-externo/",
-      "title": "El dólar cede por tercera sesión y queda en R$5,656",
-      "summary": "El dólar comercial bajó 0,06 % el 21-dic con poca liquidez por las fiestas y un dólar global más débil. Las remesas al exterior de fin de año tienden a sostenerlo; un real más firme encarece el café brasileño en dólares."
+      "date": "2026-12-22",
+      "source": "Rádio Liberdade",
+      "url": "https://www.rdliberdade.com.br/dolar-fecha-a-r-565-e-bolsa-brasileira-cai-086/",
+      "title": "El dólar cierra casi quieto en R$5,655, en su cuarta baja seguida",
+      "summary": "El dólar comercial cedió 0,02 % el 22-dic, siguiendo la debilidad global de la moneda (índice DXY −0,08 %) y con cautela por la formación del nuevo equipo económico. Un real algo más firme encarece en dólares el café brasileño y desanima las ventas del productor."
+    },
+    {
+      "id": "b137",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "norte-pioneiro",
+        "montanhas-es",
+        "conilon-es",
+        "planalto-bahia",
+        "oeste-bahia",
+        "rondonia"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-22",
+      "source": "CNN Brasil (Climatempo)",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/",
+      "title": "Ola de calor del 23-dic al 1-ene en las zonas cafeteras, con hasta 7 °C sobre el promedio",
+      "summary": "Climatempo prevé calor extremo en Minas, São Paulo, Espírito Santo, Paraná, el interior de Bahia y partes de Rondônia, con máximas cercanas a 40 °C en varias regiones y solo chubascos aislados. Coincide con el inicio del llenado del grano (granação) de la safra 2027: vigile los cafetales sin riego."
+    },
+    {
+      "id": "b138",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-22",
+      "source": "Cecafé",
+      "url": "https://www.cecafe.com.br/",
+      "title": "Cecafé: diciembre suma 2,09 M de sacas embarcadas hasta el día 22, a un ritmo más lento",
+      "summary": "El reporte diario registra 2.088.488 sacas embarcadas (−34,9 %) y 2.977.203 con certificado emitido (−23,0 %); son datos parciales y la página no detalla la base de comparación. Cecafé está en receso del 22-dic al 4-ene, con guardia el 28-dic para certificados de origen: adelante los trámites de los embarques de fin de año."
     },
     {
       "id": "b132",
@@ -84,6 +127,16 @@
       "summary": "El INMET confirmó la ola de calor en cinco estaciones de Bahia y del norte de Minas; Barreiras llegó a 40,2 °C el 17-dic, con máximas hasta 7,6 °C sobre lo normal. La lluvia volvería al oeste baiano desde el 24-dic; hasta entonces el café irrigado del Cerrado da Bahia exige más riego."
     },
     {
+      "id": "n69",
+      "scope": "mundo",
+      "tag": "Industria",
+      "date": "2026-12-18",
+      "source": "Perfect Daily Grind",
+      "url": "https://perfectdailygrind.com/2026/12/coffee-news-recap-18-december-2026/",
+      "title": "El café al consumidor europeo ya baja: 1,9 % menos que hace un año en octubre",
+      "summary": "Según Eurostat, el precio al consumidor en Europa cayó 1,9 % interanual en octubre y seguiría cediendo de forma moderada hasta mediados de 2027 si el café verde se mantiene estable. El mismo resumen informa que la subasta Cup of Excellence Brasil 2026 promedió US$21,66 por libra en 27 lotes, su segundo mejor precio."
+    },
+    {
       "id": "b127",
       "scope": "br",
       "regiones": [
@@ -97,16 +150,6 @@
       "url": "https://muzambinho.com.br/2026/12/17/cafe-lidera-agro-mineiro-com-r-651-bi-mas-chuvas-e-bienalidade-colocam-safra-2027-em-alerta/",
       "title": "Faemg: Minas cosechó 35,6 M de sacas en 2026, pero la bienalidad y la lluvia ponen en alerta la safra 2027",
       "summary": "El balance de Faemg Senar sitúa la cosecha mineira de 2026 en 35,6 M de sacas (+38,2 %, 52,6 % del total nacional) y su valor en R$65.100 M, con precios hasta noviembre 23,3 % (arábica) y 32,9 % (conilon) más bajos. Advierte una floración (florada) desigual, más plagas y año de baja bienal: espere menos arábica de Minas en 2027."
-    },
-    {
-      "id": "n63",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-17",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-arabica-atinge-maximas-em-um-mes-e-meio-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas",
-      "title": "El arábica toca máximos de mes y medio en NY, pese a inventarios en máximo de siete meses",
-      "summary": "El marzo cerró el 17-dic en 279,10 centavos por libra (+2,4 %) por el dólar débil, la cobertura de vendidos y el rebalanceo anual de fondos de índices. Los inventarios certificados de la ICE subieron a 452.281 sacas, 81 % de origen brasileño, lo que limita las alzas."
     },
     {
       "id": "n64",
@@ -154,22 +197,6 @@
       "summary": "El robusta bajó a US$2.636 por tonelada en Londres (11-dic) y el CEPEA del conilon perdió 16,2 % a R$815,59 por saca, mientras el arábica quedó casi estable en R$1.656,52 y los inventarios certificados de la ICE llegaron a 403.000 sacas. El banco ve floradas desuniformes y bienalidad baja en el arábica 2027-28, pero mejores perspectivas para el conilon: espere precios contenidos, con menos caída en el arábica que en el robusta."
     },
     {
-      "id": "b121",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas",
-        "conilon-es"
-      ],
-      "tag": "Exportaciones",
-      "date": "2026-12-15",
-      "source": "Portal do Agronegócio (Secex)",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil",
-      "title": "Secex: el café sale 23,6 % más rápido en diciembre, pero a un precio 22 % menor; el conilon cede en el Espírito Santo",
-      "summary": "En los primeros nueve días hábiles de diciembre Brasil embarcó 1,77 M de sacas (196.952 por día, +23,6 % frente a dic-2025) por US$604 M, con un precio medio de US$340,83 por saca (−22,3 %). En el físico, el arábica se mantuvo en R$1.700–1.715 en el Sul de Minas y el Cerrado, pero el conilon tipo 7 bajó a R$800–810 en el ES; muchos productores esperan a inicios de 2027 para volver a vender."
-    },
-    {
       "id": "b130",
       "scope": "br",
       "regiones": [],
@@ -192,29 +219,6 @@
       "url": "https://www.ocorvoveloz.com.br/2026/12/cafe-novembro-foi-o-mais-chuvoso-em.html",
       "title": "Sul de Minas: noviembre fue el mes más lluvioso en tres años y Procafé prevé una safra 2027 por debajo del promedio",
       "summary": "La estación de Epamig en Três Pontas midió 311 mm en noviembre (177 mm en 2025) y Lavras quedó 193 % sobre su promedio; según Procafé, la flor no se desarrolló bien y puede momificarse. Un productor de Três Pontas calcula una caída de 30 % a 50 %, señal de menos arábica del Sul de Minas en 2027."
-    },
-    {
-      "id": "n58",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
-      "title": "El robusta cae 3,5 % a su mínimo de tres años y los inventarios del arábica llegan a máximo de seis meses",
-      "summary": "El viernes 11-dic el robusta de marzo perdió US$96 a US$2.647 por tonelada y el arábica de marzo cedió 0,9 % a 273,10 ¢/lb tras pasar de 280 ¢ en la sesión; los inventarios certificados de ICE subieron a 413.877 sacas. Itaú BBA ve la producción mundial 2026-27 en 190 M de sacas (+6,1 %) frente a un consumo de 180 M."
-    },
-    {
-      "id": "b126",
-      "scope": "br",
-      "regiones": [
-        "conilon-es"
-      ],
-      "tag": "Mercado",
-      "date": "2026-12-12",
-      "source": "Revista Attalea Agronegócios (Archer Consulting)",
-      "url": "https://revistadeagronegocios.com.br/cafe-mercado-continua-pesado/",
-      "title": "Archer Consulting: el conilon perdió el piso de R$800 y el mercado sigue bajista",
-      "summary": "En la semana del 7 al 11-dic el arábica tipo 6 criba 17/18 rondó R$1.700 por saca (finos a R$1.800–1.850), el conilon cayó por debajo de R$800 en varias regiones y las ventas anticipadas de las safras 2027-28 y 2028-29 se hicieron por debajo de R$1.600. Proyecta exportaciones de 4,4–4,7 M de sacas en diciembre y recuerda que la EUDR rige desde el 30-dic para cargas que lleguen a la UE."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:41Z",
+  "updatedAt": "2026-12-23T11:48:48Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,32 +22,36 @@
     ]
   },
   "impactos": [
-    "Minas y São Paulo pasan del cuajado (pegamento) al llenado del grano (granação) de la safra 2027. La semana de Navidad trae poca lluvia en Minas (10–20 mm en el centro-sur), una pausa útil para los tratamientos, pero el INMET ve un verano con más de 200 mm extra y hasta 2 °C más cálido. Tras un noviembre muy lluvioso, espere una cosecha arábica menor (StoneX: 44,7 M de sacas, −13,7 %), maduración desigual y más defectos.",
-    "En el Espírito Santo casi no llovería esta semana en el noroeste y StoneX proyecta un récord nacional de conilon de 26,6 M de sacas en 2027: el riego será decisivo si sigue el calor. El sur de Bahia (Bahia Atlântico) tendría un verano con hasta 200 mm sobre el promedio; en el oeste baiano, la ola de calor eleva la necesidad de riego del café.",
-    "Rondônia recibe 50–80 mm esta semana en su centro-norte, un alivio de corto plazo; sigue siendo la zona a vigilar, porque el INMET prevé lluvia bajo el promedio en la región Norte y calor de enero a marzo, justo en el llenado del grano de los robustas amazónicos.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el arábica ya paga el riesgo: el CEPEA subió a R$1.704,40 el 21-dic (~US$301 por saca con el dólar a R$5,66), mientras el conilon sigue barato en R$825,06 (~US$146). El productor se resiste a vender arábica: conviene cubrir calidad para el primer semestre y no apurar compras de conilon."
+    "Minas y São Paulo entran al llenado del grano (granação) de la safra 2027 con una ola de calor del 23-dic al 1-ene (5–7 °C sobre el promedio) y poca lluvia. La humedad que dejó un noviembre muy lluvioso amortigua el golpe, pero el riesgo de granos vanos (chochos) crece si el calor se alarga; el INMET espera que las lluvias generales vuelvan después del 3 o 4 de enero.",
+    "En el Espírito Santo y el interior de Bahia, la ola de calor llega con lluvia escasa: el riego del conilon y del café del oeste baiano será decisivo estas dos semanas. StoneX aún proyecta un récord nacional de conilon de 26,6 M de sacas en 2027; revise esa cifra si el calor sigue en enero.",
+    "Rondônia recibiría 50–80 mm esta semana en su centro-norte, aunque el calor también alcanza partes del estado; sigue siendo una zona a vigilar, porque el INMET prevé lluvia bajo el promedio en la región Norte de enero a marzo, justo en el llenado del grano de los robustas amazónicos.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA), el arábica conserva una prima por clima: CEPEA en R$1.699,04 el 22-dic (~US$300 por saca), aun con inventarios de la ICE en máximo de siete meses. El conilon sigue barato en R$825,45 (~US$146). Conviene asegurar calidad de arábica para el primer semestre y no apurar compras de conilon."
   ],
   "avisos": {
-    "source": "INMET · Climatempo · Procafé",
-    "asOf": "2026-12-21",
-    "headline": "Navidad cálida y con poca lluvia en Minas y el Espírito Santo; São Paulo y Rondônia reciben más agua",
+    "source": "Climatempo · INMET · Procafé",
+    "asOf": "2026-12-23",
+    "headline": "Ola de calor del 23-dic al 1-ene en Minas, São Paulo, Espírito Santo y Bahia, con poca lluvia",
     "items": [
-      "INMET (21-dic), semana del 21 al 28: 10–20 mm en el Triângulo, el centro-sur de Minas y partes del Espírito Santo; casi nada en el centro-norte de Minas y el noroeste capixaba; 20–40 mm en el centro-sur de São Paulo y 50–80 mm en el centro-norte de Rondônia.",
-      "INMET (18-dic): ola de calor en el oeste de Bahia y el norte de Minas, con 40,2 °C en Barreiras; la lluvia volvería al oeste baiano desde el 24-dic. Para enero–marzo prevé lluvia sobre el promedio en el Sudeste (más de 200 mm extra en Minas) y bajo el promedio en la región Norte.",
-      "Epamig y Procafé (14-dic): noviembre dejó 311 mm en Três Pontas, el más lluvioso en tres años; Procafé advierte que la flor no se desarrolló bien y puede momificarse en el Sul de Minas."
+      "Climatempo (22-dic): del 23-dic al 1-ene, temperaturas hasta 7 °C sobre el promedio en Minas, São Paulo, Espírito Santo, Paraná, el interior de Bahia y partes de Rondônia; en el Sul de Minas algunas ciudades llegarían a 33–34 °C, frente a 26–28 °C habituales.",
+      "INMET (23-dic): hasta 42 °C en el norte de Minas y el Vale do Jequitinhonha, y poca lluvia hasta inicios de enero; las lluvias volverían de forma más general después del 3 o 4 de enero. El instituto aún evalúa si lo clasifica como ola de calor.",
+      "INMET (21-dic), semana del 21 al 28: 10–20 mm en el Triângulo, el centro-sur de Minas y partes del Espírito Santo, y 50–80 mm en el centro-norte de Rondônia. Procafé ya advertía (14-dic) que la flor no se desarrolló bien en el Sul de Minas."
     ],
     "links": [
       {
+        "t": "CNN Brasil · ola de calor (22-dic)",
+        "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/"
+      },
+      {
+        "t": "Metrópoles · INMET, fin de año en Minas (23-dic)",
+        "url": "https://www.metropoles.com/minas-gerais/fim-de-ano-em-minas-gerais-tera-calor-de-ate-42c-e-pouca-chuva"
+      },
+      {
+        "t": "Terra do Mandu · calor en el Sul de Minas (21-dic)",
+        "url": "https://terradomandu.com.br/index.php/2026/12/21/onda-de-calor-pode-levar-sul-de-minas-a-34c-entre-o-natal-e-o-ano-novo/"
+      },
+      {
         "t": "INMET · semana del 21 al 28-dic",
         "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-21-a-28-de-dezembro-de-2026"
-      },
-      {
-        "t": "INMET · ola de calor en Bahia y Minas (18-dic)",
-        "url": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-%C3%A9-confirmada-em-%C3%A1reas-da-bahia-e-de-minas-gerais"
-      },
-      {
-        "t": "Climatempo · pronóstico de Navidad (17-dic)",
-        "url": "https://www.climatempo.com.br/noticia/eventos/natal-2026-com-calor-e-pancadas-de-chuva-no-brasil"
       },
       {
         "t": "INMET · pronóstico del verano 2027 (18-dic)",
