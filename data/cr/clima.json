@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:47:33Z",
+  "updatedAt": "2026-12-23T11:48:05Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,20 +22,20 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, tienen hasta el jueves 24 una ventana seca, caliente y con poco viento para secar naturales y honey; desde el viernes 25, ráfagas de más de 60 km/h y lloviznas nocturnas en las montañas obligan a cubrir patios y camas y suben el riesgo de fruta caída.",
-    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas al empuje frío n.º 9: con ráfagas cercanas a 110 km/h en la cordillera y lluvias dispersas el fin de semana, conviene recoger la fruta madura antes de Navidad.",
+    "Valle Central y Valle Occidental, en plena recolección, tienen hoy y mañana los últimos días secos y con poco viento para secar naturales y honey; desde el viernes 25, ráfagas de más de 60 km/h y lloviznas en las montañas obligan a cubrir patios y camas y suben el riesgo de fruta caída.",
+    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas al empuje frío n.º 9: con ráfagas cercanas a 110 km/h en la cordillera y lluvias dispersas el fin de semana, conviene recoger la fruta madura antes del viernes.",
     "Los Santos, en cosecha, y Pérez Zeledón, en su tramo final, siguen con calor: puede haber maduración dispareja y más sobremaduros; vigila uniformidad, densidad y broca en los lotes SHB.",
-    "Coto Brus cierra la cosecha sin lluvias destacadas en la tendencia del IMN para el Pacífico; en Turrialba, las lluvias dispersas del Caribe el sábado y el domingo pueden frenar el secado de los lotes tardíos.",
+    "Turrialba, Pérez Zeledón y Coto Brus, al cierre de su cosecha, podrían ver más lluvia del 28 de diciembre al 3 de enero (Caribe y Pacífico Sur): conviene terminar antes el secado de los lotes tardíos.",
     "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración de 2027 y al estrés hídrico en el Pacífico, que influirán en la cosecha 2027-28."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-21",
-    "headline": "IMN: seco y caluroso hasta el jueves 24; el empuje frío n.º 9 trae viento fuerte desde Navidad",
+    "asOf": "2026-12-22",
+    "headline": "IMN: calor y poco viento hasta el jueves 24; el empuje frío n.º 9 trae ráfagas fuertes desde Navidad",
     "items": [
-      "Viento: débil hasta el jueves; desde el viernes 25 se intensifica, con ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y superiores a 60 km/h en el Valle Central, sobre todo el fin de semana.",
-      "Lluvias (21–27 dic): dispersas en el Caribe y la Zona Norte, sobre todo en las mañanas del sábado y el domingo, y posibles lloviznas nocturnas en las montañas del Valle Central desde el viernes.",
-      "Temperaturas máximas de la semana: hasta 32 °C en el Valle Central, 34 °C en el Pacífico Sur, 33 °C en la Zona Norte y 36 °C en el Pacífico Norte, con un leve descenso en el centro del país el fin de semana."
+      "Miércoles 23: estable y cálido, con máximas de hasta 37,2 °C en Nicoya y 29 °C en San José y Alajuela, viento débil y lluvias breves solo en las montañas.",
+      "Viento: desde el viernes 25, ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y superiores a 60 km/h en el Valle Central.",
+      "Lluvias (21–27 dic): dispersas en el Caribe y la Zona Norte, sobre todo en las mañanas del sábado y el domingo, y posibles lloviznas en las montañas desde el viernes. Acumulados previstos: 0–15 mm en el Valle Central y 5–35 mm en el Pacífico Sur."
     ],
     "links": [
       {
@@ -43,12 +43,16 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "Monumental · Empuje frío n.º 9 ingresará en Navidad (21 dic)",
-        "url": "https://www.monumental.co.cr/2026/12/21/empuje-frio-no-9-ingresara-al-pais-en-navidad-y-provocara-rafagas-de-mas-de-100-km-h/"
+        "t": "La Nación · Pronóstico del miércoles 23",
+        "url": "https://www.nacion.com/sucesos/miercoles-calido-en-costa-rica-imn-pronostica/OTFNNNVNRVFEZKH2NUTRSOVM54/story/"
       },
       {
-        "t": "Diario Extra · Condiciones para el martes 22",
-        "url": "https://www.diarioextra.com/noticia/clima-costa-rica-conozca-las-condiciones-para-este-martes-10/"
+        "t": "El Observador · Empuje frío n.º 9 (21 dic)",
+        "url": "https://observador.cr/empuje-frio-n-9-llegara-en-navidad-con-fuertes-vientos-lluvias-y-leve-disminucion-de-temperaturas/"
+      },
+      {
+        "t": "El Observador · Lluvias previstas para la semana (21 dic)",
+        "url": "https://observador.cr/temperaturas-muy-calidas-y-menos-viento-marcaran-este-lunes-en-costa-rica/"
       }
     ]
   },
