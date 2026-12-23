@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:47:45Z",
+  "updatedAt": "2026-12-23T11:47:37Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -28,28 +28,32 @@
   },
   "impactos": [
     "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027 (NOAA, 10-dic: +2,3 °C en Niño 3.4), Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
-    "Cobán, San Marcos, Fraijanes y Nuevo Oriente cosechan ahora: hasta el miércoles 23 hay buen tiempo para secar en patio, pero desde el jueves 24 un frente frío trae lluvias del norte al centro y posibles tormentas en Alta Verapaz. En Cobán pide humedad del pergamino al recibir y vigila fruta caída; con hasta 38 °C en Oriente y 36 °C en el Pacífico, cuida que el secado no sea demasiado rápido.",
-    "Las mínimas bajan a 2–4 °C en los altiplanos Central y Occidental (INSIVUMEH, 21-dic) y el 85,5 % del territorio agrícola tiene menos de 25 % de humedad del suelo (MAGA, 18-dic); el INSIVUMEH prevé 4 frentes fríos más en enero: pregunta por daños de frío en fincas altas de Huehuetenango, San Marcos y Atitlán antes de cerrar contratos de esos lotes.",
+    "Cobán, San Marcos, Atitlán, Acatenango, Fraijanes y Nuevo Oriente están en cosecha: hoy miércoles 23 es el último día estable para secar en patio en el norte; desde el jueves 24 se esperan lluvias del norte al centro, con posibles tormentas en Alta Verapaz. En Cobán pide humedad del pergamino al recibir y vigila fruta caída; con hasta 38 °C en Oriente, cuida que el secado no sea demasiado rápido.",
+    "El MAGA (22-dic) advierte noches de 2 a 4 °C con riesgo para el café en Huehuetenango, San Marcos, Quetzaltenango y Sololá, y el 85,5 % del territorio agrícola tiene menos de 25 % de humedad del suelo (18-dic); el INSIVUMEH prevé 4 frentes fríos más en enero: pregunta por daños de frío en fincas altas de esas zonas antes de cerrar contratos.",
     "La época seca vendría 18 % más seca en el norte y el Caribe (enero −30 %, febrero −35 %) y los ríos de Oriente y la Bocacosta con caudales muy bajos hasta marzo: en Cobán y Nuevo Oriente pregunta por agua para el beneficio húmedo; las tardías (Huehuetenango, Antigua, Acatenango) pueden madurar rápido y concentrar el corte, y la floración de 2027 quedaría bajo estrés (Anacafé advirtió pérdidas de 5–15 %).",
     "El calor de El Niño favorece la broca: pide a los proveedores su plan de manejo y revisa el rendimiento de oro por pergamino y el porcentaje de grano brocado."
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-12-21",
-    "headline": "INSIVUMEH (21-dic): días cálidos y noches muy frías hasta el miércoles 23; desde el jueves 24 un frente frío trae nubes y lluvias del norte al centro, y el viernes 25 viento de 40–50 km/h en la Meseta Central",
+    "asOf": "2026-12-22",
+    "headline": "INSIVUMEH: desde el jueves 24 un frente frío cerca de Yucatán trae nubes y lluvias del norte al centro, y el viernes 25 viento de 40–50 km/h en la Meseta Central; MAGA alerta por noches de 2 a 4 °C",
     "items": [
-      "INSIVUMEH (Radio Sonora, 21-dic): mínimas de 2 a 4 °C en los altiplanos Central y Occidental; máximas de hasta 36 °C en el Pacífico y 38 °C en Oriente; niebla o neblina en varias regiones.",
-      "INSIVUMEH (Radio Sonora, 21-dic): desde el jueves 24, lluvias del norte al centro con posibles tormentas eléctricas en Alta Verapaz, el Caribe y la Franja Transversal del Norte; el viernes 25, viento de 40 a 50 km/h en la Meseta Central.",
-      "MAGA (La Hora, 18-dic): el 85,5 % del territorio agrícola tiene humedad del suelo menor a 25 %, con monitoreo por frío en las zonas altas de Huehuetenango, Quetzaltenango, San Marcos y Sololá y el café entre los cultivos expuestos."
+      "INSIVUMEH (Guatemala.com, 22-dic): el jueves 24, lloviznas y lluvias del norte al centro, sobre todo de tarde y noche, con posibles tormentas eléctricas en Alta Verapaz y el Caribe; el viernes 25, viento de 40 a 50 km/h en la Meseta Central, máximas más bajas en el norte y Oriente y más lluvia posible en las montañas de Oriente.",
+      "MAGA (Emisoras Unidas, 22-dic): noches y madrugadas de 2 a 4 °C, con mayor impacto en Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché; el café está entre los cultivos expuestos.",
+      "MAGA (La Hora, 18-dic): el 85,5 % del territorio agrícola tiene humedad del suelo menor a 25 %."
     ],
     "links": [
       {
-        "t": "INSIVUMEH: el clima del 21 al 25 de diciembre (Radio Sonora, 21-dic)",
-        "url": "https://www.sonora.com.gt/asi-estara-el-clima-en-guatemala-del-21-al-25-de-diciembre-de-2026-segun-el-insivumeh/"
+        "t": "Pronóstico por regiones del 21 al 25 de diciembre (Guatemala.com, 22-dic)",
+        "url": "https://www.guatemala.com/noticias/comunidad/clima-guatemala-21-al-25-diciembre-2026"
       },
       {
-        "t": "Pronóstico por regiones del 21 al 25 de diciembre (Guatemala.com, 21-dic)",
-        "url": "https://www.guatemala.com/noticias/comunidad/clima-guatemala-21-al-25-diciembre-2026"
+        "t": "MAGA: frío podría afectar cultivos en seis departamentos (Emisoras Unidas, 22-dic)",
+        "url": "https://emisorasunidas.com/nacional/2026/12/22/bajas-temperaturas-frio-cultivos-ganado-departamentos-guatemala"
+      },
+      {
+        "t": "INSIVUMEH: el clima del 21 al 25 de diciembre (Radio Sonora, 21-dic)",
+        "url": "https://www.sonora.com.gt/asi-estara-el-clima-en-guatemala-del-21-al-25-de-diciembre-de-2026-segun-el-insivumeh/"
       },
       {
         "t": "MAGA: alerta por bajas temperaturas el fin de semana (La Hora, 18-dic)",

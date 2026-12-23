@@ -1,15 +1,41 @@
 {
-  "updatedAt": "2026-12-22T11:47:45Z",
+  "updatedAt": "2026-12-23T11:47:37Z",
   "items": [
     {
-      "id": "n43",
+      "id": "n46",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
-      "title": "El arábica se sostiene en 286,35 ¢/lb y el robusta sube 1,2 %; el café certificado en NY llega a un máximo de siete meses",
-      "summary": "El 21-dic el arábica de marzo cerró casi sin cambio (+0,05 ¢) y el robusta de marzo subió a US$2.812/t por recompras de los fondos y lluvias en Minas Gerais al 93 % de lo normal. Los inventarios certificados de arábica sumaban 467.411 sacos el 18-dic, 383.118 de ellos de Brasil. La base de NY para fijar café guatemalteco se recuperó frente a los 272,70 ¢/lb del 15-dic."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
+      "title": "El arábica cae 2,1 % a 280,40 ¢/lb y el robusta sube a US$2.840/t",
+      "summary": "El 22-dic el arábica de marzo perdió 5,95 ¢ por el peso del café brasileño en los inventarios certificados (466.751 sacos el 21-dic, cerca del máximo de siete meses); el robusta de marzo ganó 1 % porque los productores de Vietnam venden poco. La base de NY para fijar café guatemalteco cede tras el rebote de la semana pasada."
+    },
+    {
+      "id": "g50",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-22",
+      "source": "La Hora · AGEXPORT",
+      "url": "https://lahora.gt/lh-economia/esmith/2026/12/22/agexport-manufacturas-tomarian-el-relevo-del-crecimiento-exportador-de-guatemala-en-2027-now/",
+      "title": "AGEXPORT proyecta que la exportación de café crezca 4,5 % en 2027, con riesgo por precios y El Niño",
+      "summary": "El gremio calcula exportaciones totales de US$22.759 M en 2027 (+4,4 %) y advierte que cotizaciones más bajas y el efecto de El Niño en la producción podrían limitar el resultado del café. Contrasta con Anacafé, que recortó el volumen exportable de 2026-27 a 3,8 M de quintales: conviene no dar por segura una oferta mayor."
+    },
+    {
+      "id": "g51",
+      "scope": "gt",
+      "regiones": [
+        "huehuetenango",
+        "san-marcos",
+        "atitlan"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-22",
+      "source": "Emisoras Unidas · MAGA",
+      "url": "https://emisorasunidas.com/nacional/2026/12/22/bajas-temperaturas-frio-cultivos-ganado-departamentos-guatemala",
+      "title": "MAGA: frío nocturno de 2 a 4 °C pone en riesgo cultivos, incluido el café, en seis departamentos",
+      "summary": "El mayor impacto se prevé en Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché; el ministerio pide mantener la humedad del suelo y no podar mientras haya riesgo de heladas. Si compras lotes de altura del Occidente, pregunta por daños en la planta y en la fruta antes de cerrar."
     },
     {
       "id": "g48",
