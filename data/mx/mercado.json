@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T11:48:46Z",
+  "updatedAt": "2026-12-23T11:49:46Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio FIX de Banxico",
-      "value": 19.9452,
+      "value": 19.964,
       "dec": 4,
       "unit": "MXN/USD",
-      "change": -0.1475,
+      "change": 0.0188,
       "chgDec": 4,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "Banxico",
       "url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
       "liveUrl": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp",
@@ -31,7 +31,7 @@
       "asOf": "2026-12-10",
       "source": "El Buen Tono",
       "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/",
-      "note": "El 10-dic el beneficio AMSA de Ixhuatlán del Café pagó hasta 19,50 pesos por kilo y en Chocamán 16; productores esperan superar los 20 por la escasez, el mejor rendimiento y el peso débil (el 8-dic el promedio de 20 compras en Huatusco–Ixhuatlán fue 17,60). A los cortadores se les paga unos 6 pesos por kilo y algunos piden más. La CNOC pide un mínimo de 16 pesos y la CNC calcula un costo de 22–24. Robusta: Nestlé paga 53 MXN/kg por la bola seca con premio (antes 43) en Chiapas, Veracruz, Puebla, Oaxaca y Guerrero; los productores de Veracruz piden 60.",
+      "note": "El 10-dic el beneficio AMSA de Ixhuatlán del Café pagó hasta 19,50 pesos por kilo y en Chocamán 16; productores esperan superar los 20 por la escasez, el mejor rendimiento y el peso débil (el 8-dic el promedio de 20 compras en Huatusco–Ixhuatlán fue 17,60). A los cortadores se les paga unos 6 pesos por kilo y algunos piden más. La CNOC pide un mínimo de 16 pesos y la CNC calcula un costo de 22–24. Robusta: Nestlé paga 53 MXN/kg por la bola seca con premio (antes 43) en Chiapas, Veracruz, Puebla, Oaxaca y Guerrero; los productores de Veracruz piden 60. En el Soconusco y la Sierra de Chiapas los intermediarios siguen pagando 48 (21-dic).",
       "dec": 1,
       "text": "16–19,5 MXN/kg"
     },

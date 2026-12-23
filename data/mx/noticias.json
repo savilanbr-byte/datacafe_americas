@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:46Z",
+  "updatedAt": "2026-12-23T11:49:46Z",
   "items": [
     {
       "id": "m75",
@@ -13,11 +13,25 @@
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
       "title": "El frente frío 14 traería lluvias muy fuertes y norte a las zonas cafeteras del Golfo en Nochebuena",
-      "summary": "El SMN prevé para el jueves 24 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y de 50 a 75 mm en el este de Puebla, con norte de 70–90 km/h en Veracruz y heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo, Veracruz y Oaxaca. Quedan dos días casi secos (22 y 23) para adelantar corte y secado; después, riesgo de fruta caída y retrasos en la entrega."
+      "summary": "El aviso del SMN del 22-dic prevé para el jueves 24 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y de 50 a 75 mm en el este de Puebla, con norte de 70–90 km/h en Veracruz; el viernes 25 bajan a 25–50 mm y el sábado 26 siguen en el sur de Veracruz y el este de Oaxaca. El 23 ya hay chubascos de 5–25 mm en Veracruz, Puebla y Oaxaca: espera secado lento, fruta caída y entregas tardías."
+    },
+    {
+      "id": "m78",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Industria",
+      "date": "2026-12-22",
+      "source": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/12/22/empresa-veracruzana-demanda-cafe-robusta-promete-pagar-el-precio-establecido-por-autoridades-y-nestle/",
+      "title": "Cafés Tomari, de Xalapa, ofrece comprar robusta del Soconusco al precio pactado con Nestlé",
+      "summary": "La empresa veracruzana dice que pagará los 53 pesos por kilo de referencia, con acuerdos directos y sin intermediarios (que hoy pagan 48), por grano seco pesado en sus centros de acopio; lleva dos cosechas comprando en la zona y no informó volumen. Más competencia por el robusta de Chiapas fuera de la industria soluble."
     },
     {
       "id": "n47",
@@ -28,6 +42,20 @@
       "url": "https://freshcup.com/coffee-news-club-december-21st/",
       "title": "La norma europea contra la deforestación (EUDR) empieza a aplicarse el 30 de diciembre a las grandes empresas",
       "summary": "Los importadores pequeños tienen hasta el 30 de junio de 2027. Un estudio de Solidaridad en Colombia halló que 79 % de los exportadores ya recibió pedidos formales de trazabilidad, pero solo 14 % de los grupos de productores terminó su plan. Para el café mexicano que va a Bélgica y Alemania, conviene tener ya la geolocalización de las parcelas."
+    },
+    {
+      "id": "m77",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-21",
+      "source": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/12/21/productores-de-cafe-aun-no-reciben-beneficio-del-acuerdo-con-nestle-aun-no-ven-los-53-pesos-por-kilo/",
+      "title": "Pequeños productores de Chiapas siguen vendiendo el robusta a 48 pesos por kilo, no a los 53 pactados con Nestlé",
+      "summary": "El líder campesino Ismael Gómez Coronel afirma que más de 30.000 pequeños productores de Mapastepec, la Sierra y Unión Juárez venden a intermediarios a 48 pesos porque no pueden entregar directo a las acopiadoras y necesitan efectivo para fin de año; pide un padrón único. El precio real en campo queda unos 5 pesos por debajo de la referencia."
     },
     {
       "id": "n45",
@@ -61,6 +89,29 @@
       "summary": "La Junta votó 4 a 1 por la pausa y subió su previsión de inflación a 4 % para el cuarto trimestre de 2026 y a 3,8 % para el primero de 2027; el dólar rondó 19,93 pesos tras el anuncio. Un peso en torno a 20 por dólar sostiene el precio en pesos de la cereza y el pergamino ligados a Nueva York."
     },
     {
+      "id": "m79",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Hora Cero",
+      "url": "https://horacero.mx/2026/12/17/advierten-productores-de-xico-clausuras-y-sanciones-a-quienes-compren-o-almacenen-cafe-robado/",
+      "title": "Productores de Xico, Veracruz, piden sancionar a quien compre cereza robada tras el alza de robos en diciembre",
+      "summary": "La Unión de Productores de Café de Xico advierte a compradores, bodegas y transportistas que no reciban café sin procedencia legal comprobable: habrá denuncias y se exponen a multas, suspensión o clausura, con vigilancia de la policía municipal y la Fiscalía. Al comprar cereza en la zona, conviene documentar el origen de cada lote."
+    },
+    {
+      "id": "n48",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "ADM Investor Services",
+      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
+      "title": "Sucafina espera 20 % menos arábica en Brasil en 2027-28, aunque los inventarios de la bolsa siguen subiendo",
+      "summary": "La comercializadora calcula 66,95 millones de sacos para Brasil (−11,2 %), con 39,15 millones de arábica (−20 %) y 27,8 millones de robusta (+7 %). Las existencias certificadas de arábica en ICE llegaron a 452.281 sacos, el máximo desde el 20 de mayo: la próxima cosecha sostiene a Nueva York, pero hay más café disponible hoy."
+    },
+    {
       "id": "m72",
       "scope": "mx",
       "regiones": [],
@@ -70,16 +121,6 @@
       "url": "https://www.elsoldelsoconusco.com/2026/12/16/rescatan-el-valor-del-cafe-chiapaneco-pagan-110-pesos-por-kilo-pergamino-en-zonas-de-dificil-acceso/",
       "title": "Un proyecto paga 110 pesos por kilo de pergamino arábica en comunidades remotas de Chiapas",
       "summary": "En Chanjalé y Salchijí (≈1.500 m) se han acopiado unas 10 toneladas de pergamino pagado a 110 MXN/kg directo al productor, con camas de secado elevadas y trazabilidad, bajo la marca San Kaffé; buscan exportar en 2027. Muestra la prima que obtienen los lotes de altura bien secados frente a la cereza convencional."
-    },
-    {
-      "id": "n44",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-16",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-rebound-modestly-as-market-awaits-usda-production-and-trade-figures/",
-      "title": "El arábica sube a 272,70 ¢/lb y los inventarios certificados en ICE marcan nuevo máximo",
-      "summary": "El 15-dic el arábica de marzo cerró en 272,70 ¢/lb (+0,7 %) y el robusta en 2.654 US$/t (+≈1 %) tras tocar mínimos de tres años; las existencias certificadas de arábica en Nueva York subieron a 441.219 sacos, un nuevo máximo. Más inventario presiona los diferenciales de los suaves como el mexicano."
     },
     {
       "id": "m73",

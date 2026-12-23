@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:48:46Z",
+  "updatedAt": "2026-12-23T11:49:46Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,19 +23,19 @@
   },
   "impactos": [
     "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), el Pacífico sigue seco y cálido (35–40 °C en las costas de Guerrero, Oaxaca y Chiapas): en el Soconusco, la Sierra de Chiapas y Atoyac la maduración es despareja; espera lotes irregulares y poca oferta.",
-    "El frente frío 14 dejaría 75–150 mm el 24-dic en el sur de Veracruz y el este de Oaxaca, en pleno corte del robusta de Tezonapa–Tuxtepec y con chubascos en Veracruz centro hasta el 25: el 22 y el 23 son la ventana para cortar y secar; después, espera fruta caída, secado lento y entregas tardías.",
-    "Heladas de −5 a 0 °C en las sierras de Puebla e Hidalgo, y desde el 24-dic también en las de Veracruz y Oaxaca: pueden dañar fruta y hojas en los cafetales más altos de la Sierra Norte, la Huasteca y la Mazateca; revisa daños antes de cerrar contratos.",
+    "El frente frío 14 dejaría 75–150 mm el 24-dic en el sur de Veracruz y el este de Oaxaca, en pleno corte del robusta de Tezonapa–Tuxtepec, y 25–50 mm el 25 también en Veracruz centro; en el sur de Veracruz la lluvia sigue el 26: espera fruta caída, secado lento y entregas tardías hasta después de Navidad.",
+    "Heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y Oaxaca hasta el fin de semana: pueden dañar fruta y hojas en los cafetales más altos de la Sierra Norte, la Huasteca y la Mazateca; revisa daños antes de cerrar contratos.",
     "En los Altos, Norte y Selva de Chiapas las lluvias muy fuertes del 24-dic (75–150 mm en el norte) llegan al arranque del corte y complican el secado al sol y los caminos: pide humedad garantizada y da prioridad a lotes con camas elevadas.",
-    "El mal tiempo de fin de año puede recortar jornadas de corte cuando ya hay ~30 % menos cosecha en el centro de Veracruz y la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café (10-dic); con el FIX en 19,95 pesos por dólar (21-dic), la poca oferta sostiene el precio al productor."
+    "El mal tiempo de fin de año puede recortar jornadas de corte cuando ya hay ~30 % menos cosecha en el centro de Veracruz y la cereza llegó a 19,50 MXN/kg en Ixhuatlán del Café (10-dic); con el FIX en 19,96 pesos por dólar (22-dic), la poca oferta sostiene el precio al productor."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
-    "asOf": "2026-12-21",
-    "headline": "El frente frío 14 llegará al oriente y sureste entre el 23 y el 25 de diciembre: lluvias muy fuertes el jueves 24 en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, con norte y heladas en las sierras.",
+    "asOf": "2026-12-22",
+    "headline": "El frente frío 14 llega al Golfo el miércoles 23 y al sureste el jueves 24: lluvias muy fuertes en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, con norte y heladas en las sierras hasta el fin de semana.",
     "items": [
-      "Martes 22 y miércoles 23: lluvias aisladas a chubascos (5–25 mm el 23 en Veracruz, Puebla y Oaxaca); heladas de −5 a 0 °C en las sierras de Puebla y de 0 a 5 °C en las de Veracruz y Oaxaca.",
-      "Jueves 24: 75–150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y 50–75 mm en el este de Puebla; norte con rachas de 70–90 km/h en Veracruz y de 100–120 km/h en el Istmo. El viernes 25 bajan a 25–50 mm.",
-      "Las costas de Guerrero, Oaxaca y Chiapas siguen cálidas, con máximas de 35 a 40 °C."
+      "Miércoles 23: chubascos de 5–25 mm en Veracruz, Puebla, Oaxaca e Hidalgo; norte con rachas de 50–70 km/h en Veracruz y posibles heladas en las sierras de los cuatro estados.",
+      "Jueves 24: 75–150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y 50–75 mm en el este de Puebla; norte con rachas de 70–90 km/h en Veracruz y de 100–120 km/h en el Istmo.",
+      "Viernes 25 y sábado 26: 25–50 mm el viernes en el centro y sur de Veracruz, el norte y este de Oaxaca y el norte de Chiapas, y el sábado solo en el sur de Veracruz y el este de Oaxaca; heladas de −5 a 0 °C en las sierras de Puebla, Hidalgo y Oaxaca. Las costas de Guerrero, Oaxaca y Chiapas siguen a 35–40 °C."
     ],
     "links": [
       {
@@ -45,10 +45,6 @@
       {
         "t": "SMN · pronóstico meteorológico general",
         "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general"
-      },
-      {
-        "t": "UnoTV · segunda tormenta invernal (22-dic)",
-        "url": "https://www.unotv.com/clima/pronostico-lluvia-mexico-22-diciembre/"
       }
     ]
   },
