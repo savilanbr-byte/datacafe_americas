@@ -1,23 +1,33 @@
 {
-  "updatedAt": "2026-12-23T11:49:46Z",
+  "updatedAt": "2026-12-24T11:49:03Z",
   "items": [
     {
       "id": "m75",
       "scope": "mx",
       "regiones": [
+        "chiapas-altos",
         "veracruz",
         "puebla",
         "huasteca",
         "oaxaca",
-        "chiapas-altos",
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El frente frío 14 traería lluvias muy fuertes y norte a las zonas cafeteras del Golfo en Nochebuena",
-      "summary": "El aviso del SMN del 22-dic prevé para el jueves 24 de 75 a 150 mm en el sur de Veracruz, el este de Oaxaca y el norte de Chiapas, y de 50 a 75 mm en el este de Puebla, con norte de 70–90 km/h en Veracruz; el viernes 25 bajan a 25–50 mm y el sábado 26 siguen en el sur de Veracruz y el este de Oaxaca. El 23 ya hay chubascos de 5–25 mm en Veracruz, Puebla y Oaxaca: espera secado lento, fruta caída y entregas tardías."
+      "title": "El SMN prevé lluvias torrenciales en el norte de Chiapas en Nochebuena y un nuevo frente frío el domingo 27",
+      "summary": "El aviso del 23-dic sube a 150–250 mm la lluvia del jueves 24 en el norte de Chiapas, con 75–150 mm en el sur de Veracruz y el este de Oaxaca y 50–75 mm en el este de Puebla; el frente frío 15 repetiría 75–150 mm el domingo 27 en las tres primeras zonas, con heladas de −5 a 0 °C en las sierras. Dos golpes de lluvia en cuatro días: espera secado lento, fruta caída y entregas tardías."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Barchart · News USA Today",
+      "url": "https://news-usa.today/coffee-prices-rally-dry-brazil-weather/",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, máximo de siete semanas, por la sequía en Brasil",
+      "summary": "El contrato de marzo en Nueva York subió 15,05 centavos el 23-dic por el tiempo seco en Brasil y un real más fuerte, y el robusta de marzo en Londres ganó 0,6 % a 2.857 USD/t, aunque las existencias de arábica en ICE están en 467.411 sacos, máximo de siete meses. Un KC más alto encarece de inmediato el café mexicano que se fija contra la bolsa."
     },
     {
       "id": "m78",
@@ -66,27 +76,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026-27",
       "summary": "El informe semestral del 16-dic eleva la producción mundial 6,1 % (Brasil 72,5 M sacos, con el arábica +29,5 %; Vietnam 33,2 M) y las existencias finales 13,8 % a 25,4 M sacos; para México espera +1,3 %. Un mercado mejor abastecido apunta a precios más bajos en Nueva York durante 2027."
-    },
-    {
-      "id": "n46",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-17",
-      "source": "Squawk News",
-      "url": "https://squawknews.com/news/1091592-arabica-coffee-gains-on-worries-over-next-season-s-crop-sugar-also-up",
-      "title": "El arábica sube 2,4 % a 279,10 ¢/lb, su máximo en seis semanas",
-      "summary": "El contrato líder del arábica en ICE subió 6,6 centavos el 17-dic, por la atención a la próxima cosecha y la escasa llegada de café a los almacenes de la bolsa. Un KC más alto con el peso cerca de 19,9 por dólar mejora el precio en pesos que pueden ofrecer los compradores en México."
-    },
-    {
-      "id": "m76",
-      "scope": "mx",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-17",
-      "source": "La Crónica",
-      "url": "https://www.cronica.com.mx/nacional/2026/12/17/banxico-mantiene-la-tasa-de-interes-en-625-en-su-ultima-decision-del-ano/",
-      "title": "Banxico deja la tasa en 6,25 % y el peso se mantiene cerca de 20 por dólar",
-      "summary": "La Junta votó 4 a 1 por la pausa y subió su previsión de inflación a 4 % para el cuarto trimestre de 2026 y a 3,8 % para el primero de 2027; el dólar rondó 19,93 pesos tras el anuncio. Un peso en torno a 20 por dólar sostiene el precio en pesos de la cereza y el pergamino ligados a Nueva York."
     },
     {
       "id": "m79",
@@ -148,6 +137,34 @@
       "summary": "CASFA y la Red Maya de Organizaciones Orgánicas señalan que el pago de 53 pesos por kilo beneficia a unos 6.000 productores de robusta de 125.000 unidades de producción (≈5 %), que Nestlé solo compra café con certificación 4C y que su premio al orgánico es de 135 dólares sobre el precio internacional; piden separar los padrones de robusta y arábica. Para el comprador, la oferta de arábica orgánico del Soconusco queda sin precio de referencia oficial."
     },
     {
+      "id": "m80",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Producción",
+      "date": "2026-12-14",
+      "source": "El Orbe",
+      "url": "https://elorbe.com/al-instante/2026/12/14/sigue-la-escasez-de-mano-de-obra-en-los-campos-de-cultivo-cafeticultores-2.html",
+      "title": "Llegan menos jornaleros de Guatemala a las fincas del Soconusco y el corte se encarece",
+      "summary": "Productores de Tapachula cuentan que contratan trabajadores mexicanos, que piden pagos más altos por el corte y el mantenimiento, mientras los jóvenes de la sierra migran al norte del país; la nota no da montos. Con menos cortadores, el café del Soconusco puede salir más lento y con mayor costo."
+    },
+    {
+      "id": "m81",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-12",
+      "source": "El Orbe",
+      "url": "https://elorbe.com/seccion-politica/estatal/2026/12/12/pequenos-productores-piden-mejorar-el-precio-del-cafe.html",
+      "title": "Alimentación para el Bienestar compra café en Tapachula a 53 pesos por kilo, 2 menos que el ciclo pasado",
+      "summary": "Productores del ejido Alpujarras piden revisar el precio del programa federal, que pasó de 55 a 53 pesos por kilo, igual a lo que ofrecen compradores privados, con jornales de 370 a 380 pesos; la nota no aclara el tipo de café. El acopio público funciona como otra referencia de 53 pesos en la zona."
+    },
+    {
       "id": "m69",
       "scope": "mx",
       "regiones": [
@@ -169,20 +186,6 @@
       "url": "https://comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november",
       "title": "Brasil exporta 22 % más café en noviembre; el robusta crece 68 %",
       "summary": "Según Cecafé, Brasil embarcó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en enero–noviembre (+5,6 %); el arábica verde del año cae 3,5 % pero el robusta sube 72,6 %, más oferta que presiona a Londres y a la bola de robusta que compra la industria soluble en México."
-    },
-    {
-      "id": "m67",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-09",
-      "source": "Meganoticias Tuxtla",
-      "url": "https://meganoticias.mx/tuxtla-gutierrez/noticia/cafeticultores-permanecieron-en-el-abandono-hoy-esperan-precios-justos/796304",
-      "title": "Chiapas cosecha unas 292.000 toneladas de café y sus productores esperan el padrón único de Agricultura",
-      "summary": "Según el INEGI, Chiapas siembra 289.142 ha de café, cosecha 271.925 ha y produce 292.130 t; tras el acuerdo con Nestlé (600 millones de pesos extra para 165.000 productores de cinco estados), Agricultura armará un padrón de productores y busca reducir intermediarios. Productores del Soconusco (Unión Juárez) se quejan del alza en el costo de la mano de obra."
     }
   ]
 }
