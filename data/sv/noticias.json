@@ -1,26 +1,15 @@
 {
-  "updatedAt": "2026-12-23T11:46:54Z",
+  "updatedAt": "2026-12-24T11:47:05Z",
   "items": [
     {
-      "id": "n53",
+      "id": "n54",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
-      "title": "El arábica cae 2,1 % a 280,40 ¢/lb y la robusta de marzo sube a US$2.840 por tonelada",
-      "summary": "El martes 22 el arábica de marzo perdió 5,95 ¢ y la robusta de marzo ganó 28 dólares, apoyada en recompras de fondos y en la menor venta de los productores vietnamitas; los inventarios certificados de arábica bajaron 660 sacos, a 466.751. La baja de Nueva York da un respiro para fijar precio de café salvadoreño tras el alza de la semana pasada."
-    },
-    {
-      "id": "s50",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-22",
-      "source": "Infobae (Coexport)",
-      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/",
-      "title": "Los exportadores calculan una caída cercana al 13 % en el café por El Niño",
-      "summary": "Silvia Cuéllar, presidenta de Coexport, proyecta un 13 % menos de café y un 20 % menos de azúcar para 2027, y confía en que los precios internacionales compensen parte del golpe; la nota no precisa contra qué base se mide. Se suma a las estimaciones de una cosecha 2026-27 menor: conviene asegurar volumen temprano."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, con su nivel más alto en siete semanas",
+      "summary": "El miércoles 23 el arábica de marzo ganó 15,05 ¢ tras tocar 296 ¢/lb, por el pronóstico seco y caluroso en Brasil, las recompras de posiciones vendidas y un real más fuerte; la robusta de marzo subió 17 dólares, a US$2.857 por tonelada. Encarece fijar precio de café salvadoreño: borra con creces la baja del martes."
     },
     {
       "id": "s51",
@@ -32,11 +21,33 @@
         "tecapa-chinameca"
       ],
       "tag": "Clima",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "MARN",
       "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
-      "title": "MARN: vientos nortes desde la noche del 24, con ráfagas de 50 a 80 km/h el día de Navidad",
-      "summary": "El informe especial del MARN prevé ráfagas de 30 a 50 km/h la noche del jueves 24 y de 50 a 80 km/h el viernes 25, más fuertes en las zonas altas del occidente, oriente y norte. En plena corta de altura puede tumbar fruta madura y frenar la recolección: consulta con las fincas después del fin de semana."
+      "title": "MARN: los nortes entran la tarde del 24, con ráfagas de 50 a 80 km/h en Navidad y lluvia puntual en el oriente",
+      "summary": "El segundo informe especial del MARN sube las ráfagas del jueves 24 a 30–60 km/h, mantiene 50–80 km/h para el viernes 25 en las zonas altas del occidente, oriente y norte, y suma lluvias puntuales en el oriente la tarde del 25. En plena corta puede tumbar fruta madura y mojar café en patio: consulta con las fincas después del feriado."
+    },
+    {
+      "id": "s52",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-23",
+      "source": "El Diario de Hoy",
+      "url": "https://www.elsalvador.com/noticias/nacional/credito-fenomeno-nino-sequia/1310220/2026/",
+      "title": "La Asamblea autoriza una línea de crédito de hasta US$75 millones por El Niño",
+      "summary": "Con 57 votos, los diputados autorizaron negociar con CAF un crédito contingente a 20 años para emergencias climáticas, sobre todo sequía, con apoyo técnico del Ministerio de Agricultura; el contrato firmado debe volver a la Asamblea. La nota no menciona fondos para el café, así que no cuentes aún con alivio directo para las fincas."
+    },
+    {
+      "id": "s50",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-22",
+      "source": "Infobae (Coexport)",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/",
+      "title": "Los exportadores calculan una caída cercana al 13 % en el café por El Niño",
+      "summary": "Silvia Cuéllar, presidenta de Coexport, proyecta un 13 % menos de café y un 20 % menos de azúcar para 2027, y confía en que los precios internacionales compensen parte del golpe; la nota no precisa contra qué base se mide. Se suma a las estimaciones de una cosecha 2026-27 menor: conviene asegurar volumen temprano."
     },
     {
       "id": "s49",
