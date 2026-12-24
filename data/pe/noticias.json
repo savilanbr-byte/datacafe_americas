@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-23T11:48:54Z",
+  "updatedAt": "2026-12-24T11:48:49Z",
   "items": [
+    {
+      "id": "p85",
+      "scope": "pe",
+      "regiones": [
+        "huanuco",
+        "piura",
+        "cajamarca",
+        "amazonas",
+        "pasco",
+        "puno"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-23",
+      "source": "Diario Ahora · Sutran",
+      "url": "https://ahora.com.pe/regional/sutran-vias-interrumpidas-restringidas-huanuco-lluvias",
+      "title": "Sutran reporta 10 vías cortadas y 17 restringidas, varias en zonas cafeteras",
+      "summary": "Entre los cortes están el puente Crisnejas en Cholón (Huánuco), el km 168 de Paucartambo–Oxapampa–San Juan del Codo y la vía Sullana–Suyo (Ayabaca); hay paso restringido en Villa Rica (Oxapampa), Leoncio Prado, Aramango (Bagua) y Canchaque. Antes de despachar café desde esas zonas conviene confirmar la ruta y prever días extra hasta el puerto."
+    },
+    {
+      "id": "p87",
+      "scope": "pe",
+      "regiones": [
+        "puno"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-23",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/lima/sucesos/tragedia-en-puno-23-fallecidos-tras-caida-de-buses-que-fueron-arrastrados-por-huaico-en-la-carretera-interoceanica-noticia",
+      "title": "La Interoceánica Sur sigue cortada en San Gabán, Puno; el huaico deja 54 muertos",
+      "summary": "El huaico del 21 de diciembre afectó 2,4 km de la vía y la concesionaria Intersur sigue retirando lodo, sin plazo de reapertura; el balance de víctimas subió a 54. El corte está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero confirma el riesgo de las rutas entre la selva y la sierra del sur."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Reuters · Investing.com",
+      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y caluroso en Brasil",
+      "summary": "El miércoles 23 el arábica subió 15,05 ¢ y cerró en 295,45 ¢/lb, tras tocar 296 ¢, su máximo en siete semanas, con recompra de posiciones vendidas; la robusta ganó 0,6 % a US$ 2.857 por tonelada. En el sur de Minas Gerais se espera poca lluvia hasta al menos el 4 de enero y más de 33 °C: el alza encarece las compras por fijar en Perú."
+    },
     {
       "id": "p81",
       "scope": "pe",
@@ -14,29 +55,6 @@
       "url": "https://noticiasarequipa.pe/senamhi-alerta-por-lluvias-intensas-durante-navidad-y-hasta-el-26-de-diciembre/",
       "title": "SENAMHI extiende la alerta por lluvias en la costa norte y la sierra del 24 al 26 de diciembre",
       "summary": "El aviso prevé de 8 a 40 mm diarios en la sierra norte, de 5 a 35 mm en la sierra centro y de 10 a 25 mm en la sierra sur, y hasta 90 mm en un día en la costa norte (Tumbes, Piura, Lambayeque y La Libertad). Es la zona por la que sale hacia Paita el café de Cajamarca y Amazonas: conviene confirmar vías y prever demoras en los despachos de fin de año."
-    },
-    {
-      "id": "p82",
-      "scope": "pe",
-      "regiones": [
-        "puno"
-      ],
-      "tag": "Logística",
-      "date": "2026-12-22",
-      "source": "Correo · MTC",
-      "url": "https://diariocorreo.pe/edicion/puno/puno-mtc-confirma-bloqueo-total-de-la-via-interoceanica-tras-huaico-en-san-gaban-noticia/",
-      "title": "Un huaico corta por completo la Interoceánica Sur en San Gabán, Puno, sin fecha de reapertura",
-      "summary": "El MTC confirmó la interrupción total del tránsito en el km 253+200 del tramo Azángaro–Ollachea (ruta PE-34B, provincia de Carabaya) tras el huaico de la noche del 21 de diciembre, que arrastró dos buses y otros vehículos y dejó víctimas. El corte no está en Sandia, la provincia cafetera de Puno, pero muestra el riesgo en las vías entre la selva y la sierra del sur: confirma la ruta antes de mover café."
-    },
-    {
-      "id": "n48",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Folha Agrícola",
-      "url": "https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/",
-      "title": "El arábica cae 2 % a 280,40 ¢/lb por más inventarios certificados, y la robusta sube a US$ 2.840",
-      "summary": "El martes 22 el arábica de marzo cerró en 280,40 ¢/lb (−5,95 ¢) después de tocar un máximo de siete semanas, mientras la robusta de marzo subió US$ 28 a US$ 2.840 por tonelada. Los inventarios certificados de arábica llegaron a 467.411 sacos al 18 de diciembre, el máximo en siete meses, y StoneX prevé un superávit mundial de 5,8 millones de sacos en 2027: el alza de la bolsa sigue siendo frágil para fijar precios."
     },
     {
       "id": "n46",
@@ -68,6 +86,20 @@
       "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/",
       "title": "Al 15 de diciembre, el café suma US$ 1.416 millones exportados y cae al cuarto lugar de la agroexportación",
       "summary": "Entre el 1 de enero y el 15 de diciembre de 2026 Perú exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en el mismo periodo de 2025; los envíos a EE. UU. cayeron US$ 176 M y la palta ya lo supera. FreshFruit prevé que el precio siga bajando en 2027 por la gran cosecha de Brasil."
+    },
+    {
+      "id": "p86",
+      "scope": "pe",
+      "regiones": [
+        "pasco",
+        "cusco"
+      ],
+      "tag": "Exportaciones",
+      "date": "2026-12-16",
+      "source": "Agraria · Midagri",
+      "url": "https://agraria.pe/noticias/agroexportaciones-crecen-en-13-de-los-24-departamentos-del-p-43651",
+      "title": "El café aporta US$ 1.177 millones de la agroexportación tradicional a octubre; Pasco y Cusco crecen",
+      "summary": "Según el Midagri, de enero a octubre de 2026 el café sin tostar sumó US$ 1.177 M de los US$ 1.271 M de la agroexportación tradicional. Las agroexportaciones de Pasco subieron 51,8 % y las de Cusco 8,5 %, con el café entre sus principales productos (el dato regional incluye también otros cultivos)."
     },
     {
       "id": "p71",
@@ -146,19 +178,6 @@
       "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611",
       "title": "JNC espera 4,08 millones de sacos en 2026 y pide al Midagri renovar 100 mil hectáreas al 2031",
       "summary": "La Junta Nacional del Café estima la producción de 2026 en 4,08 millones de sacos de 60 kg (unas 245 mil t, 2,28 % de la oferta mundial), frente a 4,75 millones en 2025, y propone renovar 20 mil ha al año desde 2027 porque el 75 % de las 380 mil ha tiene 15 a 20 años y rinde unos 700 kg/ha. Para el comprador: menos oferta peruana en 2026 y recuperación gradual solo si se renueva."
-    },
-    {
-      "id": "p75",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Insumos",
-      "date": "2026-12-10",
-      "source": "Tu Diario Huánuco",
-      "url": "https://tudiariohuanuco.pe/actualidad/destinan-3-millones-de-soles-para-la-continuidad-del-proyecto-cafe/",
-      "title": "Huánuco asigna S/ 3 millones al Proyecto Café para 2027 y reparte fertilizante a 2.991 productores",
-      "summary": "La Dirección Regional de Agricultura de Huánuco destinó S/ 3 millones para continuar el Proyecto Café en el año fiscal 2027 y compró 3.225 sacos de fertilizante (S/ 507.937) para 2.991 productores de siete provincias, entre ellas Leoncio Prado. Más abono ayuda al cuajado de la campaña 2027 en una región que viene creciendo en producción."
     }
   ]
 }

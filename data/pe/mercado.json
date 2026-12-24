@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T11:48:54Z",
+  "updatedAt": "2026-12-24T11:48:49Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.491,
+      "value": 3.494,
       "dec": 3,
       "unit": "PEN/USD",
-      "change": 0.007,
+      "change": 0.003,
       "chgDec": 3,
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "source": "BCRP · Infobae",
-      "url": "https://www.infobae.com/peru/2026/12/21/dolar-hoy-en-peru-cotizacion-de-apertura-del-21-de-diciembre/",
+      "url": "https://www.infobae.com/peru/2026/12/23/precio-del-dolar-hoy-en-peru-cotizacion-de-apertura-del-23-de-diciembre/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El martes 22 de diciembre cerró en S/3,491 según el BCRP (vía Infobae; Gestión da el mismo cierre), S/0,007 más que el lunes 21 (S/3,484) y el nivel más alto del mes: en diciembre va de S/3,466 a S/3,491. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El miércoles 23 de diciembre cerró en S/3,494 según el BCRP (vía Infobae; El Comercio da el mismo cierre), S/0,003 más que el martes 22 (S/3,491) y el nivel más alto en siete meses: en diciembre va de S/3,466 a S/3,494. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–nov 2026",
