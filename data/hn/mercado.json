@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T11:47:51Z",
+  "updatedAt": "2026-12-24T11:47:48Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8604,
+      "value": 26.8419,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": -0.0218,
+      "change": -0.0021,
       "chgDec": 4,
-      "asOf": "2026-12-22",
-      "source": "BCH · La Prensa",
-      "url": "https://www.laprensa.hn/economia/precio-compra-venta-dolar-martes-22-diciembre-2026-honduras-DB32997037",
+      "asOf": "2026-12-24",
+      "source": "BCH · The Rio Times",
+      "url": "https://www.riotimesonline.com/honduras-currency-lempira-us-dollar-explained-2026/",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra L26,8604 y venta L26,9947 el martes 22, −L0,0218 frente al lunes 21 (L26,8822) (La Prensa). El BCH reportaba al 10-dic un deslizamiento acumulado de 1,97 % en 2026 y prevé cerrar el año por debajo del 2 % (Tunota)."
+      "note": "Compra de referencia del jueves 24, −L0,0021 frente al miércoles 23 (compra L26,8440 y venta L26,9782, La Prensa): tercera baja seguida del dólar. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",

@@ -1,31 +1,30 @@
 {
-  "updatedAt": "2026-12-23T11:47:51Z",
+  "updatedAt": "2026-12-24T11:47:48Z",
   "items": [
     {
-      "id": "h54",
+      "id": "h56",
       "scope": "hn",
       "regiones": [
         "copan",
         "opalaca",
-        "agalta",
-        "comayagua"
+        "agalta"
       ],
       "tag": "Clima",
-      "date": "2026-12-22",
-      "source": "Radio HRN · COPECO",
-      "url": "https://www.radiohrn.hn/clima-honduras-miercoles-23-diciembre-calor-azotara-antes-frente-frio-navidad-2026-12-22",
-      "title": "Miércoles 23 seco y caluroso; el frente frío traería lluvia y ráfagas del 25 al 27",
-      "summary": "El 23 solo habría lluvias débiles y aisladas en el oriente, con 14 °C de mínima en La Esperanza; del 25 al 27 se esperan más nubes, descenso de temperatura y ráfagas que podrían pasar de 40 km/h, con lluvia sobre todo en el noroccidente. Es el último día claramente bueno para secar al sol: conviene resguardar el pergamino antes de Nochebuena y prever caída de fruta madura en Copán y Santa Bárbara."
+      "date": "2026-12-23",
+      "source": "Infobae · COPECO",
+      "url": "https://www.infobae.com/honduras/2026/12/24/honduras-declara-alerta-verde-en-zonas-del-norte-por-ingreso-de-frente-frio-y-alto-oleaje-durante-navidad/",
+      "title": "Alerta verde por 48 horas en el norte: el frente frío dejaría de 100 a 150 mm en un día",
+      "summary": "COPECO la activa desde las 7:00 p. m. del 24 en Atlántida, Colón, Islas de la Bahía y municipios de Cortés, Santa Bárbara (Quimistán) y Yoro (El Progreso, Morazán, El Negrito y Olanchito), con ráfagas de hasta 45 km/h. Para el comprador: riesgo de fruta caída y secado interrumpido en el norte de Santa Bárbara y en Yoro, y posibles demoras de carga hacia Puerto Cortés, también en alerta."
     },
     {
-      "id": "n52",
+      "id": "n53",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Folha Agrícola",
-      "url": "https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/",
-      "title": "El arábica cae 2,08 % a 280,40 ¢/lb por el alza de inventarios; la robusta sube a US$2.840/t",
-      "summary": "El contrato de marzo perdió 5,95 ¢ el martes 22, tras abrir en máximos de siete semanas, porque las existencias certificadas de arábica llegaron a 467.411 sacos, máximo en siete meses; la robusta de marzo ganó US$28. Para el comprador de lavado hondureño baja el precio base, pero la volatilidad con poca liquidez navideña aconseja fijar por partes."
+      "date": "2026-12-23",
+      "source": "Investing.com · Reuters",
+      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y caluroso en Brasil; la robusta sube a US$2.857/t",
+      "summary": "El arábica ganó 15,05 ¢ el miércoles 23 y tocó 296 ¢, máximo de siete semanas: el sur de Minas Gerais tendría poca lluvia hasta al menos el 4 de enero y más de 33 °C, y los fondos recompraron posiciones vendidas. Borra con creces la caída del martes y encarece el lavado hondureño que aún no tiene precio fijado; la robusta subió 0,6 %."
     },
     {
       "id": "h52",
@@ -136,19 +135,6 @@
       "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
       "title": "OIC: exportación mundial récord de 123,9 M de sacos en 2025-26, con Honduras a la cabeza de los otros suaves",
       "summary": "Las exportaciones mundiales de café verde subieron 1,3 % a 123,91 M de sacos en 2025-26: la robusta creció 12,3 % (50,1 M) y el arábica cayó 5 % (73,8 M). Honduras lideró los otros suaves con 5,59 M de sacos (22,3 % del grupo), por delante de Perú y Guatemala: el lavado hondureño gana peso como sustituto del colombiano, cuya exportación cayó 11 %."
-    },
-    {
-      "id": "h45",
-      "scope": "hn",
-      "regiones": [
-        "opalaca"
-      ],
-      "tag": "Regulación",
-      "date": "2026-12-09",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com/2026/12/09/los-datos-que-exige-europa-para-frenar-la-deforestacion-abren-credito-a-pequenos-cafetaleros-en-honduras/",
-      "title": "Los datos de trazabilidad del EUDR abren crédito a pequeños caficultores de Santa Bárbara",
-      "summary": "Un «Marketplace de Garantías» de ODEF, Confianza, el Beneficio Río Frío y la GIZ usa los datos de geolocalización exigidos por la regla europea contra la deforestación para evaluar crédito: 54 solicitudes (dos tercios sin historial), 25 ofertas en la primera semana y aprobación en unos 3 días frente a 3–4 semanas, con préstamos como uno de L10.000. Para el comprador: los productores con datos de trazabilidad listos son los que podrán vender a Europa cuando el EUDR rija para grandes y medianos operadores el 30-dic."
     }
   ]
 }

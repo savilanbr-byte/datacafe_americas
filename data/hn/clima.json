@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:47:51Z",
+  "updatedAt": "2026-12-24T11:47:48Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,19 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "El miércoles 23 es el último día claramente seco en casi todo el país: termina de secar al sol y guarda el pergamino bajo techo antes de Nochebuena, en pleno arranque del pico de corte.",
-    "El frente frío entraría por el noroccidente (Copán, Santa Bárbara) hacia la medianoche del 24 y llegaría al centro (Comayagua, La Paz) la tarde del 25: riesgo de pergamino rehumedecido, fermento y fruta caída; pide humedad de 10–12 % en los lotes que se entreguen después de Navidad.",
-    "Del 25 al 27 habría más nubes, frío y ráfagas que podrían pasar de 40 km/h: secado más lento y corte interrumpido justo cuando faltan recolectores, con más grano sobremaduro y entregas más lentas a inicios de enero.",
+    "Desde la noche del 24 rige la alerta verde en el norte: en el norte de Santa Bárbara y en Yoro, con 100–150 mm previstos en 24 horas, hay riesgo de fruta caída, fermento y pergamino rehumedecido; conviene guardar el café bajo techo antes de esa hora.",
+    "En el resto de Copán y Opalaca, en plena cosecha, el 25 traería lluvia intermitente, frío y ráfagas de hasta 45 km/h: secado al sol más lento y corte interrumpido al inicio del pico; mide la humedad (10–12 %) en los lotes que se entreguen después de Navidad.",
+    "En Montecillos, Comayagua y El Paraíso solo se esperan lloviznas débiles y aisladas: el corte se frenaría menos, pero el aire frío y húmedo alarga el secado.",
+    "Puerto Cortés, Omoa y Choloma están en alerta, con riesgo de inundaciones urbanas: deja margen en los embarques y en el transporte de los días posteriores a Navidad.",
     "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre): en cafetales bajos hay más riesgo de grano vano y broca, y la SAG reporta más roya; cata y mide rendimiento antes de fijar precio."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-22",
-    "headline": "COPECO: miércoles 23 seco y caluroso; frente frío desde la medianoche del 24 y durante Navidad",
+    "asOf": "2026-12-23",
+    "headline": "COPECO: alerta verde por 48 horas en el norte desde las 7:00 p. m. del 24 por frente frío y oleaje",
     "items": [
-      "Miércoles 23: cielo despejado o poco nublado; lluvias débiles y muy aisladas solo en el oriente por la tarde. Mínima de 14 °C en La Esperanza (Intibucá) y máximas de 38 °C en Choluteca y Valle.",
-      "Jueves 24: mayormente soleado de día; hacia la noche, una vaguada prefrontal con lluvias y chubascos débiles en el occidente, el norte y las montañas del centro.",
-      "Viernes 25: el frente frío, que COPECO describe como débil, avanza del noroccidente al centro por la tarde y noche; hasta el 27 habría más nubes, descenso de temperatura y posibles ráfagas de más de 40 km/h."
+      "Zonas en alerta: Atlántida, Colón e Islas de la Bahía; Omoa, Puerto Cortés y Choloma (Cortés); Quimistán (Santa Bárbara); El Progreso, Morazán, El Negrito y Olanchito (Yoro).",
+      "Jueves 24: por la tarde y noche, una vaguada prefrontal deja lluvias débiles y dispersas en el noroccidente y el norte. Se esperan 100–150 mm en 24 horas en el norte de Cortés y Santa Bárbara, el oeste de Atlántida y Yoro, Colón e Islas de la Bahía.",
+      "Viernes 25: el frente frío, débil a moderado, entra de madrugada con descenso de temperatura y ráfagas del norte de hasta 45 km/h; lluvia moderada, localmente fuerte, en el norte y partes del occidente, y solo lloviznas aisladas en el centro y el oriente."
     ],
     "links": [
       {
@@ -47,16 +48,12 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Radio HRN (22-dic, pronóstico del miércoles)",
-        "url": "https://www.radiohrn.hn/clima-honduras-miercoles-23-diciembre-calor-azotara-antes-frente-frio-navidad-2026-12-22"
+        "t": "Radio HRN (23-dic, alerta verde)",
+        "url": "https://www.radiohrn.hn/alerta-verde-honduras-frente-frio-lluvias-alto-oleaje-diciembre-2026-2026-12-23"
       },
       {
-        "t": "Tunota (22-dic, Nochebuena y Navidad)",
-        "url": "https://www.tunota.com/honduras-hoy/como-estara-clima-24-de-diciembre-2026-hara-frio-jueves-2026-2026-12-22"
-      },
-      {
-        "t": "La Prensa (frente frío débil)",
-        "url": "https://www.laprensa.hn/portada/san-pedro-sula-lluvias-navidad-frente-frio-clima-temperaturas-FA32989509"
+        "t": "Infobae (23-dic, zonas y lluvia)",
+        "url": "https://www.infobae.com/honduras/2026/12/24/honduras-declara-alerta-verde-en-zonas-del-norte-por-ingreso-de-frente-frio-y-alto-oleaje-durante-navidad/"
       }
     ]
   },
