@@ -1,15 +1,31 @@
 {
-  "updatedAt": "2026-12-23T11:47:37Z",
+  "updatedAt": "2026-12-24T11:47:45Z",
   "items": [
     {
-      "id": "n46",
+      "id": "n47",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
-      "title": "El arábica cae 2,1 % a 280,40 ¢/lb y el robusta sube a US$2.840/t",
-      "summary": "El 22-dic el arábica de marzo perdió 5,95 ¢ por el peso del café brasileño en los inventarios certificados (466.751 sacos el 21-dic, cerca del máximo de siete meses); el robusta de marzo ganó 1 % porque los productores de Vietnam venden poco. La base de NY para fijar café guatemalteco cede tras el rebote de la semana pasada."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco en Brasil",
+      "summary": "El 23-dic el arábica de marzo subió 15,05 ¢ (tocó 296 ¢) por el clima seco y cálido previsto en Brasil, la cobertura de posiciones cortas y un real más fuerte; el robusta de marzo ganó 0,6 % a US$2.857/t. La base de NY para fijar café guatemalteco se encarece de golpe: revisa las fijaciones pendientes antes de cerrar."
+    },
+    {
+      "id": "g52",
+      "scope": "gt",
+      "regiones": [
+        "coban",
+        "huehuetenango",
+        "san-marcos",
+        "atitlan"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-23",
+      "source": "Canal Antigua · INSIVUMEH",
+      "url": "https://canalantigua.tv/2026/12/23/preven-lluvias-vientos-y-frio-durante-las-fiestas-de-fin-de-ano/",
+      "title": "INSIVUMEH: frente frío en Nochebuena y Navidad, con lluvia en Alta Verapaz y mínimas de 2 a 4 °C",
+      "summary": "El jueves 24 aumentan la nubosidad y las lluvias del norte al centro, con posibles tormentas en Alta Verapaz; el viernes 25 se prevén vientos de 40 a 50 km/h en la Meseta Central y mínimas de 2 a 4 °C en los altiplanos Central y Occidental. El secado en patio se complica en Cobán: conviene cubrir el pergamino y revisar su humedad al recibirlo."
     },
     {
       "id": "g50",
@@ -36,23 +52,6 @@
       "url": "https://emisorasunidas.com/nacional/2026/12/22/bajas-temperaturas-frio-cultivos-ganado-departamentos-guatemala",
       "title": "MAGA: frío nocturno de 2 a 4 °C pone en riesgo cultivos, incluido el café, en seis departamentos",
       "summary": "El mayor impacto se prevé en Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché; el ministerio pide mantener la humedad del suelo y no podar mientras haya riesgo de heladas. Si compras lotes de altura del Occidente, pregunta por daños en la planta y en la fruta antes de cerrar."
-    },
-    {
-      "id": "g48",
-      "scope": "gt",
-      "regiones": [
-        "coban",
-        "huehuetenango",
-        "san-marcos",
-        "atitlan",
-        "nuevo-oriente"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-21",
-      "source": "Radio Sonora · INSIVUMEH",
-      "url": "https://www.sonora.com.gt/asi-estara-el-clima-en-guatemala-del-21-al-25-de-diciembre-de-2026-segun-el-insivumeh/",
-      "title": "INSIVUMEH: días cálidos hasta el miércoles y frente frío con lluvias desde el 24 de diciembre",
-      "summary": "Del 21 al 23-dic habrá calor de día (hasta 38 °C en Oriente y 36 °C en el Pacífico) y mínimas de 2 a 4 °C en los altiplanos; desde el jueves 24 llegan nubes y lluvias del norte al centro, con posibles tormentas en Alta Verapaz, y el viernes 25 viento de 40–50 km/h en la Meseta Central. Conviene adelantar el secado en patio antes del jueves, sobre todo en Cobán."
     },
     {
       "id": "g44",
