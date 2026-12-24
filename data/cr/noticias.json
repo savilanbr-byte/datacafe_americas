@@ -1,30 +1,36 @@
 {
-  "updatedAt": "2026-12-23T11:48:05Z",
+  "updatedAt": "2026-12-24T11:47:32Z",
   "items": [
     {
-      "id": "n109",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "zona-norte"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-22",
-      "source": "Diario Extra · IMN",
-      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-llovera-este-miercoles/",
-      "title": "Miércoles 23 estable, cálido y con poco viento; solo lluvias breves en las montañas",
-      "summary": "El IMN prevé baja probabilidad de lluvia, vientos más débiles y más nubosidad por la tarde en el Pacífico y el Valle Central. Queda una ventana corta para secar café en patio antes del viento fuerte que llega el viernes 25."
-    },
-    {
-      "id": "n110",
+      "id": "n114",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Folha Agrícola",
-      "url": "https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/",
-      "title": "El arábica cae 2,08 % a 280,40 ¢/lb por el alza de inventarios; el robusta sube a US$2.840",
-      "summary": "El marzo de Nueva York perdió 595 puntos el martes 22 tras tocar máximos de siete semanas: los inventarios certificados de arábica llegaron a 467.411 sacos, máximo de siete meses. El robusta de marzo ganó US$28 por tonelada. La baja abarata la base para fijar café costarricense, pero la volatilidad sigue alta."
+      "date": "2026-12-24",
+      "source": "Folha Agrícola · Notícias Agrícolas",
+      "url": "https://folhaagricola.com.br/2026/12/24/cafe-arabica-dispara-54-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb",
+      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, máximo de siete semanas",
+      "summary": "El marzo de Nueva York ganó 15,05 ¢ el miércoles 23 por el pronóstico seco en Brasil, un real más fuerte y las compras previstas por el rebalanceo de índices; el robusta de enero subió US$5, a US$2.828. Borra la baja del martes y encarece la base para fijar café costarricense; la oferta mundial récord sigue como contrapeso."
+    },
+    {
+      "id": "n115",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-23",
+      "source": "La Nación",
+      "url": "https://www.nacion.com/economia/tipo-de-cambio-del-dolar-sube-4-en-tres-dias-vea/763R3EJXJ5GSDCW7SBCOHBICWU/story/",
+      "title": "El dólar sube ₡4,14 en tres días y llega a ₡448,06 en Monex, su nivel más alto desde inicios de noviembre",
+      "summary": "El Monex pasó de ₡443,92 el lunes 21 a ₡448,06 el miércoles 23, mientras el Banco Central compró US$36,9 millones en ese mercado. Es un alivio pequeño para el productor, que cobra en dólares y paga costos en colones: sigue lejos de los ₡466,29 promedio de la cosecha 2025-26."
+    },
+    {
+      "id": "n118",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-23",
+      "source": "Coffee Geography Magazine",
+      "url": "https://coffeegeography.com/2026/12/23/vietnam-faces-2026-eudr-deadline-as-processing-push-accelerates",
+      "title": "Falta una semana: el reglamento europeo contra la deforestación se exige al café desde el 30 de diciembre",
+      "summary": "Los operadores grandes y medianos que pongan café verde o tostado en la UE deberán hacer la debida diligencia y probar que no viene de tierras deforestadas después del 31-dic-2020; el soluble entra el 30-dic-2027. Si compras en Costa Rica para Europa, pide ya la geolocalización de las fincas de cada lote."
     },
     {
       "id": "n105",
@@ -51,17 +57,6 @@
       "url": "https://observador.cr/dolar-se-encamina-a-cerrar-2026-en-su-nivel-mas-bajo-en-20-anos/",
       "title": "El dólar cerraría 2026 en su nivel más bajo en 20 años, con una caída de 10,7 %",
       "summary": "El Monex promedió ₡443,82 el 18-dic frente a ₡497,07 al inicio del año, pese a compras récord del Banco Central por US$405,9 millones en noviembre; un analista prevé un promedio de ₡440 a ₡470 en 2027. El colón fuerte recorta lo que recibe el productor por fanega y presiona los diferenciales que pide el café costarricense."
-    },
-    {
-      "id": "n111",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-19",
-      "source": "Infobae · BCCR",
-      "url": "https://www.infobae.com/costa-rica/2026/12/19/banco-central-de-costa-rica-rechaza-que-la-caida-del-dolar-sea-la-unica-causa-del-despido-de-3000-trabajadores-de-bananeras-de-multinacional/",
-      "title": "El Banco Central niega que el dólar barato sea la única causa del cierre de bananeras",
-      "summary": "El BCCR atribuye la caída del dólar a la mayor entrada de divisas y dice haber comprado US$6.566 millones en 2026 hasta el 16-dic, cerca del 65 % de lo negociado en Monex. Para el café, no anuncia un cambio de rumbo: el colón fuerte seguiría recortando el ingreso del productor."
     },
     {
       "id": "n107",
@@ -95,6 +90,17 @@
       "summary": "Sucafina prevé una cosecha brasileña 2027-28 de 66,95 millones de sacos (−11,2 %), con el arábica 20 % menor y el robusta 7 % mayor (27,8 millones); los inventarios certificados de arábica subieron a 452.281 sacos, máximo desde el 20 de mayo. El pronóstico impulsó el marzo de NY a máximos de seis semanas: un arábica brasileño más corto en 2027 sostiene los precios de referencia del café costarricense."
     },
     {
+      "id": "n116",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-17",
+      "source": "ICAFE · Circular 3713",
+      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-17%20%5BCircular%203713%20-%20Suspensi%C3%B3n%20de%20Entes%20Por%20No%20Presentar%20Liquidaci%C3%B3n%20de%20Exportador%20y%20N%C3%B3mina%20PRC%20de%20la%20Cosecha%202025-26%5D.pdf",
+      "title": "El ICAFE suspende temporalmente a 19 firmas por no presentar la liquidación final de exportación 2025-26",
+      "summary": "No podrán comercializar en la cosecha 2026-27 ni en las siguientes hasta ponerse al día; otros cinco registros, uno de ellos repetido, quedan suspendidos por no entregar la nómina PRC. Antes de contratar, revisa la lista de la circular y confirma con el ICAFE si tu proveedor ya se regularizó."
+    },
+    {
       "id": "n97",
       "scope": "cr",
       "regiones": [],
@@ -104,6 +110,17 @@
       "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
       "title": "Gobierno acelerará el registro de agroquímicos ya aprobados en EE. UU. y la OCDE; el café entre los beneficiados",
       "summary": "Tras el cierre de 11 fincas bananeras, el Gobierno anunció cuatro medidas, entre ellas actualizar el decreto de homologación de agroquímicos, que según el anuncio también beneficiará a los cafetaleros; descartó intervenir el tipo de cambio. Podría ampliar a mediano plazo las opciones contra roya y broca, pero no alivia el colón fuerte."
+    },
+    {
+      "id": "n117",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-16",
+      "source": "ICAFE · Circular 3710",
+      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-16%20%5BCircular%203710%20-%20Presentaci%C3%B3n%20de%20Informes%20Quincenales%20de%20Caf%C3%A9%20en%20Fruta%20Cosecha%202026-2027%5D.pdf",
+      "title": "El ICAFE exige a los beneficios reportar a tiempo el café en fruta: de eso depende su cuota de venta",
+      "summary": "El informe quincenal vence cinco días hábiles después de cada quincena, y la cuota disponible para vender se actualiza según la fruta reportada; incumplir puede llevar a la suspensión. Un beneficio atrasado en sus informes puede demorar la venta de tu lote."
     },
     {
       "id": "n95",
@@ -161,16 +178,6 @@
       "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
       "title": "La OIC reporta exportaciones mundiales récord de 123,91 millones de sacos en 2025-26; Costa Rica baja a 940.000",
       "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
-    },
-    {
-      "id": "n113",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-09",
-      "source": "Cecafé",
-      "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/",
-      "title": "Brasil exporta 4,43 millones de sacos en noviembre, 22,3 % más que un año antes",
-      "summary": "Los ingresos bajaron 2,6 %, a US$1.513 millones, y Estados Unidos compró 807.300 sacos en el mes. En enero–noviembre Brasil suma 39 millones de sacos (+5,6 %), aunque el arábica cae 3,5 %: más oferta que compite con los suaves centroamericanos en EE. UU."
     }
   ]
 }

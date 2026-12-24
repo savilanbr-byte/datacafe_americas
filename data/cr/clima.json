@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:48:05Z",
+  "updatedAt": "2026-12-24T11:47:32Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,20 +22,20 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, tienen hoy y mañana los últimos días secos y con poco viento para secar naturales y honey; desde el viernes 25, ráfagas de más de 60 km/h y lloviznas en las montañas obligan a cubrir patios y camas y suben el riesgo de fruta caída.",
-    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas al empuje frío n.º 9: con ráfagas cercanas a 110 km/h en la cordillera y lluvias dispersas el fin de semana, conviene recoger la fruta madura antes del viernes.",
+    "Valle Central y Valle Occidental, en plena recolección, tienen hoy el último día seco y con poco viento para secar naturales y honey; desde el viernes 25, ráfagas de más de 60 km/h y posibles lloviznas en las montañas obligan a cubrir patios y camas y suben el riesgo de fruta caída.",
+    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas al empuje frío n.º 9: con ráfagas cercanas a 110 km/h en la cordillera y lluvias dispersas el fin de semana, conviene recoger hoy la fruta madura.",
     "Los Santos, en cosecha, y Pérez Zeledón, en su tramo final, siguen con calor: puede haber maduración dispareja y más sobremaduros; vigila uniformidad, densidad y broca en los lotes SHB.",
     "Turrialba, Pérez Zeledón y Coto Brus, al cierre de su cosecha, podrían ver más lluvia del 28 de diciembre al 3 de enero (Caribe y Pacífico Sur): conviene terminar antes el secado de los lotes tardíos.",
     "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración de 2027 y al estrés hídrico en el Pacífico, que influirán en la cosecha 2027-28."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-22",
-    "headline": "IMN: calor y poco viento hasta el jueves 24; el empuje frío n.º 9 trae ráfagas fuertes desde Navidad",
+    "asOf": "2026-12-24",
+    "headline": "IMN: jueves 24 seco, caluroso y con viento débil; el empuje frío n.º 9 llega el viernes con ráfagas fuertes",
     "items": [
-      "Miércoles 23: estable y cálido, con máximas de hasta 37,2 °C en Nicoya y 29 °C en San José y Alajuela, viento débil y lluvias breves solo en las montañas.",
-      "Viento: desde el viernes 25, ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y superiores a 60 km/h en el Valle Central.",
-      "Lluvias (21–27 dic): dispersas en el Caribe y la Zona Norte, sobre todo en las mañanas del sábado y el domingo, y posibles lloviznas en las montañas desde el viernes. Acumulados previstos: 0–15 mm en el Valle Central y 5–35 mm en el Pacífico Sur."
+      "Jueves 24: estable y seco en todo el país, con máximas de 36,6 °C en Puntarenas, 36,4 °C en Liberia y 28,5 °C en San José, y viento débil.",
+      "Viento: desde el viernes 25 y durante el fin de semana, ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y superiores a 60 km/h en el Valle Central, con una leve baja de temperatura en el centro del país.",
+      "Lluvias: dispersas en el Caribe y la Zona Norte, sobre todo en las mañanas del sábado 26 y el domingo 27, y posibles lloviznas en las montañas del Valle Central desde el viernes."
     ],
     "links": [
       {
@@ -43,16 +43,12 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "La Nación · Pronóstico del miércoles 23",
-        "url": "https://www.nacion.com/sucesos/miercoles-calido-en-costa-rica-imn-pronostica/OTFNNNVNRVFEZKH2NUTRSOVM54/story/"
+        "t": "La Nación · Pronóstico del jueves 24",
+        "url": "https://www.nacion.com/sucesos/imn-pronostica-un-24-de-diciembre-caluroso-y-seco/SDVWYFABPRFANEVZXSWFOLPF3Q/story/"
       },
       {
         "t": "El Observador · Empuje frío n.º 9 (21 dic)",
         "url": "https://observador.cr/empuje-frio-n-9-llegara-en-navidad-con-fuertes-vientos-lluvias-y-leve-disminucion-de-temperaturas/"
-      },
-      {
-        "t": "El Observador · Lluvias previstas para la semana (21 dic)",
-        "url": "https://observador.cr/temperaturas-muy-calidas-y-menos-viento-marcaran-este-lunes-en-costa-rica/"
       }
     ]
   },
