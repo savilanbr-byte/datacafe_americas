@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:48:49Z",
+  "updatedAt": "2026-12-25T11:48:19Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,24 +23,24 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias siguen en Navidad: el SENAMHI prevé del 24 al 26 de diciembre de 8 a 40 mm diarios en la sierra norte y hasta 90 mm en un día en la costa norte. La Sutran reportaba el 23 de diciembre 10 vías cortadas y 17 restringidas, con pasos afectados en Villa Rica, Leoncio Prado, Cholón, Bagua y Canchaque: conviene prever demoras en los últimos despachos hacia Paita y el Callao, y cuidar la humedad del café en bodega.",
-    "En el sur, la Interoceánica sigue cortada en San Gabán (Carabaya, Puno) desde el huaico del 21 de diciembre, con 2,4 km afectados y sin plazo de reapertura, y el del 7 de diciembre ya había afectado la carretera Cusco–Quillabamba: la salida del café de la selva sur es frágil. El agua ayuda a la floración y el cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
+    "Las lluvias siguen en Navidad: el SENAMHI prevé para el 25 y 26 de diciembre hasta 40 mm diarios en la sierra norte y hasta 80 mm en un día en la costa norte. La Sutran reportaba el 23 de diciembre 10 vías cortadas y 17 restringidas, con pasos afectados en Villa Rica, Leoncio Prado, Cholón, Bagua y Canchaque: conviene prever demoras en los últimos despachos hacia Paita y el Callao, y cuidar la humedad del café en bodega.",
+    "En el sur, la Interoceánica sigue cortada en San Gabán (Carabaya, Puno) desde el huaico del 21 de diciembre, con unos 2 km de vía dañados y sin plazo de reapertura al 24 de diciembre, y el del 7 de diciembre ya había afectado la carretera Cusco–Quillabamba: la salida del café de la selva sur es frágil. El agua ayuda a la floración y el cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
     "Con El Niño costero extraordinario ahora hasta marzo de 2027 (ENFEN, comunicado del 14 de diciembre, un mes más que en noviembre) y El Niño fuerte en el Pacífico central, el riesgo de lluvias excesivas en el norte cafetero (Jaén, San Ignacio, Huancabamba) se extiende a todo el verano; en cambio, el ENFEN prevé caudales bajo lo normal en la Amazonía central y sur. Para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones a la baja (US$ 1.416 M al 15 de diciembre, −23 %, con 13 % menos volumen, según aduanas vía FreshFruit), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-23",
-    "headline": "SENAMHI: lluvias de moderada a extrema intensidad del 24 al 26 de diciembre en la costa norte y la sierra, con 8 a 40 mm diarios en la sierra norte y 5 a 35 mm en la sierra centro. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
+    "asOf": "2026-12-24",
+    "headline": "SENAMHI: el aviso N.° 533 mantiene hasta el 26 de diciembre lluvias de moderada a extrema intensidad en la costa norte y la sierra, con hasta 40 mm diarios en la sierra norte. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
     "items": [
-      "SENAMHI (vía Infobae, 23-dic): del jueves 24 al sábado 26, de 8 a 40 mm diarios en la sierra norte (hasta 25 mm el sábado), de 5 a 35 mm en la sierra centro y de 10 a 30 mm en la sierra sur, con granizo sobre los 2.800 m y ráfagas cercanas a 45 km/h; en la costa norte, hasta 90 mm el jueves, 80 el viernes y 60 el sábado.",
+      "SENAMHI (aviso N.° 533, vía DSN, 24-dic): el viernes 25 se esperan de 8 a 40 mm en la sierra norte, de 5 a 30 mm en la sierra centro y de 10 a 25 mm en la sierra sur; el sábado 26, de 8 a 25, de 5 a 20 y de 10 a 30 mm. En la costa norte, hasta 80 mm el viernes y 60 el sábado.",
       "SENAMHI (avisos N.° 529 y 533, vía Infobae, 22-dic): la alerta en Piura rige del 21 al 23 y se amplía del 24 al 26 de diciembre en nivel extremo para sus ocho provincias, entre ellas Huancabamba, Ayabaca, Morropón y Paita, el puerto de salida del café del norte.",
       "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajo lo normal en la Amazonía central y sur. Próximo comunicado: 30 de diciembre."
     ],
     "links": [
       {
-        "t": "SENAMHI · Infobae (23-dic)",
-        "url": "https://www.infobae.com/peru/2026/12/23/nochebuena-y-navidad-bajo-lluvias-intensas-senamhi-alerta-sobre-tormentas-electricas-y-granizo/"
+        "t": "SENAMHI · DSN (24-dic)",
+        "url": "https://dsn.pe/lluvias-extremas-en-peru-hoy-24-de-diciembre-senamhi-alerta-a-piura-tumbes-y-lambayeque-en-plena-nochebuena/"
       },
       {
         "t": "SENAMHI · Infobae (22-dic)",

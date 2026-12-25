@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T11:48:49Z",
+  "updatedAt": "2026-12-25T11:48:19Z",
   "items": [
+    {
+      "id": "p88",
+      "scope": "pe",
+      "regiones": [
+        "puno"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-24",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/",
+      "title": "Huaico en San Gabán: suben a 64 los muertos y sigue cortado todo el tránsito entre Puno y Madre de Dios",
+      "summary": "El Ministerio Público confirmó al menos 64 fallecidos y el COER Puno unos 60 desaparecidos por el huaico del 21 de diciembre, que dañó unos 2 km de la Interoceánica Sur; no hay plazo de reapertura. El corte está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero confirma el riesgo de las rutas entre la selva y la sierra del sur."
+    },
     {
       "id": "p85",
       "scope": "pe",
@@ -18,19 +31,6 @@
       "url": "https://ahora.com.pe/regional/sutran-vias-interrumpidas-restringidas-huanuco-lluvias",
       "title": "Sutran reporta 10 vías cortadas y 17 restringidas, varias en zonas cafeteras",
       "summary": "Entre los cortes están el puente Crisnejas en Cholón (Huánuco), el km 168 de Paucartambo–Oxapampa–San Juan del Codo y la vía Sullana–Suyo (Ayabaca); hay paso restringido en Villa Rica (Oxapampa), Leoncio Prado, Aramango (Bagua) y Canchaque. Antes de despachar café desde esas zonas conviene confirmar la ruta y prever días extra hasta el puerto."
-    },
-    {
-      "id": "p87",
-      "scope": "pe",
-      "regiones": [
-        "puno"
-      ],
-      "tag": "Logística",
-      "date": "2026-12-23",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/lima/sucesos/tragedia-en-puno-23-fallecidos-tras-caida-de-buses-que-fueron-arrastrados-por-huaico-en-la-carretera-interoceanica-noticia",
-      "title": "La Interoceánica Sur sigue cortada en San Gabán, Puno; el huaico deja 54 muertos",
-      "summary": "El huaico del 21 de diciembre afectó 2,4 km de la vía y la concesionaria Intersur sigue retirando lodo, sin plazo de reapertura; el balance de víctimas subió a 54. El corte está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero confirma el riesgo de las rutas entre la selva y la sierra del sur."
     },
     {
       "id": "n49",
@@ -75,6 +75,17 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026/27",
       "summary": "En su informe semestral del 16 de diciembre, el USDA estima para 2026/27 una producción mundial de 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones, y existencias finales de 25,4 millones (+13,8 %); para Perú prevé un alza de solo 0,3 %. Más oferta mundial presiona a la baja los diferenciales y los precios de 2027."
+    },
+    {
+      "id": "p89",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-17",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/peru/2026/12/17/peru-enviara-negociadores-a-washington-para-destrabar-aranceles-en-acuerdo-comercial-con-eeuu/",
+      "title": "Perú negociará en Washington el arancel adicional de 12,5 %; el café sigue exento",
+      "summary": "El recargo de EE. UU. por la Sección 301 rige desde el 24 de julio y grava a Perú con 12,5 %, más que el 10 % de Honduras o Guatemala, pero excluye al café. Para el comprador estadounidense, el café peruano sigue sin ese sobrecosto mientras avanza la negociación."
     },
     {
       "id": "p77",
@@ -135,6 +146,19 @@
       "summary": "El Midagri informó de más de 213.000 parcelas agrícolas geolocalizadas gratis en 13 regiones y anunció una segunda fase; el Mincetur prepara un protocolo para atender notificaciones ligadas al reglamento europeo contra la deforestación, cuyo plazo formal empieza el 30 de diciembre. Para embarques a la UE conviene pedir ya las coordenadas y la documentación de cada lote."
     },
     {
+      "id": "p90",
+      "scope": "pe",
+      "regiones": [
+        "amazonas"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-14",
+      "source": "Diario Ahora · Devida",
+      "url": "https://ahora.com.pe/policiales/devida-modelo-cooperativo-caficultores-luya-ocumal",
+      "title": "Devida asiste a 1.299 caficultores del Utcubamba y la cooperativa Ocumal envía muestras a Australia",
+      "summary": "Según Devida, 1.299 caficultores de la cuenca del Utcubamba (Amazonas) reciben por primera vez asistencia técnica, con 35 profesionales en seis distritos. La cooperativa Ocumal, de Luya, participó en un envío de muestras de café verde a Melbourne: una opción de origen para quien busca lotes de Amazonas."
+    },
+    {
       "id": "p67",
       "scope": "pe",
       "regiones": [],
@@ -157,27 +181,6 @@
       "url": "https://tudiariohuanuco.pe/actualidad/taza-excelencia-2026-cafe-cholon-maranon-alcides-rodriguez-precios-subasta/",
       "title": "Taza de Excelencia: el geisha de Cholón, Huánuco, se vende hasta en US$ 106,20 la libra",
       "summary": "Los dos lotes de Alcides Rodríguez (91,45 puntos, segundo lugar nacional) sumaron unas 628 libras y US$ 65.304,55 en la subasta del 8 de diciembre, que en total movió US$ 885.762, 80,4 % más que en 2025, con un máximo de US$ 206 por libra. Huánuco gana lugar como origen de microlotes, con demanda firme pese a la baja del café comercial."
-    },
-    {
-      "id": "n41",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-10",
-      "source": "Comunicaffe · Cecafé",
-      "url": "https://www.comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november/",
-      "title": "Brasil exporta 22,3 % más café en noviembre y acumula 39 millones de sacos en el año",
-      "summary": "Según Cecafé, Brasil despachó 4,43 millones de sacos en noviembre (+22,3 %) y 39,0 millones de enero a noviembre (+5,6 %), con el arábica verde en 28,65 millones (−3,5 %) y la robusta en 6,51 millones (+72,6 %). Más café brasileño en EE. UU. compite con los envíos peruanos a su primer mercado."
-    },
-    {
-      "id": "p68",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-10",
-      "source": "Agraria · JNC",
-      "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611",
-      "title": "JNC espera 4,08 millones de sacos en 2026 y pide al Midagri renovar 100 mil hectáreas al 2031",
-      "summary": "La Junta Nacional del Café estima la producción de 2026 en 4,08 millones de sacos de 60 kg (unas 245 mil t, 2,28 % de la oferta mundial), frente a 4,75 millones en 2025, y propone renovar 20 mil ha al año desde 2027 porque el 75 % de las 380 mil ha tiene 15 a 20 años y rinde unos 700 kg/ha. Para el comprador: menos oferta peruana en 2026 y recuperación gradual solo si se renueva."
     }
   ]
 }
