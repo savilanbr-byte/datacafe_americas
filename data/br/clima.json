@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:48:03Z",
+  "updatedAt": "2026-12-25T11:48:31Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,48 +22,44 @@
     ]
   },
   "impactos": [
-    "Minas y São Paulo entran al llenado del grano (granação) de la safra 2027 con calor sobre el promedio y poca lluvia: el INMET solo espera chubascos aislados hasta el 27-dic y Climatempo extiende la ola de calor hasta el 1-ene. La humedad que dejó un noviembre muy lluvioso amortigua el golpe, pero el riesgo de granos vanos (chochos) crece si el calor se alarga en enero.",
-    "En el Espírito Santo y el interior de Bahia el tiempo sigue seco y caluroso, y el oeste baiano tendría lluvia bajo lo normal: el riego del conilon y del café irrigado será decisivo estas dos semanas. Sucafina proyecta 27,8 M de sacas de canéfora en 2027 (+7 %); revise esa cifra si el calor sigue en enero.",
-    "Rondônia es la zona con más agua: el INMET prevé lluvias en el oeste y el norte del estado esta semana. Sigue siendo una zona a vigilar, porque de enero a marzo la lluvia quedaría bajo el promedio en la región Norte, justo en el llenado del grano de los robustas amazónicos.",
-    "El mercado ya paga el riesgo climático: Nueva York subió 5,4 % el 23-dic por el tiempo seco y CEPEA llevó el arábica a R$1.737,00 (~US$307 por saca), aun con inventarios de la ICE en máximo de siete meses y El Niño fuerte a muy fuerte (NOAA). El conilon sigue barato en R$834,29 (~US$148). Conviene cubrir la calidad de arábica del primer semestre por tramos, sin perseguir el alza, y no apurar compras de conilon."
+    "Minas y São Paulo entran al llenado del grano (granação) de la safra 2027 bajo alerta roja por calor hasta el 28-dic, y en el Sul de Minas se espera poca lluvia al menos hasta el 4-ene. La humedad que dejó un noviembre muy lluvioso amortigua el golpe, pero el riesgo de granos pequeños o vanos (chochos) crece si la lluvia tarda más.",
+    "En el Espírito Santo la lluvia irregular preocupa a los caficultores: volvería en la segunda semana de enero y quizá no alcance a reponer la humedad del suelo. En el oeste y el interior de Bahia sigue el calor extremo. El riego del conilon y del café irrigado será decisivo estas dos semanas.",
+    "Rondônia queda fuera de la alerta roja y recibe lluvia en el oeste y el norte, pero Climatempo prevé máximas de 34 a 38 °C en 19 municipios del 27 al 31-dic (35 °C en Cacoal). De enero a marzo la lluvia quedaría bajo el promedio en la región Norte, justo en el llenado del grano de los robustas amazónicos.",
+    "El mercado ya paga el riesgo climático: Nueva York tocó 297,50 centavos el 24-dic, máximo de ocho semanas, y cerró en 293,15; CEPEA marcó R$1.737,00 (~US$307 por saca) el 23-dic. El conilon sigue barato, en R$834,29 (~US$148). Conviene cubrir por tramos la calidad de arábica del primer semestre, sin perseguir el alza: si la lluvia vuelve en enero, parte de la prima puede ceder."
   ],
   "avisos": {
-    "source": "INMET · Climatempo · Procafé",
-    "asOf": "2026-12-24",
-    "headline": "Navidad seca y con calor sobre el promedio en Minas, São Paulo y Espírito Santo; lluvia en Rondônia",
+    "source": "INMET · Climatempo · Canal Rural",
+    "asOf": "2026-12-25",
+    "headline": "Alerta roja por calor hasta el lunes 28-dic en Minas, São Paulo, Espírito Santo y Bahia; la lluvia volvería en enero",
     "items": [
-      "INMET (22-dic): hasta el domingo 27, temperaturas sobre el promedio en el Sudeste, con chubascos aislados en el Triângulo Mineiro y el norte de São Paulo; cerca de 40 °C en el norte de Minas, lluvia bajo lo normal en el Matopiba (oeste de Bahia) y lluvias en el oeste y norte de Rondônia.",
-      "Climatempo (22-dic): del 23-dic al 1-ene, hasta 7 °C sobre el promedio en Minas, São Paulo, Espírito Santo, Paraná, el interior de Bahia y partes de Rondônia. Según el INMET (23-dic), las lluvias volverían a Minas de forma más general después del 3 o 4 de enero.",
-      "Procafé ya advertía (14-dic) que la flor (florada) no se desarrolló bien en el Sul de Minas tras un noviembre muy lluvioso; ahora el riesgo pasa del exceso de agua al calor en el inicio del llenado del grano."
+      "INMET (24-dic): alerta roja (grande perigo) hasta las 18 h del 28-dic en 2.257 municipios, 820 de ellos en Minas; 5 °C sobre el promedio por más de cinco días y máximas de hasta 42 °C en Minas. Lluvia escasa hasta el 27-dic, salvo en el extremo sur y el Norte (oeste y norte de Rondônia).",
+      "Canal Rural (22-dic): el calor, de 5 a 7 °C sobre el promedio, dura hasta el 1-ene. En el Espírito Santo la lluvia volvería en la segunda semana de enero, con volúmenes que podrían no reponer la humedad del suelo para el café.",
+      "Climatempo: 19 municipios de Rondônia con máximas de 34 a 38 °C entre el 27 y el 31-dic. Para enero–marzo, el INMET prevé lluvia sobre el promedio en el Sudeste y bajo el promedio en la región Norte."
     ],
     "links": [
+      {
+        "t": "Estado de Minas · alerta roja del INMET (24-dic)",
+        "url": "https://www.em.com.br/nacional/2026/12/7559444-onda-de-calor-atinge-maior-parte-do-pais-e-temperaturas-podem-superar-media-em-5-c.html"
+      },
+      {
+        "t": "O Tempo · 2.257 municipios en alerta (25-dic)",
+        "url": "https://www.otempo.com.br/tempo/2026/12/25/onda-de-calor-castiga-17-estados-e-2-257-cidades-entram-em-alerta-vermelho-ate-segunda-28"
+      },
+      {
+        "t": "Boca Notícias · calor y café en el Espírito Santo (22-dic)",
+        "url": "https://boca.com.br/clima/brasil-enfrentara-onda-de-calor-intensa"
+      },
+      {
+        "t": "SpaceMoney (Climatempo) · calor en Rondônia",
+        "url": "https://www.spacemoney.com.br/agronegocio/calor-em-rondonia-maximas-de-38-graus/"
+      },
       {
         "t": "INMET · semana de Navidad (22-dic)",
         "url": "https://portal.inmet.gov.br/noticias/semana-de-natal-ter%C3%A1-chuvas-concentradas-no-extremo-sul-do-rs-e-no-oeste-da-amaz%C3%B4nia-enquanto-calor-aumenta-no-brasil"
       },
       {
-        "t": "CNN Brasil · ola de calor (22-dic)",
-        "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/"
-      },
-      {
-        "t": "Metrópoles · INMET, fin de año en Minas (23-dic)",
-        "url": "https://www.metropoles.com/minas-gerais/fim-de-ano-em-minas-gerais-tera-calor-de-ate-42c-e-pouca-chuva"
-      },
-      {
-        "t": "Terra do Mandu · calor en el Sul de Minas (21-dic)",
-        "url": "https://terradomandu.com.br/index.php/2026/12/21/onda-de-calor-pode-levar-sul-de-minas-a-34c-entre-o-natal-e-o-ano-novo/"
-      },
-      {
-        "t": "INMET · semana del 21 al 28-dic",
-        "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-21-a-28-de-dezembro-de-2026"
-      },
-      {
         "t": "INMET · pronóstico del verano 2027 (18-dic)",
         "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
-      },
-      {
-        "t": "4Poder (G1) · exceso de lluvia en el Sul de Minas (15-dic)",
-        "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
       }
     ]
   },

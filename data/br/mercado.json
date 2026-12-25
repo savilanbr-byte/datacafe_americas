@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:48:03Z",
+  "updatedAt": "2026-12-25T11:48:31Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -14,19 +14,19 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-23-dezembro-2026/",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
       "liveT": "Banco Central",
-      "note": "Quinta baja seguida, leve y con poca liquidez, en la última sesión antes de Navidad. Otros medios dan cierres entre R$5,645 y R$5,648."
+      "note": "Quinta baja seguida, leve y con poca liquidez. Es el último cierre: la B3 no operó el 24-dic ni opera el 25 por Navidad. Otros medios dan cierres entre R$5,645 y R$5,648."
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
-      "value": 5.6568,
+      "value": 5.6779,
       "dec": 4,
       "unit": "BRL/USD",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "source": "BCB · API Olinda (PTAX)",
-      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-21-2026'&@dataFinalCotacao='12-24-2026'&$format=json",
-      "note": "PTAX de venta del 23-dic (boletín de las 13:09): −0,12 % frente a R$5,6635 del 22-dic.",
-      "change": -0.0067,
-      "changePct": -0.12,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-22-2026'&@dataFinalCotacao='12-25-2026'&$format=json",
+      "note": "PTAX de venta del 24-dic (boletín de las 11:08, jornada corta de Nochebuena): +0,37 % frente a R$5,6568 del 23-dic.",
+      "change": 0.0211,
+      "changePct": 0.37,
       "chgDec": 4
     },
     "cepeaA": {

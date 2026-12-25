@@ -1,36 +1,67 @@
 {
-  "updatedAt": "2026-12-24T11:48:03Z",
+  "updatedAt": "2026-12-25T11:48:31Z",
   "items": [
     {
-      "id": "n70",
+      "id": "n73",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-24",
-      "source": "Folha Agrícola (Notícias Agrícolas)",
-      "url": "https://folhaagricola.com.br/2026/12/24/cafe-arabica-dispara-54-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb/",
-      "title": "El arábica salta 5,4 % en NY, a 295,45 centavos, por el tiempo seco en Brasil",
-      "summary": "El marzo ganó 15,05 centavos el 23-dic y tocó su nivel más alto en siete semanas, con pronóstico seco en las zonas cafeteras y un real más firme que desanima la oferta exportable. Sucafina calcula compras de 8.000 a 11.000 contratos por el rebalanceo de índices; del otro lado pesan los inventarios certificados de 467.411 sacas, máximo de siete meses. Espere ofertas más caras de arábica brasileño."
-    },
-    {
-      "id": "n71",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Doanh nghiệp Kinh tế Xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
-      "title": "El robusta suma siete alzas en Londres, con los fondos en su mayor posición vendida en más de seis años",
-      "summary": "El marzo cerró el 23-dic en US$2.857 por tonelada (+0,6 %) y el enero en US$2.828. En el altiplano central de Vietnam el café promedia 73.775 dongs por kilo (+375), con poca oferta del agricultor. Los fondos tienen 36.189 contratos netos vendidos: si recompran, el alza puede seguir. Las bolsas cierran temprano el 24-dic y no operan el 25."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El robusta sube a US$2.889 en Londres mientras el agricultor vietnamita retiene café",
+      "summary": "El 24-dic ganó 1,1 %, con recompra de posiciones vendidas de los fondos. En el altiplano central de Vietnam el café promedia 74.025 dongs por kilo (+250). La cosecha récord que el USDA prevé para Vietnam (33,2 M de sacas) puede frenar el alza; Londres reabre el martes 29."
     },
     {
       "id": "b138",
       "scope": "br",
       "regiones": [],
       "tag": "Exportaciones",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Cecafé",
       "url": "https://www.cecafe.com.br/",
-      "title": "Cecafé: diciembre suma 2,40 M de sacas embarcadas hasta el día 23, aún por debajo del ritmo de referencia",
-      "summary": "El reporte diario registra 2.404.362 sacas embarcadas (−29,2 %) y 3.277.731 con certificado emitido (−18,9 %); son datos parciales y la página no detalla la base de comparación. La brecha se acortó frente al día 22 (−34,9 %). Cecafé está en receso hasta el 4-ene, con guardia el 28-dic para certificados de origen."
+      "title": "Cecafé: diciembre suma 2,47 M de sacas embarcadas hasta el día 24, 32 % por debajo de la referencia",
+      "summary": "El reporte diario registra 2.473.287 sacas embarcadas (−32,3 %) y 3.346.776 con certificado emitido (−22,3 %); son datos parciales y la página no detalla la base de comparación. La brecha volvió a abrirse frente al día 23 (−29,2 %) por la pausa de Navidad: prevea embarques que se corren a enero. Cecafé está en receso hasta el 4-ene."
+    },
+    {
+      "id": "n72",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-24",
+      "source": "Matrix News (Mint)",
+      "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
+      "title": "El arábica toca un máximo de ocho semanas y cierra a la baja en NY, a 293,15 centavos",
+      "summary": "El 24-dic, en una sesión corta, llegó a 297,50 centavos por libra y cerró en 293,15 (−2,30; −0,8 %), tras el salto de 5,4 % del día 23. El mercado sigue pendiente del riesgo de calor en el Centro-Sur de Brasil durante los próximos 15 días: espere precios volátiles al reabrir después de Navidad."
+    },
+    {
+      "id": "n75",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-24",
+      "source": "Infobae Colombia",
+      "url": "https://www.infobae.com/colombia/2026/12/24/colombia-prepara-sus-exportaciones-de-cafe-para-cumplir-las-nuevas-exigencias-ambientales-de-la-union-europea/",
+      "title": "Colombia ofrece trazabilidad gratuita para cumplir la EUDR desde el 30-dic",
+      "summary": "La Federación Nacional de Cafeteros habilitó herramientas sin costo, con más de 662.000 fincas georreferenciadas, para que los exportadores acrediten el origen. Las empresas medianas y grandes que venden en la UE deben cumplir desde el 30-dic, y las micro y pequeñas desde el 30-jun-2027. Compite con Brasil como origen ya documentado."
+    },
+    {
+      "id": "b143",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "montanhas-es",
+        "conilon-es",
+        "planalto-bahia",
+        "oeste-bahia",
+        "rondonia"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-24",
+      "source": "Estado de Minas (INMET)",
+      "url": "https://www.em.com.br/nacional/2026/12/7559444-onda-de-calor-atinge-maior-parte-do-pais-e-temperaturas-podem-superar-media-em-5-c.html",
+      "title": "Alerta roja del INMET por calor hasta el 28-dic: 820 municipios de Minas entre los afectados",
+      "summary": "El aviso de máximo nivel cubre 2.257 municipios de 15 estados y el Distrito Federal, incluidos Minas, São Paulo, Espírito Santo y Bahia, con 5 °C sobre el promedio por más de cinco días. La lluvia será escasa hasta el 27-dic, salvo en el extremo sur y el Norte, incluidos el oeste y norte de Rondônia. Vigile los cafetales sin riego en pleno desarrollo del grano."
     },
     {
       "id": "b139",
@@ -42,6 +73,36 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-23-dezembro-2026/",
       "title": "El dólar baja a R$5,6492 en la última sesión antes de Navidad",
       "summary": "El dólar comercial cedió 0,10 % el 23-dic, con poca liquidez y el mercado atento a los nombres del futuro equipo económico; la PTAX de venta quedó en R$5,6568. Un real algo más firme encarece en dólares el café brasileño y da al productor menos motivo para vender."
+    },
+    {
+      "id": "b144",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-23",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/2026-foi-de-perdas-no-mercado-internacional-de-cafe-e-de-intensa-volatilidade",
+      "title": "Balance 2026: el arábica del Sul de Minas pierde más de 20 % y el conilon cerca de 34 %",
+      "summary": "El arábica de buena bebida pasó de R$2.270 por saca a un cierre estimado de R$1.750–1.800, y el conilon 7/8, de R$1.230 a unos R$810. Los arábicas de baja calidad (varrição y granos mojados) valen apenas R$500–600 por la humedad de la cosecha: hay mucho descuento en lotes bajos y poco en los finos."
+    },
+    {
+      "id": "b145",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-23",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-ter-dia-de-precos-mais-altos-5",
+      "title": "Mercado físico con pocos negocios antes de Navidad: arábica bueno a R$1.740–1.755 en Minas",
+      "summary": "El martes 22-dic el arábica de buena bebida bajó a R$1.740–1.745 por saca en el Sul de Minas y a R$1.750–1.755 en el Cerrado; el tipo rio de la Zona da Mata, a R$1.140–1.145, y el conilon tipo 7 siguió en R$820–830. Son precios previos al salto de Nueva York del día 23: espere pedidos más altos al volver las ventas."
     },
     {
       "id": "b134",
@@ -77,25 +138,6 @@
       "summary": "Climatempo prevé calor extremo en Minas, São Paulo, Espírito Santo, Paraná, el interior de Bahia y partes de Rondônia, con máximas cercanas a 40 °C en varias regiones y solo chubascos aislados. Coincide con el inicio del llenado del grano (granação) de la safra 2027: vigile los cafetales sin riego."
     },
     {
-      "id": "b140",
-      "scope": "br",
-      "regiones": [
-        "cerrado-mineiro",
-        "sul-de-minas",
-        "mogiana",
-        "conilon-es",
-        "montanhas-es",
-        "oeste-bahia",
-        "rondonia"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-22",
-      "source": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/semana-de-natal-ter%C3%A1-chuvas-concentradas-no-extremo-sul-do-rs-e-no-oeste-da-amaz%C3%B4nia-enquanto-calor-aumenta-no-brasil",
-      "title": "INMET: Navidad seca y calurosa en el Sudeste cafetero, con lluvia en Rondônia",
-      "summary": "Hasta el domingo 27-dic se esperan temperaturas sobre el promedio y solo chubascos aislados en el Triângulo Mineiro y el norte de São Paulo; el norte de Minas rondaría los 40 °C. El Matopiba, que incluye el oeste de Bahia, tendría lluvia bajo lo normal, y el oeste y norte de Rondônia sí recibirían agua. Vigile la humedad del suelo en los cafetales sin riego."
-    },
-    {
       "id": "b129",
       "scope": "br",
       "regiones": [
@@ -115,16 +157,6 @@
       "summary": "Para enero–marzo de 2027, el INMET prevé lluvia sobre el promedio en todo el Sudeste (en Minas, más de 200 mm por encima) y en el sur de Bahia (hasta 200 mm), con temperaturas hasta 2 °C más altas; en la región Norte, que incluye Rondônia, la lluvia quedaría bajo el promedio. Es la etapa de llenado del grano (granação) de la safra 2027: exceso de agua y calor elevan el riesgo de enfermedades y de calidad dispar."
     },
     {
-      "id": "n69",
-      "scope": "mundo",
-      "tag": "Industria",
-      "date": "2026-12-18",
-      "source": "Perfect Daily Grind",
-      "url": "https://perfectdailygrind.com/2026/12/coffee-news-recap-18-december-2026/",
-      "title": "El café al consumidor europeo ya baja: 1,9 % menos que hace un año en octubre",
-      "summary": "Según Eurostat, el precio al consumidor en Europa cayó 1,9 % interanual en octubre y seguiría cediendo de forma moderada hasta mediados de 2027 si el café verde se mantiene estable. El mismo resumen informa que la subasta Cup of Excellence Brasil 2026 promedió US$21,66 por libra en 27 lotes, su segundo mejor precio."
-    },
-    {
       "id": "b141",
       "scope": "br",
       "regiones": [
@@ -137,6 +169,16 @@
       "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/safra-brasileira-de-cafe-sofrera-queda-de-112-em-2728-projeta-sucafina-243364/",
       "title": "Sucafina: la safra 2027-28 de Brasil caería 11,2 %, con 20 % menos de arábica",
       "summary": "Tras visitar más de mil fincas, Sucafina proyecta 66,95 M de sacas: 39,15 M de arábica (−20 %) y 27,8 M de canéfora (+7 %). Encontró más áreas improductivas por podas de renovación y menor rendimiento en el Cerrado Mineiro y la Zona da Mata. Es más pesimista que StoneX (71,3 M): conviene asegurar arábica de esas zonas con anticipación."
+    },
+    {
+      "id": "n74",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "Daily Coffee News (OIC)",
+      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "title": "OIC: exportación mundial récord de café verde en 2025-26, con el robusta por encima de 50 M de sacas",
+      "summary": "El mundo embarcó 123,91 M de sacas de café verde (+1,3 %): el robusta creció 12,3 %, a 50,12 M, y el arábica bajó cerca de 5 %, a 73,8 M. El grupo de los naturales brasileños cayó 11 % por menor disponibilidad. En octubre, primer mes de 2026-27, el total ya subió 14 %."
     },
     {
       "id": "b127",
@@ -174,17 +216,6 @@
       "summary": "StoneX elevó el superávit de 2026 a 13,9 M de sacas (producción 187,7 M; consumo 173,8 M) y subió la cosecha brasileña 2026 a 77,2 M; para 2027 prevé un superávit menor, de unos 5,8 M, por la caída del arábica. La relación stock/consumo subiría a 32,8 %."
     },
     {
-      "id": "b135",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-16",
-      "source": "Cecafé",
-      "url": "https://www.cecafe.com.br/publicacoes/noticias/cecafe-lancamento-nova-solucao-plataforma-agro-brasil-sustentavel-20261216/",
-      "title": "El Gobierno lanza una herramienta para acreditar el cumplimiento de la EUDR",
-      "summary": "El Ministerio de Agricultura (Mapa) presentó el 16-dic un módulo de la plataforma Agro Brasil + Sustentável que automatiza el análisis socioambiental de las fincas y emite informes a gran escala, con prioridad para las cadenas cubiertas por la EUDR. Según Cecafé, el caficultor puede demostrar su cumplimiento sin costo: útil para pedir esa evidencia al proveedor."
-    },
-    {
       "id": "b130",
       "scope": "br",
       "regiones": [],
@@ -205,19 +236,6 @@
       "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/novo-presidente-executivo-do-cecafe-brasil-esta-se-distanciando-das-grandes-rotas-de-navegacao-243312/",
       "title": "Cecafé: los puertos brasileños no pueden recibir los buques más grandes y el café paga el costo",
       "summary": "Marcos Matos, presidente ejecutivo de Cecafé, advierte que Santos no tiene área de maniobra para los nuevos portacontenedores y que más de 40 % de las programaciones de buques sufrió atrasos entre julio y septiembre. Deje holgura en las fechas de embarque de los contratos."
-    },
-    {
-      "id": "b118",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "O Corvo-Veloz (Epamig · Procafé)",
-      "url": "https://www.ocorvoveloz.com.br/2026/12/cafe-novembro-foi-o-mais-chuvoso-em.html",
-      "title": "Sul de Minas: noviembre fue el mes más lluvioso en tres años y Procafé prevé una safra 2027 por debajo del promedio",
-      "summary": "La estación de Epamig en Três Pontas midió 311 mm en noviembre (177 mm en 2025) y Lavras quedó 193 % sobre su promedio; según Procafé, la flor no se desarrolló bien y puede momificarse. Un productor de Três Pontas calcula una caída de 30 % a 50 %, señal de menos arábica del Sul de Minas en 2027."
     }
   ]
 }
