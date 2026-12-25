@@ -1,15 +1,42 @@
 {
-  "updatedAt": "2026-12-24T11:47:32Z",
+  "updatedAt": "2026-12-25T11:47:29Z",
   "items": [
     {
-      "id": "n114",
+      "id": "n119",
       "scope": "mundo",
       "tag": "Mercado",
+      "date": "2026-12-25",
+      "source": "Doanh nghiệp Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El arábica cede a 293,15 ¢/lb en la víspera de Navidad tras tocar un máximo de ocho semanas",
+      "summary": "El jueves 24 Nueva York bajó 2,30 ¢ (−0,8 %) después de saltar 5,4 % el miércoles y tocar 297,50 ¢; el robusta subió 1,1 %, a US$2.889. Las bolsas cierran el 25 y se prevé poca lluvia en el sur de Minas Gerais hasta el 4 de enero: la base para fijar café costarricense sigue alta y sensible al clima de Brasil."
+    },
+    {
+      "id": "n120",
+      "scope": "cr",
+      "regiones": [
+        "zona-norte",
+        "valle-central",
+        "valle-occidental",
+        "los-santos"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-25",
+      "source": "CRHoy · IMN",
+      "url": "https://crhoy.com/nacionales/empuje-frio-9-traera-fuertes-rafagas-este-viernes/",
+      "title": "El empuje frío n.º 9 trae ráfagas de más de 110 km/h a Guanacaste y de hasta 80 km/h al Valle Central",
+      "summary": "El IMN prevé viento fuerte todo el fin de semana, con 70 a 80 km/h en el Valle Central y las montañas de Talamanca, y lluvias pocas o aisladas en la Zona Norte, Limón y las cordilleras. En plena recolección sube el riesgo de fruta caída y conviene proteger el café en patios y camas."
+    },
+    {
+      "id": "n121",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
       "date": "2026-12-24",
-      "source": "Folha Agrícola · Notícias Agrícolas",
-      "url": "https://folhaagricola.com.br/2026/12/24/cafe-arabica-dispara-54-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, máximo de siete semanas",
-      "summary": "El marzo de Nueva York ganó 15,05 ¢ el miércoles 23 por el pronóstico seco en Brasil, un real más fuerte y las compras previstas por el rebalanceo de índices; el robusta de enero subió US$5, a US$2.828. Borra la baja del martes y encarece la base para fijar café costarricense; la oferta mundial récord sigue como contrapeso."
+      "source": "La República",
+      "url": "https://www.larepublica.net/moneda-de-costa-rica-es-la-que-reporta-mayor-apreciacion-frente-al-dolar-en-america-latina-en-2026/",
+      "title": "El colón es la moneda que más se apreció en América Latina en 2026: 12,78 % frente al dólar",
+      "summary": "Según un análisis de Bloomberg al 18 de diciembre, superó al peso colombiano (+9,42 %), mientras el real brasileño perdió 3,64 %; el dólar está unos ₡50 por debajo de hace un año. El café costarricense pierde competitividad frente al de Brasil y el productor recibe menos colones por cada dólar exportado."
     },
     {
       "id": "n115",
@@ -29,34 +56,8 @@
       "date": "2026-12-23",
       "source": "Coffee Geography Magazine",
       "url": "https://coffeegeography.com/2026/12/23/vietnam-faces-2026-eudr-deadline-as-processing-push-accelerates",
-      "title": "Falta una semana: el reglamento europeo contra la deforestación se exige al café desde el 30 de diciembre",
+      "title": "El reglamento europeo contra la deforestación se exige al café desde el 30 de diciembre",
       "summary": "Los operadores grandes y medianos que pongan café verde o tostado en la UE deberán hacer la debida diligencia y probar que no viene de tierras deforestadas después del 31-dic-2020; el soluble entra el 30-dic-2027. Si compras en Costa Rica para Europa, pide ya la geolocalización de las fincas de cada lote."
-    },
-    {
-      "id": "n105",
-      "scope": "cr",
-      "regiones": [
-        "zona-norte",
-        "valle-central",
-        "valle-occidental"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-21",
-      "source": "Monumental · IMN",
-      "url": "https://www.monumental.co.cr/2026/12/21/empuje-frio-no-9-ingresara-al-pais-en-navidad-y-provocara-rafagas-de-mas-de-100-km-h/",
-      "title": "El empuje frío n.º 9 llega en Navidad con ráfagas de hasta 110 km/h en Guanacaste",
-      "summary": "El IMN prevé tiempo estable, seco y caluroso hasta el jueves 24 y, desde el viernes 25, ráfagas cercanas a 110 km/h en la cordillera de Guanacaste y de más de 60 km/h en el Valle Central. Para el comprador: quedan pocos días de secado en calma; después sube el riesgo de fruta caída en fincas expuestas."
-    },
-    {
-      "id": "n106",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-21",
-      "source": "El Observador",
-      "url": "https://observador.cr/dolar-se-encamina-a-cerrar-2026-en-su-nivel-mas-bajo-en-20-anos/",
-      "title": "El dólar cerraría 2026 en su nivel más bajo en 20 años, con una caída de 10,7 %",
-      "summary": "El Monex promedió ₡443,82 el 18-dic frente a ₡497,07 al inicio del año, pese a compras récord del Banco Central por US$405,9 millones en noviembre; un analista prevé un promedio de ₡440 a ₡470 en 2027. El colón fuerte recorta lo que recibe el productor por fanega y presiona los diferenciales que pide el café costarricense."
     },
     {
       "id": "n107",
