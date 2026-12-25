@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:47:05Z",
+  "updatedAt": "2026-12-25T11:47:10Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,33 +27,33 @@
     "period": ""
   },
   "impactos": [
-    "Hoy 24 de día es la última ventana tranquila para cortar y secar en patio: sin lluvias y con viento suave hasta que entren los nortes por la tarde o la noche.",
-    "Las ráfagas de 50 a 80 km/h del 25 pueden tumbar fruta madura en las zonas altas de Apaneca-Ilamatepec, Alotepec-Metapán, Cacahuatique y Tecapa-Chinameca, todas en época de corta; pregunta por pérdidas antes de cerrar volúmenes.",
-    "Las lluvias puntuales previstas en el oriente la tarde del 25 pueden mojar el café en patio en Tecapa-Chinameca y Cacahuatique: conviene cubrirlo o recogerlo antes.",
-    "El viento y el feriado pueden reducir los cortadores disponibles: prevé entregas de uva más lentas a los beneficios en los próximos días, con nortes que pierden fuerza durante la semana siguiente.",
+    "Hoy 25 es el día más fuerte de los nortes: las ráfagas de 50 a 80 km/h pueden tumbar fruta madura en las zonas altas de Apaneca-Ilamatepec, Alotepec-Metapán, Cacahuatique y Tecapa-Chinameca, todas en época de corta; pregunta por pérdidas antes de cerrar volúmenes.",
+    "Las lluvias aisladas de esta tarde pueden mojar el café en patio en Alotepec-Metapán, Cacahuatique, Tecapa-Chinameca y partes de La Libertad (El Bálsamo-Quezaltepec): conviene recogerlo o cubrirlo antes del mediodía.",
+    "El sábado 26 vuelve el tiempo seco y ayuda a retomar el secado, pero con ráfagas que aún pueden llegar a 65 km/h en zonas altas: hay que asegurar las cubiertas y vigilar un secado disparejo.",
+    "El viento y el feriado pueden reducir los cortadores disponibles: prevé entregas de uva más lentas a los beneficios en los próximos días.",
     "Con El Niño fuerte, el MARN prevé calor sobre lo normal hasta marzo y lluvias establecidas solo a fines de mayo de 2027: hay riesgo para las floraciones y el cuajado de la cosecha 2027-28."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-23",
-    "headline": "MARN: vientos nortes desde la tarde del 24, con ráfagas de 50 a 80 km/h el 25 y lluvias puntuales en el oriente",
+    "asOf": "2026-12-25",
+    "headline": "MARN: nortes con ráfagas de hasta 80 km/h este 25 y lluvias aisladas por la tarde; el 26, seco y todavía ventoso",
     "items": [
-      "Jueves 24: sin lluvias, viento de 10 a 20 km/h de día; desde la tarde entran los nortes, con ráfagas de 30 a 60 km/h.",
-      "Viernes 25: ráfagas de 50 a 80 km/h, más notables en zonas altas del occidente, oriente y norte, y lluvias puntuales por la tarde en el oriente. El sábado cambia brevemente la dirección del viento y luego los nortes siguen la mayor parte de la semana, perdiendo fuerza.",
-      "Máximas/mínimas del 24: San Miguel 36/22 °C, Nueva Concepción 36/21 °C, Santa Ana 33/20 °C, San Salvador 31/20 °C; madrugadas frescas, sobre todo en zonas altas."
+      "Viernes 25: viento de 15 a 30 km/h con ráfagas de 45 a 80 km/h, más fuertes en zonas altas del norte, occidente y oriente; por la tarde, lluvias aisladas en el norte de Santa Ana, La Libertad, Chalatenango, Morazán, Usulután y San Miguel.",
+      "Sábado 26: sin lluvias; viento de 10 a 25 km/h con ráfagas de 45 a 65 km/h según el pronóstico de 48 horas (el informe especial del 24 daba 30 a 50 km/h).",
+      "Máximas/mínimas del 25: San Miguel 34/21 °C, Nueva Concepción 35/20 °C, Santa Ana 30/19 °C, San Salvador 30/19 °C."
     ],
     "links": [
       {
-        "t": "MARN · informe especial n.º 2 de vientos nortes (23 dic)",
+        "t": "MARN · informe especial n.º 3 de vientos nortes (24 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/"
       },
       {
-        "t": "MARN · pronóstico 48 h (23–24 dic)",
+        "t": "MARN · pronóstico 48 h (25–26 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
       },
       {
-        "t": "El Diario de Hoy · nortes de Navidad",
-        "url": "https://www.elsalvador.com/noticias/nacional/vientos-nortes-navidad-el-salvador/1309928/2026/"
+        "t": "El Diario de Hoy · nortes de Nochebuena y Navidad",
+        "url": "https://www.elsalvador.com/noticias/nacional/viento-nochebuena-navidad-ministerio-de-medio-ambiente-el-salvador-meteorologia-y-climatologia/1310315/2026/"
       }
     ]
   },

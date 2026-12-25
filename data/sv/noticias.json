@@ -1,15 +1,26 @@
 {
-  "updatedAt": "2026-12-24T11:47:05Z",
+  "updatedAt": "2026-12-25T11:47:10Z",
   "items": [
     {
-      "id": "n54",
+      "id": "n55",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, con su nivel más alto en siete semanas",
-      "summary": "El miércoles 23 el arábica de marzo ganó 15,05 ¢ tras tocar 296 ¢/lb, por el pronóstico seco y caluroso en Brasil, las recompras de posiciones vendidas y un real más fuerte; la robusta de marzo subió 17 dólares, a US$2.857 por tonelada. Encarece fijar precio de café salvadoreño: borra con creces la baja del martes."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El arábica cede a 293,15 ¢/lb antes de Navidad y conserva casi toda el alza del miércoles",
+      "summary": "En la sesión corta del jueves 24 el arábica bajó 2,30 ¢ (−0,8 %) tras tocar 297,50 ¢/lb; el miércoles había saltado 15,05 ¢ por el tiempo seco y caluroso en Brasil. La robusta subió 1,1 %, a US$2.889 por tonelada. Las bolsas cierran el 25 y Londres reabre el martes 29: fijar precio de café salvadoreño sigue más caro que a inicios de semana."
+    },
+    {
+      "id": "s53",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-24",
+      "source": "Diario El Mundo (BCR)",
+      "url": "https://diario.elmundo.sv/economia/las-exportaciones-crecen-4-2-a-noviembre-y-superan-los-6200-millones",
+      "title": "El café suma US$185,26 millones exportados en 2026 hasta noviembre, 14,7 % más",
+      "summary": "Según el BCR, se exportaron 564.800 quintales (+3,9 %), lo que equivale a unos US$328 por quintal. Es año calendario, no el ciclo del ISC, y el valor es casi igual a los US$185,6 millones que se habían reportado a octubre: noviembre habría aportado muy poco o hubo una revisión. El café de la nueva cosecha aún pesa poco en los embarques."
     },
     {
       "id": "s51",
@@ -21,11 +32,11 @@
         "tecapa-chinameca"
       ],
       "tag": "Clima",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "MARN",
       "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
-      "title": "MARN: los nortes entran la tarde del 24, con ráfagas de 50 a 80 km/h en Navidad y lluvia puntual en el oriente",
-      "summary": "El segundo informe especial del MARN sube las ráfagas del jueves 24 a 30–60 km/h, mantiene 50–80 km/h para el viernes 25 en las zonas altas del occidente, oriente y norte, y suma lluvias puntuales en el oriente la tarde del 25. En plena corta puede tumbar fruta madura y mojar café en patio: consulta con las fincas después del feriado."
+      "title": "MARN: nortes de 40 a 80 km/h en Navidad, con lluvias puntuales en el oriente y el norte",
+      "summary": "El tercer informe especial del MARN mantiene ráfagas de 50 a 80 km/h el viernes 25 en las zonas altas del occidente, oriente y norte, suma el norte a las lluvias puntuales de la tarde y prevé un sábado 26 sin lluvia, con 30 a 50 km/h. En plena corta puede tumbar fruta madura y mojar café en patio: consulta con las fincas después del feriado."
     },
     {
       "id": "s52",
