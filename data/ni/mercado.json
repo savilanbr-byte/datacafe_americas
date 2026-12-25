@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:47:24Z",
+  "updatedAt": "2026-12-25T11:47:29Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio oficial del BCN",
@@ -33,7 +33,7 @@
       "asOf": "2026-12-15",
       "source": "La Prensa (cifras oficiales)",
       "url": "https://www.laprensani.com/2026/12/15/economia/3823659-exportaciones-nicaragua-precio-oro-cafe",
-      "note": "Año calendario: enero a octubre de 2026 (régimen general). Con el precio promedio de US$283,50 por quintal, equivale a unos 2,45 M de quintales oro (cálculo: US$696 M ÷ US$283,50); la nota no da la comparación con enero–octubre de 2025. A septiembre eran US$691 M (BCN): octubre sumó solo unos US$5 M por el retraso de la cosecha 2026-27. 2025 completo: récord de US$918,4 M con 3,37 M de quintales."
+      "note": "Año calendario: enero a octubre de 2026 (régimen general). Con el precio promedio de US$283,50 por quintal, equivale a unos 2,45 M de quintales oro (cálculo: US$696 M ÷ US$283,50); la nota no da la comparación con enero–octubre de 2025. A septiembre eran US$691 M (BCN): octubre sumó solo unos US$5 M por el retraso de la cosecha 2026-27. 2025 completo: récord de US$918,4 M con 3,37 M de quintales. Para el cierre de 2026, Conatradec estima entre US$720 M y US$800 M y más de 2,7 M de quintales (Radio Corporación, 23-dic), por debajo de 2025."
     },
     "est": {
       "label": "Proyección cosecha 2026-27 (BCN)",

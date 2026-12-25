@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T11:47:24Z",
+  "updatedAt": "2026-12-25T11:47:29Z",
   "items": [
+    {
+      "id": "ni49",
+      "scope": "ni",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-23",
+      "source": "Radio Corporación (Conatradec)",
+      "url": "https://radio-corporacion.com/blog/archivos/211697/exportaciones-de-cafe-nicaraguense-generan-entre-720-y-800-millones-de-dolares-al-cierre-del-ano/",
+      "title": "Conatradec estima en US$720–800 M las ventas de café de 2026, con el corte 2026-27 entre 32 % y 40 %",
+      "summary": "Eduardo Escobar, secretario ejecutivo de Conatradec, calcula para 2026 más de 2,7 M de quintales exportados a 57 países, con la UE en más de 40 % de los envíos. Es menos que el récord de 2025 (US$918,4 M) y que las previsiones oficiales de octubre y noviembre de superarlo; con 32–40 % de avance según la región y una meta de 3 M de quintales, la mayor parte de la cosecha aún está por cortarse."
+    },
     {
       "id": "ni46",
       "scope": "ni",
@@ -70,23 +81,6 @@
       "url": "https://confidencial.digital/noticias/mantendran-congelado-el-tipo-de-cambio-en-36-62-cordobas-por-dolar-durante-2027/",
       "title": "El BCN mantiene el deslizamiento del córdoba en 0 % y el dólar oficial en C$36,6243 durante 2027",
       "summary": "Es el cuarto año seguido sin ajuste anual (desde enero de 2024), con el objetivo declarado de estabilizar la inflación. Para comprar café en Nicaragua, los costos en córdobas (cortadores a C$100–120 por lata, pergamino a C$4.500–5.000 por quintal) se convierten al mismo tipo de cambio toda la cosecha 2026-27."
-    },
-    {
-      "id": "ni35",
-      "scope": "ni",
-      "regiones": [
-        "jinotega",
-        "matagalpa",
-        "nueva-segovia",
-        "madriz",
-        "esteli"
-      ],
-      "tag": "Producción",
-      "date": "2026-11-24",
-      "source": "Infobae (La Prensa)",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
-      "title": "La sequía retrasa la cosecha 2026-27 y el precio de exportación baja a US$169 por quintal en septiembre",
-      "summary": "Productores de Las Segovias, Matagalpa y Jinotega reportan fincas aún con grano verde y esperan el corte pleno a inicios de diciembre; por ahora hay menos demanda de cortadores (C$100–120 por lata más comida) y temor a la antracnosis. Según el BCN, el precio promedio de exportación de enero a septiembre de 2026 fue US$285,60 por quintal, pero cayó a US$220,70 en julio y US$169,10 en septiembre; los acopiadores pagan C$4.500–5.000 por quintal pergamino."
     },
     {
       "id": "n57",

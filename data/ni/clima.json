@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:47:24Z",
+  "updatedAt": "2026-12-25T11:47:29Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,8 +27,8 @@
     "period": ""
   },
   "impactos": [
-    "Para el 24-dic el INETER prevé 23–25 °C de máxima en Jinotega y 30–32 °C en el resto del norte, con lloviznas solo aisladas en la montaña. Es buen tiempo para secar el pergamino al sol en plena cosecha, pero conviene taparlo de noche en las zonas altas y seguir el nuevo frente frío que se mueve hacia el norte de Centroamérica.",
-    "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y el corte pleno se esperaba para diciembre: los embarques de la nueva cosecha llegarían más tarde de lo usual. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
+    "Para el 25-dic el INETER prevé 24–26 °C de máxima en Jinotega y 30–32 °C en el resto del norte, con lluvias ligeras en la montaña por una vaguada débil asociada a un frente frío. Se puede seguir secando el pergamino al sol, pero en Jinotega, Matagalpa y Las Segovias conviene tener a mano plásticos y taparlo de noche.",
+    "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y, según Conatradec (23-dic), el corte va entre 32 % y 40 % según la región: queda por recoger la mayor parte. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
     "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría en la primavera de 2027), los productores temen la antracnosis por el estrés hídrico: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
     "En el Caribe Sur (robusta) hay lluvias ligeras, viento con máximos de 25–35 km/h y oleaje de hasta 2,75 m: algo de riesgo de humedad en el secado y de demoras en el transporte por la costa."
@@ -117,12 +117,12 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-12-24",
-    "headline": "INETER: Nochebuena muy calurosa bajo altas presiones, con lloviznas aisladas en la montaña del norte; un nuevo frente frío se mueve entre el Golfo de México y el norte de Centroamérica.",
+    "asOf": "2026-12-25",
+    "headline": "INETER: Navidad muy calurosa bajo altas presiones; un frente frío entre el Golfo de Honduras y el Caribe deja lluvias ligeras en las montañas del norte y en el Caribe.",
     "items": [
-      "Jueves 24: máximas de 23–25 °C en Jinotega, 30–32 °C en el resto de la Región Norte y 29–31 °C en la Meseta de los Pueblos; mínimas de la madrugada de 16–18 °C en Nueva Segovia, Estelí y Madriz, 17–19 °C en Jinotega y 19–21 °C en Matagalpa.",
-      "Lloviznas aisladas en zonas de montaña del norte y el centro y en los municipios cercanos al Caribe; lluvias ligeras en el Caribe, sobre todo en la franja costera.",
-      "Viento con máximos de 20–30 km/h en el norte y el centro y de 25–35 km/h en el centro y sur del Pacífico y en el Caribe; olas de hasta 2,5 m en el Caribe durante el día y 2,75 m en la noche."
+      "Viernes 25: máximas de 24–26 °C en Jinotega, 30–32 °C en el resto de la Región Norte y 29–31 °C en la Meseta de los Pueblos; mínimas de la madrugada de 18–20 °C en Nueva Segovia, Estelí, Madriz y Jinotega, y de 20–22 °C en Matagalpa.",
+      "Lluvias ligeras, sobre todo en zonas de montaña y municipios cercanos al Caribe, y en la franja costera del Caribe; el Pacífico sigue con poca nubosidad.",
+      "Viento con máximos de 20–30 km/h en el norte y el centro y de 25–35 km/h en el centro y sur del Pacífico y en el Caribe; olas de hasta 2,75 m en el Caribe y de hasta 3 m en el Pacífico en la noche."
     ],
     "links": [
       {
