@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T11:47:45Z",
+  "updatedAt": "2026-12-25T11:47:37Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia Banguat",
       "value": 7.6521,
       "dec": 4,
       "unit": "GTQ/USD",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "source": "Banguat",
       "url": "https://www.banguat.gob.gt/tipo_cambio/",
       "liveUrl": "https://www.banguat.gob.gt/",
       "liveT": "Banguat",
-      "note": "Banguat: Q7,65213 por dólar vigente el jueves 24-dic (Q7,65634 el miércoles 23-dic). En 2026 se ha movido entre Q7,61 y Q7,67 por dólar.",
+      "note": "Banguat: Q7,65213 por dólar vigente el viernes 25-dic (feriado, igual que el 24-dic; Q7,65634 el miércoles 23-dic). En 2026 se ha movido entre Q7,61 y Q7,67 por dólar.",
       "change": -0.0042,
       "chgDec": 4
     },

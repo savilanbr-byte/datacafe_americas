@@ -1,31 +1,43 @@
 {
-  "updatedAt": "2026-12-24T11:47:45Z",
+  "updatedAt": "2026-12-25T11:47:37Z",
   "items": [
     {
-      "id": "n47",
+      "id": "n48",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco en Brasil",
-      "summary": "El 23-dic el arábica de marzo subió 15,05 ¢ (tocó 296 ¢) por el clima seco y cálido previsto en Brasil, la cobertura de posiciones cortas y un real más fuerte; el robusta de marzo ganó 0,6 % a US$2.857/t. La base de NY para fijar café guatemalteco se encarece de golpe: revisa las fijaciones pendientes antes de cerrar."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El arábica cede a 293,15 ¢/lb tras tocar un máximo de ocho semanas; el robusta sube a US$2.889/t",
+      "summary": "En la sesión corta del 24-dic el arábica tocó 297,50 ¢ y cerró con baja de 2,30 ¢ (−0,8 %), después de saltar 5,4 % el 23-dic por el clima seco y cálido en Brasil; el robusta ganó 1,1 % porque el productor vietnamita vende poco. Las bolsas no operan en Navidad y Londres reabre el martes 29: para fijar café guatemalteco, la base sigue alta y volátil."
     },
     {
-      "id": "g52",
+      "id": "g53",
       "scope": "gt",
       "regiones": [
         "coban",
         "huehuetenango",
         "san-marcos",
-        "atitlan"
+        "atitlan",
+        "fraijanes",
+        "nuevo-oriente"
       ],
       "tag": "Clima",
-      "date": "2026-12-23",
-      "source": "Canal Antigua · INSIVUMEH",
-      "url": "https://canalantigua.tv/2026/12/23/preven-lluvias-vientos-y-frio-durante-las-fiestas-de-fin-de-ano/",
-      "title": "INSIVUMEH: frente frío en Nochebuena y Navidad, con lluvia en Alta Verapaz y mínimas de 2 a 4 °C",
-      "summary": "El jueves 24 aumentan la nubosidad y las lluvias del norte al centro, con posibles tormentas en Alta Verapaz; el viernes 25 se prevén vientos de 40 a 50 km/h en la Meseta Central y mínimas de 2 a 4 °C en los altiplanos Central y Occidental. El secado en patio se complica en Cobán: conviene cubrir el pergamino y revisar su humedad al recibirlo."
+      "date": "2026-12-24",
+      "source": "La Hora · INSIVUMEH",
+      "url": "https://lahora.gt/nacionales/ypena/2026/12/24/frente-frio-cambiara-el-clima-en-navidad-preven-lluvias-viento-y-bajas-temperaturas-now/",
+      "title": "INSIVUMEH: frente frío trae lluvia al norte, viento fuerte y mínimas de 2 a 5 °C en Occidente en Navidad",
+      "summary": "El pronóstico del 22 al 27 de diciembre prevé lluvias en el norte, el Caribe, el noroccidente y el nororiente; desde el viernes 25, viento del norte de moderado a fuerte en el Altiplano Central, los Valles de Oriente y parte de Occidente. El secado en patio se complica en Cobán: conviene cubrir el pergamino y revisar su humedad al recibirlo."
+    },
+    {
+      "id": "n49",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-22",
+      "source": "Agence Europe",
+      "url": "https://agenceurope.eu/en/bulletin/article/124667/23",
+      "title": "Bruselas confirma que la ley antideforestación (EUDR) se aplica al café desde el 30 de diciembre",
+      "summary": "La Comisión Europea lo reiteró el 21-dic: el café que entre a la UE no puede venir de tierras deforestadas después del 31-dic-2020, y las micro y pequeñas empresas tienen un plazo más largo. Para vender café guatemalteco a Europa, ten lista la geolocalización de las fincas de cada lote."
     },
     {
       "id": "g50",
@@ -159,16 +171,6 @@
       "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
       "title": "El café suma US$1.356 M de enero a octubre de 2026 y sigue como primer producto de exportación",
       "summary": "Con datos del Banguat, el café acumuló US$1.356,1 M de enero a octubre de 2026 (+12 %), por mayor volumen pese a un precio medio menor; las exportaciones totales de bienes llegaron a US$14.100 M (+7,9 %)."
-    },
-    {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "bdnews24 (Reuters)",
-      "url": "https://bdnews24.com/world/lwf4q4plmd",
-      "title": "La ley antideforestación de la UE entra en vigor el 30 de diciembre para café y cacao",
-      "summary": "Desde el 30-dic-2026 los importadores grandes y medianos de la UE (que compra cerca del 40 % del café importado en el mundo) deben rastrear cada lote hasta la parcela y demostrar que no hubo deforestación después de 2020; tostadores y comerciantes han hecho inventarios antes de la fecha. Para vender café guatemalteco a Europa, ten lista la geolocalización de las fincas de cada lote."
     },
     {
       "id": "g49",
