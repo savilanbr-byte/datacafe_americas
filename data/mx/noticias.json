@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:49:03Z",
+  "updatedAt": "2026-12-25T11:48:08Z",
   "items": [
     {
       "id": "m75",
@@ -13,21 +13,36 @@
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN prevé lluvias torrenciales en el norte de Chiapas en Nochebuena y un nuevo frente frío el domingo 27",
-      "summary": "El aviso del 23-dic sube a 150–250 mm la lluvia del jueves 24 en el norte de Chiapas, con 75–150 mm en el sur de Veracruz y el este de Oaxaca y 50–75 mm en el este de Puebla; el frente frío 15 repetiría 75–150 mm el domingo 27 en las tres primeras zonas, con heladas de −5 a 0 °C en las sierras. Dos golpes de lluvia en cuatro días: espera secado lento, fruta caída y entregas tardías."
+      "title": "El SMN mantiene otra ronda de lluvias de 75–150 mm para el domingo 27 en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca",
+      "summary": "Tras el aviso de lluvias torrenciales de Nochebuena, el pronóstico del 24-dic baja a 25–75 mm el viernes y 25–50 mm el sábado en Chiapas, pero el frente frío 15 traería 75–150 mm el domingo y 50–75 mm el lunes 28, con heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca. El viernes y el sábado son la ventana corta para cortar y secar antes del siguiente frente."
     },
     {
-      "id": "n49",
+      "id": "m82",
+      "scope": "mx",
+      "regiones": [
+        "veracruz",
+        "puebla",
+        "robusta-golfo"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-24",
+      "source": "El Diario · Agencia Reforma",
+      "url": "https://diario.mx/nacional/2026/dec/24/lluvias-golpean-tabasco-cierran-puerto-en-veracruz-1154545.html",
+      "title": "El norte del frente frío 14 obliga a cerrar el puerto en Veracruz en Nochebuena",
+      "summary": "La Capitanía de Puerto informó el cierre el 24-dic, con rachas de hasta 80 km/h; la nota no dice cuándo reabre. Con otro norte de rachas de 60–80 km/h previsto por el SMN para el domingo 27, confirma con la naviera las fechas de los embarques de café de fin de año."
+    },
+    {
+      "id": "n50",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "Barchart · News USA Today",
-      "url": "https://news-usa.today/coffee-prices-rally-dry-brazil-weather/",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb, máximo de siete semanas, por la sequía en Brasil",
-      "summary": "El contrato de marzo en Nueva York subió 15,05 centavos el 23-dic por el tiempo seco en Brasil y un real más fuerte, y el robusta de marzo en Londres ganó 0,6 % a 2.857 USD/t, aunque las existencias de arábica en ICE están en 467.411 sacos, máximo de siete meses. Un KC más alto encarece de inmediato el café mexicano que se fija contra la bolsa."
+      "date": "2026-12-24",
+      "source": "Matrix News",
+      "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
+      "title": "El arábica toca un máximo de ocho semanas y cierra en 293,15 ¢/lb; el robusta sube a 2.889 USD/t",
+      "summary": "El contrato de marzo en Nueva York llegó a 297,50 ¢/lb el 24-dic y cerró con baja de 0,8 %, tras subir 5,4 % el día anterior por el tiempo seco y cálido en Brasil; el robusta ganó 1,1 % porque los productores de Vietnam retienen grano. Las bolsas reabren el martes 29: hasta entonces, el café mexicano se fija con una referencia cercana a 293 ¢/lb."
     },
     {
       "id": "m78",
@@ -163,29 +178,6 @@
       "url": "https://elorbe.com/seccion-politica/estatal/2026/12/12/pequenos-productores-piden-mejorar-el-precio-del-cafe.html",
       "title": "Alimentación para el Bienestar compra café en Tapachula a 53 pesos por kilo, 2 menos que el ciclo pasado",
       "summary": "Productores del ejido Alpujarras piden revisar el precio del programa federal, que pasó de 55 a 53 pesos por kilo, igual a lo que ofrecen compradores privados, con jornales de 370 a 380 pesos; la nota no aclara el tipo de café. El acopio público funciona como otra referencia de 53 pesos en la zona."
-    },
-    {
-      "id": "m69",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-10",
-      "source": "El Buen Tono",
-      "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/",
-      "title": "La cereza llega a 19,50 pesos por kilo en Ixhuatlán del Café y se acerca a 20 en la región de Huatusco",
-      "summary": "El 10-dic el beneficio AMSA de Ixhuatlán del Café pagó hasta 19,50 pesos por kilo de cereza y en Chocamán 16 (el 8-dic el promedio en Huatusco–Ixhuatlán era 17,60); los productores lo atribuyen a la escasez de café (unos 30 % menos cosecha en el centro de Veracruz), al buen rendimiento y al peso débil. A los cortadores se les pagan unos 6 pesos por kilo; la competencia por la poca cereza encarece el café de Veracruz centro."
-    },
-    {
-      "id": "n42",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-10",
-      "source": "Comunicaffe · Cecafé",
-      "url": "https://comunicaffe.com/cecafe-brazil-coffee-exports-rise-5-6-to-39-million-bags-in-january-november",
-      "title": "Brasil exporta 22 % más café en noviembre; el robusta crece 68 %",
-      "summary": "Según Cecafé, Brasil embarcó 4,43 millones de sacos en noviembre (+22,3 %) y 39 millones en enero–noviembre (+5,6 %); el arábica verde del año cae 3,5 % pero el robusta sube 72,6 %, más oferta que presiona a Londres y a la bola de robusta que compra la industria soluble en México."
     }
   ]
 }
