@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-24T11:47:48Z",
+  "updatedAt": "2026-12-25T11:47:54Z",
   "items": [
+    {
+      "id": "n54",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-24",
+      "source": "Matrix News · Mint",
+      "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
+      "title": "El arábica toca 297,50 ¢/lb, máximo de ocho semanas, y cierra en 293,15; la robusta sube a US$2.889/t",
+      "summary": "El jueves 24 el arábica cedió 2,3 ¢ (−0,8 %) tras el máximo, aunque se mantiene la preocupación por el tiempo seco y caluroso en Brasil durante los próximos 15 días; la robusta ganó 1,1 % porque los productores de Vietnam retienen café. La bolsa sigue por encima de 290 ¢, una base alta para fijar el lavado hondureño, y la sesión vuelve el martes."
+    },
     {
       "id": "h56",
       "scope": "hn",
@@ -25,6 +35,21 @@
       "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
       "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y caluroso en Brasil; la robusta sube a US$2.857/t",
       "summary": "El arábica ganó 15,05 ¢ el miércoles 23 y tocó 296 ¢, máximo de siete semanas: el sur de Minas Gerais tendría poca lluvia hasta al menos el 4 de enero y más de 33 °C, y los fondos recompraron posiciones vendidas. Borra con creces la caída del martes y encarece el lavado hondureño que aún no tiene precio fijado; la robusta subió 0,6 %."
+    },
+    {
+      "id": "h57",
+      "scope": "hn",
+      "regiones": [
+        "comayagua",
+        "el-paraiso",
+        "montecillos"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-22",
+      "source": "Hondudiario",
+      "url": "https://www.hondudiario.com/2026/12/22/gobierno-activa-estrategia-de-respaldo-productivo-tras-ampliacion-de-emergencia-por-sequia-en-75-municipios/",
+      "title": "Honduras extiende la emergencia por sequía hasta el 30 de junio de 2027 en 75 municipios prioritarios",
+      "summary": "El decreto PCM-022-2026 prioriza municipios de Choluteca, Comayagua, El Paraíso, Francisco Morazán, La Paz y Valle, con reservorios, riego, pozos, semillas y fertilizantes; COPECO mantiene 103 municipios en alerta roja. La nota no menciona ayudas para el café, pero tres regiones cafetaleras quedan en la zona: conviene vigilar la floración y el llenado de la cosecha 2027-28."
     },
     {
       "id": "h52",
@@ -68,16 +93,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 M de sacos en 2026-27 y más inventarios",
       "summary": "El informe semestral del USDA eleva la producción mundial a 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica +29,5 %) y existencias finales de 25,4 M (+13,8 %); para Honduras anticipa un alza de 4 %. Un mercado mejor abastecido resta soporte a la bolsa y a los diferenciales del café centroamericano."
-    },
-    {
-      "id": "n49",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-17",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/coffee/news/610715",
-      "title": "El arábica supera los 280 ¢/lb, máximo de un mes, y Sucafina prevé 20 % menos arábica en Brasil 2027-28",
-      "summary": "El 17-dic el arábica pasó de 2,80 US$/lb, nivel no visto desde inicios de noviembre, por lluvias fuertes que dañaron la floración en Minas Gerais y el riesgo de un El Niño prolongado; Sucafina estima la cosecha brasileña 2027-28 en 66,95 M de sacos (−11,2 %), con el arábica en 39,15 M (−20 %). El rebote mejora el precio base para las ventas de diciembre-enero del lavado hondureño."
     },
     {
       "id": "h47",
