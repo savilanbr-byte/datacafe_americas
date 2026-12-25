@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-24T11:49:58Z",
+  "updatedAt": "2026-12-25T11:49:53Z",
   "items": [
+    {
+      "id": "n25a",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-25",
+      "source": "Doanh nghiệp & Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El arábica cede a 293,15 ¢/lb y el robusta sube a US$ 2.889/t antes de Navidad",
+      "summary": "En la sesión corta del 24 de diciembre Nueva York bajó 2,30 ¢ después de tocar 297,50, su máximo en ocho semanas; Londres ganó 1,1 % y reabriría el martes 29. En Vietnam el grano promedia 74.025 dongs por kilo, unos 4.400 más que el 12 de diciembre."
+    },
     {
       "id": "n24g",
       "scope": "am",
@@ -24,58 +34,48 @@
       "summary": "El indicador Cepea del 23 de diciembre acumula +4,93 % en el mes para el arábica; el robusta subió 1,07 % a R$ 834,29, aunque pierde 4,75 % en diciembre. El alza interna fue menor que la de Nueva York."
     },
     {
-      "id": "n24a",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "Reuters (vía Investing.com Brasil)",
-      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y cálido en Brasil",
-      "summary": "El contrato de marzo ganó 15,05 ¢ y tocó un máximo de siete semanas, con fondos recomprando cortos; en el sur de Minas llovería poco hasta al menos el 4 de enero, con más de 33 °C. El robusta subió 0,6 % a US$ 2.857/t: si tienes compras por fijar, espera movimientos bruscos."
-    },
-    {
       "id": "n23c",
       "scope": "am",
       "pais": "Colombia",
       "tag": "Precios",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "El precio interno del café en Colombia sube $70.000 y queda en $2.240.000 por carga",
-      "summary": "La FNC fijó ese valor el 23 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.170.000 del día anterior, con el contrato C en 295,45 ¢/lb. Comprar en Colombia cuesta más en pesos y puede animar a vender a quienes esperaban mejor precio."
+      "title": "El precio interno del café en Colombia baja $32.000 y queda en $2.208.000 por carga",
+      "summary": "La FNC fijó ese valor el 24 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.240.000 del día anterior, con el contrato C en 293,15 ¢/lb. La pasilla se paga a $12.000 por kilo."
     },
     {
-      "id": "n24c",
+      "id": "n25b",
       "scope": "am",
       "pais": "Colombia",
       "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "Noticias RCN",
-      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-23-de-diciembre-de-2026-1094526",
-      "title": "El dólar cierra en $3.477 en Colombia y la TRM sube a $3.472,70",
-      "summary": "La TRM del miércoles 23 quedó unos $67 por encima de los $3.405,82 del martes. El peso más débil compensa una parte del alza de la bolsa para quien compra café colombiano en dólares."
+      "date": "2026-12-24",
+      "source": "Portafolio",
+      "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994",
+      "title": "El dólar cae por debajo de $3.400 en Colombia y cierra en $3.399",
+      "summary": "Bajó 0,58 % frente al cierre previo de $3.419, con poca liquidez, y la TRM del 24 de diciembre quedó en $3.450,90; el mercado vuelve el lunes 28. Un peso más fuerte encarece en dólares la compra de pergamino colombiano."
     },
     {
-      "id": "n24d",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "Jovem Pan",
-      "url": "https://jovempan.com.br/economia/dolar-fecha-23-12-2026",
-      "title": "El dólar baja 0,26 % en Brasil y cierra en R$ 5,6453",
-      "summary": "La moneda se movió entre R$ 5,6385 y R$ 5,6720 en la sesión del miércoles 23. Un real más firme reduce lo que recibe el exportador en moneda local y le quita incentivo para vender."
-    },
-    {
-      "id": "n24e",
+      "id": "n25c",
       "scope": "am",
       "pais": "México",
       "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "El Financiero · Banxico",
-      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/23/peso-dolar-precio-hoy-23-de-diciembre-de-2026/",
-      "title": "El peso mexicano gana 0,36 % y el dólar queda en 19,87",
-      "summary": "La inflación de la primera quincena de diciembre fue de 4,68 %, por encima de lo esperado; Banco Base prevé que el dólar vuelva a superar los 20 pesos. Por ahora el café mexicano se encarece levemente en dólares."
+      "date": "2026-12-24",
+      "source": "Infobae · Banxico",
+      "url": "https://www.infobae.com/mexico/2026/12/24/precio-de-dolar-hoy-en-mexico-cotizacion-de-cierre-este-24-de-diciembre/",
+      "title": "El peso mexicano se fortalece por tercera sesión y el dólar cierra en 19,84",
+      "summary": "La moneda estadounidense cedió 0,37 % en el día y 0,74 % en la semana; el FIX fue de 19,8510. El café mexicano pagado en pesos resulta algo más caro para quien compra en dólares."
+    },
+    {
+      "id": "n25e",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Exportaciones",
+      "date": "2026-12-24",
+      "source": "Cecafé",
+      "url": "https://www.cecafe.com.br/",
+      "title": "Brasil lleva 2,47 millones de sacos embarcados en diciembre, con ritmo más lento",
+      "summary": "El corte parcial del 24 de diciembre muestra 2.473.287 sacos embarcados (−32,3 %) y 3.346.776 en certificados emitidos (−22,3 %); la página no aclara contra qué periodo compara. Es un dato provisional: confirma fechas de embarque con tu exportador."
     },
     {
       "id": "n24f",
@@ -97,6 +97,17 @@
       "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
       "title": "Los fondos más que triplican su apuesta alcista en arábica",
       "summary": "Al 21 de diciembre los fondos tenían 7.187 contratos netos comprados, frente a 2.052 en el informe anterior: sumaron 2.125 largos y cerraron 3.010 cortos. La recompra venía de antes del salto del miércoles y añade volatilidad."
+    },
+    {
+      "id": "n25d",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Exportaciones",
+      "date": "2026-12-23",
+      "source": "Revista Flow · OIC",
+      "url": "https://revistaflow.com/exportaciones-mundiales-de-cafe-verde-marcan-un-record-mientras-mexico-registra-una-caida-de-12/",
+      "title": "México exportó 12 % menos café verde en 2025/26, mientras Guatemala creció 21 %",
+      "summary": "Los envíos mexicanos pasaron de 3,52 a 3,10 millones de sacos de 60 kg, y los guatemaltecos de 2,98 a 3,61 millones. Dentro de la región, la disponibilidad reciente se movió hacia Guatemala y Honduras."
     },
     {
       "id": "n24h",
@@ -152,6 +163,16 @@
       "url": "https://www.infobae.com/honduras/2026/12/21/honduras-necesita-mas-de-un-millon-de-corteros-para-completar-la-cosecha-cafetalera/",
       "title": "Honduras entra en su pico de corte y necesita más de un millón de recolectores",
       "summary": "El tramo fuerte va de la segunda quincena de diciembre a febrero y se pagan 120–125 lempiras por lata; el IHCAFE señala que pocos jóvenes se suman y que lluvias y frentes fríos tumban grano. Puede haber retrasos de entrega y lotes con grano caído: revisa defectos."
+    },
+    {
+      "id": "n25f",
+      "scope": "mundo",
+      "tag": "Logística",
+      "date": "2026-12-21",
+      "source": "Transport News · Drewry",
+      "url": "https://www.transportnews.net/a/drewry-world-container-index-up-6-percent-4609-dec-17",
+      "title": "El flete mundial de contenedores sube 6 % y llega a su nivel más alto desde julio",
+      "summary": "El índice de Drewry del 17 de diciembre marcó US$ 4.609 por contenedor de 40 pies, tercera alza semanal, por las rutas de Asia a Europa (Shanghái–Róterdam +15 %). No mide rutas desde América, pero conviene cotizar con tiempo los embarques de enero."
     },
     {
       "id": "n23h",
@@ -249,28 +270,6 @@
       "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
       "title": "El café de Guatemala suma USD 1.356,1 millones exportados hasta octubre, 12 % más",
       "summary": "Con datos del Banguat, las ventas externas de café entre enero y octubre de 2026 llegaron a USD 1.356,1 millones, un 12 % más que un año antes, empujadas por mayor volumen a pesar de un precio medio más bajo. El origen sigue embarcando con fuerza, aunque Anacafé ya espera menos volumen exportable en la cosecha 2026-27."
-    },
-    {
-      "id": "n15g",
-      "scope": "am",
-      "pais": "El Salvador",
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "Infobae · Diario Oficial",
-      "url": "https://www.infobae.com/el-salvador/2026/12/14/el-salvador-oficializa-la-prorroga-hasta-2028-que-suspende-los-embargos-por-deudas-cafetaleras/",
-      "title": "El Salvador prorroga hasta 2028 la suspensión de embargos por deudas cafetaleras",
-      "summary": "El Decreto Legislativo 723, publicado el 7 de diciembre, impide hasta el 1 de enero de 2028 embargar a caficultores por deudas con el Fondo de Emergencia para el Café y el FICAFE; es la tercera prórroga desde 2022. Da alivio financiero en plena cosecha 2026-27, aunque confirma que el endeudamiento del sector sigue sin resolverse."
-    },
-    {
-      "id": "n17k",
-      "scope": "am",
-      "pais": "Venezuela",
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "La Prensa de Lara",
-      "url": "https://laprensadelara.com/nacionales/alza-de-temperaturas-cacao-y-cafe/",
-      "title": "Calor y falta de agua alteran la cosecha de café en Lara y Portuguesa",
-      "summary": "En Chabasquén y Biscucuy la temperatura subió 1–2 °C este año; El Niño adelantó floraciones y dejó maduración desigual, más broca y costos altos, en un pico de cosecha que fue del 29 de noviembre al 12 de diciembre, frente a una meta de Fedeagro de 1,8 millones de quintales para 2026-27. Para el comprador, más heterogeneidad en los lotes venezolanos y riesgo de que no se alcance el volumen previsto."
     }
   ]
 }
