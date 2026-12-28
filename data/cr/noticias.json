@@ -1,31 +1,41 @@
 {
-  "updatedAt": "2026-12-25T11:47:29Z",
+  "updatedAt": "2026-12-28T11:48:14Z",
   "items": [
     {
-      "id": "n119",
+      "id": "n122",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
-      "title": "El arábica cede a 293,15 ¢/lb en la víspera de Navidad tras tocar un máximo de ocho semanas",
-      "summary": "El jueves 24 Nueva York bajó 2,30 ¢ (−0,8 %) después de saltar 5,4 % el miércoles y tocar 297,50 ¢; el robusta subió 1,1 %, a US$2.889. Las bolsas cierran el 25 y se prevé poca lluvia en el sur de Minas Gerais hasta el 4 de enero: la base para fijar café costarricense sigue alta y sensible al clima de Brasil."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-28122026-nhan-xo-giu-vung-cao-74850-dong-a58262.html",
+      "title": "El arábica cerró la semana de Navidad con alza de 2,4 %, en 293,15 ¢/lb; el robusta ganó cerca de 4 %",
+      "summary": "El marzo de Nueva York sumó 6,8 ¢ en la semana y el de Londres US$110, a US$2.889 por tonelada; Londres reabre el martes 29 y puede haber movimientos bruscos en las últimas sesiones del año. En Vietnam los productores retienen café a la espera de mejores precios: la base para fijar café costarricense sigue alta."
     },
     {
-      "id": "n120",
+      "id": "n123",
       "scope": "cr",
       "regiones": [
-        "zona-norte",
         "valle-central",
-        "valle-occidental",
-        "los-santos"
+        "zona-norte",
+        "perez-zeledon"
       ],
       "tag": "Clima",
-      "date": "2026-12-25",
-      "source": "CRHoy · IMN",
-      "url": "https://crhoy.com/nacionales/empuje-frio-9-traera-fuertes-rafagas-este-viernes/",
-      "title": "El empuje frío n.º 9 trae ráfagas de más de 110 km/h a Guanacaste y de hasta 80 km/h al Valle Central",
-      "summary": "El IMN prevé viento fuerte todo el fin de semana, con 70 a 80 km/h en el Valle Central y las montañas de Talamanca, y lluvias pocas o aisladas en la Zona Norte, Limón y las cordilleras. En plena recolección sube el riesgo de fruta caída y conviene proteger el café en patios y camas."
+      "date": "2026-12-27",
+      "source": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/",
+      "title": "El viento cedería desde el lunes 28, con lluvias dispersas solo en el Caribe y la Zona Norte",
+      "summary": "El IMN prevé una baja importante de las ráfagas, aunque los alisios seguirán fuertes en el norte; el Pacífico estaría mayormente despejado y habría posibles lloviznas en las montañas del Valle Central. Mejoran las condiciones para recolectar y secar en los valles y la zona sur."
+    },
+    {
+      "id": "n124",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-27",
+      "source": "Monumental · ICAFE",
+      "url": "https://www.monumental.co.cr/2026/12/27/podrian-cambiar-el-precio-y-el-sabor-del-cafe-por-el-fenomeno-de-el-nino-esto-dicen-los-expertos/",
+      "title": "ICAFE: el calor nocturno adelantó hasta mes y medio la maduración del café en algunas zonas",
+      "summary": "El subgerente Miguel Barquero advierte que el adelanto, ligado a El Niño, compromete la calidad del grano, y el ICAFE prevé una posible reducción de la cosecha de 2027. Conviene catar cada lote y pedir detalle de la maduración antes de cerrar compras de la 2026-27."
     },
     {
       "id": "n121",
@@ -37,6 +47,16 @@
       "url": "https://www.larepublica.net/moneda-de-costa-rica-es-la-que-reporta-mayor-apreciacion-frente-al-dolar-en-america-latina-en-2026/",
       "title": "El colón es la moneda que más se apreció en América Latina en 2026: 12,78 % frente al dólar",
       "summary": "Según un análisis de Bloomberg al 18 de diciembre, superó al peso colombiano (+9,42 %), mientras el real brasileño perdió 3,64 %; el dólar está unos ₡50 por debajo de hace un año. El café costarricense pierde competitividad frente al de Brasil y el productor recibe menos colones por cada dólar exportado."
+    },
+    {
+      "id": "n125",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-24",
+      "source": "Barchart · Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-supported-brazil-weather-163528326.html",
+      "title": "Los inventarios de arábica en ICE suben a 467.411 sacos, máximo de siete meses, mientras Brasil sigue seco",
+      "summary": "Se pronostica una semana mayormente seca en las zonas cafetaleras de Brasil, y los fondos tenían al 15-dic su mayor posición neta corta en robusta en más de seis años (36.189 contratos). Más inventario frena las alzas, pero el clima brasileño mantiene volátil la bolsa con la que se fija el café costarricense."
     },
     {
       "id": "n115",
@@ -102,15 +122,15 @@
       "summary": "No podrán comercializar en la cosecha 2026-27 ni en las siguientes hasta ponerse al día; otros cinco registros, uno de ellos repetido, quedan suspendidos por no entregar la nómina PRC. Antes de contratar, revisa la lista de la circular y confirma con el ICAFE si tu proveedor ya se regularizó."
     },
     {
-      "id": "n97",
+      "id": "n126",
       "scope": "cr",
       "regiones": [],
-      "tag": "Insumos",
-      "date": "2026-12-16",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
-      "title": "Gobierno acelerará el registro de agroquímicos ya aprobados en EE. UU. y la OCDE; el café entre los beneficiados",
-      "summary": "Tras el cierre de 11 fincas bananeras, el Gobierno anunció cuatro medidas, entre ellas actualizar el decreto de homologación de agroquímicos, que según el anuncio también beneficiará a los cafetaleros; descartó intervenir el tipo de cambio. Podría ampliar a mediano plazo las opciones contra roya y broca, pero no alivia el colón fuerte."
+      "tag": "Regulación",
+      "date": "2026-12-17",
+      "source": "ICAFE · Circular 3712",
+      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-17%20%5BCircular%203712%20-%20Presentaci%C3%B3n%20de%20la%20I%20Liquidaci%C3%B3n%20Trimestral%20Cosecha%202026-2027%5D.pdf",
+      "title": "Los beneficios tienen hasta el 13 de enero para presentar la primera liquidación trimestral 2026-27",
+      "summary": "Cubre las ventas de octubre a diciembre y exige las facturas electrónicas y lo adelantado por fanega a los productores; también vence el aporte a FONASCAFE de US$0,75 por cada 46 kg. No presentarla puede llevar a la suspensión: ten al día las facturas y contratos con tu beneficio."
     },
     {
       "id": "n117",
@@ -141,23 +161,6 @@
       "summary": "Según el IMN, 18 récords fueron en el Pacífico Norte y 11 en el Valle Central, con máxima de 37,5 °C en Carrillo, Guanacaste; se atribuye a El Niño, y para diciembre se prevén temperaturas hasta 3,5 °C sobre lo normal. El calor acelera la maduración y puede volverla dispareja, con más riesgo de broca en las zonas en pico de cosecha."
     },
     {
-      "id": "n112",
-      "scope": "cr",
-      "regiones": [
-        "turrialba",
-        "perez-zeledon",
-        "coto-brus",
-        "valle-central",
-        "valle-occidental"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-15",
-      "source": "CRHoy · IMN",
-      "url": "https://crhoy.com/nacionales/asi-estara-el-clima-durante-las-proximas-semanas/",
-      "title": "Tras una Navidad seca, volverían aguaceros al Caribe y al Pacífico Sur desde el 28 de diciembre",
-      "summary": "El pronóstico prevé muy pocas lluvias del 21 al 27-dic y, del 28-dic al 3-ene, un patrón más lluvioso en el Caribe, con aguaceros ocasionales en el Pacífico Sur y las montañas del Valle Central. Conviene adelantar el secado de los lotes tardíos de Turrialba y la zona sur."
-    },
-    {
       "id": "n102",
       "scope": "cr",
       "regiones": [
@@ -169,16 +172,6 @@
       "url": "https://www.puntarenasseoye.com/nacionales/apoyo-directo-al-cafetal-productores-podran-acceder-a-ayudas-de-hasta-2-000/",
       "title": "MAG entrega incentivos no reembolsables de hasta US$2.000 a caficultores en León Cortés",
       "summary": "Un piloto de NAMA Café con US$200.000 (MAG, SBD y GIZ) da equipo e insumos según el tamaño de la finca: US$1.000 hasta 2 ha, US$1.500 hasta 5 ha y US$2.000 en fincas mayores; el SBD ofrece crédito al 4 % hasta 8 años para renovar cafetales. Ayuda marginal a la productividad de Los Santos en un año de márgenes estrechos por el colón fuerte."
-    },
-    {
-      "id": "n92",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-11",
-      "source": "Comunicaffe · OIC",
-      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
-      "title": "La OIC reporta exportaciones mundiales récord de 123,91 millones de sacos en 2025-26; Costa Rica baja a 940.000",
-      "summary": "Las exportaciones de café verde subieron 1,3 %, impulsadas por el robusta (+12,3 %), mientras el arábica cayó 5 %; los Otros Suaves crecieron 9,3 % y Costa Rica bajó a 940.000 sacos. La menor oferta tica contrasta con un mercado mundial bien abastecido, lo que pesa sobre los diferenciales."
     }
   ]
 }

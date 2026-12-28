@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:47:29Z",
+  "updatedAt": "2026-12-28T11:48:14Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio BCCR (compra)",
@@ -8,7 +8,7 @@
       "unit": "CRC/USD",
       "change": -0.41,
       "chgDec": 2,
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-28",
       "source": "BCCR · Ministerio de Hacienda",
       "url": "https://api.hacienda.go.cr/indicadores/tc/dolar",
       "note": "Referencia del Banco Central. Venta: ₡451,81."
@@ -33,7 +33,7 @@
       "asOf": "2026-11-11",
       "source": "ICAFE · Informe LV Congreso",
       "url": "https://www.icafe.cr/wp-content/uploads/informacion_mercado/informes_actividad/actual/Informe%20Actividad%20Cafetalera.pdf",
-      "note": "Liquidación final promedio nacional estimada por el ICAFE (informe al LV Congreso, nov. 2026), sujeta a aprobación; otra sección del informe reporta ₡120.260. 2024-25 final: ₡120.243."
+      "note": "Liquidación final promedio nacional estimada por el ICAFE (informe al LV Congreso, nov. 2026), sujeta a aprobación; otra sección del informe reporta ₡120.260. 2024-25 final: ₡120.243. El ICAFE ya publicó los precios finales por beneficio (25-nov-2026), sin promedio nacional."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",

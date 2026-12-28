@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:47:29Z",
+  "updatedAt": "2026-12-28T11:48:14Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,33 +22,33 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, tienen hoy y el sábado los días más ventosos, con ráfagas de 70 a 80 km/h en las zonas altas: sube el riesgo de fruta caída y conviene asegurar cubiertas de patios y camas; el tiempo mayormente seco ayuda al secado si se protege el grano.",
-    "Zona Norte y Guanacaste, en el tramo final de su cosecha, son las más expuestas: ráfagas de más de 110 km/h en el extremo norte de Guanacaste y lluvias débiles ocasionales en la Zona Norte pueden tumbar fruta madura y frenar la recolección este fin de semana.",
-    "Los Santos, en cosecha, también puede sentir el viento fuerte previsto para las montañas de Talamanca, con posibles lloviznas: pregunta por fruta caída y por el secado de naturales y honey en las fincas altas.",
-    "Turrialba, al cierre de su cosecha, puede tener lloviznas y lluvias dispersas desde la noche del viernes: el secado al sol de los lotes tardíos sería más lento. En Pérez Zeledón y Coto Brus, también al cierre, el inicio del periodo sería mayormente seco.",
-    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración de 2027, al estrés hídrico en el Pacífico y a la broca en la fruta que quede en la planta o en el suelo."
+    "Valle Central y Valle Occidental, en plena recolección, tienen una mejor ventana para cosechar y secar al bajar el viento este lunes; tras un fin de semana ventoso, pregunta por fruta caída y cubre las camas en zonas altas, donde puede haber lloviznas por la mañana.",
+    "Zona Norte y Guanacaste, en el tramo final de su cosecha, vienen de ráfagas de hasta 98 km/h y pueden tener lluvias dispersas: espera más fruta en el suelo y un secado más lento en los últimos lotes.",
+    "Pérez Zeledón y Coto Brus, al cierre de su cosecha, tendrían cielo mayormente despejado (San Isidro, máxima de 29 °C): buen tiempo para terminar de recoger y secar. Turrialba, también al cierre y en la vertiente del Caribe, puede recibir lloviznas que alarguen el secado al sol.",
+    "Según el ICAFE, las noches cálidas adelantaron la maduración hasta un mes y medio en algunas zonas, que no detalla, y eso compromete la calidad: en Los Santos y los valles, revisa que el lote sea de cereza madura pareja y cata antes de cerrar la compra.",
+    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración, al estrés hídrico en el Pacífico y a la broca; el ICAFE ya ve posible una cosecha menor en 2027."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-25",
-    "headline": "IMN: el empuje frío n.º 9 trae viento fuerte y pocas lluvias; viernes y sábado, los días más ventosos",
+    "asOf": "2026-12-28",
+    "headline": "IMN: el viento del empuje frío n.º 9 empieza a ceder este lunes; lluvias dispersas solo en el Caribe y la Zona Norte",
     "items": [
-      "Viento: ráfagas de más de 110 km/h en el extremo norte de Guanacaste, de 70 a 80 km/h en el Valle Central y las montañas de Talamanca, y de 65 a 75 km/h en las zonas bajas de la GAM.",
-      "Lluvias: escasas; desde la noche del viernes, lluvias dispersas o lloviznas en el Caribe, que podrían llegar a las montañas del norte y este del Valle Central y a Talamanca.",
-      "Próxima semana: el viento seguiría fuerte, pero menos intenso, y hacia el 30 de diciembre podría influir un nuevo empuje frío."
+      "Viento: el domingo 27 hubo ráfagas de hasta 98 km/h en Guayabo de Bagaces, Guanacaste; el lunes 28 los alisios siguen fuertes en el norte, pero las ráfagas bajarían de forma considerable.",
+      "Lluvias: dispersas en el Caribe y la Zona Norte, sobre todo al final del día, y posibles lloviznas en las montañas del Valle Central por la mañana; el Pacífico, mayormente despejado.",
+      "Próximos días: la tendencia del IMN hasta el 30 de diciembre prevé un posible nuevo empuje frío hacia el final del periodo."
     ],
     "links": [
       {
+        "t": "La Nación · Pronóstico del lunes 28",
+        "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/"
+      },
+      {
+        "t": "El Financiero · Mínimas y ráfagas del 27-dic",
+        "url": "https://www.elfinancierocr.com/economia-y-politica/volcan-turrialba-marco-28-c-la-temperatura-minima/P3GNW2R465FSVBZWRGP7LJ674U/story/"
+      },
+      {
         "t": "IMN · tendencia semanal (24–30 dic)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
-      },
-      {
-        "t": "CRHoy · Ráfagas del viernes 25",
-        "url": "https://crhoy.com/nacionales/empuje-frio-9-traera-fuertes-rafagas-este-viernes/"
-      },
-      {
-        "t": "La Nación · Pronóstico del 25 de diciembre",
-        "url": "https://www.nacion.com/sucesos/como-estara-el-clima-en-costa-rica-este-25-de/XNR7GGRLXJF6TP4VE53B3KEMSU/story/"
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:48:40Z",
+  "updatedAt": "2026-12-28T11:48:14Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -138,6 +138,33 @@
     }
   },
   "reportes": [
+    {
+      "id": "r22",
+      "fecha": "2026-12-27",
+      "region": "perez-zeledon",
+      "tipo": "noticia",
+      "texto": "IMN: para el 28-dic, Pacífico Sur mayormente despejado y San Isidro de El General entre 21,3 y 29,1 °C, sin lluvias anunciadas; buen tiempo para cerrar la cosecha.",
+      "fuente": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/"
+    },
+    {
+      "id": "r23",
+      "fecha": "2026-12-27",
+      "region": "zona-norte",
+      "tipo": "noticia",
+      "texto": "IMN: ráfagas de hasta 98 km/h en Guayabo de Bagaces, Guanacaste, tras el empuje frío n.º 9; el viento bajaría desde el 28-dic.",
+      "fuente": "El Financiero · IMN",
+      "url": "https://www.elfinancierocr.com/economia-y-politica/volcan-turrialba-marco-28-c-la-temperatura-minima/P3GNW2R465FSVBZWRGP7LJ674U/story/"
+    },
+    {
+      "id": "r24",
+      "fecha": "2026-12-27",
+      "region": "valle-central",
+      "tipo": "noticia",
+      "texto": "IMN: ráfagas de 40 a 60 km/h en el Valle Central el 27-dic, en plena recolección.",
+      "fuente": "Diario Extra · IMN",
+      "url": "https://www.diarioextra.com/noticia/clima-costa-rica-asi-estara-el-tiempo-este-ultimo-domingo-del-ano/"
+    },
     {
       "id": "r18",
       "fecha": "2026-12-20",
