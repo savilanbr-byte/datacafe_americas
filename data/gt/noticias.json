@@ -1,33 +1,44 @@
 {
-  "updatedAt": "2026-12-25T11:47:37Z",
+  "updatedAt": "2026-12-28T11:47:58Z",
   "items": [
     {
-      "id": "n48",
+      "id": "n50",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-25",
-      "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
-      "title": "El arábica cede a 293,15 ¢/lb tras tocar un máximo de ocho semanas; el robusta sube a US$2.889/t",
-      "summary": "En la sesión corta del 24-dic el arábica tocó 297,50 ¢ y cerró con baja de 2,30 ¢ (−0,8 %), después de saltar 5,4 % el 23-dic por el clima seco y cálido en Brasil; el robusta ganó 1,1 % porque el productor vietnamita vende poco. Las bolsas no operan en Navidad y Londres reabre el martes 29: para fijar café guatemalteco, la base sigue alta y volátil."
+      "date": "2026-12-28",
+      "source": "Báo Lào Cai",
+      "url": "https://baolaocai.vn/gia-ca-phe-hom-nay-28122026-cho-luc-mua-moi-dau-tuan-post918684.html",
+      "title": "El arábica sube 2,4 % en la semana, a 293,15 ¢/lb, y el robusta de enero cerca de 6 %",
+      "summary": "El contrato de marzo en Nueva York abre la última semana del año desde 293,15 ¢/lb y el robusta de enero desde US$2.918/t; el productor vietnamita retiene café y el precio interno está en su nivel más alto en más de cinco semanas. Para comprar en Guatemala, la base llega alta a la fijación y con poco volumen por las fiestas."
     },
     {
-      "id": "g53",
+      "id": "g54",
       "scope": "gt",
       "regiones": [
         "coban",
         "huehuetenango",
         "san-marcos",
         "atitlan",
-        "fraijanes",
-        "nuevo-oriente"
+        "acatenango",
+        "antigua"
       ],
       "tag": "Clima",
-      "date": "2026-12-24",
-      "source": "La Hora · INSIVUMEH",
-      "url": "https://lahora.gt/nacionales/ypena/2026/12/24/frente-frio-cambiara-el-clima-en-navidad-preven-lluvias-viento-y-bajas-temperaturas-now/",
-      "title": "INSIVUMEH: frente frío trae lluvia al norte, viento fuerte y mínimas de 2 a 5 °C en Occidente en Navidad",
-      "summary": "El pronóstico del 22 al 27 de diciembre prevé lluvias en el norte, el Caribe, el noroccidente y el nororiente; desde el viernes 25, viento del norte de moderado a fuerte en el Altiplano Central, los Valles de Oriente y parte de Occidente. El secado en patio se complica en Cobán: conviene cubrir el pergamino y revisar su humedad al recibirlo."
+      "date": "2026-12-27",
+      "source": "República · INSIVUMEH",
+      "url": "https://republica.com/actualidad/el-frio-pierde-fuerza-asi-estara-el-clima-este-domingo-en-guatemala-20261227091400",
+      "title": "INSIVUMEH: el viento frío cede, pero siguen mínimas de 2 a 4 °C en el Altiplano y lluvia en Alta Verapaz",
+      "summary": "El pronóstico del domingo 27 prevé máximas en ascenso, mínimas de 2 a 4 °C en el Altiplano Central y Occidental y lluvias con actividad eléctrica en Alta Verapaz; en enero entrarían cuatro frentes fríos. El secado sigue lento en Cobán: mide la humedad del pergamino al recibirlo."
+    },
+    {
+      "id": "g55",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Eventos",
+      "date": "2026-12-27",
+      "source": "Infobae · Anacafé",
+      "url": "https://www.infobae.com/guatemala/2026/12/27/el-calendario-de-la-asociacion-nacional-del-cafe-incluye-siete-ferias-internacionales-en-2027-para-promover-la-produccion-guatemalteca/",
+      "title": "Anacafé llevará café guatemalteco a siete ferias internacionales en 2027",
+      "summary": "El calendario va de Coffee Fest Madrid (6–8 de marzo) a Taiwan Coffee Show (12–15 de noviembre), con paradas en Ámsterdam, Nueva Orleans, Tokio, Lisboa y Seúl. Son ocasiones para catar muestras de la cosecha 2026-27 y tratar con exportadores fuera de Guatemala."
     },
     {
       "id": "n49",
@@ -171,17 +182,6 @@
       "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
       "title": "El café suma US$1.356 M de enero a octubre de 2026 y sigue como primer producto de exportación",
       "summary": "Con datos del Banguat, el café acumuló US$1.356,1 M de enero a octubre de 2026 (+12 %), por mayor volumen pese a un precio medio menor; las exportaciones totales de bienes llegaron a US$14.100 M (+7,9 %)."
-    },
-    {
-      "id": "g49",
-      "scope": "gt",
-      "regiones": [],
-      "tag": "Logística",
-      "date": "2026-12-11",
-      "source": "Ojoconmipisto",
-      "url": "https://www.ojoconmipisto.com/puertos-carreteras-logistica/",
-      "title": "Puerto Quetzal reduce la fila de barcos, pero las carreteras siguen frenando la carga",
-      "summary": "Los barcos en espera de atraque en Puerto Quetzal bajaron de 51 en enero a unos seis, según su gerente; la nueva Autoridad Portuaria Nacional (Decreto 20-2026) aún debe nombrar autoridades y el anillo regional C-50 avanza solo por tramos. Para embarcar café, el cuello de botella pasa del muelle al traslado por carretera: deja margen entre el beneficio y el puerto."
     }
   ]
 }
