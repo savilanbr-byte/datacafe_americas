@@ -1,15 +1,31 @@
 {
-  "updatedAt": "2026-12-25T11:47:10Z",
+  "updatedAt": "2026-12-28T11:47:19Z",
   "items": [
     {
-      "id": "n55",
+      "id": "n56",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
-      "title": "El arábica cede a 293,15 ¢/lb antes de Navidad y conserva casi toda el alza del miércoles",
-      "summary": "En la sesión corta del jueves 24 el arábica bajó 2,30 ¢ (−0,8 %) tras tocar 297,50 ¢/lb; el miércoles había saltado 15,05 ¢ por el tiempo seco y caluroso en Brasil. La robusta subió 1,1 %, a US$2.889 por tonelada. Las bolsas cierran el 25 y Londres reabre el martes 29: fijar precio de café salvadoreño sigue más caro que a inicios de semana."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-28122026-nhan-xo-giu-vung-cao-74850-dong-a58262.html",
+      "title": "El arábica cerró la semana de Navidad en 293,15 ¢/lb (+2,4 %) y la robusta subió 4 %",
+      "summary": "El contrato de marzo de arábica ganó 6,8 ¢ en la semana, tras tocar un máximo de ocho semanas de 297,50 ¢, por el tiempo seco y cálido en Brasil; la robusta de marzo subió US$110, a US$2.889 por tonelada, con productores vietnamitas que retienen ventas. Londres reabre el martes 29 y con poca liquidez los movimientos pueden ser bruscos: cuidado al fijar precio de café salvadoreño esta semana."
+    },
+    {
+      "id": "s54",
+      "scope": "sv",
+      "regiones": [
+        "apaneca-ilamatepec",
+        "alotepec-metapan",
+        "cacahuatique",
+        "tecapa-chinameca"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-27",
+      "source": "El Diario de Hoy (MARN)",
+      "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-vientos-nortes/1310570/2026/",
+      "title": "Vuelven los nortes: ráfagas de hasta 70 km/h el domingo y de 30 a 50 km/h el lunes, sin lluvia",
+      "summary": "El MARN pronosticó para el domingo 27 vientos de 10 a 30 km/h con ráfagas de 40 a 70 km/h, sobre todo en zonas altas, y menos intensidad el lunes 28; no se esperan lluvias. El tiempo seco favorece el secado en patio, pero el viento puede tumbar fruta madura en las fincas de altura en plena corta."
     },
     {
       "id": "s53",
@@ -21,22 +37,6 @@
       "url": "https://diario.elmundo.sv/economia/las-exportaciones-crecen-4-2-a-noviembre-y-superan-los-6200-millones",
       "title": "El café suma US$185,26 millones exportados en 2026 hasta noviembre, 14,7 % más",
       "summary": "Según el BCR, se exportaron 564.800 quintales (+3,9 %), lo que equivale a unos US$328 por quintal. Es año calendario, no el ciclo del ISC, y el valor es casi igual a los US$185,6 millones que se habían reportado a octubre: noviembre habría aportado muy poco o hubo una revisión. El café de la nueva cosecha aún pesa poco en los embarques."
-    },
-    {
-      "id": "s51",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "alotepec-metapan",
-        "cacahuatique",
-        "tecapa-chinameca"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-24",
-      "source": "MARN",
-      "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
-      "title": "MARN: nortes de 40 a 80 km/h en Navidad, con lluvias puntuales en el oriente y el norte",
-      "summary": "El tercer informe especial del MARN mantiene ráfagas de 50 a 80 km/h el viernes 25 en las zonas altas del occidente, oriente y norte, suma el norte a las lluvias puntuales de la tarde y prevé un sábado 26 sin lluvia, con 30 a 50 km/h. En plena corta puede tumbar fruta madura y mojar café en patio: consulta con las fincas después del feriado."
     },
     {
       "id": "s52",
