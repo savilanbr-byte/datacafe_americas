@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:57:35Z",
+  "updatedAt": "2026-12-28T11:50:41Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -175,10 +175,10 @@
     "brasil-arabica": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "El arábica 2027 está en cuajado y formación de frutos. El exceso de lluvia de noviembre en el Sul de Minas (311 mm) y las floraciones fuera de época apuntan a menos volumen y peor calidad; StoneX lo calcula en 44,7 M sacos (−13,7 %).",
-      "fecha": "2026-12-15",
-      "fuente": "4poder / g1 Sul de Minas · Epamig",
-      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
+      "resumen": "El arábica 2027 está en formación de frutos, con floraciones repartidas y pérdidas de 5–7 % según Cocatrel. Ahora preocupa lo contrario: poca lluvia y más de 33 °C en el sur de Minas hasta al menos el 4 de enero.",
+      "fecha": "2026-12-23",
+      "fuente": "CNN Brasil · Reuters / Cocatrel",
+      "url": "https://www.cnnbrasil.com.br/agro/cafe-arabica-dispara-com/"
     },
     "brasil-conilon": {
       "ajusteSemanas": 0,
@@ -191,18 +191,18 @@
     "honduras": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "Corte en calendario: el IHCAFE ubica el pico en la segunda quincena de diciembre, enero y febrero, con falta de corteros (120–125 lempiras por lata). ADECAFEH: 238 mil sacos exportados al 11-dic (+0,2 %), ventas 19 % abajo y pronóstico de 5,1 M sacos exportados.",
-      "fecha": "2026-12-16",
-      "fuente": "Diario Roatán · IHCAFE / ADECAFEH",
-      "url": "https://diarioroatan.com/falta-de-mano-de-obra-amenaza-la-cosecha-de-cafe-en-honduras-y-productores-necesitan-mas-de-un-millon-de-corteros/"
+      "resumen": "Corte en calendario, con el pico entre la segunda quincena de diciembre y febrero y falta de corteros. ADECAFEH: 425 mil sacos exportados al 18-dic (+23 %) y ventas de 681 mil (−10 %).",
+      "fecha": "2026-12-18",
+      "fuente": "ADECAFEH",
+      "url": "https://exportadoresdecafe.com/cifras"
     },
     "el-salvador": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "La Asociación Cafetalera prevé 750–800 mil quintales en 26-27 (963.650 en 25-26) por 89 días secos asociados a El Niño.",
-      "fecha": "2026-09-29",
-      "fuente": "Prensa Latina",
-      "url": "https://www.prensa-latina.cu/2026/09/29/cosecha-de-cafe-en-el-salvador-se-acerca-a-maximos-de-una-decada/"
+      "resumen": "Coexport calcula una producción cerca de 13 % menor por El Niño; la Asociación Cafetalera preveía 750–800 mil quintales frente a 963.650 en 25-26.",
+      "fecha": "2026-12-22",
+      "fuente": "Infobae · Coexport",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/"
     },
     "guatemala": {
       "ajusteSemanas": 0,
@@ -230,19 +230,19 @@
     },
     "costa-rica": {
       "ajusteSemanas": 0,
-      "volumen": "bajo",
-      "resumen": "Los Santos (Tarrazú) abrió la cosecha 2026-27 el 4–6 de diciembre, en su calendario habitual. Productores esperan 10–15 % menos de lo estimado por El Niño y faltan recolectores.",
-      "fecha": "2026-12-03",
-      "fuente": "Delfino.cr",
-      "url": "https://delfino.cr/2026/12/zona-de-los-santos-celebrara-la-apertura-de-la-cosecha-de-cafe-este-fin-de-semana-en-santa-maria-de-dota"
+      "volumen": "normal",
+      "resumen": "Los Santos abrió la cosecha a inicios de diciembre, en su calendario. Las cifras difieren: el ICAFE estimó en noviembre 1.740.132 fanegas (+9,3 %) y el USDA +3,4 %, pero productores esperan 10–15 % menos de lo estimado por El Niño.",
+      "fecha": "2026-12-18",
+      "fuente": "UPI · USDA / ICAFE",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
     },
     "nicaragua": {
       "ajusteSemanas": 2,
       "volumen": null,
-      "resumen": "La sequía de El Niño retrasa la maduración: en Matagalpa, Jinotega y Nueva Segovia aún hay grano verde y el corte pleno se espera desde inicios de diciembre. El BCN mantiene ~66 M de latas (~3 M quintales oro).",
-      "fecha": "2026-11-24",
-      "fuente": "Infobae · La Prensa",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
+      "resumen": "Tras el arranque tardío por la sequía, la cosecha va entre 32 % y 40 % según la zona; las partes altas de Jinotega y Matagalpa apenas toman ritmo. La meta sigue en tres millones de quintales.",
+      "fecha": "2026-12-23",
+      "fuente": "Radio Corporación",
+      "url": "https://radio-corporacion.com/blog/archivos/211697/exportaciones-de-cafe-nicaraguense-generan-entre-720-y-800-millones-de-dolares-al-cierre-del-ano/"
     },
     "venezuela": {
       "ajusteSemanas": 0,
@@ -259,9 +259,62 @@
       "fecha": "2026-12-10",
       "fuente": "Agraria.pe · JNC",
       "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611"
+    },
+    "ecuador": {
+      "ajusteSemanas": 0,
+      "volumen": "bajo",
+      "resumen": "Fuera de cosecha. Las lluvias de El Niño tumbaron flor y grano tierno en el sur; Anecafé prevé al menos 30 % menos en 2026-27, por debajo de 200.000 sacos, y medirá el daño real en enero o febrero.",
+      "fecha": "2026-12-27",
+      "fuente": "El Comercio · Anecafé",
+      "url": "https://www.elcomercio.com/actualidad/negocios/el-nino-tumba-flor-cafe-productores-piden-creditos-asistencia-tecnica/"
     }
   },
   "reportes": [
+    {
+      "id": "a52",
+      "fecha": "2026-12-27",
+      "region": "ecuador",
+      "tipo": "noticia",
+      "texto": "Anecafé prevé una caída mínima de 30 % en la cosecha 2026-27, a menos de 200.000 sacos; en Marcabelí la lluvia tumbó grano tierno y la próxima cosecha se espera a mediados de 2027.",
+      "fuente": "El Comercio · Anecafé",
+      "url": "https://www.elcomercio.com/actualidad/negocios/el-nino-tumba-flor-cafe-productores-piden-creditos-asistencia-tecnica/"
+    },
+    {
+      "id": "a53",
+      "fecha": "2026-12-23",
+      "region": "nicaragua",
+      "tipo": "noticia",
+      "texto": "La comisión cafetalera calcula un avance de cosecha de 32 % a 40 % según la zona, con las partes altas de Jinotega y Matagalpa tomando ritmo y una meta de tres millones de quintales.",
+      "fuente": "Radio Corporación",
+      "url": "https://radio-corporacion.com/blog/archivos/211697/exportaciones-de-cafe-nicaraguense-generan-entre-720-y-800-millones-de-dolares-al-cierre-del-ano/"
+    },
+    {
+      "id": "a54",
+      "fecha": "2026-12-23",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "Se prevé poca lluvia en el sur de Minas hasta al menos el 4 de enero, con temperaturas por encima de 33 °C.",
+      "fuente": "CNN Brasil · Reuters",
+      "url": "https://www.cnnbrasil.com.br/agro/cafe-arabica-dispara-com/"
+    },
+    {
+      "id": "a55",
+      "fecha": "2026-12-22",
+      "region": "el-salvador",
+      "tipo": "noticia",
+      "texto": "Coexport calcula que la producción de café caerá cerca de 13 % por los periodos secos de El Niño.",
+      "fuente": "Infobae · Coexport",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/"
+    },
+    {
+      "id": "a56",
+      "fecha": "2026-12-22",
+      "region": "brasil-arabica",
+      "tipo": "noticia",
+      "texto": "La cooperativa Cocatrel (Três Pontas) calcula pérdidas de 5 % a 7 % por lluvia fuera de época, con floraciones repartidas en varios meses.",
+      "fuente": "Diário do Comércio · Cocatrel",
+      "url": "https://diariodocomercio.com.br/agronegocio/cafe-uva-azeitona-excesso-chuvas-sul-minas/"
+    },
     {
       "id": "a46",
       "fecha": "2026-12-18",
@@ -297,6 +350,15 @@
       "texto": "El USDA (diciembre) proyecta que la producción de Costa Rica 2026-27 suba 3,4 %, mientras Procomer reporta exportaciones de café oro 8 % abajo de enero a noviembre.",
       "fuente": "UPI · USDA / La Nación · Procomer",
       "url": "https://www.upi.com/Top_News/World-News/2026/12/18/latam-coffee-prices-decrease/7401797609233"
+    },
+    {
+      "id": "a57",
+      "fecha": "2026-12-18",
+      "region": "honduras",
+      "tipo": "noticia",
+      "texto": "ADECAFEH: 425 mil sacos de 60 kg exportados al 18-dic (+23 %) y ventas de 681 mil sacos (−10 %).",
+      "fuente": "ADECAFEH",
+      "url": "https://exportadoresdecafe.com/cifras"
     },
     {
       "id": "a44",
@@ -477,60 +539,6 @@
       "texto": "En el Soconusco, en plena cosecha, los productores reciben 43 pesos por kilo frente a un costo de 45; la mesa con Nestlé y Agricultura terminó sin precio y sigue el miércoles.",
       "fuente": "Potosinoticias · Latinus",
       "url": "https://potosinoticias.com/2026/11/29/cafeticultores-de-chiapas-exigen-precios-justos-a-nestle-dialogo-continuara-el-miercoles/"
-    },
-    {
-      "id": "a27",
-      "fecha": "2026-11-26",
-      "region": "honduras",
-      "tipo": "noticia",
-      "texto": "En Danlí (El Paraíso) el corte arrancó en fincas bajo 1.000 msnm; piden 30.000 cortadores, pagan 120 lempiras por lata y el IHCAFE mantiene 7,0 M sacos de 46 kg.",
-      "fuente": "Proceso Digital · IHCAFE",
-      "url": "https://proceso.hn/productores-del-oriente-de-honduras-llaman-a-30000-corteros-en-inicio-de-temporada-cafetalera/"
-    },
-    {
-      "id": "a28",
-      "fecha": "2026-11-24",
-      "region": "nicaragua",
-      "tipo": "noticia",
-      "texto": "La sequía retrasa la maduración en Matagalpa, Jinotega y Nueva Segovia; se espera más grano maduro a inicios de diciembre y el pergamino se paga a 4.500–5.000 córdobas por quintal.",
-      "fuente": "Infobae · La Prensa",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
-    },
-    {
-      "id": "a23",
-      "fecha": "2026-11-22",
-      "region": "colombia",
-      "tipo": "noticia",
-      "texto": "El USDA FAS proyecta 13,4 M de sacos para 2026/27 (+5,9 %) y exportaciones de 12,6 M, tras 12,65 M producidos en 2025/26, con El Niño como riesgo para la floración.",
-      "fuente": "Coffee Geography · USDA FAS",
-      "url": "https://coffeegeography.com/2026/11/22/colombia-coffee-output-and-exports-poised-for-rebound-in-2026-27/"
-    },
-    {
-      "id": "a25",
-      "fecha": "2026-11-21",
-      "region": "venezuela",
-      "tipo": "noticia",
-      "texto": "La comercialización de la cosecha 2026-27 suma 1.770 toneladas exportadas, la última de 57 toneladas desde Lara a Turquía.",
-      "fuente": "Diario El Oriental",
-      "url": "https://diarioeloriental.com/venezuela-alcanza-1-770-toneladas-de-cafe-exportadas-desde-lara/"
-    },
-    {
-      "id": "a24",
-      "fecha": "2026-11-20",
-      "region": "peru",
-      "tipo": "noticia",
-      "texto": "Al 18 de noviembre las exportaciones de café caen 18,5 % en valor (US$ 293 M menos) y se proyecta cerrar 2026 con unas 219 mil toneladas (−11,2 %).",
-      "fuente": "FreshFruit",
-      "url": "https://freshfruit.pe/2026/11/20/agroexportaciones-al-18-de-noviembre-el-arandano-cae-a-la-mitad-y-la-uva-toma-la-posta/"
-    },
-    {
-      "id": "a21",
-      "fecha": "2026-11-18",
-      "region": "mexico",
-      "tipo": "noticia",
-      "texto": "AMECAFÉ: el corte ya arrancó en la Costa-Sierra de Chiapas, pero el volumen llegaría solo al 60 % del año pasado por la sequía y la falta de cortadores; el estado produce unos 1,5 millones de quintales.",
-      "fuente": "Cuarto Poder · AMECAFÉ",
-      "url": "https://www.cuartopoder.mx/chiapas/caera-cosecha-de-cafe-a-un-40-/598493"
     }
   ]
 }

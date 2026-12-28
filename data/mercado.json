@@ -28,20 +28,20 @@
   },
   "fx": {
     "base": "USD",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-28",
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD",
     "rates": {
-      "BRL": 5.648479,
-      "COP": 3423.625829,
-      "MXN": 19.881291,
-      "GTQ": 7.646443,
-      "HNL": 26.818849,
-      "NIO": 36.762782,
-      "CRC": 443.025141,
+      "BRL": 5.648619,
+      "COP": 3402.657497,
+      "MXN": 19.861326,
+      "GTQ": 7.656123,
+      "HNL": 26.84034,
+      "NIO": 36.79456,
+      "CRC": 443.14939,
       "VES": 949.2226,
-      "PEN": 3.486566,
-      "BOB": 11.673301
+      "PEN": 3.491443,
+      "BOB": 11.670941
     }
   },
   "items": {
@@ -286,5 +286,5 @@
     },
     "nota": "Informe de diciembre: producción mundial récord de 191,6 M sacos por Brasil y Vietnam; Centroamérica y México suman 17,7 M, con caídas en Guatemala y Nicaragua. Vietnam se muestra solo como referencia."
   },
-  "updatedAt": "2026-12-25T11:49:53Z"
+  "updatedAt": "2026-12-28T11:50:41Z"
 }

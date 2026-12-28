@@ -1,15 +1,48 @@
 {
-  "updatedAt": "2026-12-25T11:49:53Z",
+  "updatedAt": "2026-12-28T11:50:41Z",
   "items": [
     {
-      "id": "n25a",
+      "id": "n28a",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Doanh nghiệp & Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
-      "title": "El arábica cede a 293,15 ¢/lb y el robusta sube a US$ 2.889/t antes de Navidad",
-      "summary": "En la sesión corta del 24 de diciembre Nueva York bajó 2,30 ¢ después de tocar 297,50, su máximo en ocho semanas; Londres ganó 1,1 % y reabriría el martes 29. En Vietnam el grano promedia 74.025 dongs por kilo, unos 4.400 más que el 12 de diciembre."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-28122026-nhan-xo-giu-vung-cao-74850-dong-a58262.html",
+      "title": "El café vietnamita sube cerca de 3,5–3,9 % en la semana y la cosecha terminaría a mediados de enero",
+      "summary": "El grano promedia 74.850 dongs por kilo y el robusta de marzo cerró el 24 de diciembre en US$ 2.889/t (+4,0 % semanal); el arábica quedó en 293,15 ¢/lb (+2,4 %). El rendimiento va 5–7 % por debajo de lo previsto al inicio, aunque cerca de 5 % sobre la cosecha pasada. Londres reabre el martes 29."
+    },
+    {
+      "id": "n28b",
+      "scope": "am",
+      "pais": "Ecuador",
+      "tag": "Producción",
+      "date": "2026-12-27",
+      "source": "El Comercio (Ecuador) · Anecafé",
+      "url": "https://www.elcomercio.com/actualidad/negocios/el-nino-tumba-flor-cafe-productores-piden-creditos-asistencia-tecnica/",
+      "title": "Anecafé prevé que la cosecha 2026-27 de Ecuador caiga al menos 30 % por El Niño",
+      "summary": "Las lluvias tumbaron flor y grano tierno en zonas como Marcabelí y Puyango; el gremio medirá el daño real en enero o febrero. Con un máximo de 250.000 sacos al año, la producción quedaría por debajo de 200.000: habrá muy poco arábica ecuatoriano a mediados de 2027."
+    },
+    {
+      "id": "n28c",
+      "scope": "am",
+      "pais": "Colombia",
+      "tag": "Divisas",
+      "date": "2026-12-27",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/27/precio-del-dolar-en-colombia-asi-cerrara-diciembre-de-2026-ante-los-efectos-de-la-ley-de-rescate-del-gobierno-de-la-espriella/",
+      "title": "El dólar en Colombia arranca la última semana del año cerca de $3.387",
+      "summary": "El jueves 24 tocó $3.375,50, su mínimo desde el 19 de noviembre, y Global66 espera un rango de $3.340 a $3.460 para el cierre de diciembre. El peso más fuerte encarece en dólares el pergamino colombiano; el mercado da cerca de 85 % de probabilidad a otra alza de la Reserva Federal en enero."
+    },
+    {
+      "id": "n28d",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Precios",
+      "date": "2026-12-27",
+      "source": "Conexão Safra · Cepea",
+      "url": "https://conexaosafra.com/retrospectiva/retrospectiva-2026-o-que-marcou-o-mercado-do-cafe/",
+      "title": "El café brasileño cierra 2026 más barato: arábica −23,7 % y robusta −33,9 % en promedio",
+      "summary": "El Cepea compara el promedio nominal del año, hasta el 21 de diciembre, con el de 2025. La cosecha récord presionó los precios, pero el clima dañó la calidad del grano y los bajos inventarios certificados dieron soporte en el segundo semestre: revisa taza y defectos en lotes 2026/27."
     },
     {
       "id": "n24g",
@@ -45,17 +78,6 @@
       "summary": "La FNC fijó ese valor el 24 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.240.000 del día anterior, con el contrato C en 293,15 ¢/lb. La pasilla se paga a $12.000 por kilo."
     },
     {
-      "id": "n25b",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Divisas",
-      "date": "2026-12-24",
-      "source": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994",
-      "title": "El dólar cae por debajo de $3.400 en Colombia y cierra en $3.399",
-      "summary": "Bajó 0,58 % frente al cierre previo de $3.419, con poca liquidez, y la TRM del 24 de diciembre quedó en $3.450,90; el mercado vuelve el lunes 28. Un peso más fuerte encarece en dólares la compra de pergamino colombiano."
-    },
-    {
       "id": "n25c",
       "scope": "am",
       "pais": "México",
@@ -76,6 +98,27 @@
       "url": "https://www.cecafe.com.br/",
       "title": "Brasil lleva 2,47 millones de sacos embarcados en diciembre, con ritmo más lento",
       "summary": "El corte parcial del 24 de diciembre muestra 2.473.287 sacos embarcados (−32,3 %) y 3.346.776 en certificados emitidos (−22,3 %); la página no aclara contra qué periodo compara. Es un dato provisional: confirma fechas de embarque con tu exportador."
+    },
+    {
+      "id": "n28e",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Clima",
+      "date": "2026-12-23",
+      "source": "CNN Brasil · Reuters",
+      "url": "https://www.cnnbrasil.com.br/agro/cafe-arabica-dispara-com/",
+      "title": "El sur de Minas tendría poca lluvia hasta al menos el 4 de enero, con más de 33 °C",
+      "summary": "El pronóstico seco para la principal zona de arábica de Brasil llevó a Nueva York a subir 5,4 % el 23 de diciembre, hasta 295,45 ¢/lb, con fondos cubriendo posiciones cortas. Si la lluvia no vuelve en enero, el llenado del grano de 2027 queda expuesto y los precios pueden seguir volátiles."
+    },
+    {
+      "id": "n28h",
+      "scope": "mundo",
+      "tag": "Industria",
+      "date": "2026-12-23",
+      "source": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/",
+      "title": "2026 concentró la industria: Keurig Dr Pepper compró JDE Peet’s por US$ 18.000 millones",
+      "summary": "El repaso del año incluye también el acuerdo de StoneX para adquirir a Integra, procesadora y exportadora colombiana, y la venta de marcas de café de Kraft Heinz por US$ 650 millones. Menos compradores y más grandes pueden cambiar las condiciones de negociación en origen."
     },
     {
       "id": "n24f",
@@ -108,6 +151,17 @@
       "url": "https://revistaflow.com/exportaciones-mundiales-de-cafe-verde-marcan-un-record-mientras-mexico-registra-una-caida-de-12/",
       "title": "México exportó 12 % menos café verde en 2025/26, mientras Guatemala creció 21 %",
       "summary": "Los envíos mexicanos pasaron de 3,52 a 3,10 millones de sacos de 60 kg, y los guatemaltecos de 2,98 a 3,61 millones. Dentro de la región, la disponibilidad reciente se movió hacia Guatemala y Honduras."
+    },
+    {
+      "id": "n28f",
+      "scope": "am",
+      "pais": "El Salvador",
+      "tag": "Producción",
+      "date": "2026-12-22",
+      "source": "Infobae · Coexport",
+      "url": "https://www.infobae.com/el-salvador/2026/12/22/exportadores-salvadorenos-preven-caidas-en-cafe-y-azucar-por-el-fenomeno-de-el-nino-en-2027/",
+      "title": "Los exportadores salvadoreños calculan una cosecha de café 13 % menor por El Niño",
+      "summary": "La presidenta de Coexport, Silvia Cuéllar, confía en que los precios compensen parte de la caída, atribuida a los periodos secos en las zonas productoras. Con menos grano salvadoreño disponible, conviene reservar pronto los lotes de altura."
     },
     {
       "id": "n24h",
@@ -154,17 +208,6 @@
       "summary": "Según el IHCAFE, el café dejó más de US$ 2.385 millones en 2026; de la nueva cosecha van 397.000 quintales a un promedio de US$ 230. Se proyectan 7 millones de quintales para 2027, con la sequía y un fertilizante cerca de 50 % más caro como riesgos para la oferta."
     },
     {
-      "id": "n22d",
-      "scope": "am",
-      "pais": "Honduras",
-      "tag": "Producción",
-      "date": "2026-12-21",
-      "source": "Infobae · IHCAFE",
-      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-necesita-mas-de-un-millon-de-corteros-para-completar-la-cosecha-cafetalera/",
-      "title": "Honduras entra en su pico de corte y necesita más de un millón de recolectores",
-      "summary": "El tramo fuerte va de la segunda quincena de diciembre a febrero y se pagan 120–125 lempiras por lata; el IHCAFE señala que pocos jóvenes se suman y que lluvias y frentes fríos tumban grano. Puede haber retrasos de entrega y lotes con grano caído: revisa defectos."
-    },
-    {
       "id": "n25f",
       "scope": "mundo",
       "tag": "Logística",
@@ -184,6 +227,17 @@
       "url": "https://www.infobae.com/panama/2026/12/20/las-lluvias-de-diciembre-no-han-sido-suficientes-para-recuperar-las-reservas-de-agua-del-canal-de-panama/",
       "title": "El Canal de Panamá recorta el calado desde el 27 de diciembre por la sequía",
       "summary": "El calado máximo de los neopanamax baja de 50 a 49 pies y podría llegar a 44 al final de la temporada seca; los tránsitos diarios pasarían de 34 a 32 a comienzos de 2027. Si tu café cruza el Canal, por ejemplo desde Perú o Ecuador hacia el Atlántico, prevé posibles demoras y recargos."
+    },
+    {
+      "id": "n28g",
+      "scope": "am",
+      "pais": "Honduras",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "ADECAFEH",
+      "url": "https://exportadoresdecafe.com/cifras",
+      "title": "Honduras acelera sus embarques: 425.000 sacos exportados al 18 de diciembre, 23 % más",
+      "summary": "Los envíos de la cosecha 2026/27 valen US$ 158,3 millones, mientras que las ventas suman 681.000 sacos de 60 kg, 10 % menos que hace un año. Los embarques van más rápido que las ventas nuevas: puede haber margen para negociar café aún sin comprometer."
     },
     {
       "id": "n21f",
@@ -207,38 +261,6 @@
       "summary": "Según la OIC, en 2025/26 se exportaron 123,91 millones de sacos de café verde (+1,3 %): el robusta superó por primera vez los 50 millones (+12,3 %) y el arábica cayó 5 % a 73,8 millones, con Brasil y Suaves Colombianos −11 % y Otros Suaves +9,3 % por Honduras, Perú y Guatemala. Hay holgura en robusta, pero los lavados colombianos siguen escasos y sus diferenciales firmes."
     },
     {
-      "id": "n17d",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "title": "El USDA eleva a un récord de 191,6 millones de sacos la producción mundial de café 2026/27",
-      "summary": "El informe semestral de diciembre proyecta producción mundial de 191,6 millones de sacos (+6,1 %), consumo de 179,342 millones (+4,8 %) y stocks finales de 25,401 millones (+13,8 %); Brasil llegaría a 72,5 millones (arábica 49,2 millones), Vietnam a 33,2 millones y Colombia a 13,4 millones. El superávit y la recomposición de inventarios presionan los precios para el comprador en 2027."
-    },
-    {
-      "id": "n22h",
-      "scope": "am",
-      "pais": "Colombia",
-      "tag": "Regulación",
-      "date": "2026-12-17",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
-      "title": "Colombia y EE. UU. acuerdan quitar aranceles a exportaciones por US$ 2.100 millones",
-      "summary": "El 81 % del valor exportado a EE. UU. quedaría libre del arancel recíproco, frente al 69 % actual. La nota menciona el café entre los productos con arancel cero, pero no aparece en las listas detalladas y el acuerdo aún no rige: confirma el trato arancelario antes de fijar precio."
-    },
-    {
-      "id": "n17a",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Producción",
-      "date": "2026-12-16",
-      "source": "Reuters (vía Investing.com Brasil)",
-      "url": "https://br.investing.com/news/commodities-news/safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina-2155926",
-      "title": "Sucafina prevé que la cosecha de Brasil 2027/28 caiga 11,2 %, con el arábica 20 % abajo",
-      "summary": "La comercializadora estima la próxima cosecha brasileña en 66,95 millones de sacos de 60 kg (‑11,2 %), con el arábica en 39,15 millones (‑20 %) y el canéfora en 27,8 millones (+7 %). Es la proyección más bajista del mercado para el arábica y anticipa menos oferta brasileña desde mediados de 2027, lo que respalda los diferenciales de cafés suaves."
-    },
-    {
       "id": "n21i",
       "scope": "am",
       "pais": "Perú",
@@ -248,28 +270,6 @@
       "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/",
       "title": "Las exportaciones de café de Perú suman US$ 1.416 millones al 15 de diciembre, 23 % menos",
       "summary": "Al 15 de diciembre Perú lleva US$ 1.416 millones en café exportado (−23 %), con el volumen 13 % abajo y el precio por kilo 12 % menor. Queda poca oferta peruana al cierre de campaña hasta la nueva cosecha de abril–julio."
-    },
-    {
-      "id": "n22g",
-      "scope": "am",
-      "pais": "Perú",
-      "tag": "Regulación",
-      "date": "2026-12-16",
-      "source": "Inforegión · MIDAGRI",
-      "url": "https://inforegion.pe/eudr-peru-supera-los-213-mil-poligonos-geolocalizados-y-aclara-que-la-norma-europea-no-bloqueara-envios-en-frontera/",
-      "title": "Perú llega al EUDR con unas 131.000 parcelas de café geolocalizadas",
-      "summary": "El país suma 213.720 polígonos en 13 regiones, unos 131.000 de café, con San Martín y Cajamarca a la cabeza; 23 organizaciones ya tienen sistemas completos de diligencia debida. La UE no frenará embarques en puerto, pero sí auditará después al importador: pide la geolocalización antes de comprar."
-    },
-    {
-      "id": "n17h",
-      "scope": "am",
-      "pais": "Guatemala",
-      "tag": "Exportaciones",
-      "date": "2026-12-15",
-      "source": "República · Banguat",
-      "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
-      "title": "El café de Guatemala suma USD 1.356,1 millones exportados hasta octubre, 12 % más",
-      "summary": "Con datos del Banguat, las ventas externas de café entre enero y octubre de 2026 llegaron a USD 1.356,1 millones, un 12 % más que un año antes, empujadas por mayor volumen a pesar de un precio medio más bajo. El origen sigue embarcando con fuerza, aunque Anacafé ya espera menos volumen exportable en la cosecha 2026-27."
     }
   ]
 }
