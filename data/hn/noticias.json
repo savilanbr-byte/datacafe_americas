@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T11:47:54Z",
+  "updatedAt": "2026-12-28T11:48:34Z",
   "items": [
+    {
+      "id": "n55",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-28",
+      "source": "Doanh nghiệp Hội nhập",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-28122026-gia-ca-phe-tay-nguyen-tang-gan-3000-dongkg-trong-tuan-qua-157768.html",
+      "title": "El café en Vietnam sube hasta 3,9 % en la semana porque los productores siguen reteniendo grano",
+      "summary": "En el Altiplano Central el kilo se paga entre 74.600 y 75.000 dongs, 2.500–2.800 más que hace una semana y segunda alza semanal seguida, con pocas ventas por las fiestas. La menor oferta inmediata sostiene la robusta (US$2.889/t, marzo) y da algo de piso a los arábicas de mezcla, como el hondureño estándar."
+    },
+    {
+      "id": "h58",
+      "scope": "hn",
+      "regiones": [
+        "opalaca",
+        "agalta"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-27",
+      "source": "Hondudiario · COPECO",
+      "url": "https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/",
+      "title": "COPECO sube a alerta amarilla Atlántida y cuatro municipios de Cortés, incluido Puerto Cortés",
+      "summary": "Una nueva masa de aire frío entra el lunes 28 y dejaría más de 150 mm diarios en zonas bajas y 180 mm en las altas entre lunes y martes; Quimistán (Santa Bárbara) y El Progreso, Morazán, El Negrito y Olanchito (Yoro) siguen en alerta verde. Para el comprador: riesgo de fruta caída y secado interrumpido en esas zonas, y posibles demoras de carga hacia Puerto Cortés."
+    },
     {
       "id": "n54",
       "scope": "mundo",
@@ -12,29 +36,15 @@
       "summary": "El jueves 24 el arábica cedió 2,3 ¢ (−0,8 %) tras el máximo, aunque se mantiene la preocupación por el tiempo seco y caluroso en Brasil durante los próximos 15 días; la robusta ganó 1,1 % porque los productores de Vietnam retienen café. La bolsa sigue por encima de 290 ¢, una base alta para fijar el lavado hondureño, y la sesión vuelve el martes."
     },
     {
-      "id": "h56",
+      "id": "h59",
       "scope": "hn",
-      "regiones": [
-        "copan",
-        "opalaca",
-        "agalta"
-      ],
-      "tag": "Clima",
+      "regiones": [],
+      "tag": "Divisas",
       "date": "2026-12-23",
-      "source": "Infobae · COPECO",
-      "url": "https://www.infobae.com/honduras/2026/12/24/honduras-declara-alerta-verde-en-zonas-del-norte-por-ingreso-de-frente-frio-y-alto-oleaje-durante-navidad/",
-      "title": "Alerta verde por 48 horas en el norte: el frente frío dejaría de 100 a 150 mm en un día",
-      "summary": "COPECO la activa desde las 7:00 p. m. del 24 en Atlántida, Colón, Islas de la Bahía y municipios de Cortés, Santa Bárbara (Quimistán) y Yoro (El Progreso, Morazán, El Negrito y Olanchito), con ráfagas de hasta 45 km/h. Para el comprador: riesgo de fruta caída y secado interrumpido en el norte de Santa Bárbara y en Yoro, y posibles demoras de carga hacia Puerto Cortés, también en alerta."
-    },
-    {
-      "id": "n53",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "Investing.com · Reuters",
-      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y caluroso en Brasil; la robusta sube a US$2.857/t",
-      "summary": "El arábica ganó 15,05 ¢ el miércoles 23 y tocó 296 ¢, máximo de siete semanas: el sur de Minas Gerais tendría poca lluvia hasta al menos el 4 de enero y más de 33 °C, y los fondos recompraron posiciones vendidas. Borra con creces la caída del martes y encarece el lavado hondureño que aún no tiene precio fijado; la robusta subió 0,6 %."
+      "source": "TuNota · BCH",
+      "url": "https://www.tunota.com/economia/dolar-baja-de-los-27-lempiras-en-honduras-asi-se-cotiza-este-miercoles-2026-12-23",
+      "title": "El dólar de venta baja de L27 en Honduras y el BCH espera cerrar el año con menos de 2 % de depreciación",
+      "summary": "La venta pasó de L27,0166 el lunes 21 a L26,9782 el miércoles 23, y la depreciación acumulada era de 1,97 % al 10 de diciembre, frente a 3,74 % un año antes. Un lempira más firme reduce lo que recibe el productor por cada dólar de exportación y encarece un poco, en dólares, el café comprado en lempiras."
     },
     {
       "id": "h57",
@@ -114,42 +124,6 @@
       "url": "https://forbes.com.br/forbes-agro/2026/12/estoques-globais-de-cafe-devem-atingir-maior-nivel-ao-final-de-2027-aponta-stonex/",
       "title": "StoneX: los inventarios mundiales de café llegarían a 58 M de sacos a fines de 2027, máximo desde 2020",
       "summary": "StoneX calcula un superávit de 13,9 M de sacos en 2026 (producción de 187,7 M, +10,3 %; Brasil 77,2 M y Vietnam 32 M) y otro menor en 2027, con la producción mundial bajando 2,7 % a 182,6 M y Brasil 2027-28 en 71,3 M (−7,6 %). Más existencias limitan las subidas de la bolsa a mediano plazo, aunque la menor cosecha de arábica brasileña sostiene a los lavados."
-    },
-    {
-      "id": "h41",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-13",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/",
-      "title": "La SAG prevé exportar algo menos de café por El Niño y el aumento de la roya",
-      "summary": "El ministro de Agricultura, Moisés Molina, anticipa una cosecha exportable «ligeramente por debajo» de la anterior, que según sus cifras rondó 7,7 M de quintales producidos y cerca de US$2.200 M por la sequía de El Niño, más incidencia de roya y reportes de grano vano en algunas zonas, sin dar cifras de daño. Para el comprador: más variabilidad de rendimiento y calidad entre lotes; conviene catar y medir rendimiento antes de fijar precio."
-    },
-    {
-      "id": "h53",
-      "scope": "hn",
-      "regiones": [
-        "el-paraiso",
-        "opalaca",
-        "copan"
-      ],
-      "tag": "Insumos",
-      "date": "2026-12-13",
-      "source": "TNH · SAG",
-      "url": "https://tnh.gob.hn/television/sag-invierte-l3-millones-para-tecnificar-la-produccion-de-mas-de-528-caficultores",
-      "title": "La SAG entrega seis secadoras solares a más de 528 caficultores de cinco departamentos",
-      "summary": "La inversión es de L3 millones (L500.000 por equipo), con capacidad conjunta de más de 900 quintales, en El Paraíso, Francisco Morazán, Choluteca, Lempira y Ocotepeque. Un secado más parejo ayuda a la humedad y la taza de los lotes de esas organizaciones, aunque la capacidad es pequeña frente a la cosecha."
-    },
-    {
-      "id": "n46",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-11",
-      "source": "Comunicaffe · OIC",
-      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
-      "title": "OIC: exportación mundial récord de 123,9 M de sacos en 2025-26, con Honduras a la cabeza de los otros suaves",
-      "summary": "Las exportaciones mundiales de café verde subieron 1,3 % a 123,91 M de sacos en 2025-26: la robusta creció 12,3 % (50,1 M) y el arábica cayó 5 % (73,8 M). Honduras lideró los otros suaves con 5,59 M de sacos (22,3 % del grupo), por delante de Perú y Guatemala: el lavado hondureño gana peso como sustituto del colombiano, cuya exportación cayó 11 %."
     }
   ]
 }

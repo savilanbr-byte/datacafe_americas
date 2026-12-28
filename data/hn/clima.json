@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:47:54Z",
+  "updatedAt": "2026-12-28T11:48:34Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "La alerta verde del norte sigue hasta la noche del 26: en el norte de Santa Bárbara y el oeste de Yoro, con 100–150 mm previstos en 24 horas, hay riesgo de fruta caída, fermento y pergamino rehumedecido; pide que el café siga bajo techo.",
-    "En Copán y el resto de Opalaca, en plena cosecha, COPECO espera lluvias débiles y aisladas con aire más frío: el corte se frenaría poco, pero el secado al sol será más lento; mide la humedad (10–12 %) en los lotes que se entreguen después de Navidad.",
-    "En Montecillos, Comayagua y El Paraíso las lluvias también serían débiles, aunque baja la temperatura en el centro: vigila el secado y que la falta de cortadores del pico no deje fruta sobremadura.",
-    "Puerto Cortés, Omoa y Choloma están en alerta por lluvia y oleaje: deja margen en los embarques y en el transporte de estos días.",
-    "El Niño sigue de fuerte a muy fuerte (+2,3 °C en Niño 3.4 en noviembre) y la emergencia por sequía se extendió a junio de 2027, con municipios de Comayagua, La Paz y El Paraíso entre los prioritarios: hay más riesgo de grano vano y broca en zonas bajas, y de una floración irregular para 2027-28."
+    "Norte de Santa Bárbara (Quimistán) y oeste de Yoro: las lluvias fuertes del lunes 28 y martes 29 caen en pleno corte, sobre suelos ya mojados por el frente de Navidad. Hay riesgo de fruta caída, fermento y pergamino rehumedecido; pide que el café siga bajo techo.",
+    "En Copán y el resto de Opalaca, en plena cosecha, se esperan lloviznas, neblina en las montañas y madrugadas frías: el corte se frenaría poco, pero el secado al sol será más lento. Mide la humedad (10–12 %) antes de recibir lotes esta semana.",
+    "En Montecillos, Comayagua y El Paraíso las lluvias serían débiles a moderadas y bajarían desde el miércoles 30: la preocupación mayor es la falta de cortadores en el pico, que puede dejar fruta sobremadura.",
+    "Puerto Cortés, Omoa, Choloma y San Pedro Sula están en alerta amarilla, con riesgo de crecidas: deja margen en el transporte y los embarques hasta después del miércoles.",
+    "El Niño sigue de fuerte a muy fuerte y la emergencia por sequía va hasta junio de 2027, con municipios de Comayagua, La Paz y El Paraíso entre los prioritarios: hay más riesgo de grano vano y broca en zonas bajas, y de una floración irregular para 2027-28."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-24",
-    "headline": "COPECO: alerta verde en el norte hasta las 7:00 p. m. del 26 por el frente frío y el oleaje de Navidad",
+    "asOf": "2026-12-27",
+    "headline": "COPECO: alerta amarilla en Atlántida y cuatro municipios de Cortés por una nueva masa de aire frío",
     "items": [
-      "Zonas en alerta: Atlántida, Colón e Islas de la Bahía; Omoa, Puerto Cortés y Choloma (Cortés); Quimistán (Santa Bárbara); El Progreso, Morazán, El Negrito y Olanchito (Yoro).",
-      "Viernes 25: el frente frío, débil a moderado, entra de madrugada con ráfagas del norte de hasta 45 km/h y lluvia moderada, localmente fuerte, en el noroccidente y el norte; en el occidente, el centro y el oriente serían lluvias débiles y aisladas.",
-      "Se prevén 100–150 mm en 24 horas en el norte de Cortés y Santa Bárbara, el oeste de Atlántida y Yoro, Colón e Islas de la Bahía. En el noroccidente la máxima bajaría de unos 34 a 26 °C, según el pronosticador César Quintanilla (Televicentro)."
+      "Alerta amarilla: Atlántida y San Pedro Sula, Puerto Cortés, Omoa y Choloma (Cortés), por 72 horas desde las 6:00 p. m. del domingo 27, según Once Noticias.",
+      "Siguen en alerta verde Islas de la Bahía y Colón; Quimistán (Santa Bárbara); y El Progreso, Morazán, El Negrito y Olanchito (Yoro).",
+      "Lunes 28 y martes 29: los acumulados diarios podrían pasar de 150 mm en zonas bajas y 180 mm en las altas del norte, con ráfagas de 45 km/h. En el occidente, el centro y el oriente serían lluvias y lloviznas de débiles a moderadas; el miércoles 30 bajarían."
     ],
     "links": [
       {
@@ -48,16 +48,16 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "El Heraldo (frente frío, zonas y lluvia)",
-        "url": "https://www.elheraldo.hn/honduras/frente-frio-ingresara-24-diciembre-lluvias-descenso-temperaturas-honduras-navidad-HA33008780"
+        "t": "Hondudiario (27-dic, alerta amarilla)",
+        "url": "https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/"
       },
       {
-        "t": "La Prensa (24-dic, lluvias de Navidad)",
-        "url": "https://www.laprensa.hn/portada/navidad-lluvias-zonas-honduras-vaguada-frente-frio-alerta-verde-copeco-cenaos-AB33014224"
+        "t": "Once Noticias (27-dic, vigencia y zonas)",
+        "url": "https://oncenoticias.hn/nacionales/copeco-alerta-por-mas-lluvias-y-extiende-alerta-verde-en-estos-departamentos-y-municipios-de-honduras/"
       },
       {
-        "t": "Televicentro (24-dic, temperaturas)",
-        "url": "https://www.televicentro.com/clima-honduras-cesar-quintanilla-calor-nochebuena-frente-frio-14-navidad-2026-12-24"
+        "t": "TuNota (27-dic, pronóstico por zona)",
+        "url": "https://www.tunota.com/honduras-hoy/nueva-masa-de-aire-frio-dejara-lluvias-intensas-en-estas-zonas-de-honduras-2026-12-27"
       }
     ]
   },

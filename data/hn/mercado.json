@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25T11:47:54Z",
+  "updatedAt": "2026-12-28T11:48:34Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8419,
+      "value": 26.8305,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": -0.0021,
+      "change": -0.0114,
       "chgDec": 4,
-      "asOf": "2026-12-24",
-      "source": "BCH · La Prensa",
-      "url": "https://www.laprensa.hn/economia/precio-compra-venta-dolar-jueves-24-diciembre-2026-honduras-banco-central-BB33013301",
+      "asOf": "2026-12-28",
+      "source": "BCH · El Heraldo",
+      "url": "https://www.elheraldo.hn/economia/cuanto-cotiza-dolar-honduras-lunes-28-diciembre-banco-central-honduras-HD33033747",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra de referencia del jueves 24 (venta L26,9761), el último dato disponible en el feriado del 25: −L0,0021 frente al miércoles 23 y −L0,0403 desde el lunes 21. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
+      "note": "Compra de referencia del lunes 28 (venta L26,9647), igual a la del viernes 25: −L0,0114 frente al jueves 24 y −L0,0517 desde el lunes 21. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
