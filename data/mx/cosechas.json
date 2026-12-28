@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:48:52Z",
+  "updatedAt": "2026-12-28T11:49:28Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -143,10 +143,10 @@
     "robusta-chiapas": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El corte de robusta avanza en el Soconusco; tras las protestas, Nestlé acordó el 2-dic pagar 53 MXN/kg por la bola seca (antes 43), lo que debería liberar el café retenido.",
-      "fecha": "2026-12-02",
-      "fuente": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/02/nestle-sube-53-pesos-kilo-cafe-caficultores-chiapas"
+      "resumen": "El corte sigue en el Soconusco. Nestlé acordó el 2-dic pagar 53 MXN/kg por la bola seca (antes 43), pero muchos pequeños productores aún venden a intermediarios a 48 porque necesitan efectivo para fin de año.",
+      "fecha": "2026-12-21",
+      "fuente": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/12/21/productores-de-cafe-aun-no-reciben-beneficio-del-acuerdo-con-nestle-aun-no-ven-los-53-pesos-por-kilo/"
     }
   },
   "reportes": [
@@ -338,6 +338,33 @@
       "texto": "En Ixhuatlán del Café el beneficio AMSA pagó hasta 19,50 pesos por kilo de cereza y en Chocamán 16 el 10-dic, por la escasez de café en las fincas; a los cortadores se les pagan unos 6 pesos por kilo.",
       "fuente": "El Buen Tono",
       "url": "https://www.elbuentono.com.mx/precio-del-cafe-cereza-se-acerca-a-los-20-pesos-por-kilogramo-en-la-region/"
+    },
+    {
+      "id": "r22",
+      "fecha": "2026-12-14",
+      "region": "chiapas-soconusco",
+      "tipo": "noticia",
+      "texto": "Llegan menos jornaleros guatemaltecos a las fincas del Soconusco y los trabajadores mexicanos piden pagos más altos por el corte, según productores de Tapachula.",
+      "fuente": "El Orbe",
+      "url": "https://elorbe.com/al-instante/2026/12/14/sigue-la-escasez-de-mano-de-obra-en-los-campos-de-cultivo-cafeticultores-2.html"
+    },
+    {
+      "id": "r23",
+      "fecha": "2026-12-16",
+      "region": "México",
+      "tipo": "noticia",
+      "texto": "El USDA calcula 4,135 millones de sacos para México en 2026-27 (3,575 de arábica y 0,560 de robusta), 55.000 más que en 2025-26.",
+      "fuente": "Revista Flow · USDA",
+      "url": "https://revistaflow.com/mexico-cafe-robusta-produccion-usda-diciembre-2026/"
+    },
+    {
+      "id": "r24",
+      "fecha": "2026-12-21",
+      "region": "robusta-chiapas",
+      "tipo": "noticia",
+      "texto": "Más de 30.000 pequeños productores de Mapastepec, la Sierra y Unión Juárez venden el robusta a intermediarios a 48 pesos por kilo, no a los 53 pactados con Nestlé, según un líder campesino.",
+      "fuente": "El Sol del Soconusco",
+      "url": "https://www.elsoldelsoconusco.com/2026/12/21/productores-de-cafe-aun-no-reciben-beneficio-del-acuerdo-con-nestle-aun-no-ven-los-53-pesos-por-kilo/"
     }
   ]
 }

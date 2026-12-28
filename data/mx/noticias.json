@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:48:08Z",
+  "updatedAt": "2026-12-28T11:49:28Z",
   "items": [
     {
       "id": "m75",
@@ -13,14 +13,14 @@
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN mantiene otra ronda de lluvias de 75–150 mm para el domingo 27 en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca",
-      "summary": "Tras el aviso de lluvias torrenciales de Nochebuena, el pronóstico del 24-dic baja a 25–75 mm el viernes y 25–50 mm el sábado en Chiapas, pero el frente frío 15 traería 75–150 mm el domingo y 50–75 mm el lunes 28, con heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca. El viernes y el sábado son la ventana corta para cortar y secar antes del siguiente frente."
+      "title": "El SMN prevé lluvias de 50–75 mm este lunes y martes en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca, y heladas en las sierras hasta el jueves 31",
+      "summary": "El frente frío 15 deja 50–75 mm el lunes 28 en las tres zonas; el martes siguen en Chiapas y Veracruz (25–50 mm en Oaxaca) y el miércoles bajan a 25–50 mm. Habrá heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca hasta el jueves 31: espera secado lento al sol toda la semana y revisa la humedad de los lotes."
     },
     {
-      "id": "m82",
+      "id": "m83",
       "scope": "mx",
       "regiones": [
         "veracruz",
@@ -28,11 +28,11 @@
         "robusta-golfo"
       ],
       "tag": "Logística",
-      "date": "2026-12-24",
-      "source": "El Diario · Agencia Reforma",
-      "url": "https://diario.mx/nacional/2026/dec/24/lluvias-golpean-tabasco-cierran-puerto-en-veracruz-1154545.html",
-      "title": "El norte del frente frío 14 obliga a cerrar el puerto en Veracruz en Nochebuena",
-      "summary": "La Capitanía de Puerto informó el cierre el 24-dic, con rachas de hasta 80 km/h; la nota no dice cuándo reabre. Con otro norte de rachas de 60–80 km/h previsto por el SMN para el domingo 27, confirma con la naviera las fechas de los embarques de café de fin de año."
+      "date": "2026-12-27",
+      "source": "XEU",
+      "url": "https://xeu.mx/veracruz/1445074/suspenden-la-navegacin-en-costas-del-puerto-veracruz-por-norte-fuerte-de-cuanto",
+      "title": "El puerto de Veracruz vuelve a cerrar a la navegación por el norte del frente frío 15, un día después de reabrir",
+      "summary": "La Capitanía de Puerto suspendió el domingo 27 la navegación de barcos grandes y pequeños, con rachas previstas de 65 a 80 km/h y sin hora de reapertura; el puerto había reabierto el sábado 26 tras el frente 14. Confirma con la naviera los embarques de café de fin de año."
     },
     {
       "id": "n50",
@@ -42,7 +42,18 @@
       "source": "Matrix News",
       "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
       "title": "El arábica toca un máximo de ocho semanas y cierra en 293,15 ¢/lb; el robusta sube a 2.889 USD/t",
-      "summary": "El contrato de marzo en Nueva York llegó a 297,50 ¢/lb el 24-dic y cerró con baja de 0,8 %, tras subir 5,4 % el día anterior por el tiempo seco y cálido en Brasil; el robusta ganó 1,1 % porque los productores de Vietnam retienen grano. Las bolsas reabren el martes 29: hasta entonces, el café mexicano se fija con una referencia cercana a 293 ¢/lb."
+      "summary": "El contrato de marzo en Nueva York llegó a 297,50 ¢/lb el 24-dic y cerró con baja de 0,8 %, tras subir 5,4 % el día anterior por el tiempo seco y cálido en Brasil; el robusta ganó 1,1 % porque los productores de Vietnam retienen grano. Londres reabre el martes 29; el café mexicano se fija por ahora con una referencia cercana a 293 ¢/lb."
+    },
+    {
+      "id": "m84",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-23",
+      "source": "Revista Flow · OIC",
+      "url": "https://revistaflow.com/exportaciones-mundiales-de-cafe-verde-marcan-un-record-mientras-mexico-registra-una-caida-de-12/",
+      "title": "México exportó 3,10 millones de sacos en 2025-26, 12 % menos, mientras el mundo marcó un récord",
+      "summary": "El año cafetero anterior habían sido 3,52 millones de sacos. Las exportaciones mundiales de café verde subieron 1,3 % a 123,91 millones y Guatemala creció 21 % a 3,61 millones: el comprador encuentra menos café mexicano y más oferta de un origen vecino que compite con él."
     },
     {
       "id": "m78",
@@ -57,6 +68,17 @@
       "url": "https://www.elsoldelsoconusco.com/2026/12/22/empresa-veracruzana-demanda-cafe-robusta-promete-pagar-el-precio-establecido-por-autoridades-y-nestle/",
       "title": "Cafés Tomari, de Xalapa, ofrece comprar robusta del Soconusco al precio pactado con Nestlé",
       "summary": "La empresa veracruzana dice que pagará los 53 pesos por kilo de referencia, con acuerdos directos y sin intermediarios (que hoy pagan 48), por grano seco pesado en sus centros de acopio; lleva dos cosechas comprando en la zona y no informó volumen. Más competencia por el robusta de Chiapas fuera de la industria soluble."
+    },
+    {
+      "id": "m85",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Mercado",
+      "date": "2026-12-22",
+      "source": "Revista Flow · Cecafé",
+      "url": "https://revistaflow.com/mexico-elevo-47-9-sus-compras-de-cafe-brasileno-hasta-noviembre-de-2026/",
+      "title": "México compró 1,045 millones de sacos de café a Brasil hasta noviembre, 47,9 % más que en 2025",
+      "summary": "Cecafé vincula parte del aumento de sus envíos de robusta y conilon (+72,6 %, a 6,513 millones de sacos) con la demanda de café soluble en México, Colombia y Vietnam. Ese grano importado compite con el robusta de Chiapas y del Golfo, que se negocia en torno a los 53 pesos por kilo."
     },
     {
       "id": "n47",
@@ -164,20 +186,6 @@
       "url": "https://elorbe.com/al-instante/2026/12/14/sigue-la-escasez-de-mano-de-obra-en-los-campos-de-cultivo-cafeticultores-2.html",
       "title": "Llegan menos jornaleros de Guatemala a las fincas del Soconusco y el corte se encarece",
       "summary": "Productores de Tapachula cuentan que contratan trabajadores mexicanos, que piden pagos más altos por el corte y el mantenimiento, mientras los jóvenes de la sierra migran al norte del país; la nota no da montos. Con menos cortadores, el café del Soconusco puede salir más lento y con mayor costo."
-    },
-    {
-      "id": "m81",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-12",
-      "source": "El Orbe",
-      "url": "https://elorbe.com/seccion-politica/estatal/2026/12/12/pequenos-productores-piden-mejorar-el-precio-del-cafe.html",
-      "title": "Alimentación para el Bienestar compra café en Tapachula a 53 pesos por kilo, 2 menos que el ciclo pasado",
-      "summary": "Productores del ejido Alpujarras piden revisar el precio del programa federal, que pasó de 55 a 53 pesos por kilo, igual a lo que ofrecen compradores privados, con jornales de 370 a 380 pesos; la nota no aclara el tipo de café. El acopio público funciona como otra referencia de 53 pesos en la zona."
     }
   ]
 }
