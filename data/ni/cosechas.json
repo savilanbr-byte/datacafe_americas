@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:49:18Z",
+  "updatedAt": "2026-12-28T11:47:41Z",
   "temporada": "2026-27",
   "regiones": [
     {
@@ -126,6 +126,15 @@
     }
   },
   "reportes": [
+    {
+      "id": "n9",
+      "fecha": "2026-12-23",
+      "region": "Nicaragua",
+      "tipo": "noticia",
+      "texto": "Conatradec: el corte de la cosecha 2026-27 va entre 32 % y 40 % según la región, con una meta de 3 M de quintales.",
+      "fuente": "Radio Corporación (Conatradec)",
+      "url": "https://radio-corporacion.com/blog/archivos/211697/exportaciones-de-cafe-nicaraguense-generan-entre-720-y-800-millones-de-dolares-al-cierre-del-ano/"
+    },
     {
       "id": "n8",
       "fecha": "2026-11-24",
