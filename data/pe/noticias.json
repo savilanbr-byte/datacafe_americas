@@ -1,60 +1,63 @@
 {
-  "updatedAt": "2026-12-25T11:48:19Z",
+  "updatedAt": "2026-12-28T11:49:07Z",
   "items": [
     {
-      "id": "p88",
+      "id": "p91",
+      "scope": "pe",
+      "regiones": [
+        "junin",
+        "piura",
+        "huanuco"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-27",
+      "source": "Infobae · Sutran",
+      "url": "https://www.infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino/",
+      "title": "Sutran: paso restringido en Chanchamayo y Canchaque, y cortes en Suyo y Codo del Pozuzo",
+      "summary": "El reporte del 26 de diciembre mantiene restringidas la vía Tarma–Chanchamayo (km 79, San Ramón), por un huaico, y la de Canchaque (Piura), y cortadas la de Suyo (Ayabaca) y la de Codo del Pozuzo (Huánuco). El café de la selva central baja a Lima por San Ramón: conviene confirmar el paso antes de despachar."
+    },
+    {
+      "id": "p92",
       "scope": "pe",
       "regiones": [
         "puno"
       ],
       "tag": "Logística",
-      "date": "2026-12-24",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/",
-      "title": "Huaico en San Gabán: suben a 64 los muertos y sigue cortado todo el tránsito entre Puno y Madre de Dios",
-      "summary": "El Ministerio Público confirmó al menos 64 fallecidos y el COER Puno unos 60 desaparecidos por el huaico del 21 de diciembre, que dañó unos 2 km de la Interoceánica Sur; no hay plazo de reapertura. El corte está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero confirma el riesgo de las rutas entre la selva y la sierra del sur."
+      "date": "2026-12-27",
+      "source": "Exitosa",
+      "url": "https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251",
+      "title": "Reabre la Interoceánica en San Gabán, solo de 6 a. m. a 6 p. m.",
+      "summary": "Tras cinco días de cierre por el huaico del 21 de diciembre, que deja 79 fallecidos, la vía de Puno a Madre de Dios volvió a abrir con paso solo diurno porque siguen los derrumbes. El tramo está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero muestra lo frágiles que son las rutas de la selva sur."
     },
     {
-      "id": "p85",
+      "id": "p93",
       "scope": "pe",
       "regiones": [
-        "huanuco",
-        "piura",
         "cajamarca",
-        "amazonas",
-        "pasco",
-        "puno"
-      ],
-      "tag": "Logística",
-      "date": "2026-12-23",
-      "source": "Diario Ahora · Sutran",
-      "url": "https://ahora.com.pe/regional/sutran-vias-interrumpidas-restringidas-huanuco-lluvias",
-      "title": "Sutran reporta 10 vías cortadas y 17 restringidas, varias en zonas cafeteras",
-      "summary": "Entre los cortes están el puente Crisnejas en Cholón (Huánuco), el km 168 de Paucartambo–Oxapampa–San Juan del Codo y la vía Sullana–Suyo (Ayabaca); hay paso restringido en Villa Rica (Oxapampa), Leoncio Prado, Aramango (Bagua) y Canchaque. Antes de despachar café desde esas zonas conviene confirmar la ruta y prever días extra hasta el puerto."
-    },
-    {
-      "id": "n49",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "Reuters · Investing.com",
-      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-dispara-com-previsao-de-tempo-seco-e-quente-no-brasil-2160737",
-      "title": "El arábica salta 5,4 % a 295,45 ¢/lb por el pronóstico seco y caluroso en Brasil",
-      "summary": "El miércoles 23 el arábica subió 15,05 ¢ y cerró en 295,45 ¢/lb, tras tocar 296 ¢, su máximo en siete semanas, con recompra de posiciones vendidas; la robusta ganó 0,6 % a US$ 2.857 por tonelada. En el sur de Minas Gerais se espera poca lluvia hasta al menos el 4 de enero y más de 33 °C: el alza encarece las compras por fijar en Perú."
-    },
-    {
-      "id": "p81",
-      "scope": "pe",
-      "regiones": [
         "piura",
-        "cajamarca"
+        "huanuco",
+        "pasco",
+        "junin",
+        "cusco",
+        "puno",
+        "ayacucho"
       ],
       "tag": "Clima",
-      "date": "2026-12-22",
-      "source": "Noticias Arequipa · SENAMHI",
-      "url": "https://noticiasarequipa.pe/senamhi-alerta-por-lluvias-intensas-durante-navidad-y-hasta-el-26-de-diciembre/",
-      "title": "SENAMHI extiende la alerta por lluvias en la costa norte y la sierra del 24 al 26 de diciembre",
-      "summary": "El aviso prevé de 8 a 40 mm diarios en la sierra norte, de 5 a 35 mm en la sierra centro y de 10 a 25 mm en la sierra sur, y hasta 90 mm en un día en la costa norte (Tumbes, Piura, Lambayeque y La Libertad). Es la zona por la que sale hacia Paita el café de Cajamarca y Amazonas: conviene confirmar vías y prever demoras en los despachos de fin de año."
+      "date": "2026-12-26",
+      "source": "Gestión · COEN",
+      "url": "https://gestion.pe/peru/lluvias-de-moderada-a-fuerte-intensidad-afectaran-la-costa-norte-y-sierra-hasta-el-martes-29-de-diciembre-noticia/",
+      "title": "Nuevo aviso de lluvias del 27 al 29 de diciembre: hasta 45 mm diarios en la sierra norte",
+      "summary": "El aviso N.° 540 prevé de 10 a 45 mm por día en la sierra norte, de 5 a 18 mm en la sierra centro, de 10 a 22 mm en la sierra sur y de 20 a 100 mm en la costa norte, con 19 departamentos expuestos. Puede demorar los despachos de Cajamarca y Piura hacia Paita y obliga a vigilar la humedad del café en bodega."
+    },
+    {
+      "id": "n50",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-25",
+      "source": "Startup Fortune · Barchart",
+      "url": "https://startupfortune.com/coffee-prices-jump-5-as-a-dry-brazil-forecast-overshadows-a-record-crop/",
+      "title": "El arábica se frena antes de Navidad tras saltar 5,4 % por el pronóstico seco en Brasil",
+      "summary": "El contrato de marzo subió 15,05 ¢ el miércoles 23, hasta 295,45 ¢/lb, y el jueves 24 cedió 0,8 % tras marcar un máximo de ocho semanas. Casi no se espera lluvia en el sur de Minas Gerais antes del 4 de enero, y los inventarios certificados bajaron a 450.415 sacos: el alza encarece las compras por fijar en Perú."
     },
     {
       "id": "n46",
@@ -88,6 +91,16 @@
       "summary": "El recargo de EE. UU. por la Sección 301 rige desde el 24 de julio y grava a Perú con 12,5 %, más que el 10 % de Honduras o Guatemala, pero excluye al café. Para el comprador estadounidense, el café peruano sigue sin ese sobrecosto mientras avanza la negociación."
     },
     {
+      "id": "n51",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-16",
+      "source": "Reuters · Investing.com",
+      "url": "https://br.investing.com/news/commodities-news/safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina-2155926",
+      "title": "Sucafina prevé una cosecha brasileña 11,2 % menor en 2027/28, con 20 % menos arábica",
+      "summary": "La comercializadora calcula 66,95 millones de sacos para Brasil en 2027/28: 39,15 millones de arábica (−20 %) y 27,8 millones de canéfora (+7 %). De cumplirse, la presión de la gran cosecha 2026/27 sobre los precios del arábica peruano sería pasajera."
+    },
+    {
       "id": "p77",
       "scope": "pe",
       "regiones": [],
@@ -99,18 +112,28 @@
       "summary": "Entre el 1 de enero y el 15 de diciembre de 2026 Perú exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en el mismo periodo de 2025; los envíos a EE. UU. cayeron US$ 176 M y la palta ya lo supera. FreshFruit prevé que el precio siga bajando en 2027 por la gran cosecha de Brasil."
     },
     {
-      "id": "p86",
+      "id": "p94",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-15",
+      "source": "Tu Diario Huánuco · INEI",
+      "url": "https://tudiariohuanuco.pe/actualidad/importaciones-8-exportaciones-9-8-octubre-2026-inei-cobre-cafe-huanuco/",
+      "title": "INEI: el volumen exportado de café cayó 29,2 % en octubre",
+      "summary": "Según el informe del INEI del 14 de diciembre, el café explica la mayor parte de la caída de 34,5 % en el volumen agrícola exportado en octubre de 2026 frente a octubre de 2025. Confirma que la campaña cierra con poco café por embarcar."
+    },
+    {
+      "id": "p95",
       "scope": "pe",
       "regiones": [
-        "pasco",
-        "cusco"
+        "junin"
       ],
-      "tag": "Exportaciones",
-      "date": "2026-12-16",
-      "source": "Agraria · Midagri",
-      "url": "https://agraria.pe/noticias/agroexportaciones-crecen-en-13-de-los-24-departamentos-del-p-43651",
-      "title": "El café aporta US$ 1.177 millones de la agroexportación tradicional a octubre; Pasco y Cusco crecen",
-      "summary": "Según el Midagri, de enero a octubre de 2026 el café sin tostar sumó US$ 1.177 M de los US$ 1.271 M de la agroexportación tradicional. Las agroexportaciones de Pasco subieron 51,8 % y las de Cusco 8,5 %, con el café entre sus principales productos (el dato regional incluye también otros cultivos)."
+      "tag": "Cafés especiales",
+      "date": "2026-12-14",
+      "source": "Agro Perú",
+      "url": "https://www.agroperu.pe/taza-de-excelencia-peru-2026-caficultor-de-pangoa-vendio-microlote-de-cafe-por-24-405/",
+      "title": "Un microlote de Pangoa, Junín, se vende a US$ 90,39 el kilo en la Taza de Excelencia",
+      "summary": "El lote de 270 kilos, con 88,62 puntos y cultivado a 1.914 metros, sumó US$ 24.405,25 y fue comprado por George Howell Coffee y Cometeer, de Estados Unidos; en 2025 el productor había vendido por US$ 12.293,32. La selva central gana visibilidad en microlotes."
     },
     {
       "id": "p71",
@@ -157,30 +180,6 @@
       "url": "https://ahora.com.pe/policiales/devida-modelo-cooperativo-caficultores-luya-ocumal",
       "title": "Devida asiste a 1.299 caficultores del Utcubamba y la cooperativa Ocumal envía muestras a Australia",
       "summary": "Según Devida, 1.299 caficultores de la cuenca del Utcubamba (Amazonas) reciben por primera vez asistencia técnica, con 35 profesionales en seis distritos. La cooperativa Ocumal, de Luya, participó en un envío de muestras de café verde a Melbourne: una opción de origen para quien busca lotes de Amazonas."
-    },
-    {
-      "id": "p67",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-12-11",
-      "source": "Agraria",
-      "url": "https://agraria.pe/noticias/agrobanco-y-agroperu-otorgaron-creditos-a-cafetaleros-por-ma-43628",
-      "title": "Agrobanco y el Fondo AgroPerú prestaron más de S/ 545 millones a cafetaleros",
-      "summary": "Entre enero de 2025 y noviembre de 2026, Agrobanco y el Fondo AgroPerú desembolsaron más de S/ 545 millones a más de 20 mil productores de café. El crédito estatal sostiene el mantenimiento de cafetales y el acopio de las cooperativas tras una campaña 2026 con menos volumen."
-    },
-    {
-      "id": "p84",
-      "scope": "pe",
-      "regiones": [
-        "huanuco"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-11",
-      "source": "Tu Diario Huánuco · Devida",
-      "url": "https://tudiariohuanuco.pe/actualidad/taza-excelencia-2026-cafe-cholon-maranon-alcides-rodriguez-precios-subasta/",
-      "title": "Taza de Excelencia: el geisha de Cholón, Huánuco, se vende hasta en US$ 106,20 la libra",
-      "summary": "Los dos lotes de Alcides Rodríguez (91,45 puntos, segundo lugar nacional) sumaron unas 628 libras y US$ 65.304,55 en la subasta del 8 de diciembre, que en total movió US$ 885.762, 80,4 % más que en 2025, con un máximo de US$ 206 por libra. Huánuco gana lugar como origen de microlotes, con demanda firme pese a la baja del café comercial."
     }
   ]
 }

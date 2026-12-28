@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:49:10Z",
+  "updatedAt": "2026-12-28T11:49:07Z",
   "temporada": "2026",
   "fuente": "Gestión · Agraria",
   "url": "https://gestion.pe/economia/cafe-se-tomaria-frio-exportaciones-peruanas-se-alejarian-de-un-record-en-2026-noticia/",
@@ -218,6 +218,15 @@
       "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/"
     },
     {
+      "id": "p21",
+      "fecha": "2026-12-15",
+      "region": "Perú",
+      "tipo": "noticia",
+      "texto": "INEI: el volumen exportado de café cayó 29,2 % en octubre de 2026 frente a octubre de 2025, señal del cierre de una campaña con menos café.",
+      "fuente": "Tu Diario Huánuco · INEI",
+      "url": "https://tudiariohuanuco.pe/actualidad/importaciones-8-exportaciones-9-8-octubre-2026-inei-cobre-cafe-huanuco/"
+    },
+    {
       "id": "p18",
       "fecha": "2026-12-14",
       "region": "Perú",
@@ -234,6 +243,15 @@
       "texto": "Devida da por primera vez asistencia técnica a 1.299 caficultores de la cuenca del Utcubamba en seis distritos de Utcubamba y Luya, entre ellos Ocumal.",
       "fuente": "Diario Ahora · Devida",
       "url": "https://ahora.com.pe/policiales/devida-modelo-cooperativo-caficultores-luya-ocumal"
+    },
+    {
+      "id": "p22",
+      "fecha": "2026-12-14",
+      "region": "junin",
+      "tipo": "noticia",
+      "texto": "Un caficultor de Pangoa (Satipo) vendió en la Taza de Excelencia 2026 un microlote de 270 kg y 88,62 puntos por US$ 24.405,25 (US$ 90,39 por kg).",
+      "fuente": "Agro Perú",
+      "url": "https://www.agroperu.pe/taza-de-excelencia-peru-2026-caficultor-de-pangoa-vendio-microlote-de-cafe-por-24-405/"
     },
     {
       "id": "p16",
