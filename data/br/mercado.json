@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:48:31Z",
+  "updatedAt": "2026-12-28T11:48:53Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -14,7 +14,7 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-23-dezembro-2026/",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
       "liveT": "Banco Central",
-      "note": "Quinta baja seguida, leve y con poca liquidez. Es el último cierre: la B3 no operó el 24-dic ni opera el 25 por Navidad. Otros medios dan cierres entre R$5,645 y R$5,648."
+      "note": "Quinta baja seguida, leve y con poca liquidez. Es el último cierre: la B3 paró el 24 y el 25-dic por Navidad y reabre el lunes 28. Otros medios dan cierres entre R$5,645 y R$5,648."
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",

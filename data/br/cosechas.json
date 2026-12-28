@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:50:37Z",
+  "updatedAt": "2026-12-28T11:48:53Z",
   "temporada": "2027-28 (floradas)",
   "fuente": "Conab",
   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/3o-levantamento-de-cafe-safra-2026/boletim-de-safras-cafe-set_26.pdf",
@@ -141,18 +141,18 @@
     "sul-de-minas": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Tras el noviembre más lluvioso en tres años (311 mm en Três Pontas), Procafé ve flores que no cuajan y frutos momificados y productores prevén −30 a −50 % de productividad; el INMET anticipa un verano aún más lluvioso en Minas.",
-      "fecha": "2026-12-15",
-      "fuente": "G1 · 4Poder (Epamig · Procafé)",
-      "url": "https://www.4poder.net/noticia/20998/sul-de-minas/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.html"
+      "resumen": "Tras el noviembre más lluvioso en tres años (311 mm en Três Pontas), con flores que no cuajaron y productores que prevén −30 a −50 % de productividad, llega una ola de calor: 33 °C y sin lluvia en Varginha, con alerta roja hasta el 29-dic.",
+      "fecha": "2026-12-27",
+      "fuente": "Poços Já (INMET) · G1 (Procafé)",
+      "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/27/inmet-alerta-onda-calor-minas-gerais/"
     },
     "cerrado-mineiro": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "CEPEA: la lluvia de inicios de diciembre ayuda a formar los frutos de la safra 2027-28, aunque la nubosidad reduce la luz en Minas; el riesgo siguiente es el calor de El Niño en el llenado del grano (enero a marzo). StoneX (4-dic) prevé 5,8 M de sacas en 2027-28 (−34,5 %) por bienalidad negativa y podas.",
-      "fecha": "2026-12-09",
-      "fuente": "Portal do Agronegócio (CEPEA)",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-sobe-em-nova-york-e-londres-e-clima-preocupa-para-a-safra-brasileira-de-2027-28"
+      "resumen": "Sucafina ve más áreas improductivas por podas y menor rendimiento, y StoneX (4-dic) prevé 5,8 M de sacas en 2027-28 (−34,5 %) por bienalidad negativa. El riesgo siguiente es el calor en el llenado del grano (enero a marzo).",
+      "fecha": "2026-12-18",
+      "fuente": "CaféPoint (Reuters · Sucafina)",
+      "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/safra-brasileira-de-cafe-sofrera-queda-de-112-em-2728-projeta-sucafina-243364/"
     },
     "mogiana": {
       "ajusteSemanas": 0,
@@ -165,18 +165,18 @@
     "rondonia": {
       "ajusteSemanas": 0,
       "volumen": null,
-      "resumen": "El INMET prevé lluvia bajo el promedio en toda la región Norte y calor de enero a marzo de 2027, riesgo para el llenado del grano de los robustas tras un cuajado irregular por el veranillo de octubre.",
-      "fecha": "2026-12-18",
-      "fuente": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
+      "resumen": "Aviso de lluvias intensas en gran parte del estado hasta el 29-dic, alivio puntual tras un cuajado irregular por el veranillo de octubre. El INMET prevé lluvia bajo el promedio y calor de enero a marzo, riesgo para el llenado del grano.",
+      "fecha": "2026-12-27",
+      "fuente": "CNN Brasil (INMET)",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-para-calor-extremo-em-quase-2-mil-cidades-em-10-estados-veja-quais/"
     },
     "conilon-es": {
       "ajusteSemanas": 0,
       "volumen": "alto",
-      "resumen": "RaboResearch ve buen cuajado de la florada de agosto, pero el norte capixaba sigue con calor de más de 35 °C y poca lluvia, y Embrapa advierte riesgo de sequía por El Niño hasta inicios de 2027; el conilon tipo 7 bajó a ~R$835 la saca. StoneX (4-dic) prevé 18,9 M de sacas en 2027-28 (+9,9 %).",
-      "fecha": "2026-11-28",
-      "fuente": "Vila Notícias · Canal Rural",
-      "url": "https://vilanoticias.com/preco-do-conilon-despenca-no-espirito-santo/"
+      "resumen": "Buen cuajado de la florada de agosto y StoneX (4-dic) prevé 18,9 M de sacas en 2027-28 (+9,9 %), pero el calor sigue y la lluvia volvería recién en la segunda semana de enero, quizá sin reponer la humedad del suelo.",
+      "fecha": "2026-12-22",
+      "fuente": "Boca Notícias (Canal Rural)",
+      "url": "https://boca.com.br/clima/brasil-enfrentara-onda-de-calor-intensa"
     },
     "oeste-bahia": {
       "ajusteSemanas": 0,
@@ -189,10 +189,10 @@
     "matas-de-minas": {
       "ajusteSemanas": 0,
       "volumen": "bajo",
-      "resumen": "Como en el Sul de Minas, las lluvias intensas causan caída de flores; RR Consultoria Rural estima que hasta 60 % de las áreas podría perder la mitad del potencial de 2027.",
-      "fecha": "2026-12-04",
-      "fuente": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com.br/agro/chuvas-intensas-prejudicam-as-perspectivas-para-o-cafe-arabica-no-coracao-da-regiao-cafeeira-do-brasil/"
+      "resumen": "Sucafina confirma menor rendimiento y más podas en la Zona da Mata. RR Consultoria Rural estimó que hasta 60 % de las áreas podría perder la mitad del potencial de 2027 por caída de flores.",
+      "fecha": "2026-12-18",
+      "fuente": "CaféPoint (Reuters · Sucafina)",
+      "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/safra-brasileira-de-cafe-sofrera-queda-de-112-em-2728-projeta-sucafina-243364/"
     },
     "bahia-atlantico": {
       "ajusteSemanas": 0,
@@ -204,6 +204,51 @@
     }
   },
   "reportes": [
+    {
+      "id": "b36",
+      "fecha": "2026-12-27",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "INMET extiende hasta el 29-dic la alerta roja por calor en 1.940 municipios (más de 700 en Minas y casi todo São Paulo), al inicio del llenado del grano.",
+      "fuente": "CNN Brasil (INMET)",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-para-calor-extremo-em-quase-2-mil-cidades-em-10-estados-veja-quais/"
+    },
+    {
+      "id": "b37",
+      "fecha": "2026-12-27",
+      "region": "sul-de-minas",
+      "tipo": "noticia",
+      "texto": "Varginha espera 33 °C y 0 mm el 28-dic, bajo la alerta de calor del INMET (5 °C sobre el promedio) vigente hasta el 29.",
+      "fuente": "Poços Já (INMET)",
+      "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/27/inmet-alerta-onda-calor-minas-gerais/"
+    },
+    {
+      "id": "b38",
+      "fecha": "2026-12-27",
+      "region": "rondonia",
+      "tipo": "noticia",
+      "texto": "INMET: aviso amarillo de lluvias intensas en gran parte de Rondônia hasta el 29-dic.",
+      "fuente": "CNN Brasil (INMET)",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-para-calor-extremo-em-quase-2-mil-cidades-em-10-estados-veja-quais/"
+    },
+    {
+      "id": "b39",
+      "fecha": "2026-12-25",
+      "region": "Brasil",
+      "tipo": "noticia",
+      "texto": "CNA proyecta la safra 2027 en 61 M de sacas (−9,7 %), con el arábica en 40 M (−17 %).",
+      "fuente": "Times Brasil (CNA)",
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/preco-cafe-arabica-nova-york-safra-brasil/"
+    },
+    {
+      "id": "b40",
+      "fecha": "2026-12-22",
+      "region": "conilon-es",
+      "tipo": "noticia",
+      "texto": "La lluvia volvería al Espírito Santo en la segunda semana de enero, con volúmenes que podrían no reponer la humedad del suelo para el café.",
+      "fuente": "Boca Notícias (Canal Rural)",
+      "url": "https://boca.com.br/clima/brasil-enfrentara-onda-de-calor-intensa"
+    },
     {
       "id": "b31",
       "fecha": "2026-12-18",
@@ -230,6 +275,24 @@
       "texto": "INMET: el sur de Bahia tendría hasta 200 mm de lluvia sobre el promedio entre enero y marzo de 2027, con temperaturas más altas de lo normal.",
       "fuente": "INMET",
       "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste"
+    },
+    {
+      "id": "b41",
+      "fecha": "2026-12-18",
+      "region": "cerrado-mineiro",
+      "tipo": "noticia",
+      "texto": "Sucafina ve más áreas improductivas por podas y menor rendimiento en el Cerrado Mineiro; proyecta el arábica nacional 2027-28 en 39,15 M de sacas (−20 %).",
+      "fuente": "CaféPoint (Reuters · Sucafina)",
+      "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/safra-brasileira-de-cafe-sofrera-queda-de-112-em-2728-projeta-sucafina-243364/"
+    },
+    {
+      "id": "b42",
+      "fecha": "2026-12-18",
+      "region": "matas-de-minas",
+      "tipo": "noticia",
+      "texto": "Sucafina encontró menor rendimiento y más áreas improductivas por podas en la Zona da Mata, dentro de una safra 2027-28 de 66,95 M de sacas (−11,2 %).",
+      "fuente": "CaféPoint (Reuters · Sucafina)",
+      "url": "https://www.cafepoint.com.br/noticias/giro-de-noticias/safra-brasileira-de-cafe-sofrera-queda-de-112-em-2728-projeta-sucafina-243364/"
     },
     {
       "id": "b34",
@@ -410,69 +473,6 @@
       "texto": "El agregado del USDA bajó el conilon 2026-27 a 23,3 M de sacas (desde 24,4 M) por el mal clima en el Espírito Santo y ve floradas tempranas prometedoras para 2027-28.",
       "fuente": "Reuters (Investing.com)",
       "url": "https://br.investing.com/news/commodities-news/adido-do-usda-eleva-previsao-de-safra-de-cafe-do-brasil-2130325"
-    },
-    {
-      "id": "b13",
-      "fecha": "2026-11-16",
-      "region": "montanhas-es",
-      "tipo": "noticia",
-      "texto": "INMET: más de 150 mm previstos en la región serrana y el Caparaó del ES en la semana del 16 al 23-nov, contra menos de 30 mm en el litoral norte (conilon).",
-      "fuente": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-16-a-23-de-novembro-de-2026"
-    },
-    {
-      "id": "b14",
-      "fecha": "2026-11-16",
-      "region": "oeste-bahia",
-      "tipo": "noticia",
-      "texto": "INMET: hasta 150 mm con tormentas severas en el oeste y suroeste de Bahia en la semana del 16 al 23-nov.",
-      "fuente": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-16-a-23-de-novembro-de-2026"
-    },
-    {
-      "id": "b10",
-      "fecha": "2026-11-13",
-      "region": "Brasil",
-      "tipo": "noticia",
-      "texto": "INMET: aviso amarelo de tormentas del 14 al 16-nov, con lluvia fuerte en el Triângulo Mineiro, norte y este de Minas, Espírito Santo, oeste de São Paulo y Bahia durante el cuajado.",
-      "fuente": "INMET",
-      "url": "https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-s%C3%A1bado-14-domingo-15-e-segunda-feira-16"
-    },
-    {
-      "id": "b8",
-      "fecha": "2026-11-11",
-      "region": "sul-de-minas",
-      "tipo": "noticia",
-      "texto": "Cooxupé estima de entrada una pérdida de 10 % del potencial de la safra 2027 en su zona (Sul de Minas, Alta Mogiana y Cerrado) por El Niño, con floradas muy desparejas.",
-      "fuente": "Agência Safras · Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431215-cafe-cooxupe-avalia-quebra-de-potencial-de-safra-de-10-para-2027-durante-a-sic.html"
-    },
-    {
-      "id": "b9",
-      "fecha": "2026-11-10",
-      "region": "conilon-es",
-      "tipo": "noticia",
-      "texto": "Climatempo: semana con más de 100 mm localmente en el norte del Espírito Santo y el sur de Bahia, favorable al conilon de la safra 2027.",
-      "fuente": "Notícias Agrícolas · Climatempo",
-      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431085-cafe-robusta-sobe-mais-de-1-em-londres-enquanto-arabica-busca-estabilidade-em-ny-nesta-3.html"
-    },
-    {
-      "id": "b5",
-      "fecha": "2026-11-06",
-      "region": "rondonia",
-      "tipo": "noticia",
-      "texto": "Casi un mes seco tras dos floraciones provocó ataques tempranos de broca en los cafetales de Rondônia.",
-      "fuente": "Comunicaffe · CEPEA",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
-    },
-    {
-      "id": "b6",
-      "fecha": "2026-11-06",
-      "region": "conilon-es",
-      "tipo": "noticia",
-      "texto": "La floración del conilon en el Espírito Santo fue satisfactoria, aunque el agua sigue siendo clave para la cosecha 2027.",
-      "fuente": "Comunicaffe · CEPEA",
-      "url": "https://www.comunicaffe.com/brazils-2027-28-crop-starts-positively-but-weather-remains-a-concern-says-cepea/"
     }
   ]
 }

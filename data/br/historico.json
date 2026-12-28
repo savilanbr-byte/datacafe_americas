@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:48:31Z",
+  "updatedAt": "2026-12-28T11:48:53Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -1416,6 +1416,10 @@
         [
           "2026-12-23",
           295.45
+        ],
+        [
+          "2026-12-24",
+          293.15
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -1695,6 +1699,10 @@
         [
           "2026-12-23",
           2857
+        ],
+        [
+          "2026-12-24",
+          2889
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",
