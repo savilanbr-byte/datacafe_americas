@@ -1,33 +1,32 @@
 {
-  "updatedAt": "2026-12-28T11:47:58Z",
+  "updatedAt": "2026-12-29T11:47:23Z",
   "items": [
     {
-      "id": "n50",
+      "id": "n51",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-28",
-      "source": "Báo Lào Cai",
-      "url": "https://baolaocai.vn/gia-ca-phe-hom-nay-28122026-cho-luc-mua-moi-dau-tuan-post918684.html",
-      "title": "El arábica sube 2,4 % en la semana, a 293,15 ¢/lb, y el robusta de enero cerca de 6 %",
-      "summary": "El contrato de marzo en Nueva York abre la última semana del año desde 293,15 ¢/lb y el robusta de enero desde US$2.918/t; el productor vietnamita retiene café y el precio interno está en su nivel más alto en más de cinco semanas. Para comprar en Guatemala, la base llega alta a la fijación y con poco volumen por las fiestas."
+      "date": "2026-12-29",
+      "source": "Công Thương",
+      "url": "https://congthuong.vn/gia-ca-phe-hom-nay-29-12-2026-giam-nhe-200-400-dong-kg-486956.html",
+      "title": "El arábica cae 1,8 % el lunes, a 287,80 ¢/lb, por la debilidad del real brasileño",
+      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el 28-dic, segunda baja seguida tras el máximo de ocho semanas; el real en su nivel más bajo en una semana anima a Brasil a vender. Londres no operó por feriado y en Vietnam el grano bajó a 74.300–74.600 dongs/kg. Para comprar en Guatemala, la base cede algo, pero el calor seco en Brasil puede devolverle fuerza."
     },
     {
-      "id": "g54",
+      "id": "g56",
       "scope": "gt",
       "regiones": [
-        "coban",
         "huehuetenango",
         "san-marcos",
         "atitlan",
-        "acatenango",
-        "antigua"
+        "coban",
+        "nuevo-oriente"
       ],
       "tag": "Clima",
-      "date": "2026-12-27",
-      "source": "República · INSIVUMEH",
-      "url": "https://republica.com/actualidad/el-frio-pierde-fuerza-asi-estara-el-clima-este-domingo-en-guatemala-20261227091400",
-      "title": "INSIVUMEH: el viento frío cede, pero siguen mínimas de 2 a 4 °C en el Altiplano y lluvia en Alta Verapaz",
-      "summary": "El pronóstico del domingo 27 prevé máximas en ascenso, mínimas de 2 a 4 °C en el Altiplano Central y Occidental y lluvias con actividad eléctrica en Alta Verapaz; en enero entrarían cuatro frentes fríos. El secado sigue lento en Cobán: mide la humedad del pergamino al recibirlo."
+      "date": "2026-12-28",
+      "source": "TV Azteca Guatemala · INSIVUMEH",
+      "url": "https://tvaztecaguate.com/nacionales/2026/12/28/calor-o-frio-insivumeh-informa-sobre-el-pronostico-del-clima-para-fin-de-ano/",
+      "title": "INSIVUMEH: mínimas de 0 a 2 °C en el Altiplano Occidental y hasta 37 °C en Oriente hasta el 1 de enero",
+      "summary": "Del 28-dic al 1-ene el viento del norte afloja y sube el calor de día (35–37 °C en Motagua y valles de Oriente), con madrugadas de 0 a 2 °C en el Altiplano Occidental, neblina y lluvias por la tarde o noche en Alta Verapaz. El secado sigue lento en Cobán; en el Occidente, pregunta por daño de helada en las fincas más altas."
     },
     {
       "id": "g55",

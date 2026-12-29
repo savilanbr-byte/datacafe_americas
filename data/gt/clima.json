@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:47:58Z",
+  "updatedAt": "2026-12-29T11:47:23Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -28,28 +28,28 @@
   },
   "impactos": [
     "Con El Niño de fuerte a muy fuerte hasta ene–mar 2027 (NOAA, 10-dic: +2,3 °C en Niño 3.4), Anacafé recortó la exportación esperada de 2026-27 de 4,2 a 3,8 M de quintales oro y se habla de US$275–300 por quintal: confirma volúmenes y precios antes de comprometer ventas a futuro.",
-    "Cobán, San Marcos, Atitlán, Acatenango, Fraijanes y Nuevo Oriente están en cosecha según el calendario típico. El viento del norte cede desde el domingo 27, pero siguen las lluvias en Alta Verapaz: en Cobán el secado en patio se frena, así que pide la humedad del pergamino al recibir. En Fraijanes y Nuevo Oriente, pregunta si el viento de Navidad dejó fruta caída.",
-    "Siguen las mínimas de 2 a 4 °C en el Altiplano Central y Occidental (INSIVUMEH, 27-dic) y se esperan 4 frentes fríos en enero; el MAGA (22-dic) ve riesgo para el café en Huehuetenango, San Marcos, Quetzaltenango y Sololá, con el 85,5 % del territorio agrícola por debajo de 25 % de humedad del suelo (18-dic): pregunta por daños de frío en fincas altas antes de cerrar contratos.",
+    "Cobán, San Marcos, Atitlán, Acatenango, Fraijanes y Nuevo Oriente están en cosecha según el calendario típico. Hasta el 1-ene siguen la neblina y las lluvias de tarde o noche en Alta Verapaz: en Cobán el secado en patio se frena, así que pide la humedad del pergamino al recibir. En Nuevo Oriente podría llover en las montañas a inicios de semana, con 35 a 37 °C en los valles: cuida el pergamino en patio y la fruta que madura de golpe.",
+    "Las madrugadas bajan a 0–2 °C en el Altiplano Occidental, con posibles heladas en lo más alto (INSIVUMEH, 27 y 28-dic), y se esperan 4 frentes fríos en enero; el MAGA (22-dic) ve riesgo para el café en Huehuetenango, San Marcos, Quetzaltenango y Sololá, con el 85,5 % del territorio agrícola por debajo de 25 % de humedad del suelo (18-dic): pregunta por daños de frío en fincas altas antes de cerrar contratos.",
     "La época seca vendría 18 % más seca en el norte y el Caribe (enero −30 %, febrero −35 %) y los ríos de Oriente y la Bocacosta con caudales muy bajos hasta marzo: en Cobán y Nuevo Oriente pregunta por agua para el beneficio húmedo. Huehuetenango y Antigua, que arrancan en enero, pueden madurar rápido y concentrar el corte, y la floración de 2027 quedaría bajo estrés.",
     "El calor de El Niño favorece la broca: pide a los proveedores su plan de manejo y revisa el rendimiento de oro por pergamino y el porcentaje de grano brocado."
   ],
   "avisos": {
     "source": "INSIVUMEH · MAGA",
-    "asOf": "2026-12-27",
-    "headline": "INSIVUMEH: el viento frío del norte pierde fuerza, pero siguen mínimas de 2 a 4 °C en el Altiplano y lluvias en Alta Verapaz; cuatro frentes fríos en enero",
+    "asOf": "2026-12-28",
+    "headline": "INSIVUMEH: cierre de año con días cálidos, madrugadas de 0 a 2 °C en el Altiplano Occidental y lluvias en Alta Verapaz",
     "items": [
-      "INSIVUMEH (República, 27-dic): el viento del norte pierde intensidad y las máximas suben; mínimas de 2 a 4 °C en el Altiplano Central y Occidental, lluvias con actividad eléctrica en Alta Verapaz y máximas de 32 a 34 °C en Oriente. En enero se prevén cuatro frentes fríos.",
+      "INSIVUMEH (TV Azteca Guatemala, 28-dic): del 28-dic al 1-ene el viento del norte disminuye; mínimas de 0 a 2 °C en el Altiplano Occidental, máximas de 35 a 37 °C en Motagua y valles de Oriente, y neblina y lluvias con actividad eléctrica en Alta Verapaz. Prensa Libre (27-dic) cita posibles heladas al amanecer en las zonas más altas de Occidente.",
       "MAGA (Emisoras Unidas, 22-dic): noches y madrugadas de 2 a 4 °C, con mayor impacto en Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché; el café está entre los cultivos expuestos.",
       "MAGA (La Hora, 18-dic): el 85,5 % del territorio agrícola tiene humedad del suelo menor a 25 %."
     ],
     "links": [
       {
-        "t": "El frío pierde fuerza: el clima del domingo 27 (República)",
-        "url": "https://republica.com/actualidad/el-frio-pierde-fuerza-asi-estara-el-clima-este-domingo-en-guatemala-20261227091400"
+        "t": "Pronóstico del 28-dic al 1-ene (TV Azteca Guatemala)",
+        "url": "https://tvaztecaguate.com/nacionales/2026/12/28/calor-o-frio-insivumeh-informa-sobre-el-pronostico-del-clima-para-fin-de-ano/"
       },
       {
-        "t": "Frente frío cambiará el clima en Navidad (La Hora, 24-dic)",
-        "url": "https://lahora.gt/nacionales/ypena/2026/12/24/frente-frio-cambiara-el-clima-en-navidad-preven-lluvias-viento-y-bajas-temperaturas-now/"
+        "t": "Frío, posibles heladas y lluvias para el lunes 28 (Prensa Libre)",
+        "url": "https://www.prensalibre.com/ahora/guatemala/sucesos/insivumeh-preve-frio-posibles-heladas-y-lluvias-para-este-lunes-28-de-diciembre/"
       },
       {
         "t": "MAGA: frío podría afectar cultivos en seis departamentos (Emisoras Unidas, 22-dic)",
