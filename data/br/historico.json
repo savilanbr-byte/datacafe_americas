@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:48:53Z",
+  "updatedAt": "2026-12-29T11:48:39Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -685,6 +685,10 @@
         [
           "2026-12-23",
           5.6492
+        ],
+        [
+          "2026-12-28",
+          5.6805
         ]
       ],
       "note": "Hasta el 15-oct: tipo de referencia del BCE (Frankfurter). Desde el 16-oct: cierre del dólar comercial.",
@@ -700,6 +704,10 @@
         {
           "t": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-27-outubro-2026/"
+        },
+        {
+          "t": "Jovem Pan (Reuters)",
+          "url": "https://jovempan.com.br/economia/dolar-fecha-28-12-2026/"
         }
       ]
     },
@@ -907,6 +915,10 @@
         [
           "2026-12-23",
           1737.0
+        ],
+        [
+          "2026-12-28",
+          1721.83
         ]
       ],
       "note": "Indicador diario; la serie arranca el 13-oct-2026 y suma un dato por actualización.",
@@ -1129,6 +1141,10 @@
         [
           "2026-12-23",
           834.29
+        ],
+        [
+          "2026-12-28",
+          836.6
         ]
       ],
       "note": "Indicador diario; la serie arranca el 9-oct-2026.",
