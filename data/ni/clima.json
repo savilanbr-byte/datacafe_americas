@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:47:41Z",
+  "updatedAt": "2026-12-29T11:47:29Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,11 +27,11 @@
     "period": ""
   },
   "impactos": [
-    "Para el 28-dic el INETER prevé 25–27 °C de máxima en Jinotega y 30–32 °C en el resto del norte, con lloviznas en la montaña. El tiempo permite secar el pergamino al sol, pero en Jinotega, Matagalpa y Las Segovias conviene taparlo de noche y ante lloviznas.",
+    "Para el 29-dic el INETER prevé 24–26 °C de máxima en Jinotega y 30–32 °C en el resto del norte, con lloviznas en la montaña. El tiempo permite secar el pergamino al sol, pero en Jinotega, Matagalpa y Las Segovias conviene taparlo de noche y ante lloviznas.",
     "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y, según Conatradec (23-dic), el corte va entre 32 % y 40 % según la región: queda por recoger la mayor parte. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
     "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría en la primavera de 2027), los productores temen la antracnosis por el estrés hídrico: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
-    "En el Caribe Sur (robusta) el INETER prevé lluvias ligeras y rachas de 30–55 km/h en el Caribe: algo de riesgo de humedad en el secado. En la Meseta, al final de su cosecha, las rachas del Pacífico (35–60 km/h) pueden tumbar fruta madura."
+    "En el Caribe Sur (robusta) el INETER prevé lluvias ligeras y rachas de 30–50 km/h: algo de riesgo de humedad en el secado. En la Meseta, al final de su cosecha, las rachas del Pacífico (35–60 km/h) pueden tumbar fruta madura."
   ],
   "regions": [
     {
@@ -117,17 +117,21 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-12-27",
-    "headline": "INETER: lunes 28 muy caluroso y ventoso bajo altas presiones; solo lloviznas en las montañas del norte y lluvias ligeras en el Caribe.",
+    "asOf": "2026-12-28",
+    "headline": "INETER: martes 29 muy caluroso y ventoso, con lloviznas solo en las montañas del norte y lluvias ligeras en el Caribe.",
     "items": [
-      "Lunes 28: máximas de 25–27 °C en Jinotega, 30–32 °C en el resto de la Región Norte, 32–34 °C en la Región Central y 29–31 °C en la Meseta de los Pueblos. Mínimas de la madrugada de 17–19 °C en Nueva Segovia, Estelí, Madriz y Jinotega, y de 21–23 °C en Matagalpa.",
-      "Lloviznas en zonas de montaña y municipios próximos al Caribe; lluvias ligeras en el Caribe, sobre todo en la franja costera, por una nueva vaguada.",
-      "Rachas de 25–40 km/h en el norte y el centro, de 35–60 km/h en el centro y sur del Pacífico y de 30–55 km/h en el Caribe; olas de hasta 2 m en el Caribe y 3 m en el Pacífico."
+      "Martes 29: máximas de 24–26 °C en Jinotega, 30–32 °C en el resto de la Región Norte, 32–34 °C en la Región Central y 29–31 °C en la Meseta de los Pueblos. Mínimas de la madrugada de 17–19 °C en Nueva Segovia, Estelí, Madriz y Jinotega, y de 21–23 °C en Matagalpa.",
+      "Lloviznas en zonas de montaña y municipios próximos al Caribe; lluvias ligeras en el Caribe, sobre todo en la franja costera, por una vaguada débil.",
+      "Rachas de 25–40 km/h en el norte y el centro, de 35–60 km/h en el centro y sur del Pacífico y de 30–50 km/h en el Caribe. Para la última semana del año prevé el mismo patrón: Pacífico seco y lluvias débiles a moderadas en el Caribe."
     ],
     "links": [
       {
         "t": "INETER · Pronóstico nacional",
         "url": "https://servmet.ineter.gob.ni/Notas/pdfget_pn.php"
+      },
+      {
+        "t": "Nueva Radio Ya · Cierre de 2026",
+        "url": "https://nuevaya.com.ni/nacionales/ineter-pronostica-ambiente-caluroso-fuertes-vientos-para-el-cierre-del-2026/"
       }
     ]
   }
