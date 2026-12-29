@@ -1,47 +1,47 @@
 {
   "curve": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-28",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 293.15
+        "value": 287.8
       },
       {
         "contract": "May-27",
-        "value": 285.0
+        "value": 279.55
       },
       {
         "contract": "Jul-27",
-        "value": 279.2
+        "value": 273.9
       },
       {
         "contract": "Sep-27",
-        "value": 273.65
+        "value": 268.5
       },
       {
         "contract": "Dic-27",
-        "value": 267.3
+        "value": 262.5
       }
     ]
   },
   "fx": {
     "base": "USD",
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD",
     "rates": {
-      "BRL": 5.648619,
-      "COP": 3402.657497,
-      "MXN": 19.861326,
-      "GTQ": 7.656123,
-      "HNL": 26.84034,
-      "NIO": 36.79456,
-      "CRC": 443.14939,
-      "VES": 949.2226,
-      "PEN": 3.491443,
-      "BOB": 11.670941
+      "BRL": 5.666835,
+      "COP": 3408.456607,
+      "MXN": 19.906623,
+      "GTQ": 7.663616,
+      "HNL": 26.87697,
+      "NIO": 36.846007,
+      "CRC": 443.781781,
+      "VES": 950.0484,
+      "PEN": 3.495536,
+      "BOB": 11.692216
     }
   },
   "items": {
@@ -110,14 +110,14 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-23",
-      "changePct": 3.51,
+      "asOf": "2026-12-24",
+      "changePct": 0.94,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 251
+      "value": 254
     },
     "icoOM": {
       "asOf": "2026-11-30",
@@ -144,53 +144,53 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 293.15,
-      "change": -2.3,
+      "value": 287.8,
+      "change": -5.35,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del jueves 24-dic (KCH7), sesión corta: baja 2,30 ¢ tras tocar 297,50, máximo de ocho semanas. Sin operaciones el viernes 25 por Navidad.",
-      "changePct": -0.78
+      "note": "Cierre del lunes 28-dic (KCH7): segunda baja seguida desde el máximo de ocho semanas (297,50). El martes 29 en la mañana operaba cerca de 285 ¢ (intradía).",
+      "changePct": -1.82
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 285.0,
-      "change": -0.7,
+      "value": 279.55,
+      "change": -5.45,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 24-dic (Investing.com, página de contratos)"
+      "note": "Cierre del 28-dic (Investing.com, página de contratos)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 279.2,
-      "change": -0.1,
+      "value": 273.9,
+      "change": -5.3,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 24-dic (Investing.com, página de contratos)"
+      "note": "Cierre del 28-dic (Investing.com, página de contratos)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 273.65,
+      "value": 268.5,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 24-dic (Investing.com, página de contratos)",
-      "change": 0.0
+      "note": "Cierre del 28-dic (Investing.com, página de contratos)",
+      "change": -5.15
     },
     "prodMundo": {
       "asOf": "2026-12-16",
@@ -204,17 +204,17 @@
       "value": 191.58
     },
     "robusta": {
-      "asOf": "2026-12-24",
-      "change": 32,
-      "changePct": 1.12,
+      "asOf": "2026-12-29",
+      "change": -6,
+      "changePct": -0.21,
       "contract": "Mar-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee-historical-data",
-      "value": 2889,
-      "note": "Cierre del 24-dic del contrato Mar-27, sesión corta; cierre anterior 2.857. Londres reabre el martes 29-dic."
+      "value": 2883,
+      "note": "Intradía del 29-dic, contrato Mar-27; variación frente al cierre del 24-dic (2.889). Londres no operó el 25 ni el 28 por feriados."
     },
     "stocksMundo": {
       "asOf": "2026-12-16",
@@ -286,5 +286,5 @@
     },
     "nota": "Informe de diciembre: producción mundial récord de 191,6 M sacos por Brasil y Vietnam; Centroamérica y México suman 17,7 M, con caídas en Guatemala y Nicaragua. Vietnam se muestra solo como referencia."
   },
-  "updatedAt": "2026-12-28T11:50:41Z"
+  "updatedAt": "2026-12-29T11:49:54Z"
 }
