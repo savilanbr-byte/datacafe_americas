@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-28T11:47:19Z",
+  "updatedAt": "2026-12-29T11:47:39Z",
   "items": [
     {
-      "id": "n56",
+      "id": "n57",
       "scope": "mundo",
       "tag": "Mercado",
       "date": "2026-12-28",
-      "source": "Doanh nghiệp Kinh tế Xanh (ICE)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-28122026-nhan-xo-giu-vung-cao-74850-dong-a58262.html",
-      "title": "El arábica cerró la semana de Navidad en 293,15 ¢/lb (+2,4 %) y la robusta subió 4 %",
-      "summary": "El contrato de marzo de arábica ganó 6,8 ¢ en la semana, tras tocar un máximo de ocho semanas de 297,50 ¢, por el tiempo seco y cálido en Brasil; la robusta de marzo subió US$110, a US$2.889 por tonelada, con productores vietnamitas que retienen ventas. Londres reabre el martes 29 y con poca liquidez los movimientos pueden ser bruscos: cuidado al fijar precio de café salvadoreño esta semana."
+      "source": "Investing.com (Reuters)",
+      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-se-afasta-da-maxima-de-oito-semanasacucar-tambem-cai-2161928",
+      "title": "El arábica baja 1,8 % el lunes, a 287,8 ¢/lb, y se aleja de su máximo de ocho semanas",
+      "summary": "Nueva York perdió 5,35 ¢ el 28 de diciembre, tras tocar 297,50 ¢ el jueves, porque el impulso por el clima de Brasil se enfrió; Climatempo aún prevé una semana seca y calurosa en la mayoría de las zonas cafeteras. Londres no operó por feriado. La baja da un respiro para fijar café salvadoreño, pero el clima brasileño puede volver a subir el precio."
     },
     {
-      "id": "s54",
+      "id": "s55",
       "scope": "sv",
       "regiones": [
         "apaneca-ilamatepec",
@@ -21,11 +21,21 @@
         "tecapa-chinameca"
       ],
       "tag": "Clima",
-      "date": "2026-12-27",
-      "source": "El Diario de Hoy (MARN)",
-      "url": "https://www.elsalvador.com/noticias/nacional/clima-pronostico-vientos-nortes/1310570/2026/",
-      "title": "Vuelven los nortes: ráfagas de hasta 70 km/h el domingo y de 30 a 50 km/h el lunes, sin lluvia",
-      "summary": "El MARN pronosticó para el domingo 27 vientos de 10 a 30 km/h con ráfagas de 40 a 70 km/h, sobre todo en zonas altas, y menos intensidad el lunes 28; no se esperan lluvias. El tiempo seco favorece el secado en patio, pero el viento puede tumbar fruta madura en las fincas de altura en plena corta."
+      "date": "2026-12-28",
+      "source": "Diario El Salvador (MARN)",
+      "url": "https://diarioelsalvador.com/depais/vientos-nortes-provocaran-rafagas-de-hasta-55-km-h-en-el-salvador/891407",
+      "title": "Los nortes siguen: ráfagas de 40 a 55 km/h el lunes y calor de hasta 38 °C en oriente",
+      "summary": "El MARN pronosticó para el 28 de diciembre vientos de 10 a 20 km/h, con las ráfagas más fuertes en zonas altas, volcanes, montañas del norte y sectores fronterizos de occidente y oriente, y madrugadas por debajo de 20 °C en altura. El aire seco ayuda al secado en patio, pero el viento puede tumbar fruta madura en plena corta."
+    },
+    {
+      "id": "n58",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-24",
+      "source": "Pymenoticias (PROCOMER)",
+      "url": "https://www.pymenoticias.com/post/reglamento-europeo-antideforestacion-eudr-cafe-cacao-palma",
+      "title": "La norma europea contra la deforestación se aplica desde este miércoles 30 de diciembre",
+      "summary": "Un aviso de PROCOMER (Costa Rica) recuerda que rige el 30 de diciembre para empresas grandes y medianas y el 30 de junio de 2027 para la mayoría de las micro y pequeñas. El importador necesita la geolocalización de todas las parcelas y la prueba de que no hubo deforestación después del 31 de diciembre de 2020: si llevas café salvadoreño a Europa, pide esos datos antes de embarcar."
     },
     {
       "id": "s53",
@@ -144,27 +154,6 @@
       "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-cata-argentina/1308957/2026/",
       "title": "Café Martínez suma café salvadoreño en Argentina por un convenio con el ISC",
       "summary": "La cadena argentina Café Martínez incorporó café de El Salvador a su oferta en el marco de un convenio con el ISC, y la Embajada organizó una cata técnica para medios especializados. No se dieron volúmenes; es un canal nuevo de demanda para cafés diferenciados en Sudamérica."
-    },
-    {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "Global Banking & Finance Review (Reuters)",
-      "url": "https://www.globalbankingandfinance.com/explainer-what-europes-anti-deforestation-law-affect-coffee/",
-      "title": "La norma europea contra la deforestación se aplica al café desde el 30 de diciembre",
-      "summary": "La UE, que compra cerca del 40 % del café importado en el mundo, exigirá una declaración de diligencia debida con la geolocalización de cada parcela; las empresas pequeñas tienen hasta el 30 de junio de 2027. Para llevar café salvadoreño a Europa, pide desde ya las coordenadas de las fincas y la prueba de producción legal."
-    },
-    {
-      "id": "s43",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/el-salvador/2026/12/14/el-salvador-oficializa-la-prorroga-hasta-2028-que-suspende-los-embargos-por-deudas-cafetaleras/",
-      "title": "Ya rige la prórroga hasta el 1 de enero de 2028 de la suspensión de embargos por deudas cafetaleras",
-      "summary": "El Decreto Legislativo 723, aprobado el 2 de diciembre, se publicó en el Diario Oficial el 7 de diciembre y entró en vigor ese día; es la tercera prórroga de la protección creada en 2022 para deudores del Fondo de Emergencia para el Café (FEC) y del FICAFE, sin cambiar las condiciones de los créditos. Da a los productores endeudados un año más de estabilidad, lo que reduce el riesgo de perder fincas proveedoras en plena cosecha."
     }
   ]
 }
