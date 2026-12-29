@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:48:34Z",
+  "updatedAt": "2026-12-29T11:48:04Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
@@ -13,7 +13,7 @@
       "url": "https://www.elheraldo.hn/economia/cuanto-cotiza-dolar-honduras-lunes-28-diciembre-banco-central-honduras-HD33033747",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra de referencia del lunes 28 (venta L26,9647), igual a la del viernes 25: −L0,0114 frente al jueves 24 y −L0,0517 desde el lunes 21. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
+      "note": "Compra de referencia del lunes 28 (venta L26,9647), igual a la del viernes 25; no se encontró una nota fechada con el dato del martes 29. La venta bajó de L27,0583 el 1-dic a L26,9647 el 28 (Radio HRN, con datos del BCH). El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
@@ -34,7 +34,7 @@
       "asOf": "2026-09-30",
       "source": "IHCAFE · El Heraldo",
       "url": "https://www.elheraldo.hn/economia/ventas-cafe-honduras-sumaron-2-285-millones-dolares-ano-cosecha-2025-2026-FD32206425",
-      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27, acumulado al 18-dic (Adecafeh): 554.000 qq (425.000 sacos de 60 kg), +23 % interanual, por US$158,3 M. Al 27-nov el IHCAFE reportaba 136.441 qq, −16 % interanual, a US$283,09/qq (El Heraldo)."
+      "note": "De 7,5 M producidos. 2024-25: 6,1 M exportados. Cosecha 2026-27, acumulado al 25-dic (Adecafeh): 643.000 qq (493.000 sacos de 60 kg), +24 % interanual, por US$184,5 M. Al 27-nov el IHCAFE reportaba 136.441 qq, −16 % interanual, a US$283,09/qq (El Heraldo)."
     },
     "expoValor": {
       "label": "Divisas cosecha 2025-26",

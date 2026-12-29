@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:48:34Z",
+  "updatedAt": "2026-12-29T11:48:04Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Norte de Santa Bárbara (Quimistán) y oeste de Yoro: las lluvias fuertes del lunes 28 y martes 29 caen en pleno corte, sobre suelos ya mojados por el frente de Navidad. Hay riesgo de fruta caída, fermento y pergamino rehumedecido; pide que el café siga bajo techo.",
-    "En Copán y el resto de Opalaca, en plena cosecha, se esperan lloviznas, neblina en las montañas y madrugadas frías: el corte se frenaría poco, pero el secado al sol será más lento. Mide la humedad (10–12 %) antes de recibir lotes esta semana.",
-    "En Montecillos, Comayagua y El Paraíso las lluvias serían débiles a moderadas y bajarían desde el miércoles 30: la preocupación mayor es la falta de cortadores en el pico, que puede dejar fruta sobremadura.",
-    "Puerto Cortés, Omoa, Choloma y San Pedro Sula están en alerta amarilla, con riesgo de crecidas: deja margen en el transporte y los embarques hasta después del miércoles.",
+    "Yoro y norte de Santa Bárbara (Quimistán): siguen en alerta verde y en pleno corte, sobre suelos ya mojados. Hay riesgo de fruta caída, fermento y pergamino rehumedecido hasta que el aire frío se debilite, hacia el jueves 31.",
+    "En Copán y el resto de Opalaca, en plena cosecha, se esperan lluvias débiles y frío (mínimas cercanas a 14 °C en Intibucá): el corte se frenaría poco, pero el secado al sol será más lento. Mide la humedad (10–12 %) antes de recibir lotes esta semana.",
+    "En Montecillos, Comayagua, El Paraíso y Olancho llovería poco o nada, buena ventana para cortar y secar: la preocupación mayor es la falta de cortadores en el pico, que puede dejar fruta sobremadura.",
+    "Puerto Cortés, Omoa, Choloma y San Pedro Sula están en alerta amarilla hasta el miércoles 30, con riesgo de crecidas: deja margen en el transporte y los embarques de fin de año.",
     "El Niño sigue de fuerte a muy fuerte y la emergencia por sequía va hasta junio de 2027, con municipios de Comayagua, La Paz y El Paraíso entre los prioritarios: hay más riesgo de grano vano y broca en zonas bajas, y de una floración irregular para 2027-28."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-27",
-    "headline": "COPECO: alerta amarilla en Atlántida y cuatro municipios de Cortés por una nueva masa de aire frío",
+    "asOf": "2026-12-28",
+    "headline": "COPECO y Cenaos: la masa de aire frío mantiene lluvias en el norte y se debilitaría el jueves 31",
     "items": [
-      "Alerta amarilla: Atlántida y San Pedro Sula, Puerto Cortés, Omoa y Choloma (Cortés), por 72 horas desde las 6:00 p. m. del domingo 27, según Once Noticias.",
-      "Siguen en alerta verde Islas de la Bahía y Colón; Quimistán (Santa Bárbara); y El Progreso, Morazán, El Negrito y Olanchito (Yoro).",
-      "Lunes 28 y martes 29: los acumulados diarios podrían pasar de 150 mm en zonas bajas y 180 mm en las altas del norte, con ráfagas de 45 km/h. En el occidente, el centro y el oriente serían lluvias y lloviznas de débiles a moderadas; el miércoles 30 bajarían."
+      "Alerta amarilla hasta las 6:00 p. m. del miércoles 30 en Atlántida y en San Pedro Sula, Puerto Cortés, Omoa y Choloma (Cortés). Siguen en verde Islas de la Bahía, Colón y varios municipios de Yoro y Santa Bárbara.",
+      "Las lluvias más persistentes serían en Atlántida, Islas de la Bahía y el norte de Cortés; en el oriente, el centro y el occidente, solo lluvias o lloviznas aisladas. El viernes 1 de enero entraría viento del este (Radio HRN).",
+      "Para el lunes 28 se preveían 20 mm en Yoro, 10 mm en Copán, 5 mm en Santa Bárbara y 2 mm en Intibucá, Ocotepeque, Comayagua y La Paz, sin lluvia en El Paraíso ni Olancho; mínima de 14 °C en Intibucá."
     ],
     "links": [
       {
@@ -48,16 +48,16 @@
         "url": "https://copeco.gob.hn/"
       },
       {
-        "t": "Hondudiario (27-dic, alerta amarilla)",
-        "url": "https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/"
+        "t": "Radio HRN (28-dic, hasta cuándo dura)",
+        "url": "https://www.radiohrn.hn/masa-de-aire-frio-llega-este-lunes-hasta-cuando-estara-que-zonas-afectara-cenaos-2026-12-28"
       },
       {
-        "t": "Once Noticias (27-dic, vigencia y zonas)",
-        "url": "https://oncenoticias.hn/nacionales/copeco-alerta-por-mas-lluvias-y-extiende-alerta-verde-en-estos-departamentos-y-municipios-de-honduras/"
+        "t": "Hondudiario (28-dic, pronóstico por departamento)",
+        "url": "https://www.hondudiario.com/2026/12/28/nueva-masa-de-aire-frio-ingresa-a-honduras-y-dejara-lluvias-y-descenso-de-temperaturas/"
       },
       {
-        "t": "TuNota (27-dic, pronóstico por zona)",
-        "url": "https://www.tunota.com/honduras-hoy/nueva-masa-de-aire-frio-dejara-lluvias-intensas-en-estas-zonas-de-honduras-2026-12-27"
+        "t": "La Prensa (28-dic, La Ceiba y alertas)",
+        "url": "https://www.laprensa.hn/portada/lluvias-inundan-calles-la-ceiba-frenan-salida-barcos-DD33036533"
       }
     ]
   },

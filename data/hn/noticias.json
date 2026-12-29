@@ -1,29 +1,50 @@
 {
-  "updatedAt": "2026-12-28T11:48:34Z",
+  "updatedAt": "2026-12-29T11:48:04Z",
   "items": [
     {
-      "id": "n55",
+      "id": "n56",
       "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-12-28",
-      "source": "Doanh nghiệp Hội nhập",
-      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-28122026-gia-ca-phe-tay-nguyen-tang-gan-3000-dongkg-trong-tuan-qua-157768.html",
-      "title": "El café en Vietnam sube hasta 3,9 % en la semana porque los productores siguen reteniendo grano",
-      "summary": "En el Altiplano Central el kilo se paga entre 74.600 y 75.000 dongs, 2.500–2.800 más que hace una semana y segunda alza semanal seguida, con pocas ventas por las fiestas. La menor oferta inmediata sostiene la robusta (US$2.889/t, marzo) y da algo de piso a los arábicas de mezcla, como el hondureño estándar."
+      "tag": "Producción",
+      "date": "2026-12-29",
+      "source": "Thời báo Tài chính Việt Nam",
+      "url": "https://thoibaotaichinhvietnam.vn/ngay-29-12-gia-ca-phe-quay-dau-giam-ho-tieu-neo-o-muc-cao-209213.html",
+      "title": "El café en Vietnam corrige 200–400 dongs por kilo después de dos semanas de alza",
+      "summary": "El martes 29 el kilo se paga entre 74.300 y 75.000 dongs en las principales zonas productoras, con la mayor baja en Đắk Lắk (74.600). La robusta de marzo sigue en US$2.889/t, 4 % más en la semana: la corrección local es pequeña y por ahora no cambia el piso para los arábicas de mezcla."
     },
     {
-      "id": "h58",
+      "id": "h60",
       "scope": "hn",
       "regiones": [
         "opalaca",
         "agalta"
       ],
       "tag": "Clima",
-      "date": "2026-12-27",
-      "source": "Hondudiario · COPECO",
-      "url": "https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/",
-      "title": "COPECO sube a alerta amarilla Atlántida y cuatro municipios de Cortés, incluido Puerto Cortés",
-      "summary": "Una nueva masa de aire frío entra el lunes 28 y dejaría más de 150 mm diarios en zonas bajas y 180 mm en las altas entre lunes y martes; Quimistán (Santa Bárbara) y El Progreso, Morazán, El Negrito y Olanchito (Yoro) siguen en alerta verde. Para el comprador: riesgo de fruta caída y secado interrumpido en esas zonas, y posibles demoras de carga hacia Puerto Cortés."
+      "date": "2026-12-28",
+      "source": "Hondudiario · Cenaos",
+      "url": "https://www.hondudiario.com/2026/12/28/lluvias-se-extenderan-hasta-ano-nuevo-y-exhortan-a-tomar-medidas-de-precaucion/",
+      "title": "Cenaos: las lluvias en el norte seguirían hasta fin de año; La Ceiba ya tiene familias evacuadas",
+      "summary": "El Cenaos prevé lluvias también el martes 29 y el miércoles 30, con posible extensión hasta las fiestas de fin de año; La Ceiba acumulaba 60 mm el lunes y el resto del país seguiría frío. Con Puerto Cortés en alerta amarilla y municipios de Santa Bárbara y Yoro en verde, conviene prever secado más lento y posibles demoras de carga."
+    },
+    {
+      "id": "n57",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-28",
+      "source": "ADM Investor Services",
+      "url": "https://www.admis.com/brazil-rains-temper-coffee-rally/",
+      "title": "Las lluvias previstas en Brasil enfrían el alza del arábica; el inventario de ICE queda en 450.415 sacos",
+      "summary": "World Weather espera lluvia en todo el cinturón cafetero de Brasil en los próximos 10 días, lo que frenaría el deterioro del cultivo, y ADM cree que eso puede limitar la subida del contrato de marzo. El inventario certificado de arábica cayó 16.996 sacos la semana previa: si la bolsa afloja, baja también la base para fijar el café hondureño."
+    },
+    {
+      "id": "h50",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-25",
+      "source": "Adecafeh",
+      "url": "https://exportadoresdecafe.com/cifras",
+      "title": "Adecafeh: la exportación de la cosecha sube 24 % al 25-dic, pero las ventas ya van 14 % por debajo",
+      "summary": "Al 25 de diciembre se habían embarcado 493.000 sacos de 60 kg (643.000 quintales) por US$184,5 M, unos US$287 por quintal según esas cifras; EE. UU. llevó 38,2 % y Alemania 11,8 %. Las ventas suman 759.000 sacos (990.000 quintales), −14 % interanual frente a −10 % una semana antes: hay menos café comprometido que hace un año, lo que puede dar margen para negociar el primer trimestre."
     },
     {
       "id": "n54",
@@ -81,18 +102,7 @@
       "source": "Diario Roatán · IHCAFE",
       "url": "https://diarioroatan.com/cafe-hondureno-genera-mas-de-2385-millones-de-dolares-en-divisas-durante-2026/",
       "title": "IHCAFE: los fertilizantes cuestan cerca de 50 % más y la nueva cosecha arranca con precios más bajos",
-      "summary": "El presidente del IHCAFE, Pedro Mendoza, reporta 397.000 quintales exportados en el nuevo año cafetero a un promedio de US$230 por quintal y mantiene la proyección de 7 M de quintales, más de 1 M menos de lo posible sin la falta de agua. Ese promedio contrasta con los cerca de US$286 que resultan de las cifras de Adecafeh al 18-dic, así que conviene tomarlo con cautela; el alza de costos reduce el margen del productor para aceptar precios menores."
-    },
-    {
-      "id": "h50",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-18",
-      "source": "Adecafeh",
-      "url": "https://exportadoresdecafe.com/cifras",
-      "title": "Adecafeh: la exportación de la cosecha sube 23 % al 18-dic, pero las ventas siguen 10 % por debajo",
-      "summary": "Al 18 de diciembre se habían embarcado 425.000 sacos de 60 kg (554.000 quintales) por US$158,3 M, unos US$286 por quintal según esas cifras; EE. UU. llevó 38 % y Alemania 12,1 %. Las ventas suman 681.000 sacos (888.000 quintales), −10 % interanual: los embarques se aceleran, pero aún hay menos café comprometido que hace un año, lo que deja margen para negociar el primer trimestre."
+      "summary": "El presidente del IHCAFE, Pedro Mendoza, reporta 397.000 quintales exportados en el nuevo año cafetero a un promedio de US$230 por quintal y mantiene la proyección de 7 M de quintales, más de 1 M menos de lo posible sin la falta de agua. Ese promedio contrasta con los cerca de US$287 que resultan de las cifras de Adecafeh al 25-dic, así que conviene tomarlo con cautela; el alza de costos reduce el margen del productor para aceptar precios menores."
     },
     {
       "id": "n48",
