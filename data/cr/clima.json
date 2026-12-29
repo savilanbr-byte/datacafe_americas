@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:48:14Z",
+  "updatedAt": "2026-12-29T11:47:46Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,33 +22,29 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, tienen una mejor ventana para cosechar y secar al bajar el viento este lunes; tras un fin de semana ventoso, pregunta por fruta caída y cubre las camas en zonas altas, donde puede haber lloviznas por la mañana.",
-    "Zona Norte y Guanacaste, en el tramo final de su cosecha, vienen de ráfagas de hasta 98 km/h y pueden tener lluvias dispersas: espera más fruta en el suelo y un secado más lento en los últimos lotes.",
-    "Pérez Zeledón y Coto Brus, al cierre de su cosecha, tendrían cielo mayormente despejado (San Isidro, máxima de 29 °C): buen tiempo para terminar de recoger y secar. Turrialba, también al cierre y en la vertiente del Caribe, puede recibir lloviznas que alarguen el secado al sol.",
-    "Según el ICAFE, las noches cálidas adelantaron la maduración hasta un mes y medio en algunas zonas, que no detalla, y eso compromete la calidad: en Los Santos y los valles, revisa que el lote sea de cereza madura pareja y cata antes de cerrar la compra.",
-    "Con El Niño fuerte hasta el primer trimestre de 2027, la estación seca puede ser más larga y caliente: atención a la floración, al estrés hídrico en el Pacífico y a la broca; el ICAFE ya ve posible una cosecha menor en 2027."
+    "Valle Central y Valle Occidental, en plena recolección, tienen hasta el miércoles la mejor ventana para cosechar y secar; viernes y sábado las ráfagas de 40–60 km/h pueden tumbar fruta madura: conviene adelantar la recolección y asegurar las camas.",
+    "Los Santos sube hacia su pico: al 15 de diciembre había recibido el 32 % de su promedio de dos cosechas. El tiempo seco favorece el secado, pero el viento en las zonas altas puede dejar fruta en el suelo: pide lotes separados y sin fruta caída.",
+    "Zona Norte y Guanacaste enfrentan lo más fuerte del viento, con hasta 100 km/h en las montañas el viernes y sábado: espera más fruta caída y retrasos en los últimos lotes.",
+    "Pérez Zeledón y Coto Brus, al cierre de su cosecha, siguen con poca lluvia: buen tiempo para terminar de recoger y secar. En Turrialba, en la vertiente del Caribe, las lluvias serán más frecuentes desde el jueves y pueden alargar el secado al sol.",
+    "Con El Niño fuerte hasta el primer trimestre de 2027, el ICAFE reporta maduración adelantada en algunas zonas y ve posible una cosecha menor en 2027: cata cada lote antes de cerrar y vigila la floración, el estrés hídrico y la broca."
   ],
   "avisos": {
     "source": "IMN",
     "asOf": "2026-12-28",
-    "headline": "IMN: el viento del empuje frío n.º 9 empieza a ceder este lunes; lluvias dispersas solo en el Caribe y la Zona Norte",
+    "headline": "IMN: semana seca y ventosa en el Pacífico; el empuje frío n.º 11 llega el jueves y refuerza el viento viernes y sábado",
     "items": [
-      "Viento: el domingo 27 hubo ráfagas de hasta 98 km/h en Guayabo de Bagaces, Guanacaste; el lunes 28 los alisios siguen fuertes en el norte, pero las ráfagas bajarían de forma considerable.",
-      "Lluvias: dispersas en el Caribe y la Zona Norte, sobre todo al final del día, y posibles lloviznas en las montañas del Valle Central por la mañana; el Pacífico, mayormente despejado.",
-      "Próximos días: la tendencia del IMN hasta el 30 de diciembre prevé un posible nuevo empuje frío hacia el final del periodo."
+      "Hasta el miércoles: alisios algo más débiles pero con ráfagas, al alejarse el empuje frío n.º 10; poca lluvia en el Pacífico y lluvias débiles y dispersas en el Caribe.",
+      "Viernes 1 y sábado 2: posibles ráfagas de 90–100 km/h en las montañas del Pacífico Norte y de 40–60 km/h en el Valle Central y zonas montañosas, con máximos ocasionales mayores.",
+      "Lluvias: más frecuentes en la vertiente del Caribe desde el jueves y durante el fin de semana."
     ],
     "links": [
       {
-        "t": "La Nación · Pronóstico del lunes 28",
-        "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/"
-      },
-      {
-        "t": "El Financiero · Mínimas y ráfagas del 27-dic",
-        "url": "https://www.elfinancierocr.com/economia-y-politica/volcan-turrialba-marco-28-c-la-temperatura-minima/P3GNW2R465FSVBZWRGP7LJ674U/story/"
-      },
-      {
-        "t": "IMN · tendencia semanal (24–30 dic)",
+        "t": "IMN · tendencia semanal (28 dic–3 ene)",
         "url": "https://www.imn.ac.cr/tendencia-semanal"
+      },
+      {
+        "t": "La Nación · Pronóstico del martes 29",
+        "url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/"
       }
     ]
   },

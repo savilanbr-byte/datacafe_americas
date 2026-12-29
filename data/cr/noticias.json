@@ -1,30 +1,50 @@
 {
-  "updatedAt": "2026-12-28T11:48:14Z",
+  "updatedAt": "2026-12-29T11:47:46Z",
   "items": [
     {
-      "id": "n122",
-      "scope": "mundo",
-      "tag": "Mercado",
+      "id": "n127",
+      "scope": "cr",
+      "regiones": [
+        "los-santos",
+        "valle-occidental",
+        "valle-central",
+        "perez-zeledon",
+        "coto-brus",
+        "turrialba",
+        "zona-norte"
+      ],
+      "tag": "Producción",
       "date": "2026-12-28",
-      "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-28122026-nhan-xo-giu-vung-cao-74850-dong-a58262.html",
-      "title": "El arábica cerró la semana de Navidad con alza de 2,4 %, en 293,15 ¢/lb; el robusta ganó cerca de 4 %",
-      "summary": "El marzo de Nueva York sumó 6,8 ¢ en la semana y el de Londres US$110, a US$2.889 por tonelada; Londres reabre el martes 29 y puede haber movimientos bruscos en las últimas sesiones del año. En Vietnam los productores retienen café a la espera de mejores precios: la base para fijar café costarricense sigue alta."
+      "source": "ICAFE · Café informado",
+      "url": "https://www.icafe.cr/sector-cafetalero/comercializacion/cafe-recibido-mensual/",
+      "title": "Los beneficios reportan 807.459 fanegas al 15 de diciembre, 29,6 % más que hace un año",
+      "summary": "Según el reporte del ICAFE con corte al 25-dic, lo recibido ya equivale al 46 % de la cosecha estimada (1,74 millones de fanegas). Los Santos sube 71 % y los dos valles cerca de 35 %, mientras Turrialba cae 28 %; Coto Brus ya recibió el 95 % de su promedio de dos cosechas y Pérez Zeledón el 81 %: queda poco café nuevo en el sur y el grueso está por entrar en Los Santos."
     },
     {
-      "id": "n123",
+      "id": "n128",
       "scope": "cr",
       "regiones": [
         "valle-central",
         "zona-norte",
+        "coto-brus",
         "perez-zeledon"
       ],
       "tag": "Clima",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/llovera-este-lunes-28-de-diciembre-en-costa-rica/BHQ5NMWHO5EPPILG4Z4WRGHPTU/story/",
-      "title": "El viento cedería desde el lunes 28, con lluvias dispersas solo en el Caribe y la Zona Norte",
-      "summary": "El IMN prevé una baja importante de las ráfagas, aunque los alisios seguirán fuertes en el norte; el Pacífico estaría mayormente despejado y habría posibles lloviznas en las montañas del Valle Central. Mejoran las condiciones para recolectar y secar en los valles y la zona sur."
+      "url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/",
+      "title": "Martes 29 seco y con alisios fuertes; lloviznas solo al norte y este del Valle Central",
+      "summary": "El IMN prevé poca lluvia en el Pacífico, hasta 36 °C en Liberia y 31 °C en Golfito, y lluvias aisladas en la Zona Norte y el Caribe. Son buenas condiciones para recolectar y secar en el Pacífico, con cuidado por el viento."
+    },
+    {
+      "id": "n129",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-28",
+      "source": "TipRanks · The Fly",
+      "url": "https://tipranks.com/news/the-fly-commod/arabica-coffee-gives-back-some-gains-from-brazil-weather-rally",
+      "title": "El arábica cede 1,9 % el lunes, a US$2,876 por libra, tras su máximo de ocho semanas",
+      "summary": "El marzo de Nueva York devolvió parte del alza ligada al clima de Brasil, que lo llevó a US$2,975 el jueves 24. La baja abarata un poco la base para fijar café costarricense, aunque el precio sigue cerca de sus máximos recientes."
     },
     {
       "id": "n124",
@@ -159,19 +179,6 @@
       "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia",
       "title": "Costa Rica vive el diciembre más cálido en 25 años: 37 estaciones rompieron récords de calor el lunes 14",
       "summary": "Según el IMN, 18 récords fueron en el Pacífico Norte y 11 en el Valle Central, con máxima de 37,5 °C en Carrillo, Guanacaste; se atribuye a El Niño, y para diciembre se prevén temperaturas hasta 3,5 °C sobre lo normal. El calor acelera la maduración y puede volverla dispareja, con más riesgo de broca en las zonas en pico de cosecha."
-    },
-    {
-      "id": "n102",
-      "scope": "cr",
-      "regiones": [
-        "los-santos"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-12-14",
-      "source": "Puntarenas se Oye · MAG",
-      "url": "https://www.puntarenasseoye.com/nacionales/apoyo-directo-al-cafetal-productores-podran-acceder-a-ayudas-de-hasta-2-000/",
-      "title": "MAG entrega incentivos no reembolsables de hasta US$2.000 a caficultores en León Cortés",
-      "summary": "Un piloto de NAMA Café con US$200.000 (MAG, SBD y GIZ) da equipo e insumos según el tamaño de la finca: US$1.000 hasta 2 ha, US$1.500 hasta 5 ha y US$2.000 en fincas mayores; el SBD ofrece crédito al 4 % hasta 8 años para renovar cafetales. Ayuda marginal a la productividad de Los Santos en un año de márgenes estrechos por el colón fuerte."
     }
   ]
 }
