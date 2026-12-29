@@ -1,20 +1,43 @@
 {
-  "updatedAt": "2026-12-28T11:49:07Z",
+  "updatedAt": "2026-12-29T11:49:09Z",
   "items": [
     {
-      "id": "p91",
+      "id": "p96",
       "scope": "pe",
       "regiones": [
-        "junin",
+        "huanuco"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-29",
+      "source": "Diario Ahora · Senamhi",
+      "url": "https://ahora.com.pe/regional/alerta-lluvias-fuertes-y-rayos-en-huanuco-hasta-ano-nuevo",
+      "title": "Lluvias fuertes en la selva de Huánuco hasta el 1 de enero, con alerta naranja en Leoncio Prado",
+      "summary": "El aviso del Senamhi empieza en amarillo el martes 29 y sube a naranja el viernes 1 en buena parte de Leoncio Prado y un sector de Puerto Inca, con hasta 70 mm diarios en selva alta y 85 mm en selva baja. Puede cortar caminos de finca y demorar el despacho de café desde Tingo María."
+    },
+    {
+      "id": "p97",
+      "scope": "pe",
+      "regiones": [
+        "cajamarca",
         "piura",
         "huanuco"
       ],
       "tag": "Logística",
-      "date": "2026-12-27",
-      "source": "Infobae · Sutran",
-      "url": "https://www.infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino/",
-      "title": "Sutran: paso restringido en Chanchamayo y Canchaque, y cortes en Suyo y Codo del Pozuzo",
-      "summary": "El reporte del 26 de diciembre mantiene restringidas la vía Tarma–Chanchamayo (km 79, San Ramón), por un huaico, y la de Canchaque (Piura), y cortadas la de Suyo (Ayabaca) y la de Codo del Pozuzo (Huánuco). El café de la selva central baja a Lima por San Ramón: conviene confirmar el paso antes de despachar."
+      "date": "2026-12-28",
+      "source": "Panamericana · Sutran",
+      "url": "https://m.panamericana.pe/24horas/nacionales/479316-sutran-reporta-26-carreteras-bloqueadas-huaicos-pais",
+      "title": "Sutran cuenta 26 puntos con el tránsito cortado, entre ellos la vía Chiclayo–Santa Cruz",
+      "summary": "El reporte suma 26 puntos interrumpidos y 13 restringidos por las lluvias: en Cajamarca, la vía entre Chiclayo y Santa Cruz por la quebrada La Chorrera; en Piura, el tramo Tambogrande–Sullana, que colapsó; y en Huánuco, San Juan del Codo. Conviene confirmar la ruta antes de despachar café hacia Paita o la costa."
+    },
+    {
+      "id": "n52",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-28",
+      "source": "NewsAgent · Nasdaq",
+      "url": "https://newsagentdata.com/news/a/1538149142-arabica-coffee-declines-with-the-brazilian-real",
+      "title": "El arábica baja 1,8 % el lunes por la debilidad del real brasileño",
+      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el 28 de diciembre y quedó cerca de 287,80 ¢/lb, desde los 293,15 ¢ del jueves 24; Londres no operó por feriado. La baja alivia algo las compras por fijar en Perú, aunque el precio sigue por encima del de mediados de mes (unos 271 ¢)."
     },
     {
       "id": "p92",
@@ -28,36 +51,6 @@
       "url": "https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251",
       "title": "Reabre la Interoceánica en San Gabán, solo de 6 a. m. a 6 p. m.",
       "summary": "Tras cinco días de cierre por el huaico del 21 de diciembre, que deja 79 fallecidos, la vía de Puno a Madre de Dios volvió a abrir con paso solo diurno porque siguen los derrumbes. El tramo está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero muestra lo frágiles que son las rutas de la selva sur."
-    },
-    {
-      "id": "p93",
-      "scope": "pe",
-      "regiones": [
-        "cajamarca",
-        "piura",
-        "huanuco",
-        "pasco",
-        "junin",
-        "cusco",
-        "puno",
-        "ayacucho"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-26",
-      "source": "Gestión · COEN",
-      "url": "https://gestion.pe/peru/lluvias-de-moderada-a-fuerte-intensidad-afectaran-la-costa-norte-y-sierra-hasta-el-martes-29-de-diciembre-noticia/",
-      "title": "Nuevo aviso de lluvias del 27 al 29 de diciembre: hasta 45 mm diarios en la sierra norte",
-      "summary": "El aviso N.° 540 prevé de 10 a 45 mm por día en la sierra norte, de 5 a 18 mm en la sierra centro, de 10 a 22 mm en la sierra sur y de 20 a 100 mm en la costa norte, con 19 departamentos expuestos. Puede demorar los despachos de Cajamarca y Piura hacia Paita y obliga a vigilar la humedad del café en bodega."
-    },
-    {
-      "id": "n50",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-25",
-      "source": "Startup Fortune · Barchart",
-      "url": "https://startupfortune.com/coffee-prices-jump-5-as-a-dry-brazil-forecast-overshadows-a-record-crop/",
-      "title": "El arábica se frena antes de Navidad tras saltar 5,4 % por el pronóstico seco en Brasil",
-      "summary": "El contrato de marzo subió 15,05 ¢ el miércoles 23, hasta 295,45 ¢/lb, y el jueves 24 cedió 0,8 % tras marcar un máximo de ocho semanas. Casi no se espera lluvia en el sur de Minas Gerais antes del 4 de enero, y los inventarios certificados bajaron a 450.415 sacos: el alza encarece las compras por fijar en Perú."
     },
     {
       "id": "n46",
@@ -167,19 +160,6 @@
       "url": "https://inforegion.pe/de-exigencia-sostenible-europea-a-una-oportunidad-comercial-peru-traza-su-hoja-de-ruta-hacia-el-2027-frente-al-eudr/",
       "title": "A días de que empiece a aplicarse el EUDR, Perú supera las 213 mil parcelas geolocalizadas",
       "summary": "El Midagri informó de más de 213.000 parcelas agrícolas geolocalizadas gratis en 13 regiones y anunció una segunda fase; el Mincetur prepara un protocolo para atender notificaciones ligadas al reglamento europeo contra la deforestación, cuyo plazo formal empieza el 30 de diciembre. Para embarques a la UE conviene pedir ya las coordenadas y la documentación de cada lote."
-    },
-    {
-      "id": "p90",
-      "scope": "pe",
-      "regiones": [
-        "amazonas"
-      ],
-      "tag": "Agricultura",
-      "date": "2026-12-14",
-      "source": "Diario Ahora · Devida",
-      "url": "https://ahora.com.pe/policiales/devida-modelo-cooperativo-caficultores-luya-ocumal",
-      "title": "Devida asiste a 1.299 caficultores del Utcubamba y la cooperativa Ocumal envía muestras a Australia",
-      "summary": "Según Devida, 1.299 caficultores de la cuenca del Utcubamba (Amazonas) reciben por primera vez asistencia técnica, con 35 profesionales en seis distritos. La cooperativa Ocumal, de Luya, participó en un envío de muestras de café verde a Melbourne: una opción de origen para quien busca lotes de Amazonas."
     }
   ]
 }

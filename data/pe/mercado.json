@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T11:49:07Z",
+  "updatedAt": "2026-12-29T11:49:09Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.491,
+      "value": 3.5,
       "dec": 3,
       "unit": "PEN/USD",
-      "change": -0.003,
+      "change": 0.009,
       "chgDec": 3,
-      "asOf": "2026-12-24",
-      "source": "BCRP · Gestión",
-      "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-jueves-24-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+      "asOf": "2026-12-28",
+      "source": "BCRP · El Comercio",
+      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-lunes-28-de-diciembre-tipo-de-cambio-compra-y-venta-segun-bcrp-sbs-cotizacion-lbposting-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El jueves 24 de diciembre cerró en S/3,491 según el BCRP (vía Gestión; El Comercio da el mismo cierre), S/0,003 menos que el miércoles 23 (S/3,494): en diciembre va de S/3,466 a S/3,494. Es el último dato disponible: el viernes 25 fue feriado y el cierre del lunes 28 aún no sale. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El lunes 28 de diciembre cerró en S/3,500 según el BCRP (vía El Comercio; Infobae da la misma cifra para la venta interbancaria), S/0,009 más que el jueves 24 (S/3,491): en diciembre va de S/3,466 a S/3,500, el máximo del mes. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–nov 2026",

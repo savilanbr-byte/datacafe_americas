@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:49:07Z",
+  "updatedAt": "2026-12-29T11:49:09Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -23,28 +23,28 @@
   },
   "impactos": [
     "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias siguen al cierre del año: el aviso N.° 540 prevé del 27 al 29 de diciembre de 10 a 45 mm diarios en la sierra norte y hasta 100 mm en la costa norte. La Sutran reportaba el 26 de diciembre paso restringido en San Ramón (Chanchamayo) y Canchaque, y cortes en Suyo (Ayabaca) y Codo del Pozuzo: conviene prever demoras en los últimos despachos hacia Paita y el Callao, y cuidar la humedad del café en bodega.",
+    "Las lluvias siguen al cierre del año: el Senamhi prevé hasta 70 mm diarios en la selva alta de Huánuco y nivel naranja en Leoncio Prado el 1 de enero. La Sutran contaba el 28 de diciembre 26 puntos con el tránsito cortado, entre ellos Chiclayo–Santa Cruz (Cajamarca), Tambogrande–Sullana (Piura) y San Juan del Codo (Huánuco): conviene prever demoras en los últimos despachos hacia la costa y cuidar la humedad del café en bodega.",
     "En el sur, la Interoceánica reabrió en San Gabán (Carabaya, Puno) tras cinco días cortada, pero solo de 6 a. m. a 6 p. m. porque siguen los derrumbes: la salida del café de la selva sur es frágil. El agua ayuda a la floración y el cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor; conviene seguir de cerca el cuajado antes de cerrar contratos de 2027.",
     "Con El Niño costero extraordinario ahora hasta marzo de 2027 (ENFEN, comunicado del 14 de diciembre, un mes más que en noviembre) y El Niño fuerte en el Pacífico central, el riesgo de lluvias excesivas en el norte cafetero (Jaén, San Ignacio, Huancabamba) se extiende a todo el verano; en cambio, el ENFEN prevé caudales bajo lo normal en la Amazonía central y sur. Para la campaña 2027 la JNC aún espera recuperación (unas 270 mil t), pero esa cifra depende de cómo pase el cuajado.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones a la baja (US$ 1.416 M al 15 de diciembre, −23 %, con 13 % menos volumen, según aduanas vía FreshFruit), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-27",
-    "headline": "SENAMHI: lluvias de moderada a extrema intensidad en la sierra norte y la selva central hasta el 28 de diciembre, y aviso N.° 540 para la costa norte y la sierra del 27 al 29. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
+    "asOf": "2026-12-29",
+    "headline": "SENAMHI: lluvias fuertes en la selva de Huánuco del 29 de diciembre al 1 de enero, con nivel naranja el viernes en Leoncio Prado; el aviso N.° 540 para la costa norte y la sierra vence hoy, 29. ENFEN (comunicado N.° 22-2026, 14-dic): El Niño costero seguiría en magnitud extraordinaria hasta marzo de 2027",
     "items": [
-      "Aviso N.° 540 (vía Gestión, 26-dic): del domingo 27 al martes 29 de diciembre se esperan por día de 10 a 45 mm en la sierra norte, de 5 a 18 mm en la sierra centro, de 10 a 22 mm en la sierra sur y de 20 a 100 mm en la costa norte, en 19 departamentos, entre ellos Cajamarca, Piura, Junín, Pasco, Huánuco, Cusco, Puno y Ayacucho.",
-      "SENAMHI (vía Infobae, 27-dic): de las 13:00 del domingo 27 a las 13:00 del lunes 28 prevé en la selva lluvias de ligera a extrema intensidad, sobre todo en la selva central; el aviso nombra a Junín, Pasco y Huánuco, con descargas eléctricas y ráfagas de viento.",
+      "Selva de Huánuco (vía Diario Ahora, 29-dic): nivel amarillo del martes 29 al jueves 31 y naranja el viernes 1 de enero en buena parte de Leoncio Prado y un sector de Puerto Inca, con hasta 70 mm por día en selva alta y 85 mm en selva baja; en la sierra de Huánuco, lluvias moderadas desde el miércoles 30.",
+      "Aviso N.° 540 (vía Gestión, 26-dic), hasta hoy martes 29: por día, de 10 a 45 mm en la sierra norte, de 5 a 18 mm en la sierra centro, de 10 a 22 mm en la sierra sur y de 20 a 100 mm en la costa norte.",
       "ENFEN (comunicado N.° 22-2026 del 14-dic, vía La República): El Niño costero, de magnitud extraordinaria, se mantendría así hasta marzo de 2027, bajaría a fuerte entre abril y mayo y acabaría entre julio y agosto; prevé lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajo lo normal en la Amazonía central y sur. Próximo comunicado: 30 de diciembre."
     ],
     "links": [
       {
-        "t": "Aviso 540 · Gestión (26-dic)",
-        "url": "https://gestion.pe/peru/lluvias-de-moderada-a-fuerte-intensidad-afectaran-la-costa-norte-y-sierra-hasta-el-martes-29-de-diciembre-noticia/"
+        "t": "Huánuco · Diario Ahora (29-dic)",
+        "url": "https://ahora.com.pe/regional/alerta-lluvias-fuertes-y-rayos-en-huanuco-hasta-ano-nuevo"
       },
       {
-        "t": "SENAMHI · Infobae (27-dic)",
-        "url": "https://www.infobae.com/peru/2026/12/27/senamhi-alerta-por-lluvias-de-extrema-intensidad-en-varias-regiones-del-peru-conoce-las-zonas-afectadas-hasta-el-lunes-28-de-diciembre/"
+        "t": "Aviso 540 · Gestión (26-dic)",
+        "url": "https://gestion.pe/peru/lluvias-de-moderada-a-fuerte-intensidad-afectaran-la-costa-norte-y-sierra-hasta-el-martes-29-de-diciembre-noticia/"
       },
       {
         "t": "ENFEN · La República (14-dic)",
