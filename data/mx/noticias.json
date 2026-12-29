@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-28T11:49:28Z",
+  "updatedAt": "2026-12-29T11:48:11Z",
   "items": [
+    {
+      "id": "n51",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-29",
+      "source": "Doanh Nghiệp Hội Nhập",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-29122026-gia-ca-phe-trong-nuoc-giam-400-dongkg-arabica-the-gioi-lao-doc-157858.html",
+      "title": "El arábica cae 1,8 % a 287,80 ¢/lb tras el feriado; el robusta sigue en 2.889 USD/t",
+      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el lunes 28, presionado por la mayor oferta: las exportaciones mundiales de café verde subieron 14 % en octubre, a 10,84 millones de sacos, según la OIC. En Vietnam el grano bajó a 74.300–75.000 dongs por kilo. La referencia para fijar café mexicano se aleja del máximo de ocho semanas (297,50) del 24-dic."
+    },
     {
       "id": "m75",
       "scope": "mx",
@@ -16,8 +26,22 @@
       "date": "2026-12-28",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN prevé lluvias de 50–75 mm este lunes y martes en el norte de Chiapas, el sur de Veracruz y el este de Oaxaca, y heladas en las sierras hasta el jueves 31",
-      "summary": "El frente frío 15 deja 50–75 mm el lunes 28 en las tres zonas; el martes siguen en Chiapas y Veracruz (25–50 mm en Oaxaca) y el miércoles bajan a 25–50 mm. Habrá heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca hasta el jueves 31: espera secado lento al sol toda la semana y revisa la humedad de los lotes."
+      "title": "El SMN baja la lluvia a 25–50 mm en el norte de Chiapas y el sur de Veracruz, pero extiende las heladas en las sierras hasta el amanecer del sábado 2",
+      "summary": "El frente frío 15 se aleja: quedan 25–50 mm el martes 29 y el miércoles 30 en Chiapas y el sur de Veracruz (y el martes en el este de Oaxaca), y el viernes 1 bajan a 5–25 mm. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y San Luis Potosí: el secado al sol mejora hacia el fin de semana, pero revisa daños en los lotes más altos."
+    },
+    {
+      "id": "m86",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "robusta-chiapas"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-28",
+      "source": "El Orbe",
+      "url": "https://elorbe.com/portada/2026/12/28/empresas-comercializadoras-del-soconusco-unifican-precio-del-cafe-robusta-a-53-pesos-por-kilo.html",
+      "title": "Más comercializadoras del Soconusco igualan los 53 pesos por kilo de robusta pactados con Nestlé",
+      "summary": "Según el productor Julio César Castillo, otras empresas ya pagan 53 MXN/kg por grano con 12 % de humedad, rendimiento de 57,5 y máximo 16 % de mancha; la nota no las nombra y hace una semana otro líder decía que los intermediarios pagaban 48. En enero empiezan las mesas para fijar el precio de 2027-28: toma 53 como referencia para comprar robusta en la zona."
     },
     {
       "id": "m83",
@@ -33,16 +57,6 @@
       "url": "https://xeu.mx/veracruz/1445074/suspenden-la-navegacin-en-costas-del-puerto-veracruz-por-norte-fuerte-de-cuanto",
       "title": "El puerto de Veracruz vuelve a cerrar a la navegación por el norte del frente frío 15, un día después de reabrir",
       "summary": "La Capitanía de Puerto suspendió el domingo 27 la navegación de barcos grandes y pequeños, con rachas previstas de 65 a 80 km/h y sin hora de reapertura; el puerto había reabierto el sábado 26 tras el frente 14. Confirma con la naviera los embarques de café de fin de año."
-    },
-    {
-      "id": "n50",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-24",
-      "source": "Matrix News",
-      "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
-      "title": "El arábica toca un máximo de ocho semanas y cierra en 293,15 ¢/lb; el robusta sube a 2.889 USD/t",
-      "summary": "El contrato de marzo en Nueva York llegó a 297,50 ¢/lb el 24-dic y cerró con baja de 0,8 %, tras subir 5,4 % el día anterior por el tiempo seco y cálido en Brasil; el robusta ganó 1,1 % porque los productores de Vietnam retienen grano. Londres reabre el martes 29; el café mexicano se fija por ahora con una referencia cercana a 293 ¢/lb."
     },
     {
       "id": "m84",
@@ -158,34 +172,6 @@
       "url": "https://revistaflow.com/mexico-cafe-robusta-produccion-usda-diciembre-2026/",
       "title": "El USDA calcula 4,135 millones de sacos para México en 2026-27, con más robusta",
       "summary": "El informe de diciembre del USDA prevé 3,575 millones de sacos de arábica (−5.000) y 560.000 de robusta (+60.000), apenas 55.000 sacos más que en 2025-26. La cifra choca con las organizaciones que esperan hasta 30 % menos café en Veracruz y la Costa-Sierra de Chiapas, así que conviene contrastar volúmenes por región antes de comprometer embarques."
-    },
-    {
-      "id": "m71",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Industria",
-      "date": "2026-12-14",
-      "source": "Diario del Soconusco",
-      "url": "https://diariodelsoconusco.com/hay-incertidumbre-en-cafes-de-especialidad-en-el-sector-social/",
-      "title": "Organizaciones del Soconusco dicen que el acuerdo con Nestlé deja fuera al café orgánico y al arábica",
-      "summary": "CASFA y la Red Maya de Organizaciones Orgánicas señalan que el pago de 53 pesos por kilo beneficia a unos 6.000 productores de robusta de 125.000 unidades de producción (≈5 %), que Nestlé solo compra café con certificación 4C y que su premio al orgánico es de 135 dólares sobre el precio internacional; piden separar los padrones de robusta y arábica. Para el comprador, la oferta de arábica orgánico del Soconusco queda sin precio de referencia oficial."
-    },
-    {
-      "id": "m80",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-14",
-      "source": "El Orbe",
-      "url": "https://elorbe.com/al-instante/2026/12/14/sigue-la-escasez-de-mano-de-obra-en-los-campos-de-cultivo-cafeticultores-2.html",
-      "title": "Llegan menos jornaleros de Guatemala a las fincas del Soconusco y el corte se encarece",
-      "summary": "Productores de Tapachula cuentan que contratan trabajadores mexicanos, que piden pagos más altos por el corte y el mantenimiento, mientras los jóvenes de la sierra migran al norte del país; la nota no da montos. Con menos cortadores, el café del Soconusco puede salir más lento y con mayor costo."
     }
   ]
 }
