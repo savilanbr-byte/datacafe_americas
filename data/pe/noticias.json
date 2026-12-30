@@ -1,18 +1,69 @@
 {
-  "updatedAt": "2026-12-29T11:49:09Z",
+  "updatedAt": "2026-12-30T11:50:18Z",
   "items": [
     {
-      "id": "p96",
+      "id": "n54",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-30",
+      "source": "Reuters · Global Banking & Finance",
+      "url": "https://www.globalbankingandfinance.com/explainer-what-europes-anti-deforestation-law-affect-coffee/",
+      "title": "Entra en vigor el EUDR: el café que llega a la UE debe rastrearse hasta la parcela",
+      "summary": "Desde el 30 de diciembre las empresas grandes y medianas deben probar que el café no viene de tierras deforestadas después de 2020 y que cumple las leyes del país de origen; la mayoría de las micro y pequeñas tiene hasta el 30 de junio de 2027. La UE compra cerca del 40 % del café importado en el mundo: pide coordenadas y documentos de cada lote peruano antes del embarque."
+    },
+    {
+      "id": "p98",
       "scope": "pe",
       "regiones": [
-        "huanuco"
+        "cajamarca",
+        "amazonas",
+        "san-martin",
+        "piura",
+        "junin",
+        "pasco",
+        "huanuco",
+        "cusco",
+        "puno",
+        "ayacucho"
       ],
       "tag": "Clima",
       "date": "2026-12-29",
-      "source": "Diario Ahora · Senamhi",
-      "url": "https://ahora.com.pe/regional/alerta-lluvias-fuertes-y-rayos-en-huanuco-hasta-ano-nuevo",
-      "title": "Lluvias fuertes en la selva de Huánuco hasta el 1 de enero, con alerta naranja en Leoncio Prado",
-      "summary": "El aviso del Senamhi empieza en amarillo el martes 29 y sube a naranja el viernes 1 en buena parte de Leoncio Prado y un sector de Puerto Inca, con hasta 70 mm diarios en selva alta y 85 mm en selva baja. Puede cortar caminos de finca y demorar el despacho de café desde Tingo María."
+      "source": "Exitosa · Senamhi",
+      "url": "https://www.exitosanoticias.pe/actualidad/senamhi-anuncia-lluvias-extremas-pleno-ano-nuevo-26-departamentos-conoce-regiones-seran-afectadas-n191373",
+      "title": "Lluvias fuertes en todas las regiones cafeteras hasta el 1 de enero",
+      "summary": "El aviso 543 del Senamhi prevé en la selva hasta 80 mm diarios el 30 y 31 de diciembre y hasta 90 mm el viernes 1 en el norte y centro; el 544 suma hasta 80 mm en la sierra norte y 120 mm en la costa norte. Hay riesgo de cortes de ruta y de humedad en el pergamino almacenado."
+    },
+    {
+      "id": "p99",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-29",
+      "source": "Gestión · Central Café & Cacao",
+      "url": "https://gestion.pe/g-de-gestion/reportaje/duenos-de-cafeteria-puma-cafe-entran-al-negocio-de-energizantes-y-apuntan-a-chile-para-primer-envio-noticia/",
+      "title": "La Central Café & Cacao espera 5,5 millones de quintales en 2027, si llueve con regularidad",
+      "summary": "La central calcula que 2026 no llegará a 4,8 millones de quintales, frente a 5,4 millones en 2025. La nota sitúa el diferencial de los cafés certificados en unos US$ 60 por quintal sobre la Bolsa de Nueva York, una referencia útil para negociar."
+    },
+    {
+      "id": "p100",
+      "scope": "pe",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-29",
+      "source": "Revista Flow · USDA",
+      "url": "https://revistaflow.com/peru-mantendria-su-cosecha-de-cafe-cerca-de-4-8-millones-de-sacos-en-2026-2027/",
+      "title": "El USDA mantiene la cosecha peruana 2026/27 en 4,78 millones de sacos, por encima de lo que ve el gremio",
+      "summary": "El balance de diciembre del USDA prevé 4,78 millones de sacos de 60 kg (286.800 t), apenas 0,3 % más que en 2025/26. La JNC estima 4,08 millones para 2026: los periodos no son idénticos, pero la brecha aconseja no dar por segura una oferta holgada."
+    },
+    {
+      "id": "n53",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-29",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil/",
+      "title": "El arábica cae otro 1,7 % y cierra en 282,85 ¢ por libra",
+      "summary": "El contrato de marzo en Nueva York perdió 4,95 ¢ el martes 29 de diciembre por el dólar firme, la corrección tras el máximo de dos meses y lluvias oportunas en Brasil; la robusta cortó en Londres una racha de ocho alzas. Mejora un poco el momento para fijar compras en Perú, aunque el clima brasileño aún puede mover el precio."
     },
     {
       "id": "p97",
@@ -30,16 +81,6 @@
       "summary": "El reporte suma 26 puntos interrumpidos y 13 restringidos por las lluvias: en Cajamarca, la vía entre Chiclayo y Santa Cruz por la quebrada La Chorrera; en Piura, el tramo Tambogrande–Sullana, que colapsó; y en Huánuco, San Juan del Codo. Conviene confirmar la ruta antes de despachar café hacia Paita o la costa."
     },
     {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-28",
-      "source": "NewsAgent · Nasdaq",
-      "url": "https://newsagentdata.com/news/a/1538149142-arabica-coffee-declines-with-the-brazilian-real",
-      "title": "El arábica baja 1,8 % el lunes por la debilidad del real brasileño",
-      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el 28 de diciembre y quedó cerca de 287,80 ¢/lb, desde los 293,15 ¢ del jueves 24; Londres no operó por feriado. La baja alivia algo las compras por fijar en Perú, aunque el precio sigue por encima del de mediados de mes (unos 271 ¢)."
-    },
-    {
       "id": "p92",
       "scope": "pe",
       "regiones": [
@@ -51,6 +92,19 @@
       "url": "https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251",
       "title": "Reabre la Interoceánica en San Gabán, solo de 6 a. m. a 6 p. m.",
       "summary": "Tras cinco días de cierre por el huaico del 21 de diciembre, que deja 79 fallecidos, la vía de Puno a Madre de Dios volvió a abrir con paso solo diurno porque siguen los derrumbes. El tramo está en Carabaya y no en Sandia, la provincia cafetera de Puno, pero muestra lo frágiles que son las rutas de la selva sur."
+    },
+    {
+      "id": "p101",
+      "scope": "pe",
+      "regiones": [
+        "junin"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-26",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/peru/junin/nuevo-huaico-interrumpe-carretera-en-san-ramon-junin-y-deja-danos-materiales-un-dia-despues-de-navidad-ultimas-noticia/",
+      "title": "Un huaico en San Ramón deja con paso restringido la vía Tarma–Chanchamayo",
+      "summary": "El deslizamiento del 26 de diciembre cerca del túnel Yanango afectó la ruta PE-22B entre los kilómetros 77 y 80; Provías habilitó un solo carril. Es la salida de la selva central hacia Lima y el Callao: confirma el estado de la vía antes de despachar."
     },
     {
       "id": "n46",
@@ -103,63 +157,6 @@
       "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/",
       "title": "Al 15 de diciembre, el café suma US$ 1.416 millones exportados y cae al cuarto lugar de la agroexportación",
       "summary": "Entre el 1 de enero y el 15 de diciembre de 2026 Perú exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en el mismo periodo de 2025; los envíos a EE. UU. cayeron US$ 176 M y la palta ya lo supera. FreshFruit prevé que el precio siga bajando en 2027 por la gran cosecha de Brasil."
-    },
-    {
-      "id": "p94",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-15",
-      "source": "Tu Diario Huánuco · INEI",
-      "url": "https://tudiariohuanuco.pe/actualidad/importaciones-8-exportaciones-9-8-octubre-2026-inei-cobre-cafe-huanuco/",
-      "title": "INEI: el volumen exportado de café cayó 29,2 % en octubre",
-      "summary": "Según el informe del INEI del 14 de diciembre, el café explica la mayor parte de la caída de 34,5 % en el volumen agrícola exportado en octubre de 2026 frente a octubre de 2025. Confirma que la campaña cierra con poco café por embarcar."
-    },
-    {
-      "id": "p95",
-      "scope": "pe",
-      "regiones": [
-        "junin"
-      ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-14",
-      "source": "Agro Perú",
-      "url": "https://www.agroperu.pe/taza-de-excelencia-peru-2026-caficultor-de-pangoa-vendio-microlote-de-cafe-por-24-405/",
-      "title": "Un microlote de Pangoa, Junín, se vende a US$ 90,39 el kilo en la Taza de Excelencia",
-      "summary": "El lote de 270 kilos, con 88,62 puntos y cultivado a 1.914 metros, sumó US$ 24.405,25 y fue comprado por George Howell Coffee y Cometeer, de Estados Unidos; en 2025 el productor había vendido por US$ 12.293,32. La selva central gana visibilidad en microlotes."
-    },
-    {
-      "id": "p71",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-14",
-      "source": "FreshFruit · aduanas",
-      "url": "https://freshfruit.pe/2026/12/14/exportaciones-de-cafe-el-precio-se-desinfla-al-cierre-de-la-campana-2026/",
-      "title": "Exportación de café suma US$ 1.358 millones hasta noviembre y el precio cae a US$ 5,35 por kilo",
-      "summary": "De enero a noviembre de 2026 Perú exportó 205.123 t de café (−10 %) por US$ 1.357,9 M (−21 %), a US$ 6,62 por kg; solo en noviembre salieron 19.292 t (−39 %) a US$ 5,35 por kg, el precio más bajo desde noviembre de 2024. Para diciembre se esperan unas 14.500 t (−40 %) a cerca de US$ 5 por kg, señal de que queda poco café disponible en origen."
-    },
-    {
-      "id": "p72",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Clima",
-      "date": "2026-12-14",
-      "source": "La República · ENFEN",
-      "url": "https://larepublica.pe/sociedad/2026/12/14/el-nino-seguira-con-intensidad-extraordinaria-hasta-marzo-y-sus-efectos-se-sentiran-hasta-agosto-alerta-enfen-1158416",
-      "title": "El ENFEN extiende hasta marzo de 2027 el Niño costero extraordinario; sus efectos durarían hasta agosto",
-      "summary": "En su comunicado N.° 22-2026, el ENFEN prevé que El Niño costero siga en magnitud extraordinaria hasta marzo, baje a fuerte entre abril y mayo y termine entre julio y agosto de 2027, con lluvias muy sobre lo normal en la costa y la vertiente occidental y caudales bajos en la Amazonía central y sur. Para la campaña 2027 implica más riesgo de lluvias excesivas en el norte cafetero durante la floración y el inicio de la cosecha."
-    },
-    {
-      "id": "p80",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-14",
-      "source": "Inforegión",
-      "url": "https://inforegion.pe/de-exigencia-sostenible-europea-a-una-oportunidad-comercial-peru-traza-su-hoja-de-ruta-hacia-el-2027-frente-al-eudr/",
-      "title": "A días de que empiece a aplicarse el EUDR, Perú supera las 213 mil parcelas geolocalizadas",
-      "summary": "El Midagri informó de más de 213.000 parcelas agrícolas geolocalizadas gratis en 13 regiones y anunció una segunda fase; el Mincetur prepara un protocolo para atender notificaciones ligadas al reglamento europeo contra la deforestación, cuyo plazo formal empieza el 30 de diciembre. Para embarques a la UE conviene pedir ya las coordenadas y la documentación de cada lote."
     }
   ]
 }
