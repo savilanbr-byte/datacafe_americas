@@ -1,41 +1,52 @@
 {
-  "updatedAt": "2026-12-29T11:47:39Z",
+  "updatedAt": "2026-12-30T11:47:28Z",
   "items": [
     {
-      "id": "n57",
+      "id": "n60",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-28",
-      "source": "Investing.com (Reuters)",
-      "url": "https://br.investing.com/news/commodities-news/cafe-arabica-se-afasta-da-maxima-de-oito-semanasacucar-tambem-cai-2161928",
-      "title": "El arábica baja 1,8 % el lunes, a 287,8 ¢/lb, y se aleja de su máximo de ocho semanas",
-      "summary": "Nueva York perdió 5,35 ¢ el 28 de diciembre, tras tocar 297,50 ¢ el jueves, porque el impulso por el clima de Brasil se enfrió; Climatempo aún prevé una semana seca y calurosa en la mayoría de las zonas cafeteras. Londres no operó por feriado. La baja da un respiro para fijar café salvadoreño, pero el clima brasileño puede volver a subir el precio."
+      "tag": "Regulación",
+      "date": "2026-12-30",
+      "source": "RTÉ",
+      "url": "https://www.rte.ie/news/europe/2026/1230/1604292-eu-deforestation-world/",
+      "title": "Entró en vigor la norma europea contra la deforestación, tras dos aplazamientos",
+      "summary": "Desde hoy, 30 de diciembre, las empresas grandes y medianas que importan café a la Unión Europea deben presentar coordenadas GPS e imágenes satelitales del origen; las más pequeñas tienen hasta el 30 de junio de 2027. Si llevas café salvadoreño a Europa, pide al exportador la geolocalización de las fincas antes de embarcar."
     },
     {
-      "id": "s55",
+      "id": "n59",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-29",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil",
+      "title": "El arábica cae 1,7 % el martes, a 282,85 ¢/lb, por las lluvias en Brasil y el dólar firme",
+      "summary": "El contrato de marzo perdió 4,95 ¢ el 29 de diciembre, en una corrección después de tocar la semana pasada su nivel más alto en dos meses; Londres también bajó y cortó ocho alzas seguidas. Es un mejor momento para fijar café salvadoreño que la semana pasada, aunque El Niño y las compras de fondos por el rebalanceo anual de índices pueden volver a empujar el precio."
+    },
+    {
+      "id": "s56",
       "scope": "sv",
       "regiones": [
         "apaneca-ilamatepec",
         "alotepec-metapan",
-        "cacahuatique",
-        "tecapa-chinameca"
+        "tecapa-chinameca",
+        "cacahuatique"
       ],
       "tag": "Clima",
-      "date": "2026-12-28",
-      "source": "Diario El Salvador (MARN)",
-      "url": "https://diarioelsalvador.com/depais/vientos-nortes-provocaran-rafagas-de-hasta-55-km-h-en-el-salvador/891407",
-      "title": "Los nortes siguen: ráfagas de 40 a 55 km/h el lunes y calor de hasta 38 °C en oriente",
-      "summary": "El MARN pronosticó para el 28 de diciembre vientos de 10 a 20 km/h, con las ráfagas más fuertes en zonas altas, volcanes, montañas del norte y sectores fronterizos de occidente y oriente, y madrugadas por debajo de 20 °C en altura. El aire seco ayuda al secado en patio, pero el viento puede tumbar fruta madura en plena corta."
+      "date": "2026-12-29",
+      "source": "MARN",
+      "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
+      "title": "Los nortes durarán hasta el 2 de enero y se refuerzan el jueves, con ráfagas de 40 a 60 km/h",
+      "summary": "El informe especial n.º 8 del MARN prevé ráfagas de 30 a 50 km/h el miércoles 30 y de 40 a 60 km/h el jueves 31, sin lluvia; el flujo del este volvería el fin de semana. El tiempo seco ayuda al patio, pero el viento puede tumbar fruta madura en las zonas altas en plena corta."
     },
     {
-      "id": "n58",
-      "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-24",
-      "source": "Pymenoticias (PROCOMER)",
-      "url": "https://www.pymenoticias.com/post/reglamento-europeo-antideforestacion-eudr-cafe-cacao-palma",
-      "title": "La norma europea contra la deforestación se aplica desde este miércoles 30 de diciembre",
-      "summary": "Un aviso de PROCOMER (Costa Rica) recuerda que rige el 30 de diciembre para empresas grandes y medianas y el 30 de junio de 2027 para la mayoría de las micro y pequeñas. El importador necesita la geolocalización de todas las parcelas y la prueba de que no hubo deforestación después del 31 de diciembre de 2020: si llevas café salvadoreño a Europa, pide esos datos antes de embarcar."
+      "id": "s57",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-29",
+      "source": "Diario El Salvador (BCR)",
+      "url": "https://diarioelsalvador.com/dedinero/el-cafe-y-el-azucar-impulsaron-las-exportaciones-de-el-salvador/891588",
+      "title": "Estados Unidos compró US$109,4 millones de café salvadoreño en 2026, el 59 % del total",
+      "summary": "Le siguen Bélgica (US$13,1 millones), Reino Unido (US$8,1 millones), Arabia Saudita (US$7,6 millones), Italia (US$6,5 millones) y Japón (US$6,2 millones), sobre US$185,3 millones exportados a un promedio de US$328 por quintal, según el BCR. Los compradores de la Unión Europea y Asia compiten por un volumen pequeño frente al de Estados Unidos: conviene reservar lotes temprano."
     },
     {
       "id": "s53",
@@ -143,17 +154,6 @@
       "url": "https://diarioelsalvador.com/dedinero/el-cafe-salvadoreno-busca-conquistar-corea-del-sur-con-barismo-y-fotografia/887693",
       "title": "Más de 20 baristas compiten con café salvadoreño en Incheon, Corea del Sur",
       "summary": "La Embajada en Corea del Sur y la Coffee Critics Association organizaron una competencia de barismo y latte art con granos salvadoreños y una muestra fotográfica sobre las fincas del país; no se anunciaron compras ni volúmenes. Suma promoción en un mercado asiático que paga bien por cafés de especialidad."
-    },
-    {
-      "id": "s44",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Cafés especiales",
-      "date": "2026-12-15",
-      "source": "El Diario de Hoy",
-      "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/cafe-salvadoreno-cata-argentina/1308957/2026/",
-      "title": "Café Martínez suma café salvadoreño en Argentina por un convenio con el ISC",
-      "summary": "La cadena argentina Café Martínez incorporó café de El Salvador a su oferta en el marco de un convenio con el ISC, y la Embajada organizó una cata técnica para medios especializados. No se dieron volúmenes; es un canal nuevo de demanda para cafés diferenciados en Sudamérica."
     }
   ]
 }

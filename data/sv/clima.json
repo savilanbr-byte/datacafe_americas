@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:47:39Z",
+  "updatedAt": "2026-12-30T11:47:28Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -28,32 +28,28 @@
   },
   "impactos": [
     "Sin lluvia prevista para hoy ni mañana, siguen las buenas condiciones para el secado en patio en las seis cordilleras, todas en época de corta según el calendario típico.",
-    "Las ráfagas bajan un poco, a 35–45 km/h, pero tras varios días de nortes pueden seguir tumbando fruta madura en las zonas altas de Apaneca-Ilamatepec, Alotepec-Metapán, Cacahuatique y Tecapa-Chinameca: pregunta por fruta caída antes de cerrar volúmenes.",
-    "El oriente se calienta (máxima de 38 °C en San Miguel) y el aire está seco: el café puede secarse demasiado rápido y disparejo, así que pide control de humedad y movimiento frecuente en patio.",
-    "El viento coincide con el feriado de Año Nuevo: la corta puede ir más lenta y retrasar entregas de uva a los beneficios.",
+    "El viento se refuerza el jueves 31 (ráfagas de 40 a 60 km/h) y puede tumbar fruta madura en las zonas altas de Apaneca-Ilamatepec, Alotepec-Metapán, Cacahuatique y Tecapa-Chinameca: pregunta por fruta caída antes de cerrar volúmenes.",
+    "El oriente sigue caliente (máxima de 38 °C en San Miguel) y el aire muy seco: el café puede secarse demasiado rápido y disparejo, así que pide control de humedad y movimiento frecuente en patio.",
+    "Los nortes durarían hasta el sábado 2 de enero y coinciden con el feriado de Año Nuevo: la corta puede ir más lenta y retrasar entregas de uva a los beneficios.",
     "Con El Niño fuerte, el MARN prevé calor sobre lo normal hasta marzo y lluvias establecidas solo a fines de mayo de 2027: hay riesgo para las floraciones y el cuajado de la cosecha 2027-28."
   ],
   "avisos": {
     "source": "MARN",
-    "asOf": "2026-12-29",
-    "headline": "MARN: los nortes siguen el resto de la semana, sin lluvia; ráfagas de hasta 45 km/h el martes 29 y el miércoles 30",
+    "asOf": "2026-12-30",
+    "headline": "MARN: los nortes siguen hasta el sábado 2 de enero, sin lluvia; ráfagas de hasta 60 km/h el jueves 31",
     "items": [
-      "Martes 29: sin lluvias; viento de 10 a 20 km/h con ráfagas de 35 a 45 km/h, más fuertes en zonas altas del norte, occidente y oriente.",
-      "Miércoles 30: sin lluvias; ráfagas de hasta 45 km/h, sobre todo en zonas altas del centro y oriente. Los nortes continuarían el resto de la semana, con noches y madrugadas frescas (informe especial n.º 7).",
-      "Máximas/mínimas del 29: San Miguel 38/22 °C, Nueva Concepción 34/22 °C, San Salvador 32/20 °C, Santa Ana 30/19 °C."
+      "Miércoles 30: sin lluvias; viento de 10 a 20 km/h con ráfagas de 30 a 50 km/h, más fuertes en zonas altas del centro y oriente.",
+      "Jueves 31: sin lluvias; viento de 10 a 25 km/h con ráfagas de 40 a 60 km/h, sobre todo en zonas altas del norte, occidente y oriente. El flujo del este volvería el fin de semana (informe especial n.º 8).",
+      "Máximas/mínimas del 30: San Miguel 38/22 °C, Nueva Concepción 34/22 °C, San Salvador 32/20 °C, Santa Ana 30/19 °C."
     ],
     "links": [
       {
-        "t": "MARN · informe especial n.º 7 de vientos nortes (28 dic)",
+        "t": "MARN · informe especial n.º 8 de vientos nortes (29 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/"
       },
       {
-        "t": "MARN · pronóstico 48 h (29–30 dic)",
+        "t": "MARN · pronóstico 48 h (30–31 dic)",
         "url": "https://www.snet.gob.sv/ver/meteorologia/pronostico/48+horas/"
-      },
-      {
-        "t": "Diario El Salvador · nortes del 28 de diciembre",
-        "url": "https://diarioelsalvador.com/depais/vientos-nortes-provocaran-rafagas-de-hasta-55-km-h-en-el-salvador/891407"
       }
     ]
   },
