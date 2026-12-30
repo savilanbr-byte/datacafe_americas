@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-29T11:47:23Z",
+  "updatedAt": "2026-12-30T11:48:12Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia Banguat",
-      "value": 7.6606,
+      "value": 7.6629,
       "dec": 4,
       "unit": "GTQ/USD",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "source": "Banguat",
       "url": "https://www.banguat.gob.gt/tipo_cambio/",
       "liveUrl": "https://www.banguat.gob.gt/",
       "liveT": "Banguat",
-      "note": "Banguat: Q7,66059 por dólar vigente el martes 29-dic (Q7,66216 el lunes 28). El año abrió en Q7,66451 (La Hora, 16-dic), así que el quetzal casi no varió; en 2026 se ha movido entre Q7,61 y Q7,67.",
-      "change": -0.0016,
+      "note": "Banguat: Q7,66286 por dólar vigente el miércoles 30-dic (Q7,66059 el martes 29). El año abrió en Q7,66451 (La Hora, 16-dic), así que el quetzal casi no varió; en 2026 se ha movido entre Q7,61 y Q7,67.",
+      "change": 0.0023,
       "chgDec": 4
     },
     "expo": {

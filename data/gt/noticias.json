@@ -1,32 +1,42 @@
 {
-  "updatedAt": "2026-12-29T11:47:23Z",
+  "updatedAt": "2026-12-30T11:48:12Z",
   "items": [
     {
-      "id": "n51",
+      "id": "n52",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-29",
-      "source": "Công Thương",
-      "url": "https://congthuong.vn/gia-ca-phe-hom-nay-29-12-2026-giam-nhe-200-400-dong-kg-486956.html",
-      "title": "El arábica cae 1,8 % el lunes, a 287,80 ¢/lb, por la debilidad del real brasileño",
-      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el 28-dic, segunda baja seguida tras el máximo de ocho semanas; el real en su nivel más bajo en una semana anima a Brasil a vender. Londres no operó por feriado y en Vietnam el grano bajó a 74.300–74.600 dongs/kg. Para comprar en Guatemala, la base cede algo, pero el calor seco en Brasil puede devolverle fuerza."
+      "date": "2026-12-30",
+      "source": "Doanh nghiệp & Hội nhập",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-30122026-gia-ca-phe-robusta-arabica-dong-loat-giam-tay-nguyen-giu-gia-cao-157982.html",
+      "title": "El arábica cae 1,7 % el martes, a 282,85 ¢/lb: tercera baja seguida",
+      "summary": "El contrato de marzo en Nueva York perdió 4,95 ¢ el 29-dic y el robusta de marzo bajó 25 USD, a 2.864 USD/t; el real débil anima a Brasil a vender. En Minas Gerais llovió 15,4 mm la semana pasada, 26 % de lo normal, lo que puede frenar la caída. Para comprar en Guatemala, la base baja: revisa las ofertas a precio fijo hechas la semana pasada."
     },
     {
-      "id": "g56",
+      "id": "g58",
       "scope": "gt",
       "regiones": [
         "huehuetenango",
         "san-marcos",
         "atitlan",
-        "coban",
-        "nuevo-oriente"
+        "coban"
       ],
       "tag": "Clima",
-      "date": "2026-12-28",
-      "source": "TV Azteca Guatemala · INSIVUMEH",
-      "url": "https://tvaztecaguate.com/nacionales/2026/12/28/calor-o-frio-insivumeh-informa-sobre-el-pronostico-del-clima-para-fin-de-ano/",
-      "title": "INSIVUMEH: mínimas de 0 a 2 °C en el Altiplano Occidental y hasta 37 °C en Oriente hasta el 1 de enero",
-      "summary": "Del 28-dic al 1-ene el viento del norte afloja y sube el calor de día (35–37 °C en Motagua y valles de Oriente), con madrugadas de 0 a 2 °C en el Altiplano Occidental, neblina y lluvias por la tarde o noche en Alta Verapaz. El secado sigue lento en Cobán; en el Occidente, pregunta por daño de helada en las fincas más altas."
+      "date": "2026-12-29",
+      "source": "Prensa Libre · INSIVUMEH",
+      "url": "https://www.prensalibre.com/guatemala/comunitario/persistira-el-frio-en-el-pais-insivumeh-revela-las-condiciones-para-ano-nuevo/",
+      "title": "INSIVUMEH no ve frentes fríos para Año Nuevo, pero no descarta heladas en Occidente a inicios de enero",
+      "summary": "Se esperan lloviznas intermitentes en Alta Verapaz, Izabal y Petén, y mínimas de 5 a 6 °C, con 2 °C en algunos puntos, en lo más alto de Occidente; el centro y el sur seguirían despejados. El secado se complica en Cobán y es favorable en el centro; en fincas altas de Occidente, pregunta por daño de helada."
+    },
+    {
+      "id": "g59",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Logística",
+      "date": "2026-12-29",
+      "source": "Infobae · AGEXPORT",
+      "url": "https://www.infobae.com/guatemala/2026/12/29/exportadores-de-guatemala-llevaran-cinco-prioridades-de-competitividad-a-los-planes-de-gobierno-para-las-elecciones-de-2027/",
+      "title": "Exportadores: 66 % de las obras viales prioritarias sigue pendiente para 2027",
+      "summary": "De 115 intervenciones viales prioritarias, el Ministerio de Comunicaciones atendió 34 % en 2026, según AGEXPORT, que pondrá infraestructura, energía, trámites, talento y acceso a mercados en su agenda para las elecciones de 2027. La nota no trata del café en particular, pero conviene dejar margen en el transporte de la finca al puerto."
     },
     {
       "id": "g55",
@@ -74,6 +84,17 @@
       "url": "https://emisorasunidas.com/nacional/2026/12/22/bajas-temperaturas-frio-cultivos-ganado-departamentos-guatemala",
       "title": "MAGA: frío nocturno de 2 a 4 °C pone en riesgo cultivos, incluido el café, en seis departamentos",
       "summary": "El mayor impacto se prevé en Huehuetenango, San Marcos, Quetzaltenango, Totonicapán, Sololá y Quiché; el ministerio pide mantener la humedad del suelo y no podar mientras haya riesgo de heladas. Si compras lotes de altura del Occidente, pregunta por daños en la planta y en la fruta antes de cerrar."
+    },
+    {
+      "id": "g57",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-22",
+      "source": "Publinews · Diario de Centro América",
+      "url": "https://www.publinews.gt/noticias/2026/12/22/publican-en-el-diario-oficial-los-salarios-minimos-para-2027/",
+      "title": "El salario mínimo agrícola sube 6 % en 2027: Q126,36 diarios fuera del departamento de Guatemala",
+      "summary": "El Acuerdo Gubernativo 244-2026 fija Q132,12 al día en el departamento de Guatemala y Q126,36 en el resto del país (Q4.018,67 y Q3.843,44 al mes, sin la bonificación de Q250). El alza llega en plena cosecha: puede encarecer el corte y presionar los precios que piden los productores."
     },
     {
       "id": "g44",
@@ -143,19 +164,6 @@
       "summary": "El informe de diciembre prevé 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %), Vietnam 33,2 M y Colombia 13,4 M; el consumo subiría a 179,3 M y los inventarios finales 13,8 % a 25,4 M. Más oferta de arábica brasileño presiona a la baja la bolsa y los diferenciales de Centroamérica."
     },
     {
-      "id": "g45",
-      "scope": "gt",
-      "regiones": [
-        "antigua"
-      ],
-      "tag": "Eventos",
-      "date": "2026-12-17",
-      "source": "Daily Coffee News",
-      "url": "https://dailycoffeenews.com/2026/12/17/sustainable-harvest-bringing-lets-talk-coffee-to-guatemala-in-2027/",
-      "title": "Sustainable Harvest llevará Let's Talk Coffee a Antigua Guatemala en octubre de 2027",
-      "summary": "El encuentro de productores, tostadores y financiadores, organizado por la comercializadora de café verde (hoy de Sucafina), será del 14 al 16 de octubre de 2027, con un taller para productores el 13; es la segunda edición en Guatemala tras la de 2007. Sede y programa aún no se anuncian."
-    },
-    {
       "id": "g43",
       "scope": "gt",
       "regiones": [
@@ -170,17 +178,6 @@
       "url": "https://lahora.gt/nacionales/hgodinez/2026/12/16/temporada-de-frentes-frios-en-guatemala-puede-extenderse-hasta-abril-de-2027-segun-el-insivumeh-now/",
       "title": "INSIVUMEH: la temporada de frentes fríos se extendería hasta abril de 2027, con 17 sistemas",
       "summary": "Se esperan 4 frentes fríos en diciembre, 4 en enero, 3 en febrero, 3 en marzo y 1 en abril, con mínimas de 6 a 8 °C en las zonas altas y más lluvia en el norte y el Caribe. Para quien compra: más días nublados en Cobán frenan el secado y el frío en el Altiplano de Occidente puede dañar fincas altas."
-    },
-    {
-      "id": "g42",
-      "scope": "gt",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-15",
-      "source": "República · Banguat",
-      "url": "https://republica.com/economia/exportaciones-cerrarian-2026-con-alza-cercana-al-8-2000121521170",
-      "title": "El café suma US$1.356 M de enero a octubre de 2026 y sigue como primer producto de exportación",
-      "summary": "Con datos del Banguat, el café acumuló US$1.356,1 M de enero a octubre de 2026 (+12 %), por mayor volumen pese a un precio medio menor; las exportaciones totales de bienes llegaron a US$14.100 M (+7,9 %)."
     }
   ]
 }
