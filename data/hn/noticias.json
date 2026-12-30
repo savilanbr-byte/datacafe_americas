@@ -1,29 +1,51 @@
 {
-  "updatedAt": "2026-12-29T11:48:04Z",
+  "updatedAt": "2026-12-30T11:48:08Z",
   "items": [
     {
-      "id": "n56",
+      "id": "n58",
       "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-29",
-      "source": "Thời báo Tài chính Việt Nam",
-      "url": "https://thoibaotaichinhvietnam.vn/ngay-29-12-gia-ca-phe-quay-dau-giam-ho-tieu-neo-o-muc-cao-209213.html",
-      "title": "El café en Vietnam corrige 200–400 dongs por kilo después de dos semanas de alza",
-      "summary": "El martes 29 el kilo se paga entre 74.300 y 75.000 dongs en las principales zonas productoras, con la mayor baja en Đắk Lắk (74.600). La robusta de marzo sigue en US$2.889/t, 4 % más en la semana: la corrección local es pequeña y por ahora no cambia el piso para los arábicas de mezcla."
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "Doanh nghiệp Kinh tế Xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-30122026-nhan-xo-di-ngang-london-giam-a58397.html",
+      "title": "El arábica cae cerca de 2 % el martes, a unos 282 ¢/lb, y la robusta cede a US$2.862/t",
+      "summary": "El contrato de marzo perdió 5,60 ¢ en Nueva York (−1,95 %) y US$27 en Londres (−0,93 %), mientras el café vietnamita siguió estable en 74.300–75.000 dongs por kilo. El arábica queda unos 15 ¢ por debajo del máximo de 297,50 de la semana pasada: baja la base para fijar el café hondureño."
     },
     {
-      "id": "h60",
+      "id": "n60",
+      "scope": "mundo",
+      "tag": "Regulación",
+      "date": "2026-12-29",
+      "source": "ESG News",
+      "url": "https://esgnews.com/eu-deforestation-regulation-december-2026-start/",
+      "title": "El EUDR empieza a aplicarse el 30 de diciembre para las empresas grandes y medianas",
+      "summary": "La Comisión Europea lo confirmó en un aviso del 15 de diciembre: antes de vender café en la UE hay que presentar una declaración de diligencia debida con la ubicación de las parcelas; la mayoría de las micro y pequeñas empresas tiene plazo hasta el 30 de junio de 2027 y el café soluble entra el 30 de diciembre de 2027. Para comprar en Honduras con destino a Europa, la geolocalización del lote pasa a ser requisito de venta."
+    },
+    {
+      "id": "h61",
       "scope": "hn",
       "regiones": [
-        "opalaca",
         "agalta"
       ],
       "tag": "Clima",
-      "date": "2026-12-28",
-      "source": "Hondudiario · Cenaos",
-      "url": "https://www.hondudiario.com/2026/12/28/lluvias-se-extenderan-hasta-ano-nuevo-y-exhortan-a-tomar-medidas-de-precaucion/",
-      "title": "Cenaos: las lluvias en el norte seguirían hasta fin de año; La Ceiba ya tiene familias evacuadas",
-      "summary": "El Cenaos prevé lluvias también el martes 29 y el miércoles 30, con posible extensión hasta las fiestas de fin de año; La Ceiba acumulaba 60 mm el lunes y el resto del país seguiría frío. Con Puerto Cortés en alerta amarilla y municipios de Santa Bárbara y Yoro en verde, conviene prever secado más lento y posibles demoras de carga."
+      "date": "2026-12-29",
+      "source": "La Prensa · COPECO",
+      "url": "https://www.laprensa.hn/honduras/lluvias-continuaran-copeco-mantiene-alertas-31-de-diciembre-OE33046459",
+      "title": "COPECO extiende las alertas por lluvia en el norte hasta la tarde del jueves 31",
+      "summary": "Atlántida, Colón e Islas de la Bahía quedan en alerta amarilla, y Puerto Cortés, San Pedro Sula, Choloma, Omoa y Olanchito (Yoro) en verde, hasta las 6:00 p. m. del 31. En el occidente, el centro y el oriente solo se esperan lloviznas aisladas, así que el corte podría seguir en la mayoría de las zonas cafetaleras, con secado lento por la nubosidad."
+    },
+    {
+      "id": "h62",
+      "scope": "hn",
+      "regiones": [
+        "agalta"
+      ],
+      "tag": "Logística",
+      "date": "2026-12-29",
+      "source": "Hondudiario",
+      "url": "https://www.hondudiario.com/2026/12/29/honduras-sigue-en-alerta-por-frente-frio-ante-reportes-de-afectaciones-en-el-norte-del-pais/",
+      "title": "Las lluvias inundan zonas de Choloma y El Progreso y dejan comunidades incomunicadas en el litoral",
+      "summary": "Un crique desbordado inundó colonias de Choloma y los ríos afectaron los excampos bananeros de El Progreso (Yoro); en Cortés el acumulado bajaría de unos 70 mm el lunes a 40 mm el martes. La nota no reporta cierres hacia Puerto Cortés, pero conviene confirmar la ruta antes de despachar café esta semana."
     },
     {
       "id": "n57",
@@ -45,16 +67,6 @@
       "url": "https://exportadoresdecafe.com/cifras",
       "title": "Adecafeh: la exportación de la cosecha sube 24 % al 25-dic, pero las ventas ya van 14 % por debajo",
       "summary": "Al 25 de diciembre se habían embarcado 493.000 sacos de 60 kg (643.000 quintales) por US$184,5 M, unos US$287 por quintal según esas cifras; EE. UU. llevó 38,2 % y Alemania 11,8 %. Las ventas suman 759.000 sacos (990.000 quintales), −14 % interanual frente a −10 % una semana antes: hay menos café comprometido que hace un año, lo que puede dar margen para negociar el primer trimestre."
-    },
-    {
-      "id": "n54",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-24",
-      "source": "Matrix News · Mint",
-      "url": "https://web.matrixnews.in/news/of3rjieino2qu/arabica-coffee-falls-after-reaching-an-eight-week-high",
-      "title": "El arábica toca 297,50 ¢/lb, máximo de ocho semanas, y cierra en 293,15; la robusta sube a US$2.889/t",
-      "summary": "El jueves 24 el arábica cedió 2,3 ¢ (−0,8 %) tras el máximo, aunque se mantiene la preocupación por el tiempo seco y caluroso en Brasil durante los próximos 15 días; la robusta ganó 1,1 % porque los productores de Vietnam retienen café. La bolsa sigue por encima de 290 ¢, una base alta para fijar el lavado hondureño, y la sesión vuelve el martes."
     },
     {
       "id": "h59",
