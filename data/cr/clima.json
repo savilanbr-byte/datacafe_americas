@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:47:46Z",
+  "updatedAt": "2026-12-30T11:47:50Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,7 +22,7 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, tienen hasta el miércoles la mejor ventana para cosechar y secar; viernes y sábado las ráfagas de 40–60 km/h pueden tumbar fruta madura: conviene adelantar la recolección y asegurar las camas.",
+    "Valle Central y Valle Occidental, en plena recolección, tienen hoy miércoles buena ventana para cosechar y secar; viernes y sábado las ráfagas de 40–60 km/h pueden tumbar fruta madura: conviene adelantar la recolección y asegurar las camas.",
     "Los Santos sube hacia su pico: al 15 de diciembre había recibido el 32 % de su promedio de dos cosechas. El tiempo seco favorece el secado, pero el viento en las zonas altas puede dejar fruta en el suelo: pide lotes separados y sin fruta caída.",
     "Zona Norte y Guanacaste enfrentan lo más fuerte del viento, con hasta 100 km/h en las montañas el viernes y sábado: espera más fruta caída y retrasos en los últimos lotes.",
     "Pérez Zeledón y Coto Brus, al cierre de su cosecha, siguen con poca lluvia: buen tiempo para terminar de recoger y secar. En Turrialba, en la vertiente del Caribe, las lluvias serán más frecuentes desde el jueves y pueden alargar el secado al sol.",
@@ -30,10 +30,10 @@
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-28",
-    "headline": "IMN: semana seca y ventosa en el Pacífico; el empuje frío n.º 11 llega el jueves y refuerza el viento viernes y sábado",
+    "asOf": "2026-12-29",
+    "headline": "IMN: el viento baja algo el miércoles 30; el empuje frío n.º 11 llega el jueves y lo refuerza viernes y sábado",
     "items": [
-      "Hasta el miércoles: alisios algo más débiles pero con ráfagas, al alejarse el empuje frío n.º 10; poca lluvia en el Pacífico y lluvias débiles y dispersas en el Caribe.",
+      "Miércoles 30: ráfagas de 40–60 km/h en las partes bajas de las regiones Central y Norte y de hasta 85 km/h en las montañas; poca lluvia en el Pacífico y lloviznas o aguaceros dispersos en el Caribe y la Zona Norte.",
       "Viernes 1 y sábado 2: posibles ráfagas de 90–100 km/h en las montañas del Pacífico Norte y de 40–60 km/h en el Valle Central y zonas montañosas, con máximos ocasionales mayores.",
       "Lluvias: más frecuentes en la vertiente del Caribe desde el jueves y durante el fin de semana."
     ],
@@ -43,8 +43,8 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "La Nación · Pronóstico del martes 29",
-        "url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/"
+        "t": "La Nación · Pronóstico del miércoles 30",
+        "url": "https://www.nacion.com/sucesos/vientos-disminuiran-su-intensidad-este-miercoles/ISG7PVGBMNE7NE5UIHDITW5TQU/story/"
       }
     ]
   },

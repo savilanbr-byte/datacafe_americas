@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:47:46Z",
+  "updatedAt": "2026-12-30T11:47:50Z",
   "items": [
     {
       "id": "n127",
@@ -14,37 +14,39 @@
         "zona-norte"
       ],
       "tag": "Producción",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "ICAFE · Café informado",
       "url": "https://www.icafe.cr/sector-cafetalero/comercializacion/cafe-recibido-mensual/",
-      "title": "Los beneficios reportan 807.459 fanegas al 15 de diciembre, 29,6 % más que hace un año",
-      "summary": "Según el reporte del ICAFE con corte al 25-dic, lo recibido ya equivale al 46 % de la cosecha estimada (1,74 millones de fanegas). Los Santos sube 71 % y los dos valles cerca de 35 %, mientras Turrialba cae 28 %; Coto Brus ya recibió el 95 % de su promedio de dos cosechas y Pérez Zeledón el 81 %: queda poco café nuevo en el sur y el grueso está por entrar en Los Santos."
+      "title": "Los beneficios reportan 812.619 fanegas al 15 de diciembre, 30,4 % más que hace un año",
+      "summary": "Según el reporte del ICAFE con corte al 28-dic, lo recibido equivale al 47 % de la cosecha estimada (1,74 millones de fanegas). Los Santos sube 71 %, Valle Occidental 39 % y Valle Central 35 %, mientras Turrialba cae 28 %; Coto Brus ya recibió el 95 % de su promedio de dos cosechas y Pérez Zeledón el 81 %, frente a solo 32 % en Los Santos: allí está la mayor parte del café por entrar."
     },
     {
-      "id": "n128",
+      "id": "n130",
       "scope": "cr",
       "regiones": [
         "valle-central",
+        "valle-occidental",
         "zona-norte",
         "coto-brus",
-        "perez-zeledon"
+        "perez-zeledon",
+        "turrialba"
       ],
       "tag": "Clima",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/",
-      "title": "Martes 29 seco y con alisios fuertes; lloviznas solo al norte y este del Valle Central",
-      "summary": "El IMN prevé poca lluvia en el Pacífico, hasta 36 °C en Liberia y 31 °C en Golfito, y lluvias aisladas en la Zona Norte y el Caribe. Son buenas condiciones para recolectar y secar en el Pacífico, con cuidado por el viento."
+      "url": "https://www.nacion.com/sucesos/vientos-disminuiran-su-intensidad-este-miercoles/ISG7PVGBMNE7NE5UIHDITW5TQU/story/",
+      "title": "El viento afloja el miércoles 30, aunque habrá ráfagas de hasta 85 km/h en las montañas",
+      "summary": "El IMN prevé ráfagas de 40 a 60 km/h en las partes bajas de las regiones Central y Norte, poca lluvia en el Pacífico y lloviznas o aguaceros dispersos en el Caribe y la Zona Norte. Es una buena ventana para recolectar y secar en el Pacífico y el Valle Central antes de que el viento se refuerce el fin de semana."
     },
     {
-      "id": "n129",
+      "id": "n131",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-28",
-      "source": "TipRanks · The Fly",
-      "url": "https://tipranks.com/news/the-fly-commod/arabica-coffee-gives-back-some-gains-from-brazil-weather-rally",
-      "title": "El arábica cede 1,9 % el lunes, a US$2,876 por libra, tras su máximo de ocho semanas",
-      "summary": "El marzo de Nueva York devolvió parte del alza ligada al clima de Brasil, que lo llevó a US$2,975 el jueves 24. La baja abarata un poco la base para fijar café costarricense, aunque el precio sigue cerca de sus máximos recientes."
+      "date": "2026-12-29",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil/",
+      "title": "El arábica baja 1,7 % el martes y cierra en 282,85 centavos por libra",
+      "summary": "El marzo de Nueva York perdió 4,95 centavos por el dólar firme, la toma de ganancias tras el máximo de dos meses y el regreso de lluvias a Brasil; la robusta cortó ocho alzas seguidas. Abarata la base para fijar café costarricense, aunque el pronóstico seco en Brasil y El Niño pueden revertir la baja."
     },
     {
       "id": "n124",
@@ -162,23 +164,6 @@
       "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-16%20%5BCircular%203710%20-%20Presentaci%C3%B3n%20de%20Informes%20Quincenales%20de%20Caf%C3%A9%20en%20Fruta%20Cosecha%202026-2027%5D.pdf",
       "title": "El ICAFE exige a los beneficios reportar a tiempo el café en fruta: de eso depende su cuota de venta",
       "summary": "El informe quincenal vence cinco días hábiles después de cada quincena, y la cuota disponible para vender se actualiza según la fruta reportada; incumplir puede llevar a la suspensión. Un beneficio atrasado en sus informes puede demorar la venta de tu lote."
-    },
-    {
-      "id": "n95",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "zona-norte",
-        "perez-zeledon",
-        "coto-brus"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-15",
-      "source": "El Observador · IMN",
-      "url": "https://observador.cr/costa-rica-vive-el-diciembre-mas-calido-en-25-anos-37-estaciones-rompieron-records-de-calor-en-un-solo-dia",
-      "title": "Costa Rica vive el diciembre más cálido en 25 años: 37 estaciones rompieron récords de calor el lunes 14",
-      "summary": "Según el IMN, 18 récords fueron en el Pacífico Norte y 11 en el Valle Central, con máxima de 37,5 °C en Carrillo, Guanacaste; se atribuye a El Niño, y para diciembre se prevén temperaturas hasta 3,5 °C sobre lo normal. El calor acelera la maduración y puede volverla dispareja, con más riesgo de broca en las zonas en pico de cosecha."
     }
   ]
 }
