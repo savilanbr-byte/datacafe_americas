@@ -1,15 +1,28 @@
 {
-  "updatedAt": "2026-12-29T11:48:11Z",
+  "updatedAt": "2026-12-30T11:49:00Z",
   "items": [
     {
-      "id": "n51",
+      "id": "m87",
+      "scope": "mx",
+      "regiones": [
+        "veracruz"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-30",
+      "source": "El Buen Tono",
+      "url": "https://www.elbuentono.com.mx/aromatico-alcanza-los-22-en-la-region-por-kilo-informan-productores/",
+      "title": "La cereza sube a 20–22 pesos por kilo en la zona de Huatusco, Veracruz",
+      "summary": "En las compras del lunes 28 se pagaron 22 MXN/kg en Tenampa y Totutla, 21 en Ocotitlán (Ixhuatlán) y 20 en San José Neria (Chocamán); el 10-dic el máximo era 19,50. La cereza se encarece mientras Nueva York baja, así que el margen del comprador se estrecha: revisa el diferencial antes de fijar."
+    },
+    {
+      "id": "n52",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "Doanh Nghiệp Hội Nhập",
-      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-29122026-gia-ca-phe-trong-nuoc-giam-400-dongkg-arabica-the-gioi-lao-doc-157858.html",
-      "title": "El arábica cae 1,8 % a 287,80 ¢/lb tras el feriado; el robusta sigue en 2.889 USD/t",
-      "summary": "El contrato de marzo en Nueva York perdió 5,35 ¢ el lunes 28, presionado por la mayor oferta: las exportaciones mundiales de café verde subieron 14 % en octubre, a 10,84 millones de sacos, según la OIC. En Vietnam el grano bajó a 74.300–75.000 dongs por kilo. La referencia para fijar café mexicano se aleja del máximo de ocho semanas (297,50) del 24-dic."
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-30122026-gia-ca-phe-robusta-arabica-dong-loat-giam-tay-nguyen-giu-gia-cao-157982.html",
+      "title": "El arábica baja otro 1,7 % a 282,85 ¢/lb y el robusta cede a 2.864 USD/t por la presión vendedora de Brasil",
+      "summary": "El contrato de marzo perdió 4,95 ¢ en Nueva York y 25 dólares en Londres el martes 29; el real más débil anima a vender a los productores brasileños. Limita la caída la falta de lluvia en Minas Gerais: 15,4 mm en la semana, 26 % del promedio. La referencia para fijar café mexicano acumula tres bajas seguidas."
     },
     {
       "id": "m75",
@@ -23,11 +36,11 @@
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN baja la lluvia a 25–50 mm en el norte de Chiapas y el sur de Veracruz, pero extiende las heladas en las sierras hasta el amanecer del sábado 2",
-      "summary": "El frente frío 15 se aleja: quedan 25–50 mm el martes 29 y el miércoles 30 en Chiapas y el sur de Veracruz (y el martes en el este de Oaxaca), y el viernes 1 bajan a 5–25 mm. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y San Luis Potosí: el secado al sol mejora hacia el fin de semana, pero revisa daños en los lotes más altos."
+      "title": "El SMN prevé que la lluvia en las zonas cafeteras casi desaparezca el sábado 2, pero alarga las heladas en las sierras hasta el domingo 3",
+      "summary": "Quedan 25–50 mm el miércoles 30 en el sur de Veracruz y el este de Oaxaca; Chiapas baja a 5–25 mm diarios hasta el viernes 1 y a menos de 5 mm el sábado. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca: mejora el secado al sol, pero conviene revisar daños en los lotes más altos."
     },
     {
       "id": "m86",
@@ -57,6 +70,16 @@
       "url": "https://xeu.mx/veracruz/1445074/suspenden-la-navegacin-en-costas-del-puerto-veracruz-por-norte-fuerte-de-cuanto",
       "title": "El puerto de Veracruz vuelve a cerrar a la navegación por el norte del frente frío 15, un día después de reabrir",
       "summary": "La Capitanía de Puerto suspendió el domingo 27 la navegación de barcos grandes y pequeños, con rachas previstas de 65 a 80 km/h y sin hora de reapertura; el puerto había reabierto el sábado 26 tras el frente 14. Confirma con la naviera los embarques de café de fin de año."
+    },
+    {
+      "id": "n53",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-27",
+      "source": "Revista Flow · USDA",
+      "url": "https://revistaflow.com/vietnam-podria-batir-su-record-de-exportacion-de-cafe-con-30-5-millones-de-sacos-en-2026-2027/",
+      "title": "Vietnam exportaría un récord de 30,5 millones de sacos de café en 2026-27, según el USDA",
+      "summary": "Serían 1,3 % más que los 30,1 millones de 2025-26, con 26,8 millones de café verde y 3,7 millones de tostado y soluble; el precio medio de exportación del ciclo pasado cayó 15 %, a 4.770 dólares por tonelada. Más oferta de robusta para la industria soluble, que compite con el de Chiapas y el Golfo."
     },
     {
       "id": "m84",
@@ -103,20 +126,6 @@
       "url": "https://freshcup.com/coffee-news-club-december-21st/",
       "title": "La norma europea contra la deforestación (EUDR) empieza a aplicarse el 30 de diciembre a las grandes empresas",
       "summary": "Los importadores pequeños tienen hasta el 30 de junio de 2027. Un estudio de Solidaridad en Colombia halló que 79 % de los exportadores ya recibió pedidos formales de trazabilidad, pero solo 14 % de los grupos de productores terminó su plan. Para el café mexicano que va a Bélgica y Alemania, conviene tener ya la geolocalización de las parcelas."
-    },
-    {
-      "id": "m77",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-soconusco",
-        "robusta-chiapas"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-21",
-      "source": "El Sol del Soconusco",
-      "url": "https://www.elsoldelsoconusco.com/2026/12/21/productores-de-cafe-aun-no-reciben-beneficio-del-acuerdo-con-nestle-aun-no-ven-los-53-pesos-por-kilo/",
-      "title": "Pequeños productores de Chiapas siguen vendiendo el robusta a 48 pesos por kilo, no a los 53 pactados con Nestlé",
-      "summary": "El líder campesino Ismael Gómez Coronel afirma que más de 30.000 pequeños productores de Mapastepec, la Sierra y Unión Juárez venden a intermediarios a 48 pesos porque no pueden entregar directo a las acopiadoras y necesitan efectivo para fin de año; pide un padrón único. El precio real en campo queda unos 5 pesos por debajo de la referencia."
     },
     {
       "id": "n45",
