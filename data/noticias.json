@@ -1,48 +1,90 @@
 {
-  "updatedAt": "2026-12-30T11:50:12Z",
+  "updatedAt": "2026-12-31T11:50:06Z",
   "items": [
     {
-      "id": "n30a",
+      "id": "n31a",
       "scope": "mundo",
       "tag": "Precios",
-      "date": "2026-12-30",
-      "source": "Vinanet · ADMIS, StoneX",
-      "url": "https://vinanet.vn/nong-san/thi-truong-hang-hoa-nong-san-the-gioi-ngay-30122026-819635.html",
-      "title": "El arábica cae 1,7 % a 282,85 ¢/lb con el regreso de las lluvias a Brasil",
-      "summary": "El contrato de marzo perdió 4,95 ¢ el martes 29 y se aleja del máximo de ocho semanas (297,50 ¢). Se esperan lluvias amplias en Brasil desde el 2 de enero y hubo toma de ganancias: mejora la ventana para fijar precio, aunque depende de que esa lluvia llegue."
+      "date": "2026-12-31",
+      "source": "Doanh nghiệp Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
+      "title": "El arábica rebota 0,3 % a 283,75 ¢/lb tras tres bajas seguidas; el robusta cae 1 %",
+      "summary": "El contrato de marzo ganó 0,90 ¢ el miércoles 30 por recompra de posiciones vendidas, y el robusta cerró en US$ 2.834 por tonelada (−30). La vuelta de la lluvia a Brasil aleja al arábica del máximo de 297,50 ¢ de la semana pasada."
     },
     {
-      "id": "n30b",
+      "id": "n31b",
       "scope": "am",
       "pais": "Colombia",
       "tag": "Divisas",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "Colombia.com",
-      "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-miercoles-30-de-diciembre-de-2026-618636",
-      "title": "La TRM de Colombia sube a $3.419,64 para el 30 de diciembre",
-      "summary": "Son $12,73 más que el día anterior (+0,37 %). Un peso algo más débil abarata levemente en dólares el pergamino colombiano, que además bajó de precio en pesos."
+      "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-jueves-31-de-diciembre-de-2026-618790",
+      "title": "La TRM de Colombia salta a $3.466,66 en el último día del año",
+      "summary": "Son $47,02 más que el miércoles (+1,37 %). Un peso más débil abarata en dólares el pergamino colombiano, aunque también empuja al alza el precio interno en pesos."
     },
     {
       "id": "n23c",
       "scope": "am",
       "pais": "Colombia",
       "tag": "Precios",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "El precio interno del café en Colombia baja $35.000 y queda en $2.150.000 por carga",
-      "summary": "La FNC fijó ese valor el 29 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.185.000 del día anterior, con el contrato C en 282,85 ¢/lb. La pasilla sigue en $12.000 por kilo."
+      "title": "El precio interno del café en Colombia sube $40.000 y queda en $2.190.000 por carga",
+      "summary": "La FNC fijó ese valor el 30 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.150.000 del día anterior, con el contrato C en 283,75 ¢/lb. La pasilla sigue en $12.000 por kilo."
     },
     {
-      "id": "n30c",
+      "id": "n24i",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "CFTC",
+      "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
+      "title": "Los fondos recortan un poco su apuesta alcista en arábica antes del cierre de año",
+      "summary": "Al 28 de diciembre tenían 6.610 contratos netos comprados, 577 menos que una semana antes: soltaron 778 largos y 201 cortos. Con una posición neta tan pequeña, tienen espacio para mover el precio en cualquier dirección."
+    },
+    {
+      "id": "n31c",
       "scope": "am",
       "pais": "Brasil",
       "tag": "Divisas",
-      "date": "2026-12-29",
-      "source": "Jovem Pan · Reuters",
-      "url": "https://jovempan.com.br/economia/dolar-fecha-29-12-2026/",
-      "title": "El dólar cede 0,13 % en Brasil y cierra en R$ 5,6733",
-      "summary": "El cierre anterior había sido de R$ 5,6805. El real casi no se movió, así que la baja del café en Nueva York pasa casi completa al precio en reales del productor."
+      "date": "2026-12-30",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/30/1056543-dolar-fecha-ultimo-pregao-a-r-573-e-encerra-2026-com-alta-de-439",
+      "title": "El dólar cierra 2026 en R$ 5,73 en Brasil, con alza anual de 4,39 %",
+      "summary": "Subió 0,92 % en la última sesión y 2,91 % en diciembre, con pocos negocios y la disputa por la tasa Ptax de fin de año. Un real más débil anima al productor brasileño a vender y presiona a la baja el café en dólares."
+    },
+    {
+      "id": "n31d",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Divisas",
+      "date": "2026-12-30",
+      "source": "El Mañana · Banxico",
+      "url": "https://elmanana.com.mx/nacional/2026/12/30/tipo-de-cambio-al-cierre-hoy-miercoles-30-de-diciembre-de-2026-187021.html",
+      "title": "El dólar supera los 20 pesos en México y cierra en 20,0310",
+      "summary": "El peso cedió por la fortaleza global del dólar, cuyo índice DXY tocó 106,73 puntos, su nivel más alto del año. En plena cosecha, abarata en dólares el café mexicano que se paga en pesos."
+    },
+    {
+      "id": "n31e",
+      "scope": "am",
+      "pais": "Perú",
+      "tag": "Divisas",
+      "date": "2026-12-30",
+      "source": "Gestión · BCRP",
+      "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-miercoles-30-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+      "title": "El dólar baja a S/ 3,494 en Perú, pero termina 2026 más caro que hace un año",
+      "summary": "Cedió desde S/ 3,504 del martes; al cierre de 2025 estaba en S/ 3,364. El mercado espera que la Reserva Federal mantenga una política restrictiva a inicios de 2027, lo que sostendría al dólar frente al sol."
+    },
+    {
+      "id": "n31f",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "StoneX",
+      "url": "https://www.stonex.com/en/insights/daily-coffee-report-12-28-26-2026-12-30/",
+      "title": "Hay poco café de reposición para embarcar en enero y febrero, según StoneX",
+      "summary": "La firma ve escasa venta en origen, tanto en arábica como en robusta, y cuenta 452.255 sacos de arábica certificados en ICE, sin cambio el día 29. Si necesitas embarque cercano, cotiza ya y revisa los diferenciales."
     },
     {
       "id": "n30g",
@@ -64,6 +106,17 @@
       "url": "https://en.vneconomy.vn/vietnam-seeks-higher-value-for-robusta-coffee-exports.htm",
       "title": "Vietnam exporta 22 % más robusta entre enero y noviembre, pero ingresa 7,4 % menos",
       "summary": "Envió cerca de 1,42 millones de toneladas de robusta verde por US$ 5.520 millones; el precio medio bajó 24,3 %, de US$ 5.124 a US$ 3.880 por tonelada. La abundancia de robusta abarata las mezclas y pone un techo a los arábicas comerciales."
+    },
+    {
+      "id": "n31g",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Precios",
+      "date": "2026-12-29",
+      "source": "Folha Agrícola",
+      "url": "https://folhaagricola.com.br/2026/12/29/cafe-arabica-fecha-com-perdas-superiores-a-2-em-ny-e-precos-recuam-tambem-no-brasil/",
+      "title": "El arábica físico baja hasta 2,75 % en Brasil: Varginha queda en R$ 1.770 por saco",
+      "summary": "El lunes 28 también cedieron Franca (R$ 1.800) y Machado (R$ 1.810), mientras Patrocínio se mantuvo en R$ 1.820. Minas Gerais recibió 15,4 mm en la semana, cerca de 26 % de lo habitual."
     },
     {
       "id": "n29d",
@@ -99,17 +152,6 @@
       "summary": "Las lluvias tumbaron flor y grano tierno en zonas como Marcabelí y Puyango; el gremio medirá el daño real en enero o febrero. Con un máximo de 250.000 sacos al año, la producción quedaría por debajo de 200.000: habrá muy poco arábica ecuatoriano a mediados de 2027."
     },
     {
-      "id": "n28d",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Precios",
-      "date": "2026-12-27",
-      "source": "Conexão Safra · Cepea",
-      "url": "https://conexaosafra.com/retrospectiva/retrospectiva-2026-o-que-marcou-o-mercado-do-cafe/",
-      "title": "El café brasileño cierra 2026 más barato: arábica −23,7 % y robusta −33,9 % en promedio",
-      "summary": "El Cepea compara el promedio nominal del año, hasta el 21 de diciembre, con el de 2025. La cosecha récord presionó los precios, pero el clima dañó la calidad del grano y los bajos inventarios certificados dieron soporte en el segundo semestre: revisa taza y defectos en lotes 2026/27."
-    },
-    {
       "id": "n30e",
       "scope": "am",
       "pais": "Costa Rica",
@@ -119,17 +161,6 @@
       "url": "https://www.monumental.co.cr/2026/12/27/podrian-cambiar-el-precio-y-el-sabor-del-cafe-por-el-fenomeno-de-el-nino-esto-dicen-los-expertos/",
       "title": "El calor nocturno adelantó hasta mes y medio la maduración del café en zonas de Costa Rica",
       "summary": "La maduración anticipada compromete la calidad del grano, y el ICAFE prevé una posible reducción de la cosecha de 2027. Pide muestras y cata cada lote antes de cerrar compras."
-    },
-    {
-      "id": "n30f",
-      "scope": "am",
-      "pais": "Guatemala",
-      "tag": "Eventos",
-      "date": "2026-12-27",
-      "source": "Infobae · Anacafé",
-      "url": "https://www.infobae.com/guatemala/2026/12/27/el-calendario-de-la-asociacion-nacional-del-cafe-incluye-siete-ferias-internacionales-en-2027-para-promover-la-produccion-guatemalteca/",
-      "title": "Anacafé llevará el café de Guatemala a siete ferias internacionales en 2027",
-      "summary": "El calendario empieza en Madrid (6 al 8 de marzo) y sigue en Ámsterdam, Nueva Orleans, Tokio, Lisboa, Seúl y Taiwán. Son citas para conocer productores; en 2025-2026 el país exportó 4,28 millones de quintales de café oro, 15 % más."
     },
     {
       "id": "n28g",
@@ -154,17 +185,6 @@
       "summary": "La FNC preparó archivos GeoJSON de los cultivos y ofrece sin costo una herramienta de debida diligencia; su registro SICA reúne más de 662.000 fincas y dos millones de lotes. La norma europea rige desde el 30 de diciembre para empresas medianas y grandes: pide al exportador el archivo geográfico de cada lote."
     },
     {
-      "id": "n25e",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Exportaciones",
-      "date": "2026-12-24",
-      "source": "Cecafé",
-      "url": "https://www.cecafe.com.br/",
-      "title": "Brasil lleva 2,47 millones de sacos embarcados en diciembre, con ritmo más lento",
-      "summary": "El corte parcial del 24 de diciembre muestra 2.473.287 sacos embarcados (−32,3 %) y 3.346.776 en certificados emitidos (−22,3 %); la página no aclara contra qué periodo compara. Es un dato provisional: confirma fechas de embarque con tu exportador."
-    },
-    {
       "id": "n29e",
       "scope": "mundo",
       "tag": "Regulación",
@@ -184,16 +204,6 @@
       "url": "https://radio-corporacion.com/blog/archivos/211697/exportaciones-de-cafe-nicaraguense-generan-entre-720-y-800-millones-de-dolares-al-cierre-del-ano/",
       "title": "Nicaragua lleva entre 32 % y 40 % de la cosecha cortada y las zonas altas toman ritmo",
       "summary": "La comisión estatal del café estima US$ 720–800 millones exportados al cierre del año, con más de 2,7 millones de quintales, y apunta a una cosecha de tres millones. Los lotes de altura de Jinotega y Matagalpa apenas empiezan a salir."
-    },
-    {
-      "id": "n24i",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "CFTC",
-      "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
-      "title": "Los fondos más que triplican su apuesta alcista en arábica",
-      "summary": "Al 21 de diciembre los fondos tenían 7.187 contratos netos comprados, frente a 2.052 en el informe anterior: sumaron 2.125 largos y cerraron 3.010 cortos. La recompra venía de antes del salto del miércoles y añade volatilidad."
     },
     {
       "id": "n25d",
@@ -240,17 +250,6 @@
       "summary": "La cooperativa Cocatrel, de Três Pontas, calcula pérdidas de 5 % a 7 % del volumen en la cosecha 2026/27 y advierte floraciones repartidas en varios meses, con más phoma, roya y broca. Para el comprador, la próxima cosecha del sur de Minas apunta a maduración desigual y menor calidad de taza."
     },
     {
-      "id": "n23g",
-      "scope": "am",
-      "pais": "Honduras",
-      "tag": "Regulación",
-      "date": "2026-12-21",
-      "source": "Infobae · Adecafeh",
-      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-asegura-que-el-100-del-cafe-destinado-a-europa-cumplira-con-las-exigencias-ambientales-de-la-ue/",
-      "title": "Los exportadores de Honduras aseguran que todo su café a Europa cumplirá el EUDR",
-      "summary": "Adecafeh garantiza el 100 % del café que reciben sus casas exportadoras, aunque antes había indicado que solo cerca de la mitad de las 44.200 fincas vinculadas estaba georreferenciada. La norma rige desde el 30 de diciembre para empresas medianas y grandes: pide la geolocalización lote por lote."
-    },
-    {
       "id": "n25f",
       "scope": "mundo",
       "tag": "Logística",
@@ -259,17 +258,6 @@
       "url": "https://www.transportnews.net/a/drewry-world-container-index-up-6-percent-4609-dec-17",
       "title": "El flete mundial de contenedores sube 6 % y llega a su nivel más alto desde julio",
       "summary": "El índice de Drewry del 17 de diciembre marcó US$ 4.609 por contenedor de 40 pies, tercera alza semanal, por las rutas de Asia a Europa (Shanghái–Róterdam +15 %). No mide rutas desde América, pero conviene cotizar con tiempo los embarques de enero."
-    },
-    {
-      "id": "n30i",
-      "scope": "am",
-      "pais": "Honduras",
-      "tag": "Producción",
-      "date": "2026-12-21",
-      "source": "Infobae · IHCAFE",
-      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-necesita-mas-de-un-millon-de-corteros-para-completar-la-cosecha-cafetalera/",
-      "title": "Honduras necesita más de un millón de cortadores para terminar la cosecha",
-      "summary": "Se pagan entre 120 y 125 lempiras por lata, y el corte más intenso va de la segunda quincena de diciembre a febrero. Si falta mano de obra, puede haber entregas tardías y más grano sobremaduro."
     }
   ]
 }
