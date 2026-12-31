@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-30T11:47:50Z",
+  "updatedAt": "2026-12-31T11:47:28Z",
   "items": [
+    {
+      "id": "n132",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-31",
+      "source": "La Nación",
+      "url": "https://www.nacion.com/economia/cuanto-se-aprecio-el-colon-frente-al-dolar-en-2026/THPFAR4RJ5AGDHZZY3L4ISTHP4/story/",
+      "title": "El dólar cierra 2026 en ₡448,91 en Monex: el colón se apreció 10,18 %, más que otras 44 monedas",
+      "summary": "La cotización quedó ₡50,90 por debajo de la del cierre de 2025 (₡499,81), por el amplio superávit de dólares en la economía. El productor recibe menos colones por cada dólar exportado: el cierre está unos ₡17 por debajo del promedio de la cosecha 2025-26 (₡466,29)."
+    },
+    {
+      "id": "n133",
+      "scope": "cr",
+      "regiones": [
+        "zona-norte",
+        "valle-central",
+        "valle-occidental",
+        "turrialba"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-31",
+      "source": "El Observador · IMN",
+      "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/",
+      "title": "El empuje frío n.º 11 trae ráfagas de hasta 95 km/h y lluvias en el Caribe hasta el 2 de enero",
+      "summary": "El IMN espera 40–65 km/h en las partes bajas de la GAM, 50–70 km/h en Guanacaste y hasta 95 km/h en su extremo norte, con aguaceros localizados en el Caribe el 1 y 2. Desde el 4 de enero habría hasta 2,5 °C más de lo normal: buen secado, pero vigila la fruta caída estos días y la sobremaduración después."
+    },
+    {
+      "id": "n134",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "Barchart · NewsAgent Data",
+      "url": "https://newsagentdata.com/news/a/1561818514-arabica-coffee-rebounds-as-pending-brazil-coffee-gradings",
+      "title": "El arábica rebota 0,3 % el miércoles y la robusta cae 1 % en la penúltima sesión del año",
+      "summary": "El marzo de Nueva York subió 0,90 centavos desde un mínimo de semana y media, con recompras de posiciones cortas porque hay menos café brasileño pendiente de clasificar en ICE; la robusta de Londres perdió US$30 por tonelada. La base para fijar café costarricense casi no cambia frente al martes (282,85 centavos)."
+    },
     {
       "id": "n127",
       "scope": "cr",
@@ -21,34 +58,6 @@
       "summary": "Según el reporte del ICAFE con corte al 28-dic, lo recibido equivale al 47 % de la cosecha estimada (1,74 millones de fanegas). Los Santos sube 71 %, Valle Occidental 39 % y Valle Central 35 %, mientras Turrialba cae 28 %; Coto Brus ya recibió el 95 % de su promedio de dos cosechas y Pérez Zeledón el 81 %, frente a solo 32 % en Los Santos: allí está la mayor parte del café por entrar."
     },
     {
-      "id": "n130",
-      "scope": "cr",
-      "regiones": [
-        "valle-central",
-        "valle-occidental",
-        "zona-norte",
-        "coto-brus",
-        "perez-zeledon",
-        "turrialba"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-29",
-      "source": "La Nación · IMN",
-      "url": "https://www.nacion.com/sucesos/vientos-disminuiran-su-intensidad-este-miercoles/ISG7PVGBMNE7NE5UIHDITW5TQU/story/",
-      "title": "El viento afloja el miércoles 30, aunque habrá ráfagas de hasta 85 km/h en las montañas",
-      "summary": "El IMN prevé ráfagas de 40 a 60 km/h en las partes bajas de las regiones Central y Norte, poca lluvia en el Pacífico y lloviznas o aguaceros dispersos en el Caribe y la Zona Norte. Es una buena ventana para recolectar y secar en el Pacífico y el Valle Central antes de que el viento se refuerce el fin de semana."
-    },
-    {
-      "id": "n131",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-29",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil/",
-      "title": "El arábica baja 1,7 % el martes y cierra en 282,85 centavos por libra",
-      "summary": "El marzo de Nueva York perdió 4,95 centavos por el dólar firme, la toma de ganancias tras el máximo de dos meses y el regreso de lluvias a Brasil; la robusta cortó ocho alzas seguidas. Abarata la base para fijar café costarricense, aunque el pronóstico seco en Brasil y El Niño pueden revertir la baja."
-    },
-    {
       "id": "n124",
       "scope": "cr",
       "regiones": [],
@@ -60,17 +69,6 @@
       "summary": "El subgerente Miguel Barquero advierte que el adelanto, ligado a El Niño, compromete la calidad del grano, y el ICAFE prevé una posible reducción de la cosecha de 2027. Conviene catar cada lote y pedir detalle de la maduración antes de cerrar compras de la 2026-27."
     },
     {
-      "id": "n121",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-24",
-      "source": "La República",
-      "url": "https://www.larepublica.net/moneda-de-costa-rica-es-la-que-reporta-mayor-apreciacion-frente-al-dolar-en-america-latina-en-2026/",
-      "title": "El colón es la moneda que más se apreció en América Latina en 2026: 12,78 % frente al dólar",
-      "summary": "Según un análisis de Bloomberg al 18 de diciembre, superó al peso colombiano (+9,42 %), mientras el real brasileño perdió 3,64 %; el dólar está unos ₡50 por debajo de hace un año. El café costarricense pierde competitividad frente al de Brasil y el productor recibe menos colones por cada dólar exportado."
-    },
-    {
       "id": "n125",
       "scope": "mundo",
       "tag": "Mercado",
@@ -79,17 +77,6 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/coffee-prices-supported-brazil-weather-163528326.html",
       "title": "Los inventarios de arábica en ICE suben a 467.411 sacos, máximo de siete meses, mientras Brasil sigue seco",
       "summary": "Se pronostica una semana mayormente seca en las zonas cafetaleras de Brasil, y los fondos tenían al 15-dic su mayor posición neta corta en robusta en más de seis años (36.189 contratos). Más inventario frena las alzas, pero el clima brasileño mantiene volátil la bolsa con la que se fija el café costarricense."
-    },
-    {
-      "id": "n115",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "La Nación",
-      "url": "https://www.nacion.com/economia/tipo-de-cambio-del-dolar-sube-4-en-tres-dias-vea/763R3EJXJ5GSDCW7SBCOHBICWU/story/",
-      "title": "El dólar sube ₡4,14 en tres días y llega a ₡448,06 en Monex, su nivel más alto desde inicios de noviembre",
-      "summary": "El Monex pasó de ₡443,92 el lunes 21 a ₡448,06 el miércoles 23, mientras el Banco Central compró US$36,9 millones en ese mercado. Es un alivio pequeño para el productor, que cobra en dólares y paga costos en colones: sigue lejos de los ₡466,29 promedio de la cosecha 2025-26."
     },
     {
       "id": "n118",
@@ -153,17 +140,6 @@
       "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-17%20%5BCircular%203712%20-%20Presentaci%C3%B3n%20de%20la%20I%20Liquidaci%C3%B3n%20Trimestral%20Cosecha%202026-2027%5D.pdf",
       "title": "Los beneficios tienen hasta el 13 de enero para presentar la primera liquidación trimestral 2026-27",
       "summary": "Cubre las ventas de octubre a diciembre y exige las facturas electrónicas y lo adelantado por fanega a los productores; también vence el aporte a FONASCAFE de US$0,75 por cada 46 kg. No presentarla puede llevar a la suspensión: ten al día las facturas y contratos con tu beneficio."
-    },
-    {
-      "id": "n117",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-16",
-      "source": "ICAFE · Circular 3710",
-      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-16%20%5BCircular%203710%20-%20Presentaci%C3%B3n%20de%20Informes%20Quincenales%20de%20Caf%C3%A9%20en%20Fruta%20Cosecha%202026-2027%5D.pdf",
-      "title": "El ICAFE exige a los beneficios reportar a tiempo el café en fruta: de eso depende su cuota de venta",
-      "summary": "El informe quincenal vence cinco días hábiles después de cada quincena, y la cuota disponible para vender se actualiza según la fruta reportada; incumplir puede llevar a la suspensión. Un beneficio atrasado en sus informes puede demorar la venta de tu lote."
     }
   ]
 }
