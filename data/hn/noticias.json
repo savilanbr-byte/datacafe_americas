@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:48:08Z",
+  "updatedAt": "2026-12-31T11:48:19Z",
   "items": [
     {
       "id": "n58",
@@ -12,6 +12,48 @@
       "summary": "El contrato de marzo perdió 5,60 ¢ en Nueva York (−1,95 %) y US$27 en Londres (−0,93 %), mientras el café vietnamita siguió estable en 74.300–75.000 dongs por kilo. El arábica queda unos 15 ¢ por debajo del máximo de 297,50 de la semana pasada: baja la base para fijar el café hondureño."
     },
     {
+      "id": "h63",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-30",
+      "source": "El Informativo · SAG",
+      "url": "https://www.elinformativo.hn/archivos/136669",
+      "title": "La SAG mantiene la cosecha entre 6,5 y 7 M de quintales y calcula cerca de 600.000 ya exportados",
+      "summary": "El viceministro de Caficultura, José Francisco Ordóñez, sostiene el pronóstico pese a la sequía; el IHCAFE estima que se afectaron entre 1 y 1,5 M de quintales de una floración con capacidad para 8 M. La georreferenciación exigida por Europa cubre 60.000 manzanas de unos 20.000 productores: verifica que tu proveedor esté entre ellos si vendes a la UE."
+    },
+    {
+      "id": "h64",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Clima",
+      "date": "2026-12-30",
+      "source": "El Heraldo · Cenaos",
+      "url": "https://www.elheraldo.hn/honduras/lluvias-fuertes-temperaturas-frescas-esperan-honduras-jueves-31-diciembre-AF33055137",
+      "title": "Cenaos prevé lluvia fuerte en el norte y lloviznas en las zonas de montaña para el jueves 31",
+      "summary": "Los chubascos de moderados a fuertes se concentrarían en Colón, Atlántida y sectores de Cortés; en el occidente, el centro y el oriente habría lluvias débiles, a ratos moderadas, sobre todo en la montaña, con mínimas de 13 °C en el occidente. El corte podría seguir en la mayoría de las zonas, con secado al sol más lento."
+    },
+    {
+      "id": "n61",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-30",
+      "source": "Investing.com · Reuters",
+      "url": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-089-a-r57270-na-venda-2162982",
+      "title": "El dólar cierra el año en R$5,7270 en Brasil, con un alza de 4,34 % en 2026",
+      "summary": "La moneda estadounidense subió 0,89 % en la última sesión, por las dudas fiscales en Brasil y la expectativa de más alzas de tasas de la Reserva Federal. Un real más débil suele animar al productor brasileño a vender y presiona a la baja el arábica, base del precio del café hondureño."
+    },
+    {
+      "id": "n62",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "AC24Agro · Cepea",
+      "url": "https://ac24agro.com/2026/12/30/cepea-aponta-volatilidade-no-mercado-de-cafe-em-2027/",
+      "title": "Cepea anticipa un 2027 volátil y poca oferta de arábica brasileño de buena calidad",
+      "summary": "La cosecha brasileña 2027-28 entra en el año de menor producción del arábica, y las lluvias de junio y julio dejaron más grano de baja calidad en la 2026-27. La escasez de lotes finos en Brasil hasta mediados de año puede favorecer la demanda de lavados como el hondureño."
+    },
+    {
       "id": "n60",
       "scope": "mundo",
       "tag": "Regulación",
@@ -20,19 +62,6 @@
       "url": "https://esgnews.com/eu-deforestation-regulation-december-2026-start/",
       "title": "El EUDR empieza a aplicarse el 30 de diciembre para las empresas grandes y medianas",
       "summary": "La Comisión Europea lo confirmó en un aviso del 15 de diciembre: antes de vender café en la UE hay que presentar una declaración de diligencia debida con la ubicación de las parcelas; la mayoría de las micro y pequeñas empresas tiene plazo hasta el 30 de junio de 2027 y el café soluble entra el 30 de diciembre de 2027. Para comprar en Honduras con destino a Europa, la geolocalización del lote pasa a ser requisito de venta."
-    },
-    {
-      "id": "h61",
-      "scope": "hn",
-      "regiones": [
-        "agalta"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-29",
-      "source": "La Prensa · COPECO",
-      "url": "https://www.laprensa.hn/honduras/lluvias-continuaran-copeco-mantiene-alertas-31-de-diciembre-OE33046459",
-      "title": "COPECO extiende las alertas por lluvia en el norte hasta la tarde del jueves 31",
-      "summary": "Atlántida, Colón e Islas de la Bahía quedan en alerta amarilla, y Puerto Cortés, San Pedro Sula, Choloma, Omoa y Olanchito (Yoro) en verde, hasta las 6:00 p. m. del 31. En el occidente, el centro y el oriente solo se esperan lloviznas aisladas, así que el corte podría seguir en la mayoría de las zonas cafetaleras, con secado lento por la nubosidad."
     },
     {
       "id": "h62",
@@ -48,14 +77,15 @@
       "summary": "Un crique desbordado inundó colonias de Choloma y los ríos afectaron los excampos bananeros de El Progreso (Yoro); en Cortés el acumulado bajaría de unos 70 mm el lunes a 40 mm el martes. La nota no reporta cierres hacia Puerto Cortés, pero conviene confirmar la ruta antes de despachar café esta semana."
     },
     {
-      "id": "n57",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-28",
-      "source": "ADM Investor Services",
-      "url": "https://www.admis.com/brazil-rains-temper-coffee-rally/",
-      "title": "Las lluvias previstas en Brasil enfrían el alza del arábica; el inventario de ICE queda en 450.415 sacos",
-      "summary": "World Weather espera lluvia en todo el cinturón cafetero de Brasil en los próximos 10 días, lo que frenaría el deterioro del cultivo, y ADM cree que eso puede limitar la subida del contrato de marzo. El inventario certificado de arábica cayó 16.996 sacos la semana previa: si la bolsa afloja, baja también la base para fijar el café hondureño."
+      "id": "h65",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Logística",
+      "date": "2026-12-26",
+      "source": "Radio HRN · COPECO",
+      "url": "https://www.radiohrn.hn/fuertes-lluvias-en-honduras-por-frentes-frios-durante-estos-meses-copeco-2026-12-26",
+      "title": "COPECO espera dos o tres frentes fríos en enero y más inundaciones en la zona norte",
+      "summary": "Las inundaciones de estos días podrían repetirse en enero y febrero de 2027, con daños en comunidades y vías del norte; al 26 de diciembre había 13.426 personas afectadas y 26 comunidades incomunicadas. Coincide con el pico de cosecha: conviene dar más margen a los despachos hacia Puerto Cortés."
     },
     {
       "id": "h50",
@@ -117,6 +147,17 @@
       "summary": "El presidente del IHCAFE, Pedro Mendoza, reporta 397.000 quintales exportados en el nuevo año cafetero a un promedio de US$230 por quintal y mantiene la proyección de 7 M de quintales, más de 1 M menos de lo posible sin la falta de agua. Ese promedio contrasta con los cerca de US$287 que resultan de las cifras de Adecafeh al 25-dic, así que conviene tomarlo con cautela; el alza de costos reduce el margen del productor para aceptar precios menores."
     },
     {
+      "id": "h66",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-21",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-necesita-mas-de-un-millon-de-corteros-para-completar-la-cosecha-cafetalera/",
+      "title": "La cosecha necesita más de un millón de corteros y el pico va hasta febrero",
+      "summary": "La demanda de trabajadores abarca los 15 departamentos productores, y contratar a uno le cuesta al productor al menos L250 diarios. Si faltan manos en el pico puede quedar fruta sobremadura o caída: conviene revisar la calidad de los lotes de enero."
+    },
+    {
       "id": "n48",
       "scope": "mundo",
       "tag": "Producción",
@@ -125,27 +166,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "El USDA prevé una cosecha mundial récord de 191,6 M de sacos en 2026-27 y más inventarios",
       "summary": "El informe semestral del USDA eleva la producción mundial a 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica +29,5 %) y existencias finales de 25,4 M (+13,8 %); para Honduras anticipa un alza de 4 %. Un mercado mejor abastecido resta soporte a la bolsa y a los diferenciales del café centroamericano."
-    },
-    {
-      "id": "h47",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-12-16",
-      "source": "Hondudiario · IHCAFE",
-      "url": "https://www.hondudiario.com/2026/12/16/ihcafe-preve-mayor-actividad-cafetalera-entre-enero-y-febrero-por-temporada-de-cosecha/",
-      "title": "IHCAFE: el pico de corte llega entre fin de diciembre y febrero y faltan recolectores",
-      "summary": "El IHCAFE calcula que la cadena necesita más de un millón de personas en la cosecha, que a los cortadores se les paga entre L120 y L125 por lata y que ya se exportaron más de 397.000 quintales a más de 64 países. La escasez de mano de obra en el pico puede dejar fruta sobremadura o caída: conviene vigilar la calidad de los lotes de enero."
-    },
-    {
-      "id": "n50",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-16",
-      "source": "Forbes Brasil · Reuters · StoneX",
-      "url": "https://forbes.com.br/forbes-agro/2026/12/estoques-globais-de-cafe-devem-atingir-maior-nivel-ao-final-de-2027-aponta-stonex/",
-      "title": "StoneX: los inventarios mundiales de café llegarían a 58 M de sacos a fines de 2027, máximo desde 2020",
-      "summary": "StoneX calcula un superávit de 13,9 M de sacos en 2026 (producción de 187,7 M, +10,3 %; Brasil 77,2 M y Vietnam 32 M) y otro menor en 2027, con la producción mundial bajando 2,7 % a 182,6 M y Brasil 2027-28 en 71,3 M (−7,6 %). Más existencias limitan las subidas de la bolsa a mediano plazo, aunque la menor cosecha de arábica brasileña sostiene a los lavados."
     }
   ]
 }

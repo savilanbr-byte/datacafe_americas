@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:48:08Z",
+  "updatedAt": "2026-12-31T11:48:19Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,20 +27,20 @@
     "period": ""
   },
   "impactos": [
-    "Yoro (Agalta): Olanchito sigue en alerta verde hasta el jueves 31 y hubo desbordes en El Progreso, con la cosecha en marcha. Hay riesgo de fruta caída, fermento y pergamino rehumedecido en las zonas más expuestas al norte.",
-    "En Copán y Opalaca, en plena cosecha, se esperan lloviznas aisladas y frío (mínimas cercanas a 10 °C en el occidente): el corte se frenaría poco, pero el secado al sol será lento. Mide la humedad (10–12 %) antes de recibir lotes.",
-    "En Montecillos, Comayagua, El Paraíso y Olancho las lluvias serían débiles y dispersas, buena ventana para cortar: la preocupación mayor es la falta de cortadores en el pico de enero, que puede dejar fruta sobremadura.",
-    "Puerto Cortés, Omoa, Choloma y San Pedro Sula bajaron a alerta verde, pero Choloma tuvo inundaciones: deja margen en el transporte y los embarques de fin de año.",
+    "Yoro (Agalta): Cenaos prevé acumulados considerables de lluvia en sectores del departamento entre la tarde y la noche del jueves 31, y Olanchito está en alerta verde hasta las 6:00 p. m. Con la cosecha en marcha, hay riesgo de fruta caída, fermento y pergamino rehumedecido.",
+    "En Copán y Opalaca, en plena cosecha, se esperan lluvias débiles en la montaña y mínimas cercanas a 13 °C: el corte se frenaría poco, pero el secado al sol será lento. Mide la humedad (10–12 %) antes de recibir lotes.",
+    "En Montecillos, Comayagua, El Paraíso y Olancho las lloviznas serían débiles, buena ventana para cortar: la preocupación mayor es la falta de cortadores en el pico de enero, que puede dejar fruta sobremadura.",
+    "COPECO espera dos o tres frentes fríos en enero, con posibles inundaciones y daños en vías del norte: deja margen en el transporte hacia Puerto Cortés justo en el pico de cosecha.",
     "El Niño sigue de fuerte a muy fuerte y la emergencia por sequía va hasta junio de 2027, con municipios de Comayagua, La Paz y El Paraíso entre los prioritarios: hay más riesgo de grano vano y broca en zonas bajas, y de una floración irregular para 2027-28."
   ],
   "avisos": {
     "source": "COPECO",
-    "asOf": "2026-12-29",
-    "headline": "COPECO extiende las alertas por lluvia en el norte hasta las 6:00 p. m. del jueves 31",
+    "asOf": "2026-12-30",
+    "headline": "Cenaos prevé lluvias fuertes en el norte el jueves 31; las alertas de COPECO van hasta las 6:00 p. m.",
     "items": [
-      "Alerta amarilla en Atlántida, Colón e Islas de la Bahía; verde en Puerto Cortés, San Pedro Sula, Choloma y Omoa (Cortés) y en Olanchito (Yoro). Los municipios de Santa Bárbara ya no figuran en la lista.",
-      "La masa de aire frío deja chubascos de moderados a fuertes en el norte y solo lluvias o lloviznas débiles y aisladas en el occidente, el centro y el oriente. Los ríos que van al Caribe podrían desbordarse.",
-      "Para el miércoles 30 el Cenaos prevé 20 °C de máxima y 10 °C de mínima en el occidente, 25/17 °C en el centro y entre 17 y 28 °C en el oriente."
+      "Alerta amarilla en Atlántida, Colón e Islas de la Bahía; verde en Puerto Cortés, San Pedro Sula, Choloma y Omoa (Cortés) y en Olanchito (Yoro). No se encontró aún un aviso de prórroga.",
+      "La masa de aire frío deja chubascos de moderados a fuertes en Colón, Atlántida y sectores de Cortés y Yoro; en el occidente, el centro y el oriente, lluvias débiles, sobre todo en la montaña.",
+      "Para el jueves 31 el Cenaos prevé 26 °C de máxima y 13 °C de mínima en el occidente, 25/16 °C en el centro y 29/16 °C en el oriente."
     ],
     "links": [
       {
@@ -48,16 +48,16 @@
         "url": "https://copeco.gob.hn/"
       },
       {
+        "t": "El Heraldo (pronóstico del jueves 31)",
+        "url": "https://www.elheraldo.hn/honduras/lluvias-fuertes-temperaturas-frescas-esperan-honduras-jueves-31-diciembre-AF33055137"
+      },
+      {
+        "t": "Hondudiario (30-dic, Cenaos)",
+        "url": "https://www.hondudiario.com/2026/12/30/lluvias-continuaran-en-caribe-hondureno-por-influencia-de-masa-de-aire-frio-segun-cenaos/"
+      },
+      {
         "t": "La Prensa (29-dic, alertas hasta el 31)",
         "url": "https://www.laprensa.hn/honduras/lluvias-continuaran-copeco-mantiene-alertas-31-de-diciembre-OE33046459"
-      },
-      {
-        "t": "El Heraldo (pronóstico del miércoles 30)",
-        "url": "https://www.elheraldo.hn/honduras/masa-aire-frio-dejara-lluvias-zona-norte-honduras-miercoles-KE33048046"
-      },
-      {
-        "t": "Radio HRN (29-dic, prórroga de alertas)",
-        "url": "https://www.radiohrn.hn/alertas-masa-de-aire-frio-copeco-prorroga-estas-son-zonas-afectadas-2026-12-29"
       }
     ]
   },

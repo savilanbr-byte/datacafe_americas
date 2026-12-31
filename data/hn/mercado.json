@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T11:48:08Z",
+  "updatedAt": "2026-12-31T11:48:19Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia BCH",
-      "value": 26.8346,
+      "value": 26.8305,
       "dec": 4,
       "unit": "HNL/USD",
-      "change": 0.0041,
+      "change": -0.0041,
       "chgDec": 4,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "source": "BCH · La Prensa",
-      "url": "https://www.laprensa.hn/economia/honduras-precio-dolar-martes-29-diciembre-bch-OE33042408",
+      "url": "https://www.laprensa.hn/economia/honduras-precio-dolar-miercoles-30-diciembre-bch-HF33050061",
       "liveUrl": "https://www.bch.hn/",
       "liveT": "BCH",
-      "note": "Compra de referencia del martes 29 (venta L26,9688), con un alza leve de L0,0041 frente al lunes 28; no se encontró aún una nota con el dato del miércoles 30. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
+      "note": "Compra de referencia del miércoles 30 (venta L26,9647), con una baja de L0,0041 frente al martes 29; no se encontró aún una nota con el dato del jueves 31. El BCH calcula una depreciación del lempira de 1,78 % en 2026 al 23-dic, frente a cerca de 3,9 % en 2025 (The Rio Times)."
     },
     "expo": {
       "label": "Precio promedio de exportación 2025-26",
@@ -55,7 +55,7 @@
       "asOf": "2026-10-13",
       "source": "IHCAFE · La Prensa",
       "url": "https://www.laprensa.hn/economia/cafetaleros-hondurenos-preven-menos-exportacion-precio-cafe-AD32316688",
-      "note": "Sin la sequía serían más de 8 M, según el IHCAFE. Los exportadores (Adecafeh) pronostican 5,1 M de sacos de 60 kg (6,7 M de quintales, −8,5 %) y una producción preliminar de 5,5 M de sacos (7,2 M de quintales)."
+      "note": "Sin la sequía serían más de 8 M, según el IHCAFE. La SAG mantiene un rango de 6,5 a 7 M (30-dic). Los exportadores (Adecafeh) pronostican 5,1 M de sacos de 60 kg (6,7 M de quintales, −8,5 %) y una producción preliminar de 5,5 M de sacos (7,2 M de quintales)."
     },
     "prod": {
       "label": "Producción 2026-27 (USDA)",
