@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-30T11:49:00Z",
+  "updatedAt": "2026-12-31T11:48:10Z",
   "items": [
+    {
+      "id": "n54",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-31",
+      "source": "Doanh Nghiệp Kinh Tế Xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
+      "title": "El arábica corta tres bajas y sube a 283,75 ¢/lb; el robusta cae a 2.834 USD/t",
+      "summary": "El contrato de marzo ganó 0,90 ¢ (+0,32 %) en Nueva York el miércoles 30 por recompra de posiciones vendidas, y Londres perdió 30 dólares (−1,05 %) pese a que sus inventarios certificados bajaron a unos 5.916 lotes, mínimo de un mes. Con poca negociación de fin de año los precios se mueven más: cuidado al fijar café mexicano estos días."
+    },
     {
       "id": "m87",
       "scope": "mx",
@@ -15,16 +25,6 @@
       "summary": "En las compras del lunes 28 se pagaron 22 MXN/kg en Tenampa y Totutla, 21 en Ocotitlán (Ixhuatlán) y 20 en San José Neria (Chocamán); el 10-dic el máximo era 19,50. La cereza se encarece mientras Nueva York baja, así que el margen del comprador se estrecha: revisa el diferencial antes de fijar."
     },
     {
-      "id": "n52",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-30",
-      "source": "Doanh Nghiệp Hội Nhập",
-      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-30122026-gia-ca-phe-robusta-arabica-dong-loat-giam-tay-nguyen-giu-gia-cao-157982.html",
-      "title": "El arábica baja otro 1,7 % a 282,85 ¢/lb y el robusta cede a 2.864 USD/t por la presión vendedora de Brasil",
-      "summary": "El contrato de marzo perdió 4,95 ¢ en Nueva York y 25 dólares en Londres el martes 29; el real más débil anima a vender a los productores brasileños. Limita la caída la falta de lluvia en Minas Gerais: 15,4 mm en la semana, 26 % del promedio. La referencia para fijar café mexicano acumula tres bajas seguidas."
-    },
-    {
       "id": "m75",
       "scope": "mx",
       "regiones": [
@@ -36,11 +36,22 @@
         "robusta-golfo"
       ],
       "tag": "Clima",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "SMN · CONAGUA",
       "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN prevé que la lluvia en las zonas cafeteras casi desaparezca el sábado 2, pero alarga las heladas en las sierras hasta el domingo 3",
-      "summary": "Quedan 25–50 mm el miércoles 30 en el sur de Veracruz y el este de Oaxaca; Chiapas baja a 5–25 mm diarios hasta el viernes 1 y a menos de 5 mm el sábado. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca: mejora el secado al sol, pero conviene revisar daños en los lotes más altos."
+      "title": "El SMN mantiene chubascos en Chiapas, Veracruz y Oaxaca hasta el viernes 1 y heladas en las sierras hasta el amanecer del domingo 3",
+      "summary": "Prevé 5–25 mm diarios jueves y viernes, menos de 5 mm el sábado en Chiapas y Veracruz y nada el domingo. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca y luego ceden a mínimas de 0 a 5 °C: mejora el secado al sol desde el fin de semana, pero conviene revisar los lotes más altos."
+    },
+    {
+      "id": "m88",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-30",
+      "source": "Es Noticia MX · Banxico",
+      "url": "https://esnoticia.mx/2026/12/cierra-el-peso-al-limite-de-las-20-unidades-banxico-determina-el-tipo-de-cambio-fix-en-20-0067-pesos-por-dolar/",
+      "title": "El dólar FIX pasa de 20 pesos: Banxico lo fija en 20,0067 el 30 de diciembre",
+      "summary": "Subió 11,82 centavos (0,6 %) frente a los 19,8885 del martes, con un dólar más fuerte y poca liquidez de fin de año. Para quien compra en dólares, el café mexicano cuesta un poco menos; al productor, el mismo precio de Nueva York le rinde más pesos."
     },
     {
       "id": "m86",
@@ -159,28 +170,6 @@
       "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
       "title": "Sucafina espera 20 % menos arábica en Brasil en 2027-28, aunque los inventarios de la bolsa siguen subiendo",
       "summary": "La comercializadora calcula 66,95 millones de sacos para Brasil (−11,2 %), con 39,15 millones de arábica (−20 %) y 27,8 millones de robusta (+7 %). Las existencias certificadas de arábica en ICE llegaron a 452.281 sacos, el máximo desde el 20 de mayo: la próxima cosecha sostiene a Nueva York, pero hay más café disponible hoy."
-    },
-    {
-      "id": "m72",
-      "scope": "mx",
-      "regiones": [],
-      "tag": "Cafés especiales",
-      "date": "2026-12-16",
-      "source": "El Sol del Soconusco",
-      "url": "https://www.elsoldelsoconusco.com/2026/12/16/rescatan-el-valor-del-cafe-chiapaneco-pagan-110-pesos-por-kilo-pergamino-en-zonas-de-dificil-acceso/",
-      "title": "Un proyecto paga 110 pesos por kilo de pergamino arábica en comunidades remotas de Chiapas",
-      "summary": "En Chanjalé y Salchijí (≈1.500 m) se han acopiado unas 10 toneladas de pergamino pagado a 110 MXN/kg directo al productor, con camas de secado elevadas y trazabilidad, bajo la marca San Kaffé; buscan exportar en 2027. Muestra la prima que obtienen los lotes de altura bien secados frente a la cereza convencional."
-    },
-    {
-      "id": "m73",
-      "scope": "mx",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-16",
-      "source": "Revista Flow · USDA",
-      "url": "https://revistaflow.com/mexico-cafe-robusta-produccion-usda-diciembre-2026/",
-      "title": "El USDA calcula 4,135 millones de sacos para México en 2026-27, con más robusta",
-      "summary": "El informe de diciembre del USDA prevé 3,575 millones de sacos de arábica (−5.000) y 560.000 de robusta (+60.000), apenas 55.000 sacos más que en 2025-26. La cifra choca con las organizaciones que esperan hasta 30 % menos café en Veracruz y la Costa-Sierra de Chiapas, así que conviene contrastar volúmenes por región antes de comprometer embarques."
     }
   ]
 }
