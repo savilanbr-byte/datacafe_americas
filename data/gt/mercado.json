@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T11:48:12Z",
+  "updatedAt": "2026-12-31T11:47:34Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio de referencia Banguat",
       "value": 7.6629,
       "dec": 4,
       "unit": "GTQ/USD",
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Banguat",
       "url": "https://www.banguat.gob.gt/tipo_cambio/",
       "liveUrl": "https://www.banguat.gob.gt/",
       "liveT": "Banguat",
-      "note": "Banguat: Q7,66286 por dólar vigente el miércoles 30-dic (Q7,66059 el martes 29). El año abrió en Q7,66451 (La Hora, 16-dic), así que el quetzal casi no varió; en 2026 se ha movido entre Q7,61 y Q7,67.",
+      "note": "Banguat: Q7,66286 por dólar vigente el jueves 31-dic, igual que el miércoles 30 (Q7,66059 el martes 29). El año abrió en Q7,66451 (La Hora, 16-dic), así que el quetzal cierra 2026 casi sin variación; en el año se movió entre Q7,61 y Q7,67.",
       "change": 0.0023,
       "chgDec": 4
     },
@@ -63,11 +63,11 @@
       "value": 3.26,
       "dec": 2,
       "unit": "M sacos de 60 kg",
-      "changePct": 3.3,
-      "asOf": "2026-05-12",
-      "source": "USDA · Daily Coffee News",
-      "url": "https://dailycoffeenews.com/2026/05/12/guatemala-coffee-report-production-up-as-arabica-plantings-mature/",
-      "note": "2025-26: 3,155 M. Exportaciones proyectadas: 3,2 M (+7,4 %)."
+      "changePct": -10.2,
+      "asOf": "2026-12-17",
+      "source": "USDA · Coffee: World Markets and Trade",
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+      "note": "Informe de diciembre: mantiene 3,26 M para 2026-27, pero frente a un 2025-26 de 3,63 M (en mayo se estimaba en 3,155 M), así que ahora es una baja y no un alza. Exportación de café verde 2026-27: 2,88 M de sacos, frente a 3,30 M en 2025-26."
     }
   },
   "ref": {

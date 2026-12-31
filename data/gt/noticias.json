@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-30T11:48:12Z",
+  "updatedAt": "2026-12-31T11:47:34Z",
   "items": [
     {
-      "id": "n52",
+      "id": "n53",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-30",
-      "source": "Doanh nghiệp & Hội nhập",
-      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-30122026-gia-ca-phe-robusta-arabica-dong-loat-giam-tay-nguyen-giu-gia-cao-157982.html",
-      "title": "El arábica cae 1,7 % el martes, a 282,85 ¢/lb: tercera baja seguida",
-      "summary": "El contrato de marzo en Nueva York perdió 4,95 ¢ el 29-dic y el robusta de marzo bajó 25 USD, a 2.864 USD/t; el real débil anima a Brasil a vender. En Minas Gerais llovió 15,4 mm la semana pasada, 26 % de lo normal, lo que puede frenar la caída. Para comprar en Guatemala, la base baja: revisa las ofertas a precio fijo hechas la semana pasada."
+      "date": "2026-12-31",
+      "source": "Doanh nghiệp Kinh tế Xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
+      "title": "El arábica rebota 0,3 % a 283,75 ¢/lb tras tres bajas; el robusta cede 1 %",
+      "summary": "El 30-dic el contrato de marzo en Nueva York subió 0,90 ¢ por cobertura de posiciones cortas y el robusta de marzo bajó 30 USD, a 2.834 USD/t. La lluvia volvió a las zonas cafeteras de Brasil y el real débil anima a vender, lejos del máximo de ocho semanas (297,50 ¢): para comprar en Guatemala, la base sigue por debajo de la de la semana pasada."
     },
     {
       "id": "g58",
@@ -97,6 +97,17 @@
       "summary": "El Acuerdo Gubernativo 244-2026 fija Q132,12 al día en el departamento de Guatemala y Q126,36 en el resto del país (Q4.018,67 y Q3.843,44 al mes, sin la bonificación de Q250). El alza llega en plena cosecha: puede encarecer el corte y presionar los precios que piden los productores."
     },
     {
+      "id": "g60",
+      "scope": "gt",
+      "regiones": [],
+      "tag": "Logística",
+      "date": "2026-12-21",
+      "source": "Infobae · Ministerio de Comunicaciones",
+      "url": "https://www.infobae.com/guatemala/2026/12/21/restringen-el-transito-de-vehiculos-de-carga-pesada-en-guatemala-durante-las-fiestas-de-fin-de-ano-y-anuncian-controles-del-alcoholemia/",
+      "title": "Restringen los camiones de más de 3,5 toneladas del mediodía del 31 de diciembre al 1 de enero",
+      "summary": "El Acuerdo Ministerial 1338-2026 limita la carga pesada desde las 12:00 del 31-dic hasta las 23:59 del 1-ene; hay tramos habilitados hacia Puerto Barrios, Santo Tomás de Castilla y Puerto Quetzal, y excepciones para alimentos y perecederos. Si mueves café en estas fechas, confirma la ruta y lleva los documentos de la carga."
+    },
+    {
       "id": "g44",
       "scope": "gt",
       "regiones": [
@@ -162,22 +173,6 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "USDA eleva la cosecha mundial 2026-27 a un récord de 191,6 M de sacos; Brasil, 72,5 M",
       "summary": "El informe de diciembre prevé 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %), Vietnam 33,2 M y Colombia 13,4 M; el consumo subiría a 179,3 M y los inventarios finales 13,8 % a 25,4 M. Más oferta de arábica brasileño presiona a la baja la bolsa y los diferenciales de Centroamérica."
-    },
-    {
-      "id": "g43",
-      "scope": "gt",
-      "regiones": [
-        "huehuetenango",
-        "san-marcos",
-        "atitlan",
-        "coban"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-16",
-      "source": "La Hora · INSIVUMEH",
-      "url": "https://lahora.gt/nacionales/hgodinez/2026/12/16/temporada-de-frentes-frios-en-guatemala-puede-extenderse-hasta-abril-de-2027-segun-el-insivumeh-now/",
-      "title": "INSIVUMEH: la temporada de frentes fríos se extendería hasta abril de 2027, con 17 sistemas",
-      "summary": "Se esperan 4 frentes fríos en diciembre, 4 en enero, 3 en febrero, 3 en marzo y 1 en abril, con mínimas de 6 a 8 °C en las zonas altas y más lluvia en el norte y el Caribe. Para quien compra: más días nublados en Cobán frenan el secado y el frío en el Altiplano de Occidente puede dañar fincas altas."
     }
   ]
 }
