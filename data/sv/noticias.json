@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-30T11:47:28Z",
+  "updatedAt": "2026-12-31T11:47:05Z",
   "items": [
+    {
+      "id": "n61",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-31",
+      "source": "Folha Agrícola (Notícias Agrícolas)",
+      "url": "https://folhaagricola.com.br/2026/12/31/precos-do-cafe-fecham-com-alta-em-ny-nesta-4a-feira-30-robusta-recua-em-londres/",
+      "title": "El arábica rebota 0,3 % a 283,75 ¢/lb y la robusta cae a US$2.834 por tonelada",
+      "summary": "El contrato de marzo se recuperó el miércoles 30 de su nivel más bajo en semana y media: solo 11.288 sacos de Brasil esperan clasificación en las bodegas de ICE y Minas Gerais recibió el 26 % de su lluvia habitual la semana pasada. Sucafina calcula que los fondos podrían comprar entre 8.000 y 11.000 contratos por el rebalanceo de índices: si tienes café salvadoreño por fijar, ese es el riesgo de alza a vigilar."
+    },
     {
       "id": "n60",
       "scope": "mundo",
@@ -12,17 +22,7 @@
       "summary": "Desde hoy, 30 de diciembre, las empresas grandes y medianas que importan café a la Unión Europea deben presentar coordenadas GPS e imágenes satelitales del origen; las más pequeñas tienen hasta el 30 de junio de 2027. Si llevas café salvadoreño a Europa, pide al exportador la geolocalización de las fincas antes de embarcar."
     },
     {
-      "id": "n59",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-29",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil",
-      "title": "El arábica cae 1,7 % el martes, a 282,85 ¢/lb, por las lluvias en Brasil y el dólar firme",
-      "summary": "El contrato de marzo perdió 4,95 ¢ el 29 de diciembre, en una corrección después de tocar la semana pasada su nivel más alto en dos meses; Londres también bajó y cortó ocho alzas seguidas. Es un mejor momento para fijar café salvadoreño que la semana pasada, aunque El Niño y las compras de fondos por el rebalanceo anual de índices pueden volver a empujar el precio."
-    },
-    {
-      "id": "s56",
+      "id": "s58",
       "scope": "sv",
       "regiones": [
         "apaneca-ilamatepec",
@@ -31,11 +31,11 @@
         "cacahuatique"
       ],
       "tag": "Clima",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "MARN",
       "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
-      "title": "Los nortes durarán hasta el 2 de enero y se refuerzan el jueves, con ráfagas de 40 a 60 km/h",
-      "summary": "El informe especial n.º 8 del MARN prevé ráfagas de 30 a 50 km/h el miércoles 30 y de 40 a 60 km/h el jueves 31, sin lluvia; el flujo del este volvería el fin de semana. El tiempo seco ayuda al patio, pero el viento puede tumbar fruta madura en las zonas altas en plena corta."
+      "title": "Los nortes siguen hasta el 2 de enero, con ráfagas de hasta 55 km/h y madrugadas más frías",
+      "summary": "El informe especial n.º 9 del MARN prevé ráfagas de 30 a 55 km/h el jueves 31 y de 30 a 50 km/h el viernes 1, sin lluvia, y un descenso de temperatura en las madrugadas del 2 y 3 de enero. El tiempo seco ayuda al patio, pero el viento puede tumbar fruta madura en las zonas altas en plena corta."
     },
     {
       "id": "s57",
@@ -58,6 +58,17 @@
       "url": "https://diario.elmundo.sv/economia/las-exportaciones-crecen-4-2-a-noviembre-y-superan-los-6200-millones",
       "title": "El café suma US$185,26 millones exportados en 2026 hasta noviembre, 14,7 % más",
       "summary": "Según el BCR, se exportaron 564.800 quintales (+3,9 %), lo que equivale a unos US$328 por quintal. Es año calendario, no el ciclo del ISC, y el valor es casi igual a los US$185,6 millones que se habían reportado a octubre: noviembre habría aportado muy poco o hubo una revisión. El café de la nueva cosecha aún pesa poco en los embarques."
+    },
+    {
+      "id": "s59",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-12-24",
+      "source": "Diario El Salvador (Xinhua)",
+      "url": "https://diarioelsalvador.com/dedinero/cafe-salvadoreno-teje-nuevos-lazos-comerciales-entre-ambas-orillas-del-pacifico/890558",
+      "title": "Un importador salvadoreño lleva 20 toneladas de pacamara al puerto chino de Tianjin",
+      "summary": "Aldonov Frankeko Álvarez trajo el lote y ahora importa sobre todo café verde, que se tuesta en China según el pedido; el trámite de aduana tomó unas dos semanas y también promueve bourbon y geisha. Son unos 440 quintales, sin precio publicado: otro comprador asiático que compite por los lotes de especialidad."
     },
     {
       "id": "s52",
@@ -132,28 +143,6 @@
       "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
       "title": "Sucafina prevé que el arábica de Brasil caiga 20 % en 2027-28 y el café de marzo repunta",
       "summary": "Sucafina estima la cosecha brasileña 2027-28 en 66,95 millones de sacos (−11,2 %), con el arábica en 39,15 millones (−20 %) y la robusta en 27,8 millones (+7 %); el café de marzo abrió con brecha al alza, aunque los inventarios certificados de ICE subieron a 452.281 sacos, máximo desde el 20 de mayo. Un arábica brasileño más escaso para 2027 sostiene la demanda de lavados centroamericanos como el salvadoreño."
-    },
-    {
-      "id": "s45",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Producción",
-      "date": "2026-12-16",
-      "source": "USDA FAS",
-      "url": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
-      "title": "El USDA mantiene en 542 mil sacos la cosecha 2026-27 de El Salvador",
-      "summary": "El informe semestral del USDA de diciembre deja la producción salvadoreña 2026-27 en 542 mil sacos de 60 kg (unos 717 mil quintales), igual que en julio y 6,6 % menos que los 580 mil de 2025-26; para Centroamérica y México prevé 17,7 millones de sacos. Respalda una oferta menor este ciclo, en línea con la estimación de 750–800 mil quintales de la Asociación Cafetalera."
-    },
-    {
-      "id": "s46",
-      "scope": "sv",
-      "regiones": [],
-      "tag": "Eventos",
-      "date": "2026-12-16",
-      "source": "Diario El Salvador",
-      "url": "https://diarioelsalvador.com/dedinero/el-cafe-salvadoreno-busca-conquistar-corea-del-sur-con-barismo-y-fotografia/887693",
-      "title": "Más de 20 baristas compiten con café salvadoreño en Incheon, Corea del Sur",
-      "summary": "La Embajada en Corea del Sur y la Coffee Critics Association organizaron una competencia de barismo y latte art con granos salvadoreños y una muestra fotográfica sobre las fincas del país; no se anunciaron compras ni volúmenes. Suma promoción en un mercado asiático que paga bien por cafés de especialidad."
     }
   ]
 }
