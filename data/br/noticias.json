@@ -1,43 +1,15 @@
 {
-  "updatedAt": "2026-12-30T11:48:55Z",
+  "updatedAt": "2026-12-31T11:48:53Z",
   "items": [
     {
-      "id": "b153",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-30",
-      "source": "Estado de Minas (INMET)",
-      "url": "https://www.em.com.br/gerais/2026/12/7561171-calor-escaldante-mg-pode-registrar-ate-38-c-e-umidade-a-nivel-critico.html",
-      "title": "Minas sigue en alerta roja por calor el 30-dic: hasta 38 °C en el Triângulo y 36 °C en el Sul",
-      "summary": "El aviso cubre 787 de los 853 municipios, entre ellos 146 del Sul/Sudoeste, 137 de la Zona da Mata y 66 del Triângulo y Alto Paranaíba, donde la humedad baja a 20–30 %. El arábica sigue bajo estrés en pleno llenado del grano (granação)."
-    },
-    {
-      "id": "b154",
-      "scope": "br",
-      "regiones": [
-        "mogiana"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-30",
-      "source": "ACidade ON (Climatempo, INMET)",
-      "url": "https://www.acidadeon.com/campinas/cotidiano/onda-de-calor-no-interior-de-sp-veja-ate-quando-dura/",
-      "title": "Interior de São Paulo: el calor sigue al menos hasta el 1-ene y un frente traería lluvia el sábado 2",
-      "summary": "Climatempo prevé entre 5 y 7 °C sobre el promedio; en Campinas el INMET espera 38 °C el 31-dic y 36 °C el 2-ene. La temperatura cedería poco a poco desde el primer fin de semana de enero, con más opciones de lluvia: es el dato por vigilar para la Mogiana."
-    },
-    {
-      "id": "n82",
+      "id": "n85",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-30",
-      "source": "Doanh nghiệp Kinh tế Xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-30122026-nhan-xo-di-ngang-london-giam-a58397.html",
-      "title": "Vietnam: el café se mantiene en 74.625 dongs por kilo aunque baja Londres",
-      "summary": "La cosecha va en 65–68 % y rendiría entre 5 y 7 % menos que los primeros pronósticos; terminaría a mediados de enero. De enero a noviembre el país exportó cerca de 1,7 M de toneladas (+18,3 %). La oferta vietnamita sigue compitiendo con el conilon brasileño."
+      "date": "2026-12-31",
+      "source": "Doanh nghiệp Hội nhập",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-31122026-gia-ca-phe-tay-nguyen-mat-toi-1000-dongkg-robusta-tiep-tuc-giam-158071.html",
+      "title": "Vietnam: el café baja a 73.500–74.000 dongs por kilo y los inventarios de robusta tocan mínimo de un mes",
+      "summary": "El precio interno cayó entre 600 y 1.000 dongs en un día por ventas y toma de ganancias de fin de año. En la bolsa ICE quedan 5.921 lotes certificados de robusta y 452.255 sacas de arábica. La baja vietnamita presiona también al conilon brasileño."
     },
     {
       "id": "b148",
@@ -48,43 +20,113 @@
         "matas-de-minas"
       ],
       "tag": "Precios",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "CCCV (Vitória)",
       "url": "http://www.cccv.org.br/cotacao/",
-      "title": "Vitória: el conilon cede a R$808 por saca y el arábica duro a R$1.576",
-      "summary": "El 29-dic el conilon 7/8 bajó R$9 (−1,1 %) tras dos días en R$817, el arábica duro perdió R$17 y el tipo rio cayó de R$1.144 a R$1.132, según el Centro do Comércio de Café de Vitória. Es la primera baja del conilon desde Navidad: hay algo más de margen para negociar."
+      "title": "Vitória: el conilon queda en R$807 por saca y el arábica duro en R$1.580",
+      "summary": "El 30-dic el conilon 7/8 bajó R$1, el arábica duro subió R$4 y el tipo rio pasó de R$1.132 a R$1.137, según el Centro do Comércio de Café de Vitória. El conilon ya perdió R$10 frente al nivel de Navidad (R$817)."
     },
     {
       "id": "b151",
       "scope": "br",
       "regiones": [],
       "tag": "Precios",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "CEPEA · Cotação do Café",
       "url": "https://www.cotacaodocafe.com/historico/",
-      "title": "CEPEA: el arábica baja 1 % a R$1.704,37 por saca y el conilon repite R$836,60",
-      "summary": "El arábica suma dos bajas y vuelve al nivel del 21-dic, antes del salto de Navidad; el conilon frenó tras seis alzas. Con el dólar del mismo día son unos US$300 y US$147 por saca."
+      "title": "CEPEA: el arábica cierra el año casi estable, a R$1.705,66 por saca, y el conilon a R$835,83",
+      "summary": "El 30-dic el arábica subió 0,08 % y el conilon bajó 0,09 %. Como el dólar saltó a R$5,73, en dólares ambos quedaron más baratos que el día anterior: unos US$298 y US$146 por saca."
     },
     {
-      "id": "b152",
+      "id": "b156",
       "scope": "br",
       "regiones": [],
       "tag": "Divisas",
-      "date": "2026-12-29",
-      "source": "OReporter",
-      "url": "https://oreporter.com/economia/dolar-fecha-queda-ibovespa-sobe-29-dezembro-2026",
-      "title": "El dólar cierra casi estable, a R$5,6778, en el penúltimo día hábil del año",
-      "summary": "Cedió 0,03 % según el medio, en una sesión con poca liquidez y ajustes de cartera de fin de año. Sin ayuda del cambio, la baja de Nueva York pasa directo al precio en reales y el productor tiene menos motivo para vender."
+      "date": "2026-12-30",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/dolar-fecha-ultimo-pregao-cotado-a-rs-573-e-encerra-2026-em-alta-de-439.html",
+      "title": "El dólar salta 0,92 % y cierra 2026 en R$5,73, con un alza de 4,39 % en el año",
+      "summary": "Se movió entre R$5,6418 y R$5,7412: cayó durante la formación de la PTAX y subió por la tarde, con poca liquidez y un acta de la Fed de tono duro. Un real más débil abarata el café en dólares y anima al exportador brasileño a vender."
     },
     {
-      "id": "n83",
+      "id": "b157",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-30",
+      "source": "O Tempo (INMET, Climatempo)",
+      "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+      "title": "El INMET alarga hasta el 2-ene la alerta roja por calor en 787 municipios de Minas",
+      "summary": "Serían siete días seguidos con al menos 5 °C sobre el promedio, y 547 municipios tienen además humedad de 20–30 %. Climatempo espera que la lluvia vuelva desde el domingo 3-ene: hasta entonces sigue el estrés en pleno llenado del grano (granação)."
+    },
+    {
+      "id": "b159",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "conilon-es"
+      ],
+      "tag": "Precios",
+      "date": "2026-12-30",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/bolsas-e-dolar-devem-pressionar-mercado-brasileiro-de-cafe",
+      "title": "Mercado físico parado al cierre del año: el arábica bueno baja a R$1.750–1.755 en el Sul de Minas",
+      "summary": "La saca perdió unos R$30 en el Sul de Minas y en el Cerrado (R$1.760–1.765), y unos R$20 el tipo rio de la Zona da Mata (R$1.130–1.135); el conilon tipo 7 cedió a R$820–825 en Vitória. Las bajas de las bolsas y las fiestas frenan los negocios: espere pocas ofertas firmes hasta enero."
+    },
+    {
+      "id": "b160",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "Acre Agora (Cepea, Globo Rural)",
+      "url": "https://acreagora.com/2026/12/30/mercado-cafe-brasil-2027/",
+      "title": "Cepea: la brecha entre cafés finos y bajos seguiría hasta que entre la cosecha 2027-28",
+      "summary": "Las lluvias de junio y julio dejaron más grano pequeño y de menor calidad, mientras el café fino escasea; el arábica entra además en el año de baja del ciclo bienal. Para el robusta prevé presión a inicios de 2027 por la cosecha récord de Vietnam. Conviene asegurar pronto los lotes finos."
+    },
+    {
+      "id": "n84",
       "scope": "mundo",
       "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "Reuters (Investing.com)",
+      "url": "https://br.investing.com/news/commodities-news/cacau-atinge-minima-em-quase-duas-semanas-com-perspectiva-de-aumento-da-oferta-2163045",
+      "title": "El arábica sube 0,3 % en Nueva York, a US$2,8375 por libra, y el robusta cae 1 %",
+      "summary": "El arábica rebotó tras tres bajas; el robusta cerró en US$2.834 por tonelada. ADMIS espera algo de alivio en Brasil desde el 2-ene, pero con lluvias de leves a moderadas al comienzo, y Sucafina ve más negocios en Brasil. Si la lluvia decepciona, el precio puede volver a subir."
+    },
+    {
+      "id": "n86",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-30",
+      "source": "AgriBrasilis",
+      "url": "https://agribrasilis.com/2026/12/30/drought-mau-cut-off-honduras-coffee/",
+      "title": "Honduras: la sequía recortaría hasta 69.000 toneladas de la cosecha 2026-27",
+      "summary": "La Secretaría de Agricultura la calcula entre 299.000 y 322.000 toneladas, frente a las 368.000 previstas en la floración. Menos lavado centroamericano puede sostener la demanda por los arábicas finos de Brasil."
+    },
+    {
+      "id": "b158",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "planalto-bahia",
+        "oeste-bahia"
+      ],
+      "tag": "Clima",
       "date": "2026-12-29",
-      "source": "Reuters (Portal do Holanda)",
-      "url": "https://www.portaldoholanda.com.br/mundo/cafe-e-cacau-caem-com-melhora-nas-perspectivas-de-oferta-acucar-bruto-sobe-na-ice",
-      "title": "El arábica cae 1,7 % en Nueva York, a US$2,8285 por libra, porque vuelve la lluvia a Brasil",
-      "summary": "Los corredores citan lluvias en algunas zonas cafeteras y un pronóstico de lluvia más extendida desde el 2-ene. El robusta tocó US$2.933 por tonelada, su máximo desde inicios de diciembre, y cerró en US$2.864 (−0,9 %). Si la lluvia se confirma, el precio puede ceder más."
+      "source": "Climatempo",
+      "url": "https://www.climatempo.com.br/noticia/calor/onda-de-calor-prossegue-na-primeira-semana-de-2027",
+      "title": "Climatempo: el calor sigue al menos hasta el 7-ene en el Cerrado y Bahia, pero afloja en el Sul de Minas",
+      "summary": "La ola de calor, que debía acabar el 1-ene, continúa en casi todo Minas, el norte de São Paulo, el interior del Espírito Santo y casi toda Bahia. El Sul de Minas y la Zona da Mata salen antes gracias a un frente frío; las lluvias serían fuertes pero cortas y mal repartidas."
     },
     {
       "id": "b150",
@@ -165,7 +207,7 @@
       "source": "Cecafé",
       "url": "https://www.cecafe.com.br/",
       "title": "Cecafé: diciembre suma 2,47 M de sacas embarcadas hasta el día 24, 32 % por debajo de la referencia",
-      "summary": "El reporte diario registra 2.473.287 sacas embarcadas (−32,3 %) y 3.346.776 con certificado emitido (−22,3 %); son datos parciales y la página no detalla la base de comparación. La brecha volvió a abrirse frente al día 23 (−29,2 %) por la pausa de Navidad: prevea embarques que se corren a enero. Cecafé está en receso hasta el 4-ene."
+      "summary": "El reporte diario registra 2.473.287 sacas embarcadas (−32,3 %) y 3.346.776 con certificado emitido (−22,3 %). Son datos parciales y siguen siendo los últimos publicados: Cecafé está en receso hasta el 4-ene. Prevea embarques que se corren a enero."
     },
     {
       "id": "n75",
@@ -190,33 +232,6 @@
       "url": "https://safras.com.br/2026-foi-de-perdas-no-mercado-internacional-de-cafe-e-de-intensa-volatilidade",
       "title": "Balance 2026: el arábica del Sul de Minas pierde más de 20 % y el conilon cerca de 34 %",
       "summary": "El arábica de buena bebida pasó de R$2.270 por saca a un cierre estimado de R$1.750–1.800, y el conilon 7/8, de R$1.230 a unos R$810. Los arábicas de baja calidad (varrição y granos mojados) valen apenas R$500–600 por la humedad de la cosecha: hay mucho descuento en lotes bajos y poco en los finos."
-    },
-    {
-      "id": "b145",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas",
-        "conilon-es"
-      ],
-      "tag": "Precios",
-      "date": "2026-12-23",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-ter-dia-de-precos-mais-altos-5",
-      "title": "Mercado físico con pocos negocios antes de Navidad: arábica bueno a R$1.740–1.755 en Minas",
-      "summary": "El martes 22-dic el arábica de buena bebida bajó a R$1.740–1.745 por saca en el Sul de Minas y a R$1.750–1.755 en el Cerrado; el tipo rio de la Zona da Mata, a R$1.140–1.145, y el conilon tipo 7 siguió en R$820–830. Son precios previos al salto de Nueva York del día 23: espere pedidos más altos al volver las ventas."
-    },
-    {
-      "id": "b134",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Jornal Agora",
-      "url": "https://agoracomvoce.com.br/noticia/cafe-em-alta",
-      "title": "El productor se resiste a vender pese al alza y cuesta encontrar arábica de buena calidad",
-      "summary": "El arábica de marzo subió 4,8 % en la semana, a US$2,863 por libra el 18-dic, mientras los embarques de diciembre sumaban 1,55 M de sacas al día 17, frente a 2,49 M en el mismo lapso de noviembre. La lluvia sobre el promedio dificulta los cuidados del cafetal: prevea menos ofertas de arábica fino hasta enero."
     }
   ]
 }

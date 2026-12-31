@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:48:55Z",
+  "updatedAt": "2026-12-31T11:48:53Z",
   "series": {
     "tc": {
       "label": "Dólar en reales",
@@ -693,6 +693,10 @@
         [
           "2026-12-29",
           5.6778
+        ],
+        [
+          "2026-12-30",
+          5.73
         ]
       ],
       "note": "Hasta el 15-oct: tipo de referencia del BCE (Frankfurter). Desde el 16-oct: cierre del dólar comercial.",
@@ -716,6 +720,10 @@
         {
           "t": "OReporter",
           "url": "https://oreporter.com/economia/dolar-fecha-queda-ibovespa-sobe-29-dezembro-2026"
+        },
+        {
+          "t": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/dolar-fecha-ultimo-pregao-cotado-a-rs-573-e-encerra-2026-em-alta-de-439.html"
         }
       ]
     },
@@ -931,6 +939,10 @@
         [
           "2026-12-29",
           1704.37
+        ],
+        [
+          "2026-12-30",
+          1705.66
         ]
       ],
       "note": "Indicador diario; la serie arranca el 13-oct-2026 y suma un dato por actualización.",
@@ -1161,6 +1173,10 @@
         [
           "2026-12-29",
           836.6
+        ],
+        [
+          "2026-12-30",
+          835.83
         ]
       ],
       "note": "Indicador diario; la serie arranca el 9-oct-2026.",
@@ -1456,6 +1472,10 @@
         [
           "2026-12-28",
           287.8
+        ],
+        [
+          "2026-12-29",
+          282.85
         ]
       ],
       "note": "Hasta agosto: promedio mensual de la Bolsa de NY según la OIC (2.ª y 3.ª posición). Desde el 15-sep: cierre diario del contrato frente.",
@@ -1742,7 +1762,7 @@
         ],
         [
           "2026-12-29",
-          2883
+          2861
         ]
       ],
       "note": "Hasta agosto: promedio mensual de Londres según la OIC, pasado de ¢/lb a USD/t (×22,0462). Desde el 15-sep: cierre diario; el último punto es intradía.",

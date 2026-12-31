@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:48:55Z",
+  "updatedAt": "2026-12-31T11:48:53Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,45 +22,41 @@
     ]
   },
   "impactos": [
-    "Minas y São Paulo: quedan dos o tres días de calor fuerte en pleno llenado del grano (granação) de la safra 2027. La lluvia desde el 2-ene aliviaría a los cafetales; si se atrasa, sube el riesgo de granos más pequeños. En la Mogiana, enero vendría con lluvia cerca o por debajo del promedio.",
-    "Las primeras tormentas pueden llegar con granizo y viento al Sul de Minas y la Zona da Mata. Después, calor con humedad favorece la roya (ferrugem): pregunte a sus proveedores por daños y por el control fitosanitario.",
-    "Espírito Santo y Bahia: enero traería más lluvia que lo normal al norte capixaba y al centro-sur de Bahia. El INMET advierte que el conilon sin riego aún puede tener limitaciones en el desarrollo del fruto.",
-    "Rondônia: enero vendría con lluvia bajo el promedio y más calor de lo normal, en pleno llenado del grano. Es la zona de conilon con peor pronóstico para el mes.",
-    "El mercado ya descuenta la lluvia: Nueva York cerró el 29-dic en 282,85 centavos (−1,7 %) y CEPEA en R$1.704,37 (~US$300 por saca). Si el frente del 2-ene falla, el alza puede volver; conviene comprar por tramos."
+    "Sul de Minas y Zona da Mata: serían las primeras zonas con alivio, desde el 1 al 3-ene, en pleno llenado del grano (granação) de la safra 2027. Calor con humedad favorece la roya (ferrugem): pregunte a sus proveedores por el control fitosanitario.",
+    "Cerrado Mineiro y Mogiana: el calor puede durar hasta el 7-ene con lluvias mal repartidas. Es donde más sube el riesgo de granos pequeños en los cafetales sin riego; en São Paulo, además, enero vendría con lluvia cerca o por debajo del promedio.",
+    "Espírito Santo y Bahia: el interior sigue caliente y seco en los primeros días del año, aunque enero traería más lluvia que lo normal al norte capixaba y al centro-sur de Bahia. El INMET advierte que el conilon sin riego aún puede sufrir.",
+    "Rondônia: llueve con frecuencia estos días, pero el INMET prevé un enero con lluvia bajo el promedio y más calor de lo normal, en pleno llenado del robusta.",
+    "Mercado: Nueva York rebotó el 30-dic a 283,75 centavos y CEPEA quedó en R$1.705,66 (~US$298 por saca). El precio ya descuenta la lluvia; si llega floja puede volver a subir, así que conviene comprar por tramos."
   ],
   "avisos": {
-    "source": "INMET · Climatempo · Reuters",
-    "asOf": "2026-12-30",
-    "headline": "La alerta roja por calor sigue hoy en Minas, São Paulo y parte de Bahia; la lluvia volvería desde el 2 de enero",
+    "source": "INMET · Climatempo",
+    "asOf": "2026-12-31",
+    "headline": "La alerta roja por calor se alarga hasta el 2 de enero; la lluvia llegaría primero al Sul de Minas y a la Zona da Mata",
     "items": [
-      "INMET: la alerta roja (grande perigo) se extendió hasta las 23:59 del 30-dic en 1.940 municipios, 787 de Minas, 642 de São Paulo y 133 de Bahia. Hoy se esperan hasta 38 °C en el Triângulo y Alto Paranaíba y hasta 36 °C en el Sul de Minas y la Zona da Mata.",
-      "Vuelta de la lluvia: Climatempo prevé calor en el interior de São Paulo al menos hasta el 1-ene y un frente con lluvia el sábado 2. En Minas, el INMET no ve lluvia generalizada antes de la primera semana de enero; las tormentas aisladas previas podrían traer granizo en el Triângulo, el Sul y la Zona da Mata.",
+      "INMET: la alerta roja (grande perigo) sigue hasta las 23:59 del 2-ene en 787 municipios de Minas, gran parte de São Paulo y el centro y oeste de Bahia, con al menos 5 °C sobre el promedio. En Minas, 547 municipios tienen además humedad de 20–30 %.",
+      "Climatempo: puede llover desde la tarde del 1-ene en el Sul de Minas y la Zona da Mata. En el resto de Minas, el norte de São Paulo, el interior del Espírito Santo y casi toda Bahia el calor seguiría al menos hasta el 7-ene, con lluvias cortas y mal repartidas. En Rondônia llueve con frecuencia.",
       "INMET, pronóstico de enero: lluvia sobre el promedio en casi todo Minas, el norte del Espírito Santo y el centro-sur de Bahia; cerca o por debajo en gran parte de São Paulo, y por debajo en Rondônia. En el Sudeste, entre 0,6 y 1,5 °C más de lo normal."
     ],
     "links": [
       {
-        "t": "Estado de Minas · alerta y máximas por región (30-dic)",
-        "url": "https://www.em.com.br/gerais/2026/12/7561171-calor-escaldante-mg-pode-registrar-ate-38-c-e-umidade-a-nivel-critico.html"
+        "t": "O Tempo · alerta en Minas hasta el 2-ene (30-dic)",
+        "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
       },
       {
-        "t": "Olhar Digital · alerta roja extendida al 30-dic (29-dic)",
-        "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/inmet-prorroga-alerta-vermelho-de-calor-e-cria-aviso-para-cidades-da-amazonia"
+        "t": "Viva · alerta en São Paulo y Bahia (30-dic)",
+        "url": "https://viva.com.br/noticias/inmet-emite-alerta-vermelho-de-calor-no-norte-e-prorroga-alerta-para-sudeste.html"
       },
       {
-        "t": "ACidade ON · hasta cuándo dura el calor en São Paulo (30-dic)",
-        "url": "https://www.acidadeon.com/campinas/cotidiano/onda-de-calor-no-interior-de-sp-veja-ate-quando-dura/"
+        "t": "Climatempo · calor hasta el 7-ene (29-dic)",
+        "url": "https://www.climatempo.com.br/noticia/calor/onda-de-calor-prossegue-na-primeira-semana-de-2027"
       },
       {
-        "t": "Metrópoles · cuándo vuelve la lluvia a Minas (29-dic)",
-        "url": "https://www.metropoles.com/minas-gerais/reveillon-debaixo-de-sol-entenda-por-que-o-calor-nao-da-tregua-em-mg"
+        "t": "Climatempo · pronóstico del 31-dic y 1-ene",
+        "url": "https://www.climatempo.com.br/noticia/eventos/previsao-para-a-virada-para-2027"
       },
       {
         "t": "INMET · pronóstico de enero de 2027 (28-dic)",
         "url": "https://portal.inmet.gov.br/noticias/janeiro-como-ser%C3%A1-o-clima-no-brasil-5"
-      },
-      {
-        "t": "Reuters · café y lluvia en Brasil (29-dic)",
-        "url": "https://www.portaldoholanda.com.br/mundo/cafe-e-cacau-caem-com-melhora-nas-perspectivas-de-oferta-acucar-bruto-sobe-na-ice"
       }
     ]
   },
