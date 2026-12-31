@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:50:18Z",
+  "updatedAt": "2026-12-31T11:48:42Z",
   "items": [
     {
       "id": "n54",
@@ -10,6 +10,32 @@
       "url": "https://www.globalbankingandfinance.com/explainer-what-europes-anti-deforestation-law-affect-coffee/",
       "title": "Entra en vigor el EUDR: el café que llega a la UE debe rastrearse hasta la parcela",
       "summary": "Desde el 30 de diciembre las empresas grandes y medianas deben probar que el café no viene de tierras deforestadas después de 2020 y que cumple las leyes del país de origen; la mayoría de las micro y pequeñas tiene hasta el 30 de junio de 2027. La UE compra cerca del 40 % del café importado en el mundo: pide coordenadas y documentos de cada lote peruano antes del embarque."
+    },
+    {
+      "id": "p102",
+      "scope": "pe",
+      "regiones": [
+        "piura",
+        "huanuco",
+        "cusco",
+        "ayacucho"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-30",
+      "source": "Infobae · ENFEN",
+      "url": "https://www.infobae.com/peru/2026/12/31/el-nino-costero-seguira-rompiendo-records-de-temperatura-del-mar-enfen-preve-lluvias-extraordinarias-hasta-mediados-de-2027/",
+      "title": "El ENFEN ve un Niño costero extraordinario todo el verano y ríos bajos en la Amazonía centro y sur",
+      "summary": "El comunicado 23-2026 mantiene la alerta: magnitud extraordinaria en el verano de 2027, de extraordinaria a fuerte desde abril y final entre julio y agosto, con acumulados cercanos a 300 mm en la costa norte. Prevé caudales bajo lo normal en el Huallaga, el Apurímac y el Vilcanota: para la campaña 2027 hay riesgo de exceso de agua en el norte y de déficit en la selva centro y sur."
+    },
+    {
+      "id": "n55",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "Barchart · NewsAgent Data",
+      "url": "https://newsagentdata.com/news/a/1561818514-arabica-coffee-rebounds-as-pending-brazil-coffee-gradings",
+      "title": "El arábica rebota 0,3 % desde un mínimo de semana y media; la robusta cae 1 %",
+      "summary": "El contrato de marzo en Nueva York subió 0,90 ¢ por libra el miércoles 30 de diciembre, con compras para cubrir posiciones y menos café brasileño pendiente de certificar en la bolsa; en Londres, la robusta perdió 30 dólares por tonelada. Tras tres caídas seguidas, la base para fijar precio en Perú se estabiliza."
     },
     {
       "id": "p98",
@@ -56,14 +82,17 @@
       "summary": "El balance de diciembre del USDA prevé 4,78 millones de sacos de 60 kg (286.800 t), apenas 0,3 % más que en 2025/26. La JNC estima 4,08 millones para 2026: los periodos no son idénticos, pero la brecha aconseja no dar por segura una oferta holgada."
     },
     {
-      "id": "n53",
-      "scope": "mundo",
-      "tag": "Mercado",
+      "id": "p103",
+      "scope": "pe",
+      "regiones": [
+        "piura"
+      ],
+      "tag": "Logística",
       "date": "2026-12-29",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/cafe-arabica-recua-em-ny-com-dolar-firme-e-correcao-tecnica-com-atencoes-no-clima-no-brasil/",
-      "title": "El arábica cae otro 1,7 % y cierra en 282,85 ¢ por libra",
-      "summary": "El contrato de marzo en Nueva York perdió 4,95 ¢ el martes 29 de diciembre por el dólar firme, la corrección tras el máximo de dos meses y lluvias oportunas en Brasil; la robusta cortó en Londres una racha de ocho alzas. Mejora un poco el momento para fijar compras en Perú, aunque el clima brasileño aún puede mover el precio."
+      "source": "Piura Virtual · Sutran",
+      "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+      "title": "Cortada en Salitral la vía a Huancabamba, y paso restringido en Canchaque",
+      "summary": "El 29 de diciembre el río Serrán cortó la carretera La Matanza–Huancabamba en el km 53+500, y en Canchaque (km 85) el paso era restringido; la Olmos–Piura reabrió con pase alternado. Es la salida del café de la sierra piurana: confirma la ruta en el mapa de la Sutran antes de despachar."
     },
     {
       "id": "p97",
@@ -136,27 +165,6 @@
       "url": "https://www.infobae.com/peru/2026/12/17/peru-enviara-negociadores-a-washington-para-destrabar-aranceles-en-acuerdo-comercial-con-eeuu/",
       "title": "Perú negociará en Washington el arancel adicional de 12,5 %; el café sigue exento",
       "summary": "El recargo de EE. UU. por la Sección 301 rige desde el 24 de julio y grava a Perú con 12,5 %, más que el 10 % de Honduras o Guatemala, pero excluye al café. Para el comprador estadounidense, el café peruano sigue sin ese sobrecosto mientras avanza la negociación."
-    },
-    {
-      "id": "n51",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-16",
-      "source": "Reuters · Investing.com",
-      "url": "https://br.investing.com/news/commodities-news/safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina-2155926",
-      "title": "Sucafina prevé una cosecha brasileña 11,2 % menor en 2027/28, con 20 % menos arábica",
-      "summary": "La comercializadora calcula 66,95 millones de sacos para Brasil en 2027/28: 39,15 millones de arábica (−20 %) y 27,8 millones de canéfora (+7 %). De cumplirse, la presión de la gran cosecha 2026/27 sobre los precios del arábica peruano sería pasajera."
-    },
-    {
-      "id": "p77",
-      "scope": "pe",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-16",
-      "source": "FreshFruit · aduanas",
-      "url": "https://freshfruit.pe/2026/12/16/agroexportaciones-al-15-de-diciembre-la-caida-se-concentra-en-dos-productos/",
-      "title": "Al 15 de diciembre, el café suma US$ 1.416 millones exportados y cae al cuarto lugar de la agroexportación",
-      "summary": "Entre el 1 de enero y el 15 de diciembre de 2026 Perú exportó café por US$ 1.416 M (−23 %), con 13 % menos volumen y un precio por kilo 12 % menor que en el mismo periodo de 2025; los envíos a EE. UU. cayeron US$ 176 M y la palta ya lo supera. FreshFruit prevé que el precio siga bajando en 2027 por la gran cosecha de Brasil."
     }
   ]
 }
