@@ -1,15 +1,42 @@
 {
-  "updatedAt": "2026-12-31T11:47:05Z",
+  "updatedAt": "2027-01-01T11:47:57Z",
   "items": [
     {
-      "id": "n61",
+      "id": "s58",
+      "scope": "sv",
+      "regiones": [
+        "apaneca-ilamatepec",
+        "alotepec-metapan",
+        "tecapa-chinameca",
+        "cacahuatique"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-31",
+      "source": "MARN",
+      "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
+      "title": "Los nortes terminan el sábado 2 de enero, con madrugadas de 7 a 14 °C en las zonas altas",
+      "summary": "El informe especial n.º 10 del MARN prevé ráfagas de hasta 45 km/h el viernes 1, sin lluvia, y el regreso gradual del flujo del este desde la madrugada del sábado 2. El tiempo seco ayuda al patio, pero el frío de la madrugada puede hacer más lento el secado y el viento ya pudo tumbar fruta madura en plena corta."
+    },
+    {
+      "id": "s60",
+      "scope": "sv",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-31",
+      "source": "Diario El Mundo (BCR)",
+      "url": "https://diario.elmundo.sv/economia/las-exportaciones-de-cafe-a-ee-uu-se-disparan-a-su-maximo-en-15-anos",
+      "title": "El café vendido a Estados Unidos sube 46 % y llega a su mayor valor en 15 años",
+      "summary": "Entre enero y noviembre de 2026 sumó US$108,6 millones (+46,4 %) por más de 16 millones de kilos (+28,8 %), el 58,6 % de los US$185,26 millones y 564.800 quintales que exportó el país, según el BCR. El total creció solo 3,9 % en volumen: Estados Unidos absorbe una parte mayor y queda menos café disponible para otros destinos."
+    },
+    {
+      "id": "n62",
       "scope": "mundo",
       "tag": "Mercado",
       "date": "2026-12-31",
-      "source": "Folha Agrícola (Notícias Agrícolas)",
-      "url": "https://folhaagricola.com.br/2026/12/31/precos-do-cafe-fecham-com-alta-em-ny-nesta-4a-feira-30-robusta-recua-em-londres/",
-      "title": "El arábica rebota 0,3 % a 283,75 ¢/lb y la robusta cae a US$2.834 por tonelada",
-      "summary": "El contrato de marzo se recuperó el miércoles 30 de su nivel más bajo en semana y media: solo 11.288 sacos de Brasil esperan clasificación en las bodegas de ICE y Minas Gerais recibió el 26 % de su lluvia habitual la semana pasada. Sucafina calcula que los fondos podrían comprar entre 8.000 y 11.000 contratos por el rebalanceo de índices: si tienes café salvadoreño por fijar, ese es el riesgo de alza a vigilar."
+      "source": "Folha Agrícola",
+      "url": "https://folhaagricola.com.br/2026/12/31/cafe-arabica-cai-na-ultima-sessao-do-ano-na-bolsa-de-nova-york/",
+      "title": "El arábica cierra la última sesión de 2026 con una baja de 0,8 %, cerca de 282 ¢/lb",
+      "summary": "El contrato de marzo perdió 0,81 % el jueves 31 y el de mayo 0,47 %, a 273,95 ¢/lb, por el buen avance de las cosechas en Brasil y Vietnam y un consumo que no siguió el ritmo de la oferta. Para el café salvadoreño por fijar, el año empieza con la bolsa bajo presión y el clima de El Niño como riesgo de alza."
     },
     {
       "id": "n60",
@@ -22,22 +49,6 @@
       "summary": "Desde hoy, 30 de diciembre, las empresas grandes y medianas que importan café a la Unión Europea deben presentar coordenadas GPS e imágenes satelitales del origen; las más pequeñas tienen hasta el 30 de junio de 2027. Si llevas café salvadoreño a Europa, pide al exportador la geolocalización de las fincas antes de embarcar."
     },
     {
-      "id": "s58",
-      "scope": "sv",
-      "regiones": [
-        "apaneca-ilamatepec",
-        "alotepec-metapan",
-        "tecapa-chinameca",
-        "cacahuatique"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-30",
-      "source": "MARN",
-      "url": "https://www.snet.gob.sv/ver/meteorologia/informes+especiales/",
-      "title": "Los nortes siguen hasta el 2 de enero, con ráfagas de hasta 55 km/h y madrugadas más frías",
-      "summary": "El informe especial n.º 9 del MARN prevé ráfagas de 30 a 55 km/h el jueves 31 y de 30 a 50 km/h el viernes 1, sin lluvia, y un descenso de temperatura en las madrugadas del 2 y 3 de enero. El tiempo seco ayuda al patio, pero el viento puede tumbar fruta madura en las zonas altas en plena corta."
-    },
-    {
       "id": "s57",
       "scope": "sv",
       "regiones": [],
@@ -45,19 +56,18 @@
       "date": "2026-12-29",
       "source": "Diario El Salvador (BCR)",
       "url": "https://diarioelsalvador.com/dedinero/el-cafe-y-el-azucar-impulsaron-las-exportaciones-de-el-salvador/891588",
-      "title": "Estados Unidos compró US$109,4 millones de café salvadoreño en 2026, el 59 % del total",
-      "summary": "Le siguen Bélgica (US$13,1 millones), Reino Unido (US$8,1 millones), Arabia Saudita (US$7,6 millones), Italia (US$6,5 millones) y Japón (US$6,2 millones), sobre US$185,3 millones exportados a un promedio de US$328 por quintal, según el BCR. Los compradores de la Unión Europea y Asia compiten por un volumen pequeño frente al de Estados Unidos: conviene reservar lotes temprano."
+      "title": "Bélgica, Reino Unido y Arabia Saudita siguen a Estados Unidos entre los compradores de café salvadoreño en 2026",
+      "summary": "Según el BCR, Bélgica compró US$13,1 millones, Reino Unido US$8,1 millones, Arabia Saudita US$7,6 millones, Italia US$6,5 millones y Japón US$6,2 millones, sobre US$185,3 millones exportados a un promedio de US$328 por quintal. Europa y Asia compiten por un volumen pequeño frente al de Estados Unidos: conviene reservar lotes temprano."
     },
     {
-      "id": "s53",
-      "scope": "sv",
-      "regiones": [],
+      "id": "n63",
+      "scope": "mundo",
       "tag": "Exportaciones",
-      "date": "2026-12-24",
-      "source": "Diario El Mundo (BCR)",
-      "url": "https://diario.elmundo.sv/economia/las-exportaciones-crecen-4-2-a-noviembre-y-superan-los-6200-millones",
-      "title": "El café suma US$185,26 millones exportados en 2026 hasta noviembre, 14,7 % más",
-      "summary": "Según el BCR, se exportaron 564.800 quintales (+3,9 %), lo que equivale a unos US$328 por quintal. Es año calendario, no el ciclo del ISC, y el valor es casi igual a los US$185,6 millones que se habían reportado a octubre: noviembre habría aportado muy poco o hubo una revisión. El café de la nueva cosecha aún pesa poco en los embarques."
+      "date": "2026-12-28",
+      "source": "Folha Agrícola (Cecafé)",
+      "url": "https://folhaagricola.com.br/2026/12/28/exportacoes-de-cafe-disparam-com-alta-de-142-nas-compras-dos-eua/",
+      "title": "Brasil exporta 22 % más café en noviembre y sus ventas a Estados Unidos suben 142 %",
+      "summary": "Según Cecafé, Brasil embarcó 4,43 millones de sacos en noviembre, de ellos 807 mil a Estados Unidos, y 21,1 millones entre julio y noviembre (+20,8 %). El café brasileño vuelve con fuerza al principal mercado de El Salvador, lo que puede presionar los diferenciales de los cafés menos diferenciados."
     },
     {
       "id": "s59",
@@ -123,26 +133,6 @@
       "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
       "title": "Récord de 123,9 millones de sacos exportados en 2025-26, impulsado por la robusta; crecen los Otros Suaves",
       "summary": "Según la OIC, las exportaciones mundiales de café verde subieron 1,3 % a 123,91 millones de sacos, con la robusta por encima de 50 millones (+12,3 %) y el arábica en 73,8 millones (−5 %); el grupo Otros Suaves, donde está El Salvador, creció 9,3 % a 25,03 millones. Hubo el primer superávit mundial en cinco años (183,6 millones producidos frente a 180,6 consumidos)."
-    },
-    {
-      "id": "n48",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Comunicaffe (USDA)",
-      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "title": "USDA: producción mundial récord de 191,6 millones de sacos en 2026-27, con Brasil en 72,5 millones",
-      "summary": "El USDA eleva la producción mundial 2026-27 a 191,6 millones de sacos (+6,1 %), con Brasil en 72,5 millones (+15,1 %) y Vietnam en 33,2 millones; las existencias finales subirían 13,8 % a 25,4 millones. Es un dato bajista para la bolsa que puede abaratar los contratos, aunque el café salvadoreño de altura seguirá escaso."
-    },
-    {
-      "id": "n49",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "ADM Investor Services",
-      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
-      "title": "Sucafina prevé que el arábica de Brasil caiga 20 % en 2027-28 y el café de marzo repunta",
-      "summary": "Sucafina estima la cosecha brasileña 2027-28 en 66,95 millones de sacos (−11,2 %), con el arábica en 39,15 millones (−20 %) y la robusta en 27,8 millones (+7 %); el café de marzo abrió con brecha al alza, aunque los inventarios certificados de ICE subieron a 452.281 sacos, máximo desde el 20 de mayo. Un arábica brasileño más escaso para 2027 sostiene la demanda de lavados centroamericanos como el salvadoreño."
     }
   ]
 }
