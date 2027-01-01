@@ -1,15 +1,64 @@
 {
-  "updatedAt": "2026-12-31T11:48:19Z",
+  "updatedAt": "2027-01-01T11:48:04Z",
   "items": [
     {
-      "id": "n58",
+      "id": "n63",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "source": "Doanh nghiệp Kinh tế Xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-30122026-nhan-xo-di-ngang-london-giam-a58397.html",
-      "title": "El arábica cae cerca de 2 % el martes, a unos 282 ¢/lb, y la robusta cede a US$2.862/t",
-      "summary": "El contrato de marzo perdió 5,60 ¢ en Nueva York (−1,95 %) y US$27 en Londres (−0,93 %), mientras el café vietnamita siguió estable en 74.300–75.000 dongs por kilo. El arábica queda unos 15 ¢ por debajo del máximo de 297,50 de la semana pasada: baja la base para fijar el café hondureño."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-112027-nhan-xo-73375-dong-london-hoi-phuc-a58542.html",
+      "title": "El arábica cierra 2026 en 282 ¢/lb y la robusta sube a US$2.849/t",
+      "summary": "El jueves 31 el contrato de marzo perdió 1,75 ¢ en Nueva York (−0,62 %) y ganó US$15 en Londres (+0,53 %); el café vietnamita bajó a un promedio de 73.375 dongs por kilo y los inventarios certificados de robusta cayeron a 5.862 lotes, el mínimo en un mes. La base para fijar café hondureño arranca el año cerca de 282 ¢."
+    },
+    {
+      "id": "h67",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-31",
+      "source": "La Prensa",
+      "url": "https://www.laprensa.hn/economia/escasez-cortadores-cosecha-cafe-honduras-MB32992394",
+      "title": "La falta de cortadores amenaza la cosecha justo antes del pico de enero y febrero",
+      "summary": "El IHCAFE calcula que la cadena, del corte a la exportación, necesita más de un millón de personas, y los productores recurren a trabajadores de Guatemala y Nicaragua y a sus familias. Si falta gente, el exceso de lluvia puede tumbar el grano y el calor secarlo o fermentarlo en la planta: conviene revisar con más cuidado los lotes de enero."
+    },
+    {
+      "id": "h68",
+      "scope": "hn",
+      "regiones": [
+        "agalta"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-31",
+      "source": "Hondudiario · COPECO",
+      "url": "https://www.hondudiario.com/2026/12/31/copeco-extiende-por-24-horas-mas-las-alertas-por-lluvias-en-varias-zonas-de-honduras/",
+      "title": "COPECO extiende 24 horas las alertas por lluvia en el norte, hasta la tarde del 1 de enero",
+      "summary": "Sigue la alerta amarilla en Atlántida, Colón e Islas de la Bahía, y la verde en Puerto Cortés, San Pedro Sula, Choloma, Omoa y Olanchito (Yoro), por riesgo de desbordes e inundaciones. La zona incluye el entorno de Puerto Cortés: confirma la ruta antes de despachar café."
+    },
+    {
+      "id": "h69",
+      "scope": "hn",
+      "regiones": [
+        "copan",
+        "opalaca"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-31",
+      "source": "Radio HRN · COPECO",
+      "url": "https://www.radiohrn.hn/masa-de-aire-frio-lluvias-frio-marcan-fin-ano-2026-estas-zonas-honduras-2026-12-31",
+      "title": "El aire frío lleva las lluvias del 1 de enero hacia Copán y Santa Bárbara",
+      "summary": "Las lluvias pierden fuerza en el Caribe y se concentrarían en el norte de Cortés, Copán y Santa Bárbara, con 10 a 12 °C en el occidente, el ambiente más frío del país; en el centro y el oriente habría lloviznas. En plena cosecha, el secado al sol será más lento: mide la humedad del pergamino antes de recibirlo."
+    },
+    {
+      "id": "h70",
+      "scope": "hn",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-31",
+      "source": "La Prensa · BCH",
+      "url": "https://www.laprensa.hn/economia/honduras-precio-dolar-31-diciembre-cierre-ano-bch-DF33056720",
+      "title": "El dólar cierra el año en L26,8352 para la compra y L26,9694 para la venta",
+      "summary": "La referencia del BCH subió L0,0047 frente al miércoles 30. El cambio es mínimo para quien compra café en lempiras: por cada US$100 se reciben unos L2.683,52."
     },
     {
       "id": "h63",
@@ -21,17 +70,6 @@
       "url": "https://www.elinformativo.hn/archivos/136669",
       "title": "La SAG mantiene la cosecha entre 6,5 y 7 M de quintales y calcula cerca de 600.000 ya exportados",
       "summary": "El viceministro de Caficultura, José Francisco Ordóñez, sostiene el pronóstico pese a la sequía; el IHCAFE estima que se afectaron entre 1 y 1,5 M de quintales de una floración con capacidad para 8 M. La georreferenciación exigida por Europa cubre 60.000 manzanas de unos 20.000 productores: verifica que tu proveedor esté entre ellos si vendes a la UE."
-    },
-    {
-      "id": "h64",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Clima",
-      "date": "2026-12-30",
-      "source": "El Heraldo · Cenaos",
-      "url": "https://www.elheraldo.hn/honduras/lluvias-fuertes-temperaturas-frescas-esperan-honduras-jueves-31-diciembre-AF33055137",
-      "title": "Cenaos prevé lluvia fuerte en el norte y lloviznas en las zonas de montaña para el jueves 31",
-      "summary": "Los chubascos de moderados a fuertes se concentrarían en Colón, Atlántida y sectores de Cortés; en el occidente, el centro y el oriente habría lluvias débiles, a ratos moderadas, sobre todo en la montaña, con mínimas de 13 °C en el occidente. El corte podría seguir en la mayoría de las zonas, con secado al sol más lento."
     },
     {
       "id": "n61",
@@ -64,19 +102,6 @@
       "summary": "La Comisión Europea lo confirmó en un aviso del 15 de diciembre: antes de vender café en la UE hay que presentar una declaración de diligencia debida con la ubicación de las parcelas; la mayoría de las micro y pequeñas empresas tiene plazo hasta el 30 de junio de 2027 y el café soluble entra el 30 de diciembre de 2027. Para comprar en Honduras con destino a Europa, la geolocalización del lote pasa a ser requisito de venta."
     },
     {
-      "id": "h62",
-      "scope": "hn",
-      "regiones": [
-        "agalta"
-      ],
-      "tag": "Logística",
-      "date": "2026-12-29",
-      "source": "Hondudiario",
-      "url": "https://www.hondudiario.com/2026/12/29/honduras-sigue-en-alerta-por-frente-frio-ante-reportes-de-afectaciones-en-el-norte-del-pais/",
-      "title": "Las lluvias inundan zonas de Choloma y El Progreso y dejan comunidades incomunicadas en el litoral",
-      "summary": "Un crique desbordado inundó colonias de Choloma y los ríos afectaron los excampos bananeros de El Progreso (Yoro); en Cortés el acumulado bajaría de unos 70 mm el lunes a 40 mm el martes. La nota no reporta cierres hacia Puerto Cortés, pero conviene confirmar la ruta antes de despachar café esta semana."
-    },
-    {
       "id": "h65",
       "scope": "hn",
       "regiones": [],
@@ -97,17 +122,6 @@
       "url": "https://exportadoresdecafe.com/cifras",
       "title": "Adecafeh: la exportación de la cosecha sube 24 % al 25-dic, pero las ventas ya van 14 % por debajo",
       "summary": "Al 25 de diciembre se habían embarcado 493.000 sacos de 60 kg (643.000 quintales) por US$184,5 M, unos US$287 por quintal según esas cifras; EE. UU. llevó 38,2 % y Alemania 11,8 %. Las ventas suman 759.000 sacos (990.000 quintales), −14 % interanual frente a −10 % una semana antes: hay menos café comprometido que hace un año, lo que puede dar margen para negociar el primer trimestre."
-    },
-    {
-      "id": "h59",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "TuNota · BCH",
-      "url": "https://www.tunota.com/economia/dolar-baja-de-los-27-lempiras-en-honduras-asi-se-cotiza-este-miercoles-2026-12-23",
-      "title": "El dólar de venta baja de L27 en Honduras y el BCH espera cerrar el año con menos de 2 % de depreciación",
-      "summary": "La venta pasó de L27,0166 el lunes 21 a L26,9782 el miércoles 23, y la depreciación acumulada era de 1,97 % al 10 de diciembre, frente a 3,74 % un año antes. Un lempira más firme reduce lo que recibe el productor por cada dólar de exportación y encarece un poco, en dólares, el café comprado en lempiras."
     },
     {
       "id": "h57",
@@ -145,27 +159,6 @@
       "url": "https://diarioroatan.com/cafe-hondureno-genera-mas-de-2385-millones-de-dolares-en-divisas-durante-2026/",
       "title": "IHCAFE: los fertilizantes cuestan cerca de 50 % más y la nueva cosecha arranca con precios más bajos",
       "summary": "El presidente del IHCAFE, Pedro Mendoza, reporta 397.000 quintales exportados en el nuevo año cafetero a un promedio de US$230 por quintal y mantiene la proyección de 7 M de quintales, más de 1 M menos de lo posible sin la falta de agua. Ese promedio contrasta con los cerca de US$287 que resultan de las cifras de Adecafeh al 25-dic, así que conviene tomarlo con cautela; el alza de costos reduce el margen del productor para aceptar precios menores."
-    },
-    {
-      "id": "h66",
-      "scope": "hn",
-      "regiones": [],
-      "tag": "Agricultura",
-      "date": "2026-12-21",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/honduras/2026/12/21/honduras-necesita-mas-de-un-millon-de-corteros-para-completar-la-cosecha-cafetalera/",
-      "title": "La cosecha necesita más de un millón de corteros y el pico va hasta febrero",
-      "summary": "La demanda de trabajadores abarca los 15 departamentos productores, y contratar a uno le cuesta al productor al menos L250 diarios. Si faltan manos en el pico puede quedar fruta sobremadura o caída: conviene revisar la calidad de los lotes de enero."
-    },
-    {
-      "id": "n48",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "title": "El USDA prevé una cosecha mundial récord de 191,6 M de sacos en 2026-27 y más inventarios",
-      "summary": "El informe semestral del USDA eleva la producción mundial a 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica +29,5 %) y existencias finales de 25,4 M (+13,8 %); para Honduras anticipa un alza de 4 %. Un mercado mejor abastecido resta soporte a la bolsa y a los diferenciales del café centroamericano."
     }
   ]
 }
