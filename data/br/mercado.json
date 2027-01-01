@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:48:53Z",
+  "updatedAt": "2027-01-01T11:47:58Z",
   "items": {
     "tc": {
       "label": "Dólar comercial (cierre)",
@@ -14,19 +14,19 @@
       "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/dolar-fecha-ultimo-pregao-cotado-a-rs-573-e-encerra-2026-em-alta-de-439.html",
       "liveUrl": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
       "liveT": "Banco Central",
-      "note": "Último cierre de 2026: subió por la tarde, tras la formación de la PTAX de fin de año, con poca liquidez y un acta de la Fed de tono duro. En diciembre sube 2,91 % y en el año 4,39 %."
+      "note": "Último cierre de 2026 (el 31-dic y el 1-ene no hubo mercado): subió por la tarde, tras la formación de la PTAX de fin de año, con poca liquidez y un acta de la Fed de tono duro. En diciembre subió 2,91 % y en el año 4,39 %."
     },
     "ptax": {
       "label": "Dólar PTAX (venta)",
       "value": 5.6768,
       "dec": 4,
       "unit": "BRL/USD",
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "BCB · API Olinda (PTAX)",
-      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-28-2026'&@dataFinalCotacao='12-31-2026'&$format=json",
-      "note": "PTAX de venta del 30-dic (boletín de las 13:03), la última del año. Quedó por debajo del cierre comercial (R$5,7300) porque el dólar subió después, en la tarde.",
-      "change": -0.0029,
-      "changePct": -0.05,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-28-2026'&@dataFinalCotacao='01-02-2027'&$format=json",
+      "note": "PTAX de venta del 31-dic: sin mercado ese día, el Banco Central repitió la tasa del 30-dic. Queda por debajo del último cierre comercial (R$5,7300) porque el dólar subió después, en la tarde del 30.",
+      "change": 0.0,
+      "changePct": 0.0,
       "chgDec": 4
     },
     "cepeaA": {

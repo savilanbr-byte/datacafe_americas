@@ -1,30 +1,61 @@
 {
-  "updatedAt": "2026-12-31T11:48:53Z",
+  "updatedAt": "2027-01-01T11:47:58Z",
   "items": [
     {
-      "id": "n85",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-31",
-      "source": "Doanh nghiệp Hội nhập",
-      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-31122026-gia-ca-phe-tay-nguyen-mat-toi-1000-dongkg-robusta-tiep-tuc-giam-158071.html",
-      "title": "Vietnam: el café baja a 73.500–74.000 dongs por kilo y los inventarios de robusta tocan mínimo de un mes",
-      "summary": "El precio interno cayó entre 600 y 1.000 dongs en un día por ventas y toma de ganancias de fin de año. En la bolsa ICE quedan 5.921 lotes certificados de robusta y 452.255 sacas de arábica. La baja vietnamita presiona también al conilon brasileño."
-    },
-    {
-      "id": "b148",
+      "id": "b161",
       "scope": "br",
       "regiones": [
-        "conilon-es",
+        "sul-de-minas",
+        "cerrado-mineiro",
+        "matas-de-minas",
+        "mogiana",
+        "norte-pioneiro",
         "montanhas-es",
-        "matas-de-minas"
+        "conilon-es",
+        "planalto-bahia",
+        "oeste-bahia",
+        "rondonia"
+      ],
+      "tag": "Clima",
+      "date": "2027-01-01",
+      "source": "SBT News (INMET)",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-alerta-para-onda-de-calor-e-temporais-no-1-dia-de-2027",
+      "title": "El INMET suma avisos de tormenta a la alerta roja por calor en Minas, São Paulo y Bahia",
+      "summary": "La alerta roja sigue hasta el 2-ene, con 5 °C sobre el promedio. Para el 1-ene hay además aviso de tormentas en 1.435 municipios de nueve estados, entre ellos Minas, São Paulo, Espírito Santo y Bahia: hasta 50 mm en el día, ráfagas de 40–60 km/h y posible granizo. La lluvia alivia el llenado del grano (granação), pero el granizo puede dañar lotes puntuales."
+    },
+    {
+      "id": "n87",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2027-01-01",
+      "source": "Doanh nghiệp Hội nhập",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-112027-gia-ca-phe-tay-nguyen-giam-phien-thu-ba-lien-tiep-the-gioi-trai-chieu-158143.html",
+      "title": "El arábica cierra 2026 en 282,00 ¢/lb y el robusta sube a US$2.849; Vietnam baja por tercer día",
+      "summary": "El contrato de marzo perdió 1,75 ¢ en Nueva York por la lluvia prevista en Brasil desde el 2-ene y el real débil; en Londres el robusta ganó US$15. El café vietnamita cayó a 73.200–73.500 dongs por kilo. Solo 11.288 sacas brasileñas esperan clasificación en las bodegas de ICE, el mínimo en unos dos meses y medio."
+    },
+    {
+      "id": "b163",
+      "scope": "br",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2027-01-01",
+      "source": "Việt Báo (Cecafé)",
+      "url": "https://vietbao.vn/gia-ca-phe-hom-nay-11-ca-phe-phe-trong-nuoc-giam-tiep-600-dongkg-620529.html",
+      "title": "Cecafé: Brasil lleva 2,83 M de sacas exportadas en diciembre, hasta el día 28",
+      "summary": "Son 2,29 M de arábica y 321.900 de robusta, según los datos de Cecafé que cita el medio vietnamita. Es un conteo parcial, todavía lejos de los 4,43 M de noviembre; el cierre oficial del mes se espera hacia el 10-ene. Prevea embarques que se corren a enero."
+    },
+    {
+      "id": "b162",
+      "scope": "br",
+      "regiones": [
+        "sul-de-minas"
       ],
       "tag": "Precios",
-      "date": "2026-12-30",
-      "source": "CCCV (Vitória)",
-      "url": "http://www.cccv.org.br/cotacao/",
-      "title": "Vitória: el conilon queda en R$807 por saca y el arábica duro en R$1.580",
-      "summary": "El 30-dic el conilon 7/8 bajó R$1, el arábica duro subió R$4 y el tipo rio pasó de R$1.132 a R$1.137, según el Centro do Comércio de Café de Vitória. El conilon ya perdió R$10 frente al nivel de Navidad (R$817)."
+      "date": "2026-12-31",
+      "source": "Três Pontas Studio Live (Cocatrel)",
+      "url": "https://trespontasstudiolive.com.br/cafe-fecha-o-ultimo-dia-de-2026-cotado-a-r-1-77500-a-saca-em-tres-pontas",
+      "title": "Três Pontas: la cooperativa Cocatrel termina el año con el arábica a R$1.775 por saca",
+      "summary": "Es la cotización del 30-dic, la última de 2026: R$150 más (9,2 %) que los R$1.625 de inicios de diciembre. El productor del Sul de Minas empieza enero con mejor precio y menos apuro por vender."
     },
     {
       "id": "b151",
@@ -47,21 +78,6 @@
       "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/dolar-fecha-ultimo-pregao-cotado-a-rs-573-e-encerra-2026-em-alta-de-439.html",
       "title": "El dólar salta 0,92 % y cierra 2026 en R$5,73, con un alza de 4,39 % en el año",
       "summary": "Se movió entre R$5,6418 y R$5,7412: cayó durante la formación de la PTAX y subió por la tarde, con poca liquidez y un acta de la Fed de tono duro. Un real más débil abarata el café en dólares y anima al exportador brasileño a vender."
-    },
-    {
-      "id": "b157",
-      "scope": "br",
-      "regiones": [
-        "sul-de-minas",
-        "cerrado-mineiro",
-        "matas-de-minas"
-      ],
-      "tag": "Clima",
-      "date": "2026-12-30",
-      "source": "O Tempo (INMET, Climatempo)",
-      "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
-      "title": "El INMET alarga hasta el 2-ene la alerta roja por calor en 787 municipios de Minas",
-      "summary": "Serían siete días seguidos con al menos 5 °C sobre el promedio, y 547 municipios tienen además humedad de 20–30 %. Climatempo espera que la lluvia vuelva desde el domingo 3-ene: hasta entonces sigue el estrés en pleno llenado del grano (granação)."
     },
     {
       "id": "b159",
@@ -89,16 +105,6 @@
       "url": "https://acreagora.com/2026/12/30/mercado-cafe-brasil-2027/",
       "title": "Cepea: la brecha entre cafés finos y bajos seguiría hasta que entre la cosecha 2027-28",
       "summary": "Las lluvias de junio y julio dejaron más grano pequeño y de menor calidad, mientras el café fino escasea; el arábica entra además en el año de baja del ciclo bienal. Para el robusta prevé presión a inicios de 2027 por la cosecha récord de Vietnam. Conviene asegurar pronto los lotes finos."
-    },
-    {
-      "id": "n84",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-30",
-      "source": "Reuters (Investing.com)",
-      "url": "https://br.investing.com/news/commodities-news/cacau-atinge-minima-em-quase-duas-semanas-com-perspectiva-de-aumento-da-oferta-2163045",
-      "title": "El arábica sube 0,3 % en Nueva York, a US$2,8375 por libra, y el robusta cae 1 %",
-      "summary": "El arábica rebotó tras tres bajas; el robusta cerró en US$2.834 por tonelada. ADMIS espera algo de alivio en Brasil desde el 2-ene, pero con lluvias de leves a moderadas al comienzo, y Sucafina ve más negocios en Brasil. Si la lluvia decepciona, el precio puede volver a subir."
     },
     {
       "id": "n86",
@@ -197,17 +203,6 @@
       "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/preco-cafe-arabica-nova-york-safra-brasil/",
       "title": "CNA: la cosecha de Brasil caería 9,7 % en 2027, a 61 M de sacas, con 17 % menos de arábica",
       "summary": "La confederación agropecuaria proyecta 40 M de sacas de arábica, frente a un total de 67,6 M en 2026; StoneX es más optimista (44,7 M de arábica en 2027-28). El boletín de diciembre del INMET prevé buena humedad del suelo en el Sul de Minas, el Cerrado y la Zona da Mata hasta febrero, con riesgo de hongos. Conviene no dejar para el final la compra de arábica 2027."
-    },
-    {
-      "id": "b138",
-      "scope": "br",
-      "regiones": [],
-      "tag": "Exportaciones",
-      "date": "2026-12-24",
-      "source": "Cecafé",
-      "url": "https://www.cecafe.com.br/",
-      "title": "Cecafé: diciembre suma 2,47 M de sacas embarcadas hasta el día 24, 32 % por debajo de la referencia",
-      "summary": "El reporte diario registra 2.473.287 sacas embarcadas (−32,3 %) y 3.346.776 con certificado emitido (−22,3 %). Son datos parciales y siguen siendo los últimos publicados: Cecafé está en receso hasta el 4-ene. Prevea embarques que se corren a enero."
     },
     {
       "id": "n75",

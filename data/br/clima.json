@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:48:53Z",
+  "updatedAt": "2027-01-01T11:47:58Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,37 +22,37 @@
     ]
   },
   "impactos": [
-    "Sul de Minas y Zona da Mata: serían las primeras zonas con alivio, desde el 1 al 3-ene, en pleno llenado del grano (granação) de la safra 2027. Calor con humedad favorece la roya (ferrugem): pregunte a sus proveedores por el control fitosanitario.",
+    "Sul de Minas y Zona da Mata: son las primeras zonas con alivio, con lluvias aisladas desde el 1-ene en pleno llenado del grano (granação) de la safra 2027. Hay riesgo puntual de granizo, y el calor con humedad favorece la roya (ferrugem): pregunte a sus proveedores por daños y por el control fitosanitario.",
     "Cerrado Mineiro y Mogiana: el calor puede durar hasta el 7-ene con lluvias mal repartidas. Es donde más sube el riesgo de granos pequeños en los cafetales sin riego; en São Paulo, además, enero vendría con lluvia cerca o por debajo del promedio.",
-    "Espírito Santo y Bahia: el interior sigue caliente y seco en los primeros días del año, aunque enero traería más lluvia que lo normal al norte capixaba y al centro-sur de Bahia. El INMET advierte que el conilon sin riego aún puede sufrir.",
-    "Rondônia: llueve con frecuencia estos días, pero el INMET prevé un enero con lluvia bajo el promedio y más calor de lo normal, en pleno llenado del robusta.",
-    "Mercado: Nueva York rebotó el 30-dic a 283,75 centavos y CEPEA quedó en R$1.705,66 (~US$298 por saca). El precio ya descuenta la lluvia; si llega floja puede volver a subir, así que conviene comprar por tramos."
+    "Espírito Santo y Bahia: el interior sigue caliente en los primeros días del año, aunque enero traería más lluvia que lo normal al norte capixaba y al centro-sur de Bahia. El INMET advierte que el conilon sin riego aún puede sufrir.",
+    "Rondônia: hay aviso de lluvia intensa para el 1-ene, pero el INMET prevé un enero con lluvia bajo el promedio y más calor de lo normal, en pleno llenado del robusta.",
+    "Mercado: Nueva York cerró el año en 282,00 centavos (−1,75) porque espera lluvia en Brasil desde el 2-ene. Si llega floja, el precio puede volver a subir cuando se reanuden los negocios el lunes 4-ene; conviene comprar por tramos."
   ],
   "avisos": {
     "source": "INMET · Climatempo",
-    "asOf": "2026-12-31",
-    "headline": "La alerta roja por calor se alarga hasta el 2 de enero; la lluvia llegaría primero al Sul de Minas y a la Zona da Mata",
+    "asOf": "2027-01-01",
+    "headline": "Último tramo de la alerta roja por calor (hasta el 2-ene) y primeras tormentas en el Sudeste desde el 1-ene",
     "items": [
-      "INMET: la alerta roja (grande perigo) sigue hasta las 23:59 del 2-ene en 787 municipios de Minas, gran parte de São Paulo y el centro y oeste de Bahia, con al menos 5 °C sobre el promedio. En Minas, 547 municipios tienen además humedad de 20–30 %.",
-      "Climatempo: puede llover desde la tarde del 1-ene en el Sul de Minas y la Zona da Mata. En el resto de Minas, el norte de São Paulo, el interior del Espírito Santo y casi toda Bahia el calor seguiría al menos hasta el 7-ene, con lluvias cortas y mal repartidas. En Rondônia llueve con frecuencia.",
-      "INMET, pronóstico de enero: lluvia sobre el promedio en casi todo Minas, el norte del Espírito Santo y el centro-sur de Bahia; cerca o por debajo en gran parte de São Paulo, y por debajo en Rondônia. En el Sudeste, entre 0,6 y 1,5 °C más de lo normal."
+      "INMET: la alerta roja (grande perigo) sigue hasta las 23:59 del 2-ene, con 5 °C sobre el promedio, en 787 municipios de Minas, 642 de São Paulo y 133 de Bahia.",
+      "INMET, tormentas el 1-ene: aviso amarillo en zonas de Minas, São Paulo, Paraná, Espírito Santo y Bahia, con hasta 50 mm en el día, ráfagas de 40–60 km/h y posible granizo. En Rondônia, aviso de lluvia intensa de hasta 50 mm.",
+      "Climatempo: el frente frío lleva primero la lluvia al Sul de Minas y la Zona da Mata. En el resto de Minas, el norte de São Paulo, el interior del Espírito Santo y casi toda Bahia, el calor seguiría al menos hasta el 7-ene, con lluvias cortas y mal repartidas."
     ],
     "links": [
       {
-        "t": "O Tempo · alerta en Minas hasta el 2-ene (30-dic)",
-        "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+        "t": "SBT News · avisos del INMET para el 1-ene",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-alerta-para-onda-de-calor-e-temporais-no-1-dia-de-2027"
       },
       {
-        "t": "Viva · alerta en São Paulo y Bahia (30-dic)",
-        "url": "https://viva.com.br/noticias/inmet-emite-alerta-vermelho-de-calor-no-norte-e-prorroga-alerta-para-sudeste.html"
+        "t": "O Tempo · municipios en alerta roja (1-ene)",
+        "url": "https://www.otempo.com.br/tempo/2027/1/1/quase-2-mil-cidades-entram-no-alerta-vermelho-com-calor-5c-acima-da-media-mas-nem-todas-sentem-igual"
+      },
+      {
+        "t": "Metrópoles · pronóstico en Minas (31-dic)",
+        "url": "https://www.metropoles.com/minas-gerais/altas-temperaturas-devem-seguir-nos-primeiros-dias-de-2027-em-minas"
       },
       {
         "t": "Climatempo · calor hasta el 7-ene (29-dic)",
         "url": "https://www.climatempo.com.br/noticia/calor/onda-de-calor-prossegue-na-primeira-semana-de-2027"
-      },
-      {
-        "t": "Climatempo · pronóstico del 31-dic y 1-ene",
-        "url": "https://www.climatempo.com.br/noticia/eventos/previsao-para-a-virada-para-2027"
       },
       {
         "t": "INMET · pronóstico de enero de 2027 (28-dic)",
