@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-31T11:48:42Z",
+  "updatedAt": "2027-01-01T11:48:22Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio interbancario BCRP (venta)",
-      "value": 3.494,
+      "value": 3.484,
       "dec": 3,
       "unit": "PEN/USD",
       "change": -0.01,
       "chgDec": 3,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "BCRP · El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-y-tipo-de-cambio-del-miercoles-30-de-diciembre-de-2026-segun-bcrp-sunat-paralelo-ocona-compra-y-venta-dolares-sbs-cotizacion-lbposting-noticia/",
+      "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-jueves-31-de-diciembre-cual-es-la-cotizacion-tipo-de-cambio-segun-bcrp-sunat-ocona-compra-y-venta-dolares-sbs-cotizacion-noticia/",
       "liveUrl": "https://estadisticas.bcrp.gob.pe/",
       "liveT": "BCRP",
-      "note": "El miércoles 30 de diciembre cerró en S/3,494 según el BCRP (vía El Comercio; Gestión da la misma cifra), S/0,010 menos que el martes 29 (S/3,504), que sigue siendo el máximo del mes: en diciembre va de S/3,466 a S/3,504. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
+      "note": "El jueves 31 de diciembre cerró en S/3,484 según el BCRP (vía El Comercio; Gestión da la misma cifra), S/0,010 menos que el miércoles 30 (S/3,494). En diciembre fue de S/3,466 a S/3,504, y en 2026 el dólar subió cerca de 3,6 % desde S/3,364. La página de la serie PD04638PD del BCRP no abrió (HTTP 403)."
     },
     "expo": {
       "label": "Precio promedio de exportación ene–nov 2026",

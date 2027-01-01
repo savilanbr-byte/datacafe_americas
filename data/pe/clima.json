@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:48:42Z",
+  "updatedAt": "2027-01-01T11:48:22Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,22 +22,26 @@
     ]
   },
   "impactos": [
-    "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques del año; revisa humedad y almacenamiento de los lotes comprados.",
-    "Las lluvias siguen hasta el 1 de enero en todas las regiones cafeteras: el Senamhi prevé ese día hasta 90 mm en la selva norte y centro y hasta 80 mm en la sierra norte. En Piura, la vía La Matanza–Huancabamba estaba cortada en Salitral el 29 de diciembre y con paso restringido en Canchaque; la Olmos–Piura reabrió con pase alternado. Conviene prever demoras en los despachos hacia Paita y cuidar la humedad del café en bodega.",
-    "En el sur, la Interoceánica en San Gabán (Carabaya, Puno) reabrió el 27 de diciembre solo de 6 a. m. a 6 p. m., tras cinco días cortada; en la selva central, la vía Tarma–Chanchamayo quedó con paso restringido tras el huaico del 26. El agua de estos días ayuda al cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor y fruto tierno.",
+    "Entre octubre y febrero no hay cosecha principal: pesan las floraciones y el cuajado para la campaña 2027. Lo que queda es café en bodega y los últimos embarques de la campaña 2026; revisa humedad y almacenamiento de los lotes comprados.",
+    "En el norte, la lluvia fuerte sigue al menos hasta el 3 de enero: hasta 90 mm diarios en la sierra norte. La vía Huancabamba–Piura tiene el paso restringido y la Chilete–Cajamarca estaba bloqueada en el km 99 el 31 de diciembre. Conviene prever demoras en los despachos hacia Paita y cuidar la humedad del café en bodega.",
+    "En Huánuco, el Pachitea se desbordó en Puerto Inca; en la selva central, la vía Tarma–Chanchamayo quedó con paso restringido tras el huaico del 26 de diciembre; y en el sur, la Interoceánica en San Gabán (Puno) reabrió solo de 6 a. m. a 6 p. m. El agua de estos días ayuda al cuajado de la cosecha 2027, aunque las tormentas pueden tumbar flor y fruto tierno.",
     "El ENFEN mantiene El Niño costero en magnitud extraordinaria durante todo el verano (comunicado del 30 de diciembre) y ve caudales bajo lo normal en la Amazonía centro y sur. Para la campaña 2027 el riesgo es doble: exceso de lluvia en las zonas cafeteras de Piura, y falta de agua durante el llenado del grano en la selva central y sur. La JNC aún espera recuperación (unas 270 mil t) y la Central Café & Cacao habla de 5,5 millones de quintales (unas 253 mil t), siempre que llueva con regularidad: conviene ver el cuajado antes de cerrar contratos grandes de 2027.",
     "Con una cosecha 2026 estimada por la JNC en 4,08 millones de sacos (unas 245 mil t, frente a 4,75 millones en 2025) y exportaciones a la baja (US$ 1.416 M al 15 de diciembre, −23 %, con 13 % menos volumen, según aduanas vía FreshFruit), queda poco café disponible: los diferenciales en origen tienden a mantenerse firmes aunque la bolsa de NY esté baja."
   ],
   "avisos": {
     "source": "SENAMHI · ENFEN",
-    "asOf": "2026-12-30",
-    "headline": "ENFEN (comunicado N.° 23-2026, 30-dic): El Niño costero seguiría en magnitud extraordinaria todo el verano de 2027 y acabaría entre julio y agosto. SENAMHI: lluvias fuertes en la selva, la sierra y la costa norte hasta el 1 de enero",
+    "asOf": "2026-12-31",
+    "headline": "SENAMHI (aviso N.° 549, 31-dic): alerta roja por lluvias de moderada a extrema intensidad en la costa y la sierra el 2 y 3 de enero. ENFEN: El Niño costero seguiría extraordinario todo el verano de 2027",
     "items": [
-      "ENFEN (30-dic, vía Infobae y El Tiempo): el evento podría superar en intensidad a otros Niños extraordinarios; desde abril variaría de extraordinario a fuerte. Prevé lluvias muy sobre lo normal en gran parte de la vertiente occidental y caudales bajo lo normal en la Amazonía centro y sur (Huallaga, Apurímac, Vilcanota). Próximo comunicado: 15 de enero.",
-      "Selva, aviso N.° 543 (vía Exitosa, 29-dic): hasta 70 mm diarios en el norte y centro y 80 mm en el sur el jueves 31; el viernes 1, hasta 90 mm en el norte y centro y hasta 80 mm en el sur. Incluye Amazonas, San Martín, Huánuco, Pasco, Junín, Cusco, Ayacucho y Puno.",
-      "Costa norte y sierra (vía El Comercio): alerta roja hasta el viernes 1, con hasta 120 mm en la costa norte, 80 mm en la sierra norte y 35 mm en la sierra central ese día. Chulucanas (Piura) sumó 210,7 mm entre el martes y el miércoles."
+      "Sierra y costa, aviso N.° 549 (vía Andina, 31-dic): el 2 y 3 de enero, de 5 a 90 mm diarios en la sierra norte, de 5 a 45 mm en la sierra centro, cerca de 25 mm en la sierra sur y de 10 a 160 mm en la costa norte. Incluye Cajamarca, Amazonas, Piura, Huánuco, Pasco, Junín, Ayacucho, Cusco y Puno.",
+      "Selva, aviso N.° 543 (vía Exitosa, 29-dic): el viernes 1 es el día más fuerte, con hasta 90 mm en el norte y centro y hasta 80 mm en el sur. No encontramos un aviso nuevo para la selva después de esa fecha.",
+      "ENFEN, comunicado N.° 23-2026 (30-dic): magnitud extraordinaria en el verano, de extraordinaria a fuerte desde abril y final entre julio y agosto; caudales bajo lo normal en la Amazonía centro y sur (Huallaga, Apurímac, Vilcanota). Próximo comunicado: 15 de enero."
     ],
     "links": [
+      {
+        "t": "Aviso 549 · Andina (31-dic)",
+        "url": "https://andina.pe/agencia/noticia-alerta-roja-lluvias-moderada-a-extrema-intensidad-se-esperan-la-costa-y-sierra-1105795.aspx"
+      },
       {
         "t": "ENFEN 23-2026 · Infobae (30-dic)",
         "url": "https://www.infobae.com/peru/2026/12/31/el-nino-costero-seguira-rompiendo-records-de-temperatura-del-mar-enfen-preve-lluvias-extraordinarias-hasta-mediados-de-2027/"
@@ -45,10 +49,6 @@
       {
         "t": "Aviso de la selva · Exitosa (29-dic)",
         "url": "https://www.exitosanoticias.pe/actualidad/senamhi-anuncia-lluvias-extremas-pleno-ano-nuevo-26-departamentos-conoce-regiones-seran-afectadas-n191373"
-      },
-      {
-        "t": "Lluvias de Año Nuevo · El Comercio",
-        "url": "https://elcomercio.pe/peru/ano-nuevo-bajo-lluvias-extremas-preven-precipitaciones-de-hasta-120-mm-en-el-norte-y-huaico-en-huancavelica-dejo-una-fallecida-noticia/"
       },
       {
         "t": "ENFEN · Comunicados",
