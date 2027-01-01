@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:47:28Z",
+  "updatedAt": "2027-01-01T11:48:36Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,20 +22,20 @@
     ]
   },
   "impactos": [
-    "Valle Central y Valle Occidental, en plena recolección, siguen con poca lluvia, pero las ráfagas de 40–65 km/h hasta el sábado pueden tumbar fruta madura: conviene asegurar las camas de secado y separar la fruta caída.",
-    "Los Santos sube hacia su pico: al 15 de diciembre había recibido el 32 % de su promedio de dos cosechas. El calor y la sequedad previstos desde el 4 de enero ayudan a secar, pero pueden acelerar la maduración: pide recolección a tiempo y lotes separados.",
-    "Zona Norte y Guanacaste enfrentan lo más fuerte del viento, con hasta 100 km/h en las montañas el viernes y sábado: espera más fruta caída y retrasos en los últimos lotes.",
-    "Pérez Zeledón y Coto Brus, al cierre de su cosecha, tienen buen tiempo para terminar de recoger y secar. En Turrialba, en la vertiente del Caribe, las lluvias dispersas hasta el sábado pueden alargar el secado al sol.",
-    "Con El Niño fuerte hasta el primer trimestre de 2027, el ICAFE reporta maduración adelantada en algunas zonas y ve posible una cosecha menor en 2027: cata cada lote antes de cerrar y vigila la floración, el estrés hídrico y la broca."
+    "Valle Central y Valle Occidental siguen en recolección con ráfagas de 35–55 km/h este viernes y lluvias ocasionales en las montañas y el este del Valle Central: conviene proteger las camas de secado y separar la fruta caída.",
+    "Los Santos entra en su pico: al 15 de diciembre había recibido solo el 32 % de su promedio de dos cosechas. El enero seco y cálido que prevé el IMN ayuda al secado, pero puede acelerar la maduración: pide recolección a tiempo y lotes separados.",
+    "Zona Norte y Guanacaste reciben lo más fuerte del viento, hasta 90 km/h en las montañas: espera fruta caída y retrasos en los últimos lotes. Hacia fin de mes el calor llegaría a 2–3 °C sobre lo normal.",
+    "Coto Brus ya está al cierre y Pérez Zeledón en su último mes, con tiempo seco en el Pacífico para terminar de recoger y secar. En Turrialba, las lluvias dispersas del Caribe pueden alargar el secado al sol hasta el domingo.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre, el ICAFE reporta maduración adelantada en algunas zonas y ve posible una cosecha menor en 2027: cata cada lote antes de cerrar y vigila la floración, el estrés hídrico y la broca."
   ],
   "avisos": {
     "source": "IMN",
-    "asOf": "2026-12-31",
-    "headline": "IMN: el empuje frío n.º 11 refuerza el viento del 31 de diciembre al 2 de enero y lleva lluvias al Caribe",
+    "asOf": "2027-01-01",
+    "headline": "IMN: el empuje frío n.º 11 trae este viernes ráfagas de hasta 90 km/h en el Pacífico Norte y lluvias al Caribe",
     "items": [
-      "Jueves 31: ráfagas de 40–60 km/h en el Valle Central y de 50–85 km/h en el Pacífico Norte, sobre todo en las montañas; lluvias dispersas en el Caribe y la Zona Norte.",
-      "Viernes 1 y sábado 2: hasta 90–100 km/h en las montañas del Pacífico Norte según la tendencia semanal, y aguaceros muy localizados en el Caribe; no se esperan lluvias intensas generalizadas.",
-      "Desde el 4 de enero: el IMN prevé un enero más cálido y seco de lo habitual, con hasta 2,5 °C por encima del promedio."
+      "Viernes 1: ráfagas de 35–55 km/h en el Valle Central y de 60–90 km/h en el Pacífico Norte, sobre todo en las montañas; lluvias dispersas en el Caribe y ocasionales en las montañas y el este del Valle Central.",
+      "La influencia seguiría hasta el domingo 3 de enero; la alerta verde cubre la Zona Norte, el Caribe, el Valle Central y el Pacífico Norte.",
+      "Enero: menos lluvia de lo habitual y calor en aumento, con 2–3 °C sobre el promedio en el Pacífico Norte y la Zona Norte hacia fin de mes."
     ],
     "links": [
       {
@@ -43,12 +43,16 @@
         "url": "https://www.imn.ac.cr/tendencia-semanal"
       },
       {
-        "t": "El Observador · Empuje frío n.º 11",
-        "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/"
+        "t": "Prensa Mercosur · Pronóstico del viernes 1",
+        "url": "https://prensamercosur.org/2027/01/01/costa-rica-empuje-frio-numero-11-traera-vientos-de-hasta-90-km-h-y-lluvias-el-1-de-enero-de-2027/"
       },
       {
-        "t": "La Nación · Pronóstico del jueves 31",
-        "url": "https://www.nacion.com/sucesos/empuje-frio-n-11-se-acerca-a-costa-rica-imn-preve/W4P3HZMBMNFSBEANTXZ7R7KGZA/story/"
+        "t": "Infobae · Alerta verde ampliada",
+        "url": "https://www.infobae.com/costa-rica/2026/12/31/costa-rica-amplia-alerta-verde-por-empuje-frio-que-provocaria-rafagas-de-hasta-95-kmh-durante-ano-nuevo/"
+      },
+      {
+        "t": "La Nación · Perspectiva de enero",
+        "url": "https://www.nacion.com/sucesos/costa-rica-tendra-un-enero-mas-seco-y-calido-de-lo/B33LMATOOBAQVD53TOTMINCR7M/story/"
       }
     ]
   },

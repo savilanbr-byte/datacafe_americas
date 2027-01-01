@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:47:28Z",
+  "updatedAt": "2027-01-01T11:48:36Z",
   "items": {
     "tc": {
       "label": "Tipo de cambio BCCR (compra)",
@@ -8,7 +8,7 @@
       "unit": "CRC/USD",
       "change": -1.22,
       "chgDec": 2,
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "source": "BCCR · Ministerio de Hacienda",
       "url": "https://api.hacienda.go.cr/indicadores/tc/dolar",
       "note": "Referencia del Banco Central. Venta: ₡452,34."

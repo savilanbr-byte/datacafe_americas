@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T11:47:28Z",
+  "updatedAt": "2027-01-01T11:48:36Z",
   "items": [
+    {
+      "id": "n135",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2027-01-01",
+      "source": "Doanh nghiệp Kinh tế Xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-112027-nhan-xo-73375-dong-london-hoi-phuc-a58542.html",
+      "title": "El arábica cierra 2026 en 282,00 ¢/lb (−0,6 %) por lluvias en Brasil; la robusta sube a US$2.849",
+      "summary": "En la última sesión del año el marzo de Nueva York perdió 1,75 centavos porque volvieron las lluvias a las zonas cafetaleras de Brasil; la robusta ganó US$15 por tonelada con sus inventarios ICE en 5.862 lotes, mínimo de un mes. Para el comprador, la base de NY con la que se fija el café costarricense arranca 2027 algo más baja."
+    },
     {
       "id": "n132",
       "scope": "cr",
@@ -13,7 +23,7 @@
       "summary": "La cotización quedó ₡50,90 por debajo de la del cierre de 2025 (₡499,81), por el amplio superávit de dólares en la economía. El productor recibe menos colones por cada dólar exportado: el cierre está unos ₡17 por debajo del promedio de la cosecha 2025-26 (₡466,29)."
     },
     {
-      "id": "n133",
+      "id": "n136",
       "scope": "cr",
       "regiones": [
         "zona-norte",
@@ -23,20 +33,21 @@
       ],
       "tag": "Clima",
       "date": "2026-12-31",
-      "source": "El Observador · IMN",
-      "url": "https://observador.cr/costa-rica-despedira-el-ano-y-recibira-el-2027-con-fuertes-vientos-y-lluvias-en-el-caribe-por-nuevo-empuje-frio/",
-      "title": "El empuje frío n.º 11 trae ráfagas de hasta 95 km/h y lluvias en el Caribe hasta el 2 de enero",
-      "summary": "El IMN espera 40–65 km/h en las partes bajas de la GAM, 50–70 km/h en Guanacaste y hasta 95 km/h en su extremo norte, con aguaceros localizados en el Caribe el 1 y 2. Desde el 4 de enero habría hasta 2,5 °C más de lo normal: buen secado, pero vigila la fruta caída estos días y la sobremaduración después."
+      "source": "Infobae · CNE e IMN",
+      "url": "https://www.infobae.com/costa-rica/2026/12/31/costa-rica-amplia-alerta-verde-por-empuje-frio-que-provocaria-rafagas-de-hasta-95-kmh-durante-ano-nuevo/",
+      "title": "La alerta verde por el empuje frío n.º 11 se extiende al Caribe, con efectos hasta el 3 de enero",
+      "summary": "Ya cubría la Zona Norte, el Valle Central y el Pacífico Norte; se esperan ráfagas de hasta 95 km/h en Guanacaste y de 40–60 km/h en las partes bajas de la GAM. Puede haber fruta caída y secado al sol interrumpido: pide que esos lotes se separen."
     },
     {
-      "id": "n134",
-      "scope": "mundo",
-      "tag": "Mercado",
+      "id": "n137",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Clima",
       "date": "2026-12-30",
-      "source": "Barchart · NewsAgent Data",
-      "url": "https://newsagentdata.com/news/a/1561818514-arabica-coffee-rebounds-as-pending-brazil-coffee-gradings",
-      "title": "El arábica rebota 0,3 % el miércoles y la robusta cae 1 % en la penúltima sesión del año",
-      "summary": "El marzo de Nueva York subió 0,90 centavos desde un mínimo de semana y media, con recompras de posiciones cortas porque hay menos café brasileño pendiente de clasificar en ICE; la robusta de Londres perdió US$30 por tonelada. La base para fijar café costarricense casi no cambia frente al martes (282,85 centavos)."
+      "source": "La Nación · IMN",
+      "url": "https://www.nacion.com/sucesos/costa-rica-tendra-un-enero-mas-seco-y-calido-de-lo/B33LMATOOBAQVD53TOTMINCR7M/story/",
+      "title": "El IMN prevé un enero más seco y cálido, con hasta 3 °C sobre lo normal en el norte del país",
+      "summary": "El Pacífico Norte y la Zona Norte quedarían entre 2 y 3 °C por encima del promedio a fines de enero, y el calor aumentaría en febrero y marzo en el Pacífico y el Valle Central. Favorece el secado, pero puede acelerar la maduración de lo que falta por recoger y estresar los cafetales de cara a la próxima cosecha."
     },
     {
       "id": "n127",
@@ -56,6 +67,17 @@
       "url": "https://www.icafe.cr/sector-cafetalero/comercializacion/cafe-recibido-mensual/",
       "title": "Los beneficios reportan 812.619 fanegas al 15 de diciembre, 30,4 % más que hace un año",
       "summary": "Según el reporte del ICAFE con corte al 28-dic, lo recibido equivale al 47 % de la cosecha estimada (1,74 millones de fanegas). Los Santos sube 71 %, Valle Occidental 39 % y Valle Central 35 %, mientras Turrialba cae 28 %; Coto Brus ya recibió el 95 % de su promedio de dos cosechas y Pérez Zeledón el 81 %, frente a solo 32 % en Los Santos: allí está la mayor parte del café por entrar."
+    },
+    {
+      "id": "n138",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-29",
+      "source": "Teletica",
+      "url": "https://www.teletica.com/noticias/dolar-repunta-en-el-cierre-de-ano-que-esta-pasando_423930",
+      "title": "El dólar repuntó 1,13 % en la última semana de diciembre, pero economistas no ven un cambio de tendencia",
+      "summary": "En Monex pasó de ₡443,92 el 21-dic a ₡448,94 el 28-dic, sobre todo por el menor volumen negociado; un economista no espera ajustes grandes en el primer trimestre. Si se cumple, el productor seguirá recibiendo menos colones por dólar que en la cosecha pasada y tendrá poco margen para ceder en precio."
     },
     {
       "id": "n124",
@@ -89,6 +111,27 @@
       "summary": "Los operadores grandes y medianos que pongan café verde o tostado en la UE deberán hacer la debida diligencia y probar que no viene de tierras deforestadas después del 31-dic-2020; el soluble entra el 30-dic-2027. Si compras en Costa Rica para Europa, pide ya la geolocalización de las fincas de cada lote."
     },
     {
+      "id": "n139",
+      "scope": "mundo",
+      "tag": "Clima",
+      "date": "2026-12-22",
+      "source": "El Financiero · AFP",
+      "url": "https://www.elfinancierocr.com/economia-y-politica/el-nino-seguira-muy-intenso-entre-enero-y-marzo/VYOXZCN23FDRNOU3WQIQ4LFIUE/story/",
+      "title": "La OMM prevé que El Niño siga muy intenso hasta marzo, tras alcanzar su máximo hacia enero",
+      "summary": "El organismo de la ONU da 80 % de probabilidad a que persista entre marzo y mayo, aunque más débil, y lo considera el más fuerte desde 1950. Es un riesgo para la floración y la cosecha 2027-28 en Costa Rica, a tener en cuenta en compras a futuro."
+    },
+    {
+      "id": "n140",
+      "scope": "cr",
+      "regiones": [],
+      "tag": "Eventos",
+      "date": "2026-12-21",
+      "source": "PYME Noticias · Procomer",
+      "url": "https://www.pymenoticias.com/post/world-of-coffee-tokio-procomer-cafe-costa-rica",
+      "title": "Procomer abre cinco cupos para exhibir café costarricense en World of Coffee Tokio 2027",
+      "summary": "Las postulaciones van del 8 al 14 de enero, con una cuota de US$500 por empresa y al menos dos años de personería jurídica; la feria es del 28 de abril al 1 de mayo. Es una vía para que beneficios y exportadores lleguen a compradores de Asia."
+    },
+    {
       "id": "n107",
       "scope": "cr",
       "regiones": [],
@@ -98,48 +141,6 @@
       "url": "https://www.nacion.com/economia/exportaciones-de-bienes-de-costa-rica-moderan/S7WMUSONXRGVJFPKI4AURLRQ2A/story/",
       "title": "Las exportaciones de café oro caen 8 % entre enero y noviembre",
       "summary": "El café oro bajó 8 % mientras el sector agrícola creció 4 % en valor, a US$3.487 millones; el café estuvo entre los productos que menos vendieron a Norteamérica que un año antes. Refleja la cosecha corta 2025-26: la oferta exportable debería recuperarse con la nueva cosecha, que el ICAFE estima 9,3 % mayor."
-    },
-    {
-      "id": "n96",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Investing.com · USDA",
-      "url": "https://in.investing.com/news/commodities-news/coffee-prices-ease-as-global-production-reaches-record-levels-5762084",
-      "title": "El USDA eleva a un récord de 191,6 millones de sacos la producción mundial de café 2026-27",
-      "summary": "El informe semestral del USDA sube la cosecha mundial un 6 % (+10,9 millones de sacos), con Brasil en un récord de 72,5 millones y Vietnam en 33,2 millones, y prevé exportaciones récord de 133 millones de sacos. Más oferta brasileña presiona el arábica y da margen al comprador para negociar diferenciales de Costa Rica."
-    },
-    {
-      "id": "n101",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "ADM Investor Services · Sucafina",
-      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
-      "title": "Sucafina recorta a 39,15 millones de sacos el arábica brasileño 2027-28 (−20 %); inventarios ICE en máximo desde mayo",
-      "summary": "Sucafina prevé una cosecha brasileña 2027-28 de 66,95 millones de sacos (−11,2 %), con el arábica 20 % menor y el robusta 7 % mayor (27,8 millones); los inventarios certificados de arábica subieron a 452.281 sacos, máximo desde el 20 de mayo. El pronóstico impulsó el marzo de NY a máximos de seis semanas: un arábica brasileño más corto en 2027 sostiene los precios de referencia del café costarricense."
-    },
-    {
-      "id": "n116",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-17",
-      "source": "ICAFE · Circular 3713",
-      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-17%20%5BCircular%203713%20-%20Suspensi%C3%B3n%20de%20Entes%20Por%20No%20Presentar%20Liquidaci%C3%B3n%20de%20Exportador%20y%20N%C3%B3mina%20PRC%20de%20la%20Cosecha%202025-26%5D.pdf",
-      "title": "El ICAFE suspende temporalmente a 19 firmas por no presentar la liquidación final de exportación 2025-26",
-      "summary": "No podrán comercializar en la cosecha 2026-27 ni en las siguientes hasta ponerse al día; otros cinco registros, uno de ellos repetido, quedan suspendidos por no entregar la nómina PRC. Antes de contratar, revisa la lista de la circular y confirma con el ICAFE si tu proveedor ya se regularizó."
-    },
-    {
-      "id": "n126",
-      "scope": "cr",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-17",
-      "source": "ICAFE · Circular 3712",
-      "url": "https://www.icafe.cr/wp-content/uploads/circulares_sector/circulares_2026/2026-12-17%20%5BCircular%203712%20-%20Presentaci%C3%B3n%20de%20la%20I%20Liquidaci%C3%B3n%20Trimestral%20Cosecha%202026-2027%5D.pdf",
-      "title": "Los beneficios tienen hasta el 13 de enero para presentar la primera liquidación trimestral 2026-27",
-      "summary": "Cubre las ventas de octubre a diciembre y exige las facturas electrónicas y lo adelantado por fanega a los productores; también vence el aporte a FONASCAFE de US$0,75 por cada 46 kg. No presentarla puede llevar a la suspensión: ten al día las facturas y contratos con tu beneficio."
     }
   ]
 }
