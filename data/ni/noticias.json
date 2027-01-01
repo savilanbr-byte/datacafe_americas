@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T11:47:13Z",
+  "updatedAt": "2027-01-01T11:47:37Z",
   "items": [
+    {
+      "id": "ni52",
+      "scope": "ni",
+      "regiones": [],
+      "tag": "Exportaciones",
+      "date": "2026-12-29",
+      "source": "Radio Nicaragua (Conatradec)",
+      "url": "https://radionicaragua.com.ni/nicaragua-preve-exportar-mas-de-30-contenedores-de-cafe-a-china-en-enero-de-2027/",
+      "title": "Nicaragua prevé embarcar más de 30 contenedores de café a China en la primera quincena de enero",
+      "summary": "Eduardo Escobar, secretario ejecutivo de Conatradec, dice que 16 empresas nicaragüenses exportan hoy café a China y espera más volumen en 2027. Es una previsión oficial, sin precios ni quintales: frente a la meta de 3 M de quintales el volumen es pequeño, pero suma otro comprador en plena cosecha."
+    },
     {
       "id": "ni51",
       "scope": "ni",
@@ -68,14 +79,24 @@
       "summary": "El reglamento europeo contra la deforestación (EUDR) se aplica desde el 30-dic-2026 a las empresas medianas y grandes que pongan café en el mercado de la UE (desde el 30-jun-2027 a las micro y pequeñas), con fecha de corte de deforestación el 31-dic-2020 y declaración de diligencia debida obligatoria. Los lotes de café nicaragüense que esas empresas pongan en el mercado de la UE desde esa fecha necesitan la geolocalización de las parcelas: conviene confirmar con el exportador o la cooperativa que la tiene."
     },
     {
-      "id": "n61",
+      "id": "n62",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-31",
-      "source": "Doanh nghiệp & Kinh tế xanh (Vietnam)",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
-      "title": "El arábica corta tres bajas y cierra en 283,75 ¢/lb; el robusta cede 1 %",
-      "summary": "El 30-dic el contrato de marzo en NY subió 0,90 ¢ a 283,75 ¢/lb por recompras de cierre de año, lejos aún del máximo de ocho semanas de la semana pasada, mientras el robusta de marzo bajó US$30 a US$2.834 por tonelada pese a que sus inventarios certificados en Londres están en el nivel más bajo en un mes. Con poco volumen por el fin de año el precio puede moverse con brusquedad: cuidado al fijar compras de Nicaragua estos días."
+      "date": "2027-01-01",
+      "source": "Doanh nghiệp Hội nhập (Vietnam)",
+      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-112027-gia-ca-phe-tay-nguyen-giam-phien-thu-ba-lien-tiep-the-gioi-trai-chieu-158143.html",
+      "title": "El arábica termina el año en 282 ¢/lb, presionado por el real y la lluvia prevista en Brasil",
+      "summary": "En el último cierre reportado de 2026, el contrato de marzo en NY bajó 1,75 ¢ a 282,00 ¢/lb y el robusta de marzo subió US$15 a US$2.849 por tonelada (otro medio vietnamita da US$2.829). Pesan el real débil y la lluvia prevista en Brasil desde el 2 de enero; si se confirma, puede quitar apoyo a los precios a los que se fija el café de Nicaragua."
+    },
+    {
+      "id": "n63",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-30",
+      "source": "StoneX",
+      "url": "https://www.stonex.com/en/insights/daily-coffee-report-12-28-26-2026-12-30/",
+      "title": "StoneX ve muy poco café disponible para cubrir embarques de enero y febrero",
+      "summary": "Su informe del 29-dic señala que cuesta conseguir café de reposición, arábica y robusta, para embarcar en enero y febrero en las principales zonas en cosecha; los inventarios certificados de arábica siguen en 452.255 sacos. No menciona a Nicaragua, pero con su corte retrasado conviene asegurar pronto los lotes de embarque cercano."
     },
     {
       "id": "n59",
@@ -88,24 +109,14 @@
       "summary": "La asociación vietnamita del café y el cacao calcula que lo ya cosechado rinde 5–7 % menos que la previsión inicial, aunque cerca de 5 % más que en la campaña pasada; el precio interno subió 3,5–3,9 % en la semana, a unos 74.850 dongs/kg. Es la referencia para el robusta del Caribe Sur de Nicaragua: la oferta sigue amplia, pero los agricultores retienen café y eso sostiene a Londres."
     },
     {
-      "id": "n53",
+      "id": "n64",
       "scope": "mundo",
       "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Comunicaffe (USDA)",
-      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "title": "USDA eleva a 191,6 M de sacos la cosecha mundial 2026-27, con récords en Brasil y Vietnam",
-      "summary": "En su informe semestral del 16-dic, el USDA prevé para 2026-27 una producción mundial récord de 191,6 M de sacos (+6,1 %), con Brasil en 72,5 M (arábica 49,2 M, +29,5 %) y Vietnam en 33,2 M, exportaciones de 160,8 M (+6,5 %) e inventarios finales de 25,4 M (+13,8 %). Más oferta y más inventarios presionan a NY en plena cosecha nicaragüense, y para Nicaragua el informe mantiene 2,44 M de sacos."
-    },
-    {
-      "id": "n54",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "ADM Investor Services (Sucafina)",
-      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
-      "title": "Sucafina prevé que el arábica de Brasil caiga cerca de 20 % en 2027-28",
-      "summary": "Sucafina estima la cosecha brasileña 2027-28 en 66,95 M de sacos (−11,2 %), con 39,15 M de arábica (alrededor de −20 %) y 27,8 M de robusta (+7 %), un recorte mayor que el de StoneX (44,7 M de arábica, 7-dic); el arábica de marzo subió con fuerza en NY tras la noticia. Menos arábica brasileño en 2027 da soporte a la demanda de lavados centroamericanos como el de Nicaragua."
+      "date": "2026-12-28",
+      "source": "Portal do Agronegócio (Safras & Mercado)",
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-retoma-negociacoes-em-nova-york-apos-alta-de-5-37-com-clima-seco-no-brasil-e-riscos-a-safra-2027-28-no-radar",
+      "title": "Brasil tiene cerca de 38 % de su cosecha 2026/27 sin vender y el mercado vigila la de 2027/28",
+      "summary": "Al 9 de diciembre los productores habían vendido 62 % de la cosecha, frente a 69 % un año antes (Safras & Mercado). Para el arábica de 2027/28 las previsiones van de 39,15 M de sacos (Sucafina) a 44,7 M (StoneX): el café por vender puede frenar los precios a corto plazo, mientras una cosecha menor favorecería después a los lavados como los de Nicaragua."
     }
   ]
 }

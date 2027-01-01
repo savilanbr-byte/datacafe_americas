@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:47:13Z",
+  "updatedAt": "2027-01-01T11:47:37Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -27,11 +27,11 @@
     "period": ""
   },
   "impactos": [
-    "Para el 31-dic el INETER prevé 23–25 °C de máxima en Jinotega y 31–33 °C en el resto del norte, con lloviznas en la montaña. El tiempo permite secar el pergamino al sol, pero en Jinotega, Matagalpa y Las Segovias conviene taparlo de noche y ante lloviznas.",
+    "Para el 1-ene el INETER prevé 23–25 °C de máxima en Jinotega y 31–33 °C en el resto del norte, con lloviznas en la montaña. El tiempo permite secar el pergamino al sol, pero en Jinotega, Matagalpa y Las Segovias conviene taparlo de noche y ante lloviznas.",
     "La sequía de El Niño retrasó la maduración en Jinotega, Matagalpa y Las Segovias (La Prensa, 24-nov) y, según Conatradec (23-dic), el corte va entre 32 % y 40 % según la región: queda por recoger la mayor parte. Si la maduración se junta con la pausa de fin de año de los cortadores, sube el riesgo de fruta sobremadura o caída.",
     "Con El Niño fuerte a muy fuerte (NOAA, +2,3 °C en Niño 3.4 en noviembre; se debilitaría en la primavera de 2027), los productores temen la antracnosis por el estrés hídrico: conviene pedir muestras de preembarque y vigilar la uniformidad de la taza.",
     "La roya pesaría más en la floración y la cosecha 2027-28 que en el café ya cargado; el estrés hídrico de este año también puede recortar la próxima floración.",
-    "En el Caribe Sur (robusta) el INETER prevé lluvias ligeras, a ratos moderadas, y rachas de 30–45 km/h: algo de riesgo de humedad en el secado. En la Meseta, al final de su cosecha, las rachas del Pacífico (30–50 km/h) pueden tumbar fruta madura."
+    "En el Caribe Sur (robusta) el INETER prevé lluvias ligeras, a ratos moderadas, y rachas de 30–45 km/h: algo de riesgo de humedad en el secado. En la Meseta, al final de su cosecha, las rachas del Pacífico (30–45 km/h) pueden tumbar fruta madura."
   ],
   "regions": [
     {
@@ -117,12 +117,12 @@
   ],
   "avisos": {
     "source": "INETER",
-    "asOf": "2026-12-30",
-    "headline": "INETER: jueves 31 muy caluroso, con lloviznas en las montañas del norte y vientos moderados a fuertes en el centro y sur del país.",
+    "asOf": "2026-12-31",
+    "headline": "INETER: viernes 1 de enero muy caluroso, con lloviznas en las montañas del norte y vientos moderados a fuertes en el centro y sur del país.",
     "items": [
-      "Jueves 31: máximas de 23–25 °C en Jinotega, 31–33 °C en el resto de la Región Norte, 32–34 °C en la Región Central y 29–31 °C en la Meseta de los Pueblos. Mínimas de la madrugada de 16–18 °C en Nueva Segovia, Estelí, Madriz y Jinotega, y de 20–22 °C en Matagalpa.",
-      "Lloviznas en varias partes del norte, sobre todo en zonas de montaña, y lluvia ligera en la Región Central; en el Caribe, lluvias ligeras y a ratos moderadas, más en la franja costera, por una vaguada frontal.",
-      "Rachas de 25–40 km/h en el norte y el centro, de 30–50 km/h en el centro y sur del Pacífico y de 30–45 km/h en el Caribe. Para la última semana del año prevé Pacífico seco y lluvias débiles a moderadas en el Caribe."
+      "Viernes 1: máximas de 23–25 °C en Jinotega, 31–33 °C en el resto de la Región Norte, 32–34 °C en la Región Central y 29–31 °C en la Meseta de los Pueblos. Mínimas de la madrugada de 16–18 °C en Nueva Segovia, Estelí, Madriz y Jinotega, y de 20–22 °C en Matagalpa.",
+      "Lloviznas en varias partes del norte, sobre todo en zonas de montaña, y lluvia ligera en la Región Central; en el Caribe, lluvias ligeras y a ratos moderadas, más en la franja costera, por los restos de un frente frío.",
+      "Rachas de 25–40 km/h en el norte y el centro, y de 30–45 km/h en el Caribe y en el centro y sur del Pacífico."
     ],
     "links": [
       {
