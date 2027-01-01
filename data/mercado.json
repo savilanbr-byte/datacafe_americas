@@ -1,47 +1,47 @@
 {
   "curve": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "source": "Investing.com",
     "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 283.75
+        "value": 282.0
       },
       {
         "contract": "May-27",
-        "value": 275.25
+        "value": 273.95
       },
       {
         "contract": "Jul-27",
-        "value": 269.2
+        "value": 267.9
       },
       {
         "contract": "Sep-27",
-        "value": 263.45
+        "value": 262.2
       },
       {
         "contract": "Dic-27",
-        "value": 257.05
+        "value": 256.2
       }
     ]
   },
   "fx": {
     "base": "USD",
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "source": "ExchangeRate-API",
     "url": "https://open.er-api.com/v6/latest/USD",
     "rates": {
-      "BRL": 5.685033,
-      "COP": 3417.346527,
-      "MXN": 19.985692,
-      "GTQ": 7.668088,
-      "HNL": 26.855195,
-      "NIO": 36.830299,
-      "CRC": 444.785468,
+      "BRL": 5.71724,
+      "COP": 3464.576454,
+      "MXN": 20.021312,
+      "GTQ": 7.663953,
+      "HNL": 26.84016,
+      "NIO": 36.791467,
+      "CRC": 445.798685,
       "VES": 950.7704,
-      "PEN": 3.503496,
-      "BOB": 11.678764
+      "PEN": 3.502748,
+      "BOB": 11.707274
     }
   },
   "items": {
@@ -78,15 +78,15 @@
       "value": 132.98
     },
     "icestocks": {
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "Martes 29-dic, sin cambio en el día; variación frente al dato del 23-dic (450.415). Sigue por debajo del máximo de siete meses del 18-dic (467.411).",
-      "source": "StoneX · ICE",
+      "note": "Miércoles 30-dic, el nivel más alto desde el 21-dic. Hay 11.288 sacos pendientes de certificación, el mínimo desde el 7 de octubre; cerca del 93 % del inventario está en Europa.",
+      "source": "ADMISI · ICE",
       "unit": "sacos",
-      "url": "https://www.stonex.com/en/insights/daily-coffee-report-12-28-26-2026-12-30/",
-      "value": 452255,
-      "change": 1840,
+      "url": "https://www.admisi.com/cocoa-faces-new-eu-rules/",
+      "value": 459126,
+      "change": 6871,
       "chgDec": 0
     },
     "icoBN": {
@@ -110,8 +110,8 @@
       "value": 339.23
     },
     "icoComp": {
-      "asOf": "2026-12-29",
-      "changePct": -2.24,
+      "asOf": "2026-12-30",
+      "changePct": -0.01,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
@@ -144,53 +144,53 @@
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "label": "KC C1",
       "contract": "Mar-27",
-      "value": 283.75,
-      "change": 0.9,
-      "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del miércoles 30-dic (KCH7): rebote leve por recompra de posiciones vendidas tras tres bajas seguidas. El jueves 31 en la mañana operaba cerca de 282,7 ¢ (intradía).",
-      "changePct": 0.32
+      "value": 282.0,
+      "change": -1.75,
+      "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
+      "note": "Cierre del jueves 31-dic (KCH7), última sesión del año: cedió por el pronóstico de lluvia en Brasil. ICE no abre el 1 de enero; reanuda el lunes 4.",
+      "changePct": -0.62
     },
     "kc2": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "label": "KC C2",
       "contract": "May-27",
-      "value": 275.25,
-      "change": 0.85,
+      "value": 273.95,
+      "change": -1.3,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 30-dic (Investing.com, página de contratos: último precio menos la variación del día)"
+      "note": "Cierre del 31-dic (Investing.com, página de contratos)"
     },
     "kc3": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "label": "KC C3",
       "contract": "Jul-27",
-      "value": 269.2,
-      "change": 0.2,
+      "value": 267.9,
+      "change": -1.3,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 30-dic (Investing.com, página de contratos: último precio menos la variación del día)"
+      "note": "Cierre del 31-dic (Investing.com, página de contratos)"
     },
     "kc4": {
       "source": "Investing.com",
       "unit": "¢/lb",
       "dec": 2,
       "chgDec": 2,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "label": "KC C4",
       "contract": "Sep-27",
-      "value": 263.45,
+      "value": 262.2,
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "note": "Cierre del 30-dic (Investing.com, página de contratos: último precio menos la variación del día)",
-      "change": -0.4
+      "note": "Cierre del 31-dic (Investing.com, página de contratos)",
+      "change": -1.25
     },
     "prodMundo": {
       "asOf": "2026-12-16",
@@ -204,17 +204,17 @@
       "value": 191.58
     },
     "robusta": {
-      "asOf": "2026-12-30",
-      "change": -33,
-      "changePct": -1.15,
+      "asOf": "2026-12-31",
+      "change": 15,
+      "changePct": 0.53,
       "contract": "Mar-27",
       "dec": 0,
       "label": "Robusta Londres (ICE)",
       "source": "Investing.com",
       "unit": "USD/t",
-      "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2828,
-      "note": "Último precio del 30-dic en Investing.com, contrato Mar-27. Otros medios reportan un cierre oficial de 2.834 (−30)."
+      "url": "https://www.investing.com/commodities/london-coffee-historical-data",
+      "value": 2849,
+      "note": "Cierre del jueves 31-dic, contrato Mar-27 (cierre anterior: 2.834). Londres reanuda el lunes 4 de enero."
     },
     "stocksMundo": {
       "asOf": "2026-12-16",
@@ -286,5 +286,5 @@
     },
     "nota": "Informe de diciembre: producción mundial récord de 191,6 M sacos por Brasil y Vietnam; Centroamérica y México suman 17,7 M, con caídas en Guatemala y Nicaragua. Vietnam se muestra solo como referencia."
   },
-  "updatedAt": "2026-12-31T11:50:06Z"
+  "updatedAt": "2027-01-01T11:50:03Z"
 }

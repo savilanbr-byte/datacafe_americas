@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-31T11:50:06Z",
+  "updatedAt": "2027-01-01T11:50:03Z",
   "items": [
     {
-      "id": "n31a",
+      "id": "n01a",
       "scope": "mundo",
       "tag": "Precios",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
-      "title": "El arábica rebota 0,3 % a 283,75 ¢/lb tras tres bajas seguidas; el robusta cae 1 %",
-      "summary": "El contrato de marzo ganó 0,90 ¢ el miércoles 30 por recompra de posiciones vendidas, y el robusta cerró en US$ 2.834 por tonelada (−30). La vuelta de la lluvia a Brasil aleja al arábica del máximo de 297,50 ¢ de la semana pasada."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-112027-nhan-xo-73375-dong-london-hoi-phuc-a58542.html",
+      "title": "El arábica cierra el año en 282 ¢/lb, con baja de 0,6 %, y el robusta sube a US$ 2.849",
+      "summary": "El contrato de marzo perdió 1,75 ¢ el jueves 31 por la vuelta de la lluvia a las zonas cafeteras de Brasil. El robusta ganó US$ 15 por tonelada por recompras y porque sus inventarios certificados bajaron a 5.862 lotes, el mínimo en un mes."
     },
     {
       "id": "n31b",
@@ -27,11 +27,53 @@
       "scope": "am",
       "pais": "Colombia",
       "tag": "Precios",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/03/precio_cafe.pdf",
-      "title": "El precio interno del café en Colombia sube $40.000 y queda en $2.190.000 por carga",
-      "summary": "La FNC fijó ese valor el 30 de diciembre para la carga de 125 kg de pergamino seco, frente a $2.150.000 del día anterior, con el contrato C en 283,75 ¢/lb. La pasilla sigue en $12.000 por kilo."
+      "title": "El precio interno del café en Colombia cierra 2026 en $2.175.000 por carga",
+      "summary": "La FNC lo bajó $15.000 el 31 de diciembre para la carga de 125 kg de pergamino seco, con el contrato C en 282,00 ¢/lb. La pasilla sigue en $12.000 por kilo."
+    },
+    {
+      "id": "n01b",
+      "scope": "am",
+      "pais": "México",
+      "tag": "Divisas",
+      "date": "2026-12-31",
+      "source": "Revista Flow · Banxico",
+      "url": "https://revistaflow.com/el-peso-despide-2026-en-20-0453-por-dolar-segun-el-cierre-de-jornada-de-banxico/",
+      "title": "El peso mexicano termina 2026 en 20,0453 por dólar",
+      "summary": "El tipo de cambio FIX quedó en 20,0343, desde 20,0067 del miércoles. Con el dólar sobre los 20 pesos en plena cosecha, el café mexicano que se paga en pesos sale más barato en dólares."
+    },
+    {
+      "id": "n01c",
+      "scope": "mundo",
+      "tag": "Logística",
+      "date": "2026-12-31",
+      "source": "Drewry",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+      "title": "El flete mundial de contenedores sube 7 % y toca su nivel más alto desde septiembre de 2024",
+      "summary": "El índice del 31 de diciembre marcó US$ 4.924 por contenedor de 40 pies, y Drewry espera otra alza la próxima semana por la demanda previa al Año Nuevo chino y la congestión en puertos. No mide rutas desde América, pero conviene reservar pronto los embarques de enero."
+    },
+    {
+      "id": "n01d",
+      "scope": "am",
+      "pais": "Honduras",
+      "tag": "Producción",
+      "date": "2026-12-31",
+      "source": "La Prensa (Honduras)",
+      "url": "https://www.laprensa.hn/economia/escasez-cortadores-cosecha-cafe-honduras-MB32992394",
+      "title": "Faltan cortadores en Honduras justo antes del pico de cosecha de enero y febrero",
+      "summary": "Los productores contratan mano de obra de Guatemala y Nicaragua o recurren a la familia. La producción preliminar es de 5,5 millones de sacos de 60 kg (7,2 millones de quintales): si el corte se retrasa, también pueden hacerlo las entregas."
+    },
+    {
+      "id": "n01e",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-31",
+      "source": "ADMISI",
+      "url": "https://www.admisi.com/cocoa-faces-new-eu-rules/",
+      "title": "Los inventarios certificados de arábica suben a 459.126 sacos, pero casi no hay café en espera",
+      "summary": "Entraron 6.871 sacos el miércoles 30 y solo quedan 11.288 por certificar, el mínimo desde el 7 de octubre. Cerca del 93 % del inventario está en Europa y las entradas recientes son de origen brasileño; el total sigue siendo bajo en términos históricos."
     },
     {
       "id": "n24i",
@@ -55,17 +97,6 @@
       "summary": "Subió 0,92 % en la última sesión y 2,91 % en diciembre, con pocos negocios y la disputa por la tasa Ptax de fin de año. Un real más débil anima al productor brasileño a vender y presiona a la baja el café en dólares."
     },
     {
-      "id": "n31d",
-      "scope": "am",
-      "pais": "México",
-      "tag": "Divisas",
-      "date": "2026-12-30",
-      "source": "El Mañana · Banxico",
-      "url": "https://elmanana.com.mx/nacional/2026/12/30/tipo-de-cambio-al-cierre-hoy-miercoles-30-de-diciembre-de-2026-187021.html",
-      "title": "El dólar supera los 20 pesos en México y cierra en 20,0310",
-      "summary": "El peso cedió por la fortaleza global del dólar, cuyo índice DXY tocó 106,73 puntos, su nivel más alto del año. En plena cosecha, abarata en dólares el café mexicano que se paga en pesos."
-    },
-    {
       "id": "n31e",
       "scope": "am",
       "pais": "Perú",
@@ -84,7 +115,7 @@
       "source": "StoneX",
       "url": "https://www.stonex.com/en/insights/daily-coffee-report-12-28-26-2026-12-30/",
       "title": "Hay poco café de reposición para embarcar en enero y febrero, según StoneX",
-      "summary": "La firma ve escasa venta en origen, tanto en arábica como en robusta, y cuenta 452.255 sacos de arábica certificados en ICE, sin cambio el día 29. Si necesitas embarque cercano, cotiza ya y revisa los diferenciales."
+      "summary": "La firma ve escasa venta en origen, tanto en arábica como en robusta, y nota que se frenó el retiro de sacos certificados en ICE. Si necesitas embarque cercano, cotiza ya y revisa los diferenciales."
     },
     {
       "id": "n30g",
@@ -106,17 +137,6 @@
       "url": "https://en.vneconomy.vn/vietnam-seeks-higher-value-for-robusta-coffee-exports.htm",
       "title": "Vietnam exporta 22 % más robusta entre enero y noviembre, pero ingresa 7,4 % menos",
       "summary": "Envió cerca de 1,42 millones de toneladas de robusta verde por US$ 5.520 millones; el precio medio bajó 24,3 %, de US$ 5.124 a US$ 3.880 por tonelada. La abundancia de robusta abarata las mezclas y pone un techo a los arábicas comerciales."
-    },
-    {
-      "id": "n31g",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Precios",
-      "date": "2026-12-29",
-      "source": "Folha Agrícola",
-      "url": "https://folhaagricola.com.br/2026/12/29/cafe-arabica-fecha-com-perdas-superiores-a-2-em-ny-e-precos-recuam-tambem-no-brasil/",
-      "title": "El arábica físico baja hasta 2,75 % en Brasil: Varginha queda en R$ 1.770 por saco",
-      "summary": "El lunes 28 también cedieron Franca (R$ 1.800) y Machado (R$ 1.810), mientras Patrocínio se mantuvo en R$ 1.820. Minas Gerais recibió 15,4 mm en la semana, cerca de 26 % de lo habitual."
     },
     {
       "id": "n29d",
@@ -195,6 +215,17 @@
       "summary": "Los países revisarán cada año al 1 % de los operadores de origen de riesgo bajo y al 3 % en riesgo estándar; la multa máxima debe ser de al menos 4 % de la facturación en la UE. Las micro y pequeñas empresas entran el 30 de junio de 2027 y el café instantáneo, el 30 de diciembre de 2027."
     },
     {
+      "id": "n01f",
+      "scope": "am",
+      "pais": "Brasil",
+      "tag": "Exportaciones",
+      "date": "2026-12-24",
+      "source": "Cecafé",
+      "url": "https://www.cecafe.com.br/",
+      "title": "Brasil llevaba 2,47 millones de sacos embarcados en diciembre, según el dato parcial de Cecafé",
+      "summary": "Al día 24 había además 3,35 millones de sacos con certificado de origen emitido. El dato es incompleto y se compara con 4,43 millones en todo noviembre; el cierre del mes saldrá hacia el 10 de enero."
+    },
+    {
       "id": "n24f",
       "scope": "am",
       "pais": "Nicaragua",
@@ -237,27 +268,6 @@
       "url": "https://infobae.com/guatemala/2026/12/22/las-exportaciones-guatemaltecas-proyectan-un-crecimiento-mas-moderado-en-2027-entre-el-dinamismo-industrial-y-los-riesgos-estructurales",
       "title": "Agexport prevé que las exportaciones de café de Guatemala crezcan solo 4,5 % en 2027",
       "summary": "El gremio exportador espera un avance menor que el de 2026 por una posible baja de los precios internacionales y por el efecto de El Niño en los rendimientos. Conviene asegurar pronto los volúmenes guatemaltecos."
-    },
-    {
-      "id": "n22b",
-      "scope": "am",
-      "pais": "Brasil",
-      "tag": "Clima",
-      "date": "2026-12-22",
-      "source": "Diário do Comércio · Cocatrel",
-      "url": "https://diariodocomercio.com.br/agronegocio/cafe-uva-azeitona-excesso-chuvas-sul-minas/",
-      "title": "La lluvia fuera de época deja pérdidas de 5–7 % y frutos disparejos en el Sul de Minas",
-      "summary": "La cooperativa Cocatrel, de Três Pontas, calcula pérdidas de 5 % a 7 % del volumen en la cosecha 2026/27 y advierte floraciones repartidas en varios meses, con más phoma, roya y broca. Para el comprador, la próxima cosecha del sur de Minas apunta a maduración desigual y menor calidad de taza."
-    },
-    {
-      "id": "n25f",
-      "scope": "mundo",
-      "tag": "Logística",
-      "date": "2026-12-21",
-      "source": "Transport News · Drewry",
-      "url": "https://www.transportnews.net/a/drewry-world-container-index-up-6-percent-4609-dec-17",
-      "title": "El flete mundial de contenedores sube 6 % y llega a su nivel más alto desde julio",
-      "summary": "El índice de Drewry del 17 de diciembre marcó US$ 4.609 por contenedor de 40 pies, tercera alza semanal, por las rutas de Asia a Europa (Shanghái–Róterdam +15 %). No mide rutas desde América, pero conviene cotizar con tiempo los embarques de enero."
     }
   ]
 }
