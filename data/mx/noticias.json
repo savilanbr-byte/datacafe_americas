@@ -1,15 +1,60 @@
 {
-  "updatedAt": "2026-12-31T11:48:10Z",
+  "updatedAt": "2027-01-01T11:48:44Z",
   "items": [
     {
-      "id": "n54",
+      "id": "n55",
       "scope": "mundo",
       "tag": "Mercado",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "Doanh Nghiệp Kinh Tế Xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html",
-      "title": "El arábica corta tres bajas y sube a 283,75 ¢/lb; el robusta cae a 2.834 USD/t",
-      "summary": "El contrato de marzo ganó 0,90 ¢ (+0,32 %) en Nueva York el miércoles 30 por recompra de posiciones vendidas, y Londres perdió 30 dólares (−1,05 %) pese a que sus inventarios certificados bajaron a unos 5.916 lotes, mínimo de un mes. Con poca negociación de fin de año los precios se mueven más: cuidado al fijar café mexicano estos días."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-112027-nhan-xo-73375-dong-london-hoi-phuc-a58542.html",
+      "title": "El arábica termina 2026 en 282,00 ¢/lb y el robusta repunta a 2.849 USD/t",
+      "summary": "En la última sesión del año el contrato de marzo perdió 1,75 ¢ (−0,62 %) en Nueva York y ganó 15 dólares (+0,53 %) en Londres, donde los inventarios certificados bajaron a 5.862 lotes, mínimo de un mes. Las bolsas cierran el viernes 1 y vuelven el lunes 4: hasta entonces, 282 ¢ es la base para cotizar café mexicano."
+    },
+    {
+      "id": "m75",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-altos",
+        "veracruz",
+        "puebla",
+        "huasteca",
+        "oaxaca",
+        "robusta-golfo"
+      ],
+      "tag": "Clima",
+      "date": "2026-12-31",
+      "source": "SMN · CONAGUA",
+      "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
+      "title": "El SMN alarga las heladas en las sierras cafeteras hasta el amanecer del martes 5 y prevé menos lluvia desde el sábado",
+      "summary": "Espera de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca; los chubascos de 5–25 mm del viernes en Chiapas y Veracruz bajan a menos de 5 mm el sábado, y el domingo no llovería. El fin de semana ayuda al secado al sol, pero conviene revisar los lotes más altos por daño de frío."
+    },
+    {
+      "id": "m89",
+      "scope": "mx",
+      "regiones": [
+        "chiapas-soconusco",
+        "chiapas-frailesca",
+        "chiapas-altos",
+        "robusta-chiapas"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-31",
+      "source": "Alerta Chiapas",
+      "url": "https://alertachiapas.com/2026/12/31/produccion-bienestar-2027-chiapas-cafe-maiz-montos/",
+      "title": "Producción para el Bienestar pagará 7.300 pesos a los cafetaleros en 2027, con 625 millones menos para apoyos directos",
+      "summary": "Las reglas de 2027 dejan 15.931 millones de pesos para pagos directos a productores (16.556 millones en 2026) y suben el mínimo de 7.000 a 7.300 pesos; en café cubren hasta 20 hectáreas de temporal. Aún no hay calendario de pagos, así que el productor puede necesitar vender pronto para tener efectivo en plena cosecha."
+    },
+    {
+      "id": "m90",
+      "scope": "mx",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-31",
+      "source": "El Nacional Diario · Banxico",
+      "url": "https://www.elnacionaldiario.com/principal/dolar-fix-cierre-2026-banxico/",
+      "title": "El dólar FIX cierra 2026 en 20,0343 pesos, unos dos pesos más que hace un año",
+      "summary": "Banxico lo subió 2,76 centavos (0,14 %) frente al miércoles; al cierre de 2025 el dólar rondaba los 18 pesos. Para quien compra en dólares, el café pagado en pesos sale más barato; al productor, el mismo precio de Nueva York le rinde más."
     },
     {
       "id": "m87",
@@ -25,33 +70,24 @@
       "summary": "En las compras del lunes 28 se pagaron 22 MXN/kg en Tenampa y Totutla, 21 en Ocotitlán (Ixhuatlán) y 20 en San José Neria (Chocamán); el 10-dic el máximo era 19,50. La cereza se encarece mientras Nueva York baja, así que el margen del comprador se estrecha: revisa el diferencial antes de fijar."
     },
     {
-      "id": "m75",
-      "scope": "mx",
-      "regiones": [
-        "chiapas-altos",
-        "veracruz",
-        "puebla",
-        "huasteca",
-        "oaxaca",
-        "robusta-golfo"
-      ],
-      "tag": "Clima",
+      "id": "n56",
+      "scope": "mundo",
+      "tag": "Mercado",
       "date": "2026-12-30",
-      "source": "SMN · CONAGUA",
-      "url": "https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
-      "title": "El SMN mantiene chubascos en Chiapas, Veracruz y Oaxaca hasta el viernes 1 y heladas en las sierras hasta el amanecer del domingo 3",
-      "summary": "Prevé 5–25 mm diarios jueves y viernes, menos de 5 mm el sábado en Chiapas y Veracruz y nada el domingo. Las heladas de −5 a 0 °C siguen en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca y luego ceden a mínimas de 0 a 5 °C: mejora el secado al sol desde el fin de semana, pero conviene revisar los lotes más altos."
+      "source": "StoneX",
+      "url": "https://www.stonex.com/en/insights/daily-coffee-report-12-28-26-2026-12-30/",
+      "title": "StoneX ve muy poco café disponible para embarcar en enero y febrero",
+      "summary": "La firma dice que cuesta cubrir ventas de arábica y robusta para embarque cercano en los principales orígenes; los inventarios certificados de arábica seguían en 452.255 sacos. Si necesitas café mexicano para el primer trimestre, conviene pedir ofertas pronto."
     },
     {
-      "id": "m88",
-      "scope": "mx",
-      "regiones": [],
+      "id": "n57",
+      "scope": "mundo",
       "tag": "Divisas",
       "date": "2026-12-30",
-      "source": "Es Noticia MX · Banxico",
-      "url": "https://esnoticia.mx/2026/12/cierra-el-peso-al-limite-de-las-20-unidades-banxico-determina-el-tipo-de-cambio-fix-en-20-0067-pesos-por-dolar/",
-      "title": "El dólar FIX pasa de 20 pesos: Banxico lo fija en 20,0067 el 30 de diciembre",
-      "summary": "Subió 11,82 centavos (0,6 %) frente a los 19,8885 del martes, con un dólar más fuerte y poca liquidez de fin de año. Para quien compra en dólares, el café mexicano cuesta un poco menos; al productor, el mismo precio de Nueva York le rinde más pesos."
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/30/1056543-dolar-fecha-ultimo-pregao-a-r-573-e-encerra-2026-com-alta-de-439",
+      "title": "El dólar cierra 2026 en 5,73 reales en Brasil, con un alza de 2,91 % en diciembre",
+      "summary": "Subió 0,92 % en la última sesión y 4,39 % en el año. Un real más débil anima al productor brasileño a vender y presiona a la baja a Nueva York, la bolsa con la que se fija el precio del café mexicano."
     },
     {
       "id": "m86",
@@ -135,41 +171,8 @@
       "date": "2026-12-21",
       "source": "Fresh Cup",
       "url": "https://freshcup.com/coffee-news-club-december-21st/",
-      "title": "La norma europea contra la deforestación (EUDR) empieza a aplicarse el 30 de diciembre a las grandes empresas",
-      "summary": "Los importadores pequeños tienen hasta el 30 de junio de 2027. Un estudio de Solidaridad en Colombia halló que 79 % de los exportadores ya recibió pedidos formales de trazabilidad, pero solo 14 % de los grupos de productores terminó su plan. Para el café mexicano que va a Bélgica y Alemania, conviene tener ya la geolocalización de las parcelas."
-    },
-    {
-      "id": "n45",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Comunicaffe · USDA",
-      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "title": "El USDA prevé una cosecha mundial récord de 191,6 millones de sacos en 2026-27",
-      "summary": "El informe semestral del 16-dic eleva la producción mundial 6,1 % (Brasil 72,5 M sacos, con el arábica +29,5 %; Vietnam 33,2 M) y las existencias finales 13,8 % a 25,4 M sacos; para México espera +1,3 %. Un mercado mejor abastecido apunta a precios más bajos en Nueva York durante 2027."
-    },
-    {
-      "id": "m79",
-      "scope": "mx",
-      "regiones": [
-        "veracruz"
-      ],
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "Hora Cero",
-      "url": "https://horacero.mx/2026/12/17/advierten-productores-de-xico-clausuras-y-sanciones-a-quienes-compren-o-almacenen-cafe-robado/",
-      "title": "Productores de Xico, Veracruz, piden sancionar a quien compre cereza robada tras el alza de robos en diciembre",
-      "summary": "La Unión de Productores de Café de Xico advierte a compradores, bodegas y transportistas que no reciban café sin procedencia legal comprobable: habrá denuncias y se exponen a multas, suspensión o clausura, con vigilancia de la policía municipal y la Fiscalía. Al comprar cereza en la zona, conviene documentar el origen de cada lote."
-    },
-    {
-      "id": "n48",
-      "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-17",
-      "source": "ADM Investor Services",
-      "url": "https://www.admis.com/brazils-arabica-outlook-dims/",
-      "title": "Sucafina espera 20 % menos arábica en Brasil en 2027-28, aunque los inventarios de la bolsa siguen subiendo",
-      "summary": "La comercializadora calcula 66,95 millones de sacos para Brasil (−11,2 %), con 39,15 millones de arábica (−20 %) y 27,8 millones de robusta (+7 %). Las existencias certificadas de arábica en ICE llegaron a 452.281 sacos, el máximo desde el 20 de mayo: la próxima cosecha sostiene a Nueva York, pero hay más café disponible hoy."
+      "title": "La norma europea contra la deforestación (EUDR) se aplica desde el 30 de diciembre a las empresas grandes y medianas",
+      "summary": "Las empresas pequeñas tienen hasta el 30 de junio de 2027. Un estudio de Solidaridad en Colombia halló que 79 % de los exportadores ya recibió pedidos formales de trazabilidad, pero solo 14 % de los grupos de productores terminó su plan. Para el café mexicano que va a Bélgica y Alemania, conviene tener ya la geolocalización de las parcelas."
     }
   ]
 }

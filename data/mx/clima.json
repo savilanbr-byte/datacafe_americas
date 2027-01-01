@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:48:10Z",
+  "updatedAt": "2027-01-01T11:48:44Z",
   "enso": {
     "status": "El Niño · fuerte a muy fuerte",
     "headline": "NOAA mantiene el aviso de El Niño: la anomalía de noviembre en Niño 3.4 bajó levemente a +2,3 °C, pero seguiría de fuerte a muy fuerte hasta ene–mar 2027 antes de debilitarse en primavera.",
@@ -22,20 +22,20 @@
     ]
   },
   "impactos": [
-    "En los Altos, Norte y Selva de Chiapas, en pleno corte, siguen los chubascos de 5–25 mm diarios hasta el viernes 1 y casi desaparecen desde el sábado 2: el café cortado estos días puede venir húmedo, pero el secado al sol mejora el fin de semana. Pide humedad garantizada.",
-    "En el robusta de Tezonapa–Tuxtepec, cerca del final de su cosecha, la lluvia baja a 5–25 mm diarios y se corta hacia el domingo 3: espera bola seca con más humedad en las entregas de estos días y más normal en la primera semana de enero.",
-    "Heladas de −5 a 0 °C hasta el amanecer del domingo 3 en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca: pueden dañar fruta y hojas en los cafetales más altos de la Sierra Norte, la Huasteca y la Mazateca. No encontramos reportes de daños en café, pero revísalo antes de cerrar contratos.",
-    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), Guerrero sigue casi seco y a 35–40 °C, y las costas de Oaxaca y Chiapas a 30–40 °C: favorece el secado en Atoyac, pero puede dar maduración despareja allí y en el Soconusco, donde además faltan jornaleros.",
-    "El puerto de Veracruz cerró el domingo 27 por el norte y no encontramos confirmación de su reapertura; el SMN prevé en el estado rachas de 50–70 km/h el sábado 2 y el domingo 3, que podrían volver a frenar la operación. Confirma con la naviera los embarques de comienzos de enero."
+    "En los Altos, Norte y Selva de Chiapas, en pleno corte, quedan chubascos de 5–25 mm el viernes 1 y luego casi no llueve hasta el lunes 4, cuando se esperan menos de 5 mm: se abre una ventana de secado al sol el fin de semana. Para el café cortado antes, pide humedad garantizada.",
+    "En el robusta de Tezonapa–Tuxtepec, cerca del final de su cosecha, la lluvia baja a menos de 5 mm el sábado 2 y se corta el domingo 3: la bola seca de las entregas de estos días puede venir con más humedad y la de la próxima semana debería mejorar.",
+    "Las heladas de −5 a 0 °C se alargan hasta el amanecer del martes 5 en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca: pueden dañar fruta y hojas en los cafetales más altos de la Sierra Norte, la Huasteca y la Mazateca. No encontramos reportes de daños en café, pero revísalo antes de cerrar contratos.",
+    "Con El Niño fuerte a muy fuerte hasta el primer trimestre de 2027 (NOAA: +2,3 °C en Niño 3.4 en noviembre), Guerrero sigue sin lluvia y con máximas de 35–40 °C, y las costas de Oaxaca y Chiapas entre 30 y 40 °C: favorece el secado en Atoyac, pero puede dar maduración despareja allí y en el Soconusco, donde además faltan jornaleros.",
+    "El puerto de Veracruz cerró el domingo 27 por el norte y no encontramos confirmación de su reapertura; el SMN prevé en el estado rachas de 40–60 km/h el sábado 2 y el domingo 3, menos fuertes que las del pronóstico anterior. Confirma con la naviera los embarques de comienzos de enero."
   ],
   "avisos": {
     "source": "SMN · CONAGUA",
     "asOf": "2026-12-31",
-    "headline": "Quedan chubascos en Chiapas, Veracruz y Oaxaca hasta el viernes 1; las heladas en las sierras siguen hasta el amanecer del domingo 3 y luego ceden.",
+    "headline": "Las heladas en las sierras se alargan al menos hasta el amanecer del martes 5; los chubascos ceden desde el sábado 2 y vuelven lluvias ligeras el lunes 4.",
     "items": [
-      "Jueves 31 y viernes 1: 5–25 mm diarios en Chiapas, Veracruz y Oaxaca; Puebla y Guerrero, menos de 5 mm el jueves. El sábado 2, menos de 5 mm en Chiapas y Veracruz, y el domingo 3 no se prevé lluvia en las zonas cafeteras.",
-      "Heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca hasta el amanecer del domingo 3; después, mínimas de 0 a 5 °C. En las de Chiapas, 0 a 5 °C todos los días.",
-      "Viento: rachas de 70–90 km/h en el Istmo de Tehuantepec hasta el viernes en la mañana. En Veracruz suben de 30–50 km/h (jueves y viernes) a 50–70 km/h el sábado 2 y el domingo 3."
+      "Lluvia: 5–25 mm el viernes 1 en Chiapas y Veracruz y menos de 5 mm en Oaxaca. El sábado 2, menos de 5 mm en Chiapas y Veracruz; el domingo 3 no se prevé lluvia en las zonas cafeteras, y el lunes 4 habría menos de 5 mm en Chiapas, Veracruz, Puebla, Oaxaca, Hidalgo y San Luis Potosí.",
+      "Heladas de −5 a 0 °C en las sierras de Veracruz, Puebla, Hidalgo y Oaxaca cada madrugada hasta el martes 5. En las de Chiapas y San Luis Potosí, mínimas de 0 a 5 °C con posibles heladas.",
+      "Viento: rachas de 60–80 km/h en el Istmo de Tehuantepec el viernes 1. En Veracruz, 30–50 km/h el viernes y 40–60 km/h el sábado 2 y el domingo 3; el frente frío 16 llega al noreste del país el domingo."
     ],
     "links": [
       {
